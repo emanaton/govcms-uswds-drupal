@@ -1,6 +1,0 @@
-name: rdf
-description: Creates a page showing "rdf".
-package: Custom
-
-type: module
-core_version_requirement: ^9.4 || ^10

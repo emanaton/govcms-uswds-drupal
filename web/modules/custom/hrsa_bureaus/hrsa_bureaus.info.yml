@@ -1,6 +1,0 @@
-name: HRSA Bureau Divisions Taxonomy Import
-type: module
-description: Creates Taxonomy Terms and fields associated for Bureau Divisions
-package: HRSA
-version: '2.0.0'
-core_version_requirement: ^8 || ^9 || ^10

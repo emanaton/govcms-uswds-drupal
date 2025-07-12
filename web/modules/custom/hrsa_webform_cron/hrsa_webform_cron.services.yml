@@ -1,4 +1,0 @@
-services:
-  hrsa_webform_cron.speaker_request_cron:
-    class: Drupal\hrsa_webform_cron\Cron\SpeakerRequestCron
-    arguments: ['@entity_type.manager', '@plugin.manager.mail', '@logger.channel.hrsa_webform_cron']

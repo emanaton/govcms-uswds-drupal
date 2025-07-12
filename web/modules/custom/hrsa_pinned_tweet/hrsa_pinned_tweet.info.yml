@@ -1,5 +1,0 @@
-name: 'HRSA Pinned Tweet'
-type: module
-description: 'Displays the latest pinned tweet in a custom block using JavaScript and updates the tweet ID automatically every midnight.'
-core_version_requirement: ^8 || ^9 || ^10
-package: Custom
