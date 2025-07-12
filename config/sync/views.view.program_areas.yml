@@ -15,7 +15,7 @@ dependencies:
     - text
     - user
 id: program_areas
-label: 'HRSA Program Areas'
+label: 'Program Areas'
 module: views
 description: 'List of Program Areas Content Types'
 tag: ''
