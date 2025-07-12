@@ -1,0 +1,18 @@
+uuid: 28818148-8ea7-4270-82b7-4d1ee1a68489
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.press_releases
+id: entity_subqueue.press_releases.created
+field_name: created
+entity_type: entity_subqueue
+bundle: press_releases
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

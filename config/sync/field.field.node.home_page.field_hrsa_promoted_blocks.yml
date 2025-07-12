@@ -1,0 +1,113 @@
+uuid: 8b031961-e629-416b-9e77-0cf5e2708810
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_promoted_blocks
+    - node.type.home_page
+    - paragraphs.paragraphs_type.hrsa_featured_content_boxes
+    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.uswds_hrsa_grid_columns
+  module:
+    - entity_reference_revisions
+id: node.home_page.field_hrsa_promoted_blocks
+field_name: field_hrsa_promoted_blocks
+entity_type: node
+bundle: home_page
+label: 'FEATURED HOMEPAGE CONTENT'
+description: 'Content that is Promoted to the Front Page and/or entered into a Homepage Entity Queue'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hrsa_featured_content_boxes: hrsa_featured_content_boxes
+      hrsa_views_reference: hrsa_views_reference
+      uswds_hrsa_grid_columns: uswds_hrsa_grid_columns
+    negate: 0
+    target_bundles_drag_drop:
+      block_reference:
+        weight: 28
+        enabled: false
+      file_to_table:
+        weight: 29
+        enabled: false
+      hrsa_accordion:
+        weight: 11
+        enabled: false
+      hrsa_accordion_item:
+        weight: 12
+        enabled: false
+      hrsa_body:
+        weight: 13
+        enabled: false
+      hrsa_call_to_action:
+        weight: 14
+        enabled: false
+      hrsa_callout_buttons:
+        weight: 34
+        enabled: false
+      hrsa_callout_key_info:
+        weight: 35
+        enabled: false
+      hrsa_email_signup_form:
+        weight: 36
+        enabled: false
+      hrsa_featured_content_box:
+        weight: 15
+        enabled: false
+      hrsa_featured_content_boxes:
+        weight: 16
+        enabled: true
+      hrsa_hero:
+        weight: 17
+        enabled: false
+      hrsa_horizontal_rule:
+        weight: 40
+        enabled: false
+      hrsa_image_map:
+        weight: 24
+        enabled: false
+      hrsa_image_map_element:
+        weight: 25
+        enabled: false
+      hrsa_link:
+        weight: 43
+        enabled: false
+      hrsa_media_block:
+        weight: 18
+        enabled: false
+      hrsa_media_grid:
+        weight: 19
+        enabled: false
+      hrsa_organization_chart:
+        weight: 23
+        enabled: false
+      hrsa_translated_node:
+        weight: 47
+        enabled: false
+      hrsa_uswds_alert:
+        weight: 29
+        enabled: false
+      hrsa_views_reference:
+        weight: 20
+        enabled: true
+      hrsa_widget_block:
+        weight: 31
+        enabled: false
+      hrsa_widget_pair:
+        weight: 32
+        enabled: false
+      uswds_hrsa_card:
+        weight: 36
+        enabled: false
+      uswds_hrsa_grid_column:
+        weight: 37
+        enabled: false
+      uswds_hrsa_grid_columns:
+        weight: 38
+        enabled: true
+field_type: entity_reference_revisions

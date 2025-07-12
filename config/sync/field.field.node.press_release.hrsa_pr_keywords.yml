@@ -1,0 +1,19 @@
+uuid: 7de46080-5074-45d5-a8fa-1a5aa1c71f67
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.hrsa_pr_keywords
+    - node.type.press_release
+id: node.press_release.hrsa_pr_keywords
+field_name: hrsa_pr_keywords
+entity_type: node
+bundle: press_release
+label: Keywords
+description: 'Add a comma-separated list of keywords for HHS Press Releases, so they can be searched in the archive.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

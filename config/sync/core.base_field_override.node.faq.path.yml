@@ -1,0 +1,20 @@
+uuid: 072d8574-3bd1-4922-9c52-b9d5bf05ddd5
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.faq
+  module:
+    - path
+id: node.faq.path
+field_name: path
+entity_type: node
+bundle: faq
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

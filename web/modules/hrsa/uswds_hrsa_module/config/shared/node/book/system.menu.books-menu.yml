@@ -1,7 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: books-menu
-label: 'Books Menu'
-description: 'Stores all the book menu hierarchies.'
-locked: false

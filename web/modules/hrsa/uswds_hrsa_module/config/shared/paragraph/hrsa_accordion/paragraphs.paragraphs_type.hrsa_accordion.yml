@@ -1,9 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_accordion
-label: 'HRSA Accordion'
-icon_uuid: null
-icon_default: null
-description: 'Group of Accordion Items'
-behavior_plugins: {  }

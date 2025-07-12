@@ -37,7 +37,7 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
-      hrsa_press_release: hrsa_press_release
+      press_release: press_release
   optional_display:
     id: optional_display
     optional_display: false

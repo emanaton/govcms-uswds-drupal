@@ -1,0 +1,24 @@
+uuid: a031a02f-a328-4ac5-a274-37e87bb7f501
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_date_last_reviewed
+    - node.type.main_landing_page
+  module:
+    - datetime
+id: node.main_landing_page.field_hrsa_date_last_reviewed
+field_name: field_hrsa_date_last_reviewed
+entity_type: node
+bundle: main_landing_page
+label: 'Date Last Reviewed'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

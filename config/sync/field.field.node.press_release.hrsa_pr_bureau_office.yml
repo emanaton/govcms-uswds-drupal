@@ -1,0 +1,21 @@
+uuid: 45b76705-b70b-478d-a34f-33b20726fb57
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.hrsa_pr_bureau_office
+    - node.type.press_release
+id: node.press_release.hrsa_pr_bureau_office
+field_name: hrsa_pr_bureau_office
+entity_type: node
+bundle: press_release
+label: 'Bureau / Office'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: "U.S. Department of Health and Human Services\r\nHealth Resources and Services Administration"
+default_value_callback: ''
+settings: {  }
+field_type: string_long

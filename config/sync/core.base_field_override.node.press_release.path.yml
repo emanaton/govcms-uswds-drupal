@@ -1,0 +1,20 @@
+uuid: 753f12d4-b4d7-4674-b1d2-b7601b6eb068
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.press_release
+  module:
+    - path
+id: node.press_release.path
+field_name: path
+entity_type: node
+bundle: press_release
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

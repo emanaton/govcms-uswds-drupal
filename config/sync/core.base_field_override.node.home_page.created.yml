@@ -1,0 +1,18 @@
+uuid: 60da6e65-b9b0-4d2b-a363-977f39f940c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.home_page
+id: node.home_page.created
+field_name: created
+entity_type: node
+bundle: home_page
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

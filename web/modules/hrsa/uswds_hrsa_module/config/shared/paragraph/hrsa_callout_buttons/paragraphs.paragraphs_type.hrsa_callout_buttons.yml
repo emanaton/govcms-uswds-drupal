@@ -1,9 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_callout_buttons
-label: 'HRSA callout buttons'
-icon_uuid: null
-icon_default: null
-description: 'Allows to add multi-buttons with an icon background.'
-behavior_plugins: {  }

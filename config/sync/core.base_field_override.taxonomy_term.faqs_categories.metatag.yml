@@ -1,0 +1,20 @@
+uuid: 46aac8e2-4d63-449c-ad7f-499a9dafe513
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.faqs_categories
+  module:
+    - metatag
+id: taxonomy_term.faqs_categories.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: faqs_categories
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

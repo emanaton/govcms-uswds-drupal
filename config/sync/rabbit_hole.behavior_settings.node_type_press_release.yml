@@ -1,0 +1,14 @@
+uuid: a6d63ddd-cc62-4c08-b666-19ac24459373
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.press_release
+id: node_type_press_release
+entity_type_id: node_type
+entity_id: press_release
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

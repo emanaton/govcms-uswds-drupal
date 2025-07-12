@@ -1,0 +1,74 @@
+uuid: d4b4e053-5120-4e5f-b5a6-1e6d0d594b55
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.uswds_collection
+    - field.field.node.home_page.field_hrsa_design_system
+    - field.field.node.home_page.field_hrsa_design_system_desc
+    - field.field.node.home_page.field_hrsa_hero
+    - field.field.node.home_page.field_hrsa_meta_tags
+    - field.field.node.home_page.field_hrsa_promoted_blocks
+    - field.field.node.home_page.field_hrsa_translated_nodes
+    - node.type.home_page
+  module:
+    - fences
+    - text
+    - user
+id: node.home_page.uswds_collection
+targetEntityType: node
+bundle: home_page
+mode: uswds_collection
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_hrsa_design_system:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_hrsa_design_system_desc:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_hrsa_hero: true
+  field_hrsa_meta_tags: true
+  field_hrsa_promoted_blocks: true
+  field_hrsa_translated_nodes: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

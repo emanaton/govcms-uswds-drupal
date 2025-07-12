@@ -1,0 +1,14 @@
+uuid: 3c52fd75-8969-4aaf-8728-fa32697d808b
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.faqs_categories
+id: taxonomy_vocabulary_faqs_categories
+entity_type_id: taxonomy_vocabulary
+entity_id: faqs_categories
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

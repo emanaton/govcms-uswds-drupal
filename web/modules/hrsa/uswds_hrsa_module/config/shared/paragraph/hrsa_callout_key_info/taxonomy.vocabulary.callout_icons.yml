@@ -1,7 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-name: 'Callout Icons'
-vid: callout_icons
-description: ''
-weight: 0

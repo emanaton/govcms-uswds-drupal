@@ -8,7 +8,7 @@ dependencies:
     - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_image
     - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_title_and_link
     - field.field.block_content.hrsa_featured_block.field_title_element
-    - field.field.block_content.hrsa_featured_block.hrsa_home_page_promotion
+    - field.field.block_content.hrsa_featured_block.home_page_promotion
   module:
     - field_group
     - link
@@ -18,7 +18,7 @@ third_party_settings:
   field_group:
     group_promotion_options:
       children:
-        - hrsa_home_page_promotion
+        - home_page_promotion
       label: 'PROMOTION OPTIONS'
       region: content
       parent_name: ''
@@ -68,7 +68,7 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  hrsa_home_page_promotion:
+  home_page_promotion:
     type: options_buttons
     weight: 26
     region: content

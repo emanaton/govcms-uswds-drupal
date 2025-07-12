@@ -47,7 +47,7 @@
     .paragraph--type--uswds-hrsa-grid-columns {
       //Remove the widescreen size from the paragraphs inside HRSA grid columns paragraph
       .paragraph--type--hrsa-views-reference {
-        &.paragraph--type--hrsa-views-reference--hrsa-press-releases,
+        &.paragraph--type--hrsa-views-reference--press-releases,
         &.hrsa-views-reference--hrsa-promoted-blocks--blocks_uswds_card,
         &.paragraph--type--hrsa-views-reference--hrsa-explore.hrsa-views-reference--hrsa_explore_blocks--uswds-card-three-cols,
         &.paragraph--type--hrsa-views-reference--hrsa-design-system-latest-updates,
@@ -107,7 +107,7 @@
 
         //Remove padding left and right inside the nested HRSA grid columns paragraphs
         .paragraph--type--hrsa-views-reference {
-          &.paragraph--type--hrsa-views-reference--hrsa-press-releases,
+          &.paragraph--type--hrsa-views-reference--press-releases,
           &.hrsa-views-reference--hrsa-promoted-blocks--blocks_uswds_card,
           &.paragraph--type--hrsa-views-reference--hrsa-explore.hrsa-views-reference--hrsa_explore_blocks--uswds-card-three-cols,
           &.paragraph--type--hrsa-views-reference--hrsa-design-system-latest-updates,

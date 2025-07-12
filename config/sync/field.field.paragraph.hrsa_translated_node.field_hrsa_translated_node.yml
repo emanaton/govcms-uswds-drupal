@@ -7,12 +7,11 @@ dependencies:
     - node.type.blog
     - node.type.blog_author
     - node.type.book
+    - node.type.faq
+    - node.type.home_page
     - node.type.hrsa_basic_page
-    - node.type.hrsa_event
-    - node.type.hrsa_faq
-    - node.type.hrsa_home_page
-    - node.type.hrsa_main_landing_page
-    - node.type.hrsa_press_release
+    - node.type.main_landing_page
+    - node.type.press_release
     - node.type.program_areas
     - node.type.program_details
     - paragraphs.paragraphs_type.hrsa_translated_node
@@ -44,11 +43,10 @@ settings:
       blog: blog
       blog_author: blog_author
       book: book
-      hrsa_event: hrsa_event
-      hrsa_faq: hrsa_faq
-      hrsa_home_page: hrsa_home_page
-      hrsa_main_landing_page: hrsa_main_landing_page
-      hrsa_press_release: hrsa_press_release
+      faq: faq
+      home_page: home_page
+      main_landing_page: main_landing_page
+      press_release: press_release
       program_areas: program_areas
       program_details: program_details
     sort:

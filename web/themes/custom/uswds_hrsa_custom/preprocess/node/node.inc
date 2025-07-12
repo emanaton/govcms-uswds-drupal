@@ -90,7 +90,7 @@ function uswds_hrsa_custom_preprocess_node__blog(&$variables) {
 /**
  * Implements hook_preprocess_HOOK().
  */
-function uswds_hrsa_custom_preprocess_node__hrsa_press_release(&$variables) {
+function uswds_hrsa_custom_preprocess_node__press_release(&$variables) {
   $node = $variables['node'];
   if ($admin_field_value = $node->get('hrsa_pr_administration')->getValue()) {
     $variables['administration'] = $admin_field_value[0]['value'];

@@ -1,0 +1,20 @@
+uuid: 36d2c33f-5cde-4621-8b9f-d688d2f3d702
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.main_landing_page
+id: node.main_landing_page.menu_link
+field_name: menu_link
+entity_type: node
+bundle: main_landing_page
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

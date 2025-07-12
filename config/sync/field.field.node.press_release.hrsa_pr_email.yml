@@ -1,0 +1,21 @@
+uuid: 45ecd7bd-1fbd-4d71-a363-2920574dd2af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.hrsa_pr_email
+    - node.type.press_release
+id: node.press_release.hrsa_pr_email
+field_name: hrsa_pr_email
+entity_type: node
+bundle: press_release
+label: Email
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: Press@hrsa.gov
+default_value_callback: ''
+settings: {  }
+field_type: email

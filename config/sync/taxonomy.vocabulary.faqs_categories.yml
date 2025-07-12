@@ -1,0 +1,9 @@
+uuid: bc433d6b-663f-4fee-bd34-4295442dc4a6
+langcode: en
+status: true
+dependencies: {  }
+name: 'FAQs Categories'
+vid: faqs_categories
+description: 'For FAQs only'
+weight: 0
+new_revision: false

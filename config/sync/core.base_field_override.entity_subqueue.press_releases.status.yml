@@ -1,0 +1,22 @@
+uuid: c7cba2cb-f727-4fc5-b42d-6e3eb4d7e17f
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.press_releases
+id: entity_subqueue.press_releases.status
+field_name: status
+entity_type: entity_subqueue
+bundle: press_releases
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

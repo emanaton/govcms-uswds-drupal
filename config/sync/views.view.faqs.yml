@@ -1,0 +1,2794 @@
+uuid: c83abddc-085d-4818-bc10-86af949dcd59
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - entityqueue.entity_queue.cicp_faqs
+    - entityqueue.entity_queue.faqs_template
+    - entityqueue.entity_queue.hrsa_covid_claims_faq
+    - entityqueue.entity_queue.hrsa_covid_coverage_faq
+    - entityqueue.entity_queue.hrsa_grants_covid_19_grantee_faq
+    - entityqueue.entity_queue.hrsa_grants_ffr_pms_faqs
+    - entityqueue.entity_queue.hrsa_opa_faqs
+    - entityqueue.entity_queue.hrsa_prb_distro_arp_faq
+    - entityqueue.entity_queue.hrsa_prb_reporting_auditing_faq
+    - entityqueue.entity_queue.hrsa_prb_targeted_distro_faq
+    - entityqueue.entity_queue.prb_info_faq
+    - field.storage.node.body
+    - field.storage.node.field_hrsa_categories
+    - field.storage.node.field_faq_question
+    - field.storage.taxonomy_term.field_supplemental_content
+    - node.type.faq
+    - taxonomy.vocabulary.faqs_categories
+  content:
+    - 'taxonomy_term:faqs_categories:02df09cd-16aa-4220-9cc8-e95a6e3863d2'
+    - 'taxonomy_term:faqs_categories:054ec431-7713-4510-a793-0e47230daa4b'
+    - 'taxonomy_term:faqs_categories:126d0f56-9497-40ba-9b3c-b777658e443e'
+    - 'taxonomy_term:faqs_categories:17d68c86-2ef8-42f5-8bea-96cc1b10cc89'
+    - 'taxonomy_term:faqs_categories:17d74541-ebce-4589-aa4f-7a5d573e1ce8'
+    - 'taxonomy_term:faqs_categories:1855c7d3-1e4f-4a24-9541-400f350c6717'
+    - 'taxonomy_term:faqs_categories:1d6c4122-111f-4b8c-acff-f11cbb43c9ee'
+    - 'taxonomy_term:faqs_categories:217e7f00-5989-408f-a456-43d88783502f'
+    - 'taxonomy_term:faqs_categories:265206c2-2a2b-4bad-a30d-df7351180832'
+    - 'taxonomy_term:faqs_categories:2cb5f552-ba3e-48f7-b3e0-0b77900474e6'
+    - 'taxonomy_term:faqs_categories:32f2e480-81b8-46a2-9330-c5e3868a494e'
+    - 'taxonomy_term:faqs_categories:3521bdde-b294-425b-881d-87870a000754'
+    - 'taxonomy_term:faqs_categories:38b370d4-8677-44f4-a7f5-b26ecb6c5dd1'
+    - 'taxonomy_term:faqs_categories:3bd08030-d643-4a00-9d2b-294fcdde526c'
+    - 'taxonomy_term:faqs_categories:3da16ed5-4a1d-43a9-af1b-7495603b23c4'
+    - 'taxonomy_term:faqs_categories:4008193a-75ed-45a8-8ace-a170f8f84c1b'
+    - 'taxonomy_term:faqs_categories:410c6714-30df-4059-aa1a-61802f2d3385'
+    - 'taxonomy_term:faqs_categories:41b5490e-2048-4b35-b2e4-6f39c6d5ee88'
+    - 'taxonomy_term:faqs_categories:48d358d9-a6ec-48e4-b03e-e99abce34ba8'
+    - 'taxonomy_term:faqs_categories:4a928961-6f8a-4262-9a70-b48a19fb540b'
+    - 'taxonomy_term:faqs_categories:4e957bfc-52ab-4270-962c-5dde3a59b0c1'
+    - 'taxonomy_term:faqs_categories:4f00ef34-2c30-4ec9-878a-72bcce110168'
+    - 'taxonomy_term:faqs_categories:602c924e-9e83-40b4-8c0b-906ea4f64d4f'
+    - 'taxonomy_term:faqs_categories:63f9521b-431c-48f7-8ebb-18316a7ee7be'
+    - 'taxonomy_term:faqs_categories:698944c7-98d9-473a-bc31-1333cc84779a'
+    - 'taxonomy_term:faqs_categories:738f530a-1208-40a1-a042-2be44d8fd0eb'
+    - 'taxonomy_term:faqs_categories:7e7017a6-ccdc-4307-b3b9-7f5441fe0253'
+    - 'taxonomy_term:faqs_categories:815041a4-dad8-40ad-a224-e3acb913d441'
+    - 'taxonomy_term:faqs_categories:81aac1cb-897f-4df8-8cc4-7b879bbaf74e'
+    - 'taxonomy_term:faqs_categories:896db4a6-5b75-496b-aafa-a23b45b3afeb'
+    - 'taxonomy_term:faqs_categories:8b135781-3aa0-4676-ad3c-edb17ccecaa9'
+    - 'taxonomy_term:faqs_categories:8b39b633-8c2a-4fb1-a00c-bc774f4fe00d'
+    - 'taxonomy_term:faqs_categories:94ec95ad-ac30-49b9-97fc-64446904ce30'
+    - 'taxonomy_term:faqs_categories:980f9258-be67-42d0-847a-15b3bf68bae3'
+    - 'taxonomy_term:faqs_categories:985fa549-d2a3-4445-8bc5-a10e12138d71'
+    - 'taxonomy_term:faqs_categories:a84638d9-ee83-48b6-8039-fa857a906ff2'
+    - 'taxonomy_term:faqs_categories:a9dfe893-1d3c-4979-96dd-069ac2bb18d9'
+    - 'taxonomy_term:faqs_categories:aab8f4d2-9b1a-4f8a-880e-c7104042b56b'
+    - 'taxonomy_term:faqs_categories:ad5c073b-daf4-4fcf-a6e6-1ef2888a6825'
+    - 'taxonomy_term:faqs_categories:b54917e8-755f-4b2a-8726-e570df200062'
+    - 'taxonomy_term:faqs_categories:b99346ba-9d5d-45a2-9f17-b6cc8d07ed8a'
+    - 'taxonomy_term:faqs_categories:bf936c97-367d-4154-8abb-8899f35039e6'
+    - 'taxonomy_term:faqs_categories:bf9b7fd3-fbea-4d4c-86ea-707b4c599fa4'
+    - 'taxonomy_term:faqs_categories:c45fe397-236e-41aa-94c5-106c4fe288eb'
+    - 'taxonomy_term:faqs_categories:c491dc6f-2de6-49a9-acd0-9b33c0639e34'
+    - 'taxonomy_term:faqs_categories:cfe83324-57ea-4d65-8dc3-273bdb2b8e04'
+    - 'taxonomy_term:faqs_categories:d64c0555-5b2f-4790-bab6-ffb3407f90c3'
+    - 'taxonomy_term:faqs_categories:da2aec93-9252-4f95-8709-6737ebf57779'
+    - 'taxonomy_term:faqs_categories:dbc3c322-5916-42d3-a46b-09f68aecc2a5'
+    - 'taxonomy_term:faqs_categories:dc5f07de-b765-42ab-ab98-58a5ec97a39c'
+    - 'taxonomy_term:faqs_categories:dd4b3aec-8f04-4f88-87a9-211d86c67659'
+    - 'taxonomy_term:faqs_categories:dd578e91-68ef-42be-94fe-b476e199257e'
+    - 'taxonomy_term:faqs_categories:df610353-70b5-418d-941c-430b6ecea145'
+    - 'taxonomy_term:faqs_categories:e847958d-b2d0-4f43-b4ff-460fd55fd18a'
+    - 'taxonomy_term:faqs_categories:ed26b189-e5da-478e-8466-1876b2f4577d'
+    - 'taxonomy_term:faqs_categories:ed85d6a6-81e2-4385-a99f-0de1294480d2'
+    - 'taxonomy_term:faqs_categories:edf64d66-6b50-4b38-907b-300352d6566b'
+    - 'taxonomy_term:faqs_categories:f36a7728-fb16-4e20-89a6-b39f1e95a97f'
+    - 'taxonomy_term:faqs_categories:f3f98a78-54fc-4327-b243-5d3a6f15bfec'
+    - 'taxonomy_term:faqs_categories:f7b4d039-a41a-47a9-9afd-c0fc8fd9414a'
+    - 'taxonomy_term:faqs_categories:fa9d87d6-290a-4578-8df0-a68771be89b9'
+    - 'taxonomy_term:organization_charts:05f905f7-7932-451b-9558-f75229b8f7e4'
+    - 'taxonomy_term:organization_charts:58ab564c-9c59-4742-bf1c-addd72b8dd29'
+    - 'taxonomy_term:organization_charts:eaa8a537-059b-41d9-b18e-d32222c2416d'
+  module:
+    - entity_reference_revisions
+    - entityqueue
+    - node
+    - taxonomy
+    - text
+    - user
+id: faqs
+label: FAQs
+module: views
+description: 'List of Frequently Asked Questions sorted by Entity Queue order'
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: 'Coronavirus Disease 2019 (COVID-19) Frequently Asked Questions'
+      fields:
+        field_supplemental_content:
+          id: field_supplemental_content
+          table: taxonomy_term__field_supplemental_content
+          field: field_supplemental_content
+          relationship: field_hrsa_categories
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: target_id
+          type: entity_reference_revisions_entity_view
+          settings:
+            view_mode: default
+          group_column: ''
+          group_columns: {  }
+          group_rows: false
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: true
+          alter:
+            alter_text: true
+            text: '<h2>{{ field_hrsa_categories }}</h2>{{ field_supplemental_content }}'
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: target_id
+          type: entity_reference_label
+          settings:
+            link: false
+          group_column: target_id
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        field_faq_question:
+          id: field_faq_question
+          table: node__field_faq_question
+          field: field_faq_question
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: basic_string
+          settings: {  }
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+        body:
+          id: body
+          table: node__body
+          field: body
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: false
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: text_default
+          settings: {  }
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+      pager:
+        type: none
+        options:
+          offset: 0
+      exposed_form:
+        type: basic
+        options:
+          submit_button: Search
+          reset_button: true
+          reset_button_label: Reset
+          exposed_sorts_label: 'Sort by'
+          expose_sort_order: false
+          sort_asc_label: Asc
+          sort_desc_label: Desc
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: none
+        options: {  }
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: 'No items were found matching the selected filters.'
+            format: full_html
+          tokenize: false
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: entityqueue_relationship
+          exposed: false
+      arguments: {  }
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options:
+          grouping:
+            -
+              field: field_hrsa_categories
+              rendered: true
+              rendered_strip: false
+          row_class: ''
+          default_row_class: true
+          uses_fields: true
+      row:
+        type: 'entity:node'
+        options:
+          relationship: none
+          view_mode: teaser
+      query:
+        type: views_query
+        options:
+          query_comment: ''
+          disable_sql_rewrite: false
+          distinct: false
+          replica: false
+          query_tags: {  }
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: faqs_template
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      use_ajax: false
+      use_more: false
+      use_more_always: true
+      use_more_text: more
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          plugin_id: text
+      footer: {  }
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.faqs_template'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page:
+    id: faqs_page
+    display_title: 'FAQs View Template'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: false
+      defaults:
+        header: false
+      display_description: ''
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: false
+          content:
+            value: ''
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: faq
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.faqs_template'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_covid_claims:
+    id: faqs_page_covid_claims
+    display_title: 'COVID-19 Claims Reimbursement FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'FAQs for COVID-19 Claims Reimbursement to Health Care Providers and Facilities for Testing, Treatment and Vaccine Administration'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            196: 196
+            194: 194
+            189: 189
+            195: 195
+            197: 197
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_covid_claims_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'COVID-19 Claims Reimbursement FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_covid_claims]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: provider-relief/about/covid-uninsured-claim/faq
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_covid_claims_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_covid_coverage:
+    id: faqs_page_covid_coverage
+    display_title: 'COVID-19 Coverage Assistance Fund FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'FAQs for The HRSA COVID-19 Coverage Assistance Fund'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            194: 194
+            189: 189
+            195: 195
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_covid_coverage_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'COVID-19 Coverage Assistance Fund FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: false
+          content:
+            value: '[config_page:hrsa_view_content:faqs_covid_coverage]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: provider-relief/about/covid-19-coverage-assistance/faq
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_covid_coverage_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_ffr_pms:
+    id: faqs_page_ffr_pms
+    display_title: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            189: 189
+            191: 191
+            190: 190
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_grants_ffr_pms_faqs
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_ffr_pms]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            title: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs | HRSA'
+            description: 'Find answers to general questions, payment management systems, and HRSA electronic Handbooks (EHBs) here.'
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          metatags: {  }
+      path: grants/manage-your-grant/federal-financial-report-frequently-asked-questions
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_grants_ffr_pms_faqs'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_grantee:
+    id: faqs_page_grantee
+    display_title: 'Grants COVID-19 Grantee FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'Grants COVID-19 Grantee FAQ'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            192: 192
+            193: 193
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_grants_covid_19_grantee_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'Grants COVID-19 Grantee FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_grantee]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            title: 'Grants COVID-19 Grantee FAQ | HRSA'
+            description: 'Find your Covid-19 Grantee questions answered here. Including information about administrative flexibilities and deadline extensions.'
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          metatags: {  }
+      path: grants/manage-your-grant/covid-19-frequently-asked-questions
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_grants_covid_19_grantee_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_opa:
+    id: faqs_page_opa
+    display_title: 'OPA FAQs'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: FAQs
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: entityqueue_relationship
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          operator: in
+          value:
+            faq: faq
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            123: 123
+            124: 124
+            125: 125
+            126: 126
+            127: 127
+            128: 128
+            129: 129
+            130: 130
+            131: 131
+            132: 132
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_opa_faqs
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: ''
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_opa_]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: opa/faqs
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_opa_faqs'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_prb_audit_fund:
+    id: faqs_page_prb_audit_fund
+    display_title: 'PRB Reporting and Auditing FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'PRB Reporting and Auditing FAQ'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            209: 209
+            212: 212
+            214: 214
+            216: 216
+            217: 217
+            215: 215
+            213: 213
+            210: 210
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_prb_reporting_auditing_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'PRB Reporting and Auditing FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: "[config_page:hrsa_view_content:faqs_prb_audit_fund]\r\n"
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: provider-relief/faq/reporting
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_prb_reporting_auditing_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_prb_distro:
+    id: faqs_page_prb_distro
+    display_title: 'PRB General Distribution and ARP Rural FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'PRB General Distribution and ARP Rural FAQ'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            233: 233
+            229: 229
+            221: 221
+            219: 219
+            218: 218
+            220: 220
+            224: 224
+            222: 222
+            223: 223
+            227: 227
+            225: 225
+            226: 226
+            231: 231
+            232: 232
+            228: 228
+            230: 230
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_prb_distro_arp_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'PRB General Distribution and ARP Rural FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_prb_distro]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: provider-relief/faq/general-distribution
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_prb_distro_arp_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_prb_info:
+    id: faqs_page_prb_info
+    display_title: 'PRB Provider Relief Fund General Information FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'PRB Provider Relief Fund General Information FAQ'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            206: 206
+            200: 200
+            201: 201
+            205: 205
+            212: 212
+            204: 204
+            198: 198
+            203: 203
+            199: 199
+            207: 207
+            202: 202
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: prb_info_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'PRB Provider Relief Fund General Information FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: false
+          content:
+            value: '[config_page:hrsa_view_content:faqs_prb_info]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: provider-relief/faq/general
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.prb_info_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  faqs_page_prb_targeted_distro:
+    id: faqs_page_prb_targeted_distro
+    display_title: 'PRB Targeted Distribution FAQ'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'PRB Targeted Distribution FAQ'
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            faq: faq
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            235: 235
+            237: 237
+            239: 239
+            234: 234
+            238: 238
+            236: 236
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: hrsa_prb_targeted_distro_faq
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: 'PRB Targeted Distribution FAQ'
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_prb_targeted_dist]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders: {  }
+      path: provider-relief/faq/target-distribution
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.hrsa_prb_targeted_distro_faq'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data
+  page_1:
+    id: page_1
+    display_title: 'CICP FAQs'
+    display_plugin: page
+    position: 4
+    display_options:
+      enabled: true
+      title: 'Frequently Asked Questions'
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: entityqueue_relationship
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          operator: in
+          value:
+            faq: faq
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+        field_hrsa_categories_target_id:
+          id: field_hrsa_categories_target_id
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value:
+            405: 405
+            408: 408
+            406: 406
+            407: 407
+            409: 409
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_hrsa_categories_target_id_op
+            label: Categories
+            description: ''
+            use_operator: false
+            operator: field_hrsa_categories_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: categories
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          vid: faqs_categories
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: false
+        combine:
+          id: combine
+          table: views
+          field: combine
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: combine
+          operator: contains
+          value: ''
+          group: 1
+          exposed: true
+          expose:
+            operator_id: combine_op
+            label: Keywords
+            description: ''
+            use_operator: false
+            operator: combine_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: keywords
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+              content_editor: '0'
+            placeholder: 'Search FAQs'
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          fields:
+            field_faq_question: field_faq_question
+            body: body
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        fields: true
+        sorts: false
+        filters: false
+        filter_groups: false
+        header: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: node_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content queue'
+          entity_type: node
+          plugin_id: entity_queue
+          required: true
+          limit_queue: cicp_faqs
+        field_hrsa_categories:
+          id: field_hrsa_categories
+          table: node__field_hrsa_categories
+          field: field_hrsa_categories
+          relationship: none
+          group_type: group
+          admin_label: 'field_hrsa_categories: Taxonomy term'
+          plugin_id: standard
+          required: false
+      display_description: ''
+      header:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '[config_page:hrsa_view_content:faqs_opa_]'
+            format: restricted_text
+          tokenize: false
+      exposed_block: false
+      display_extenders:
+        metatag_display_extender:
+          metatags:
+            description: 'Frequently asked questions about HRSA’s Countermeasures Injury Compensation Program (CICP)'
+          tokenize: false
+      path: cicp/faq
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.cicp_faqs'
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_faq_question'
+        - 'config:field.storage.taxonomy_term.field_supplemental_content'
+        - entity_field_info
+        - views_data

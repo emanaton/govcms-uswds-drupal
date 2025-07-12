@@ -24,7 +24,7 @@ function uswds_hrsa_custom_form_alter(&$form, FormStateInterface $form_state, $f
   }
 
   // Alter the FAQ views exposed filters
-  if ($form_id == 'views_exposed_form' && preg_match("/^views-exposed-form-hrsa-faqs/", $form['#id'])) {
+  if ($form_id == 'views_exposed_form' && preg_match("/^views-exposed-form-faqs/", $form['#id'])) {
     $form['exposed_form_title'] = [
       '#weight' => -1000,
       '#type' => 'markup',
@@ -35,7 +35,7 @@ function uswds_hrsa_custom_form_alter(&$form, FormStateInterface $form_state, $f
   }
 
   // Alter the Press Release View exposed filters
-  if ($form_id == 'views_exposed_form' && $form['#id'] == 'views-exposed-form-hrsa-press-releases-hrsa-pr-page') {
+  if ($form_id == 'views_exposed_form' && $form['#id'] == 'views-exposed-form-press-releases-hrsa-pr-page') {
     $form['actions']['reset'] = [
       '#value' => 'Reset',
       '#type' => 'submit',
@@ -57,7 +57,7 @@ function uswds_hrsa_custom_form_alter(&$form, FormStateInterface $form_state, $f
   }
 
   // Alter the press releases views exposed filters
-  if ('views_exposed_form' == $form_id && 'views-exposed-form-hrsa-press-releases-hrsa-pr-page' == $form['#id']) {
+  if ('views_exposed_form' == $form_id && 'views-exposed-form-press-releases-hrsa-pr-page' == $form['#id']) {
     $form['exposed_form_title'] = [
       '#weight' => -1000,
       '#type' => 'markup',

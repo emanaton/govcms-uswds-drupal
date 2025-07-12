@@ -9,7 +9,7 @@ dependencies:
     - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_image
     - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_title_and_link
     - field.field.block_content.hrsa_featured_block.field_title_element
-    - field.field.block_content.hrsa_featured_block.hrsa_home_page_promotion
+    - field.field.block_content.hrsa_featured_block.home_page_promotion
   module:
     - fences
     - link
@@ -76,6 +76,6 @@ content:
     region: content
 hidden:
   field_title_element: true
-  hrsa_home_page_promotion: true
+  home_page_promotion: true
   langcode: true
   search_api_excerpt: true

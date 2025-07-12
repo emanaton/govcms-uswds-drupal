@@ -1,0 +1,18 @@
+uuid: e0b997cb-7534-4d49-86c2-07ac848ed11a
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.press_releases
+id: entity_subqueue.press_releases.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: press_releases
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

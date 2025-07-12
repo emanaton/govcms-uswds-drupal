@@ -1,0 +1,18 @@
+uuid: 381fa97a-9ff5-4547-8180-f6324573680b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.main_landing_page
+id: node.main_landing_page.title
+field_name: title
+entity_type: node
+bundle: main_landing_page
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

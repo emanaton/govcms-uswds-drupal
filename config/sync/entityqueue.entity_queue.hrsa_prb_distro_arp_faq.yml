@@ -13,7 +13,7 @@ entity_settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      hrsa_faq: hrsa_faq
+      faq: faq
     sort:
       field: changed
       direction: DESC

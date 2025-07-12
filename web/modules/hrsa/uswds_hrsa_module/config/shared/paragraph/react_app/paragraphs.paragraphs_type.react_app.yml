@@ -1,9 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: react_app
-label: 'React App'
-icon_uuid: null
-icon_default: null
-description: 'Insert a React app into a page by providing a URL to the .js payload and the div ID to add for a target.'
-behavior_plugins: {  }

@@ -1,9 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_link
-label: 'HRSA Link'
-icon_uuid: null
-icon_default: null
-description: 'A link or button.'
-behavior_plugins: {  }

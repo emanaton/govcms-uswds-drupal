@@ -5,12 +5,11 @@ dependencies:
   config:
     - node.type.blog
     - node.type.book
+    - node.type.faq
+    - node.type.home_page
     - node.type.hrsa_basic_page
-    - node.type.hrsa_event
-    - node.type.hrsa_faq
-    - node.type.hrsa_home_page
-    - node.type.hrsa_main_landing_page
-    - node.type.hrsa_press_release
+    - node.type.main_landing_page
+    - node.type.press_release
     - node.type.program_details
   module:
     - content_moderation
@@ -73,10 +72,9 @@ type_settings:
       - blog
       - book
       - hrsa_basic_page
-      - hrsa_event
-      - hrsa_faq
-      - hrsa_home_page
-      - hrsa_main_landing_page
-      - hrsa_press_release
+      - faq
+      - home_page
+      - main_landing_page
+      - press_release
       - program_details
   default_moderation_state: draft

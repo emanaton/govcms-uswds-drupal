@@ -14,7 +14,7 @@ entity_settings:
   handler_settings:
     target_bundles:
       hrsa_basic_page: hrsa_basic_page
-      hrsa_main_landing_page: hrsa_main_landing_page
+      main_landing_page: main_landing_page
     sort:
       field: title
       direction: ASC

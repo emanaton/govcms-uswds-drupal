@@ -1,6 +1,6 @@
 entity_type_groups:
   node:
-    hrsa_home_page:
+    home_page:
       basic: basic
 tag_trim_method: beforeValue
 tag_trim_maxlength:

@@ -16,7 +16,7 @@ selection_criteria:
     context_mapping:
       node: node
     bundles:
-      hrsa_faq: hrsa_faq
+      faq: faq
 selection_logic: and
 weight: -5
 relationships: {  }

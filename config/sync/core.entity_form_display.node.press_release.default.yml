@@ -1,0 +1,415 @@
+uuid: d0eed050-5753-4879-9e0a-c18ffcce4bd2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.press_release.body
+    - field.field.node.press_release.field_hrsa_date_last_reviewed
+    - field.field.node.press_release.field_hrsa_meta_tags
+    - field.field.node.press_release.field_hrsa_row_content
+    - field.field.node.press_release.field_hrsa_translated_nodes
+    - field.field.node.press_release.hrsa_display_header_fields
+    - field.field.node.press_release.hrsa_pr_administration
+    - field.field.node.press_release.hrsa_pr_bureau_office
+    - field.field.node.press_release.hrsa_pr_contact
+    - field.field.node.press_release.hrsa_pr_date
+    - field.field.node.press_release.hrsa_pr_email
+    - field.field.node.press_release.hrsa_pr_keywords
+    - field.field.node.press_release.hrsa_pr_news_room
+    - field.field.node.press_release.hrsa_pr_phone
+    - field.field.node.press_release.hrsa_pr_resource_link
+    - field.field.node.press_release.hrsa_pr_rss_feed
+    - field.field.node.press_release.hrsa_supporting_content
+    - node.type.press_release
+    - workflows.workflow.editorial
+  module:
+    - conditional_fields
+    - content_moderation
+    - datetime
+    - field_group
+    - link
+    - metatag
+    - paragraphs
+    - path
+    - telephone
+    - text
+third_party_settings:
+  field_group:
+    group_optional_header_items:
+      children:
+        - hrsa_pr_bureau_office
+        - hrsa_pr_news_room
+        - group_contact_info
+      label: 'Optional Header Items'
+      region: content
+      parent_name: group_content
+      weight: 12
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        description: 'These items have values by default.  If you do not want to display these header items you need to remove the defaults'
+        required_fields: false
+    group_contact_info:
+      children:
+        - hrsa_pr_contact
+        - hrsa_pr_phone
+        - hrsa_pr_email
+      label: 'Contact Info'
+      region: content
+      parent_name: group_optional_header_items
+      weight: 24
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_content:
+      children:
+        - hrsa_display_header_fields
+        - group_optional_header_items
+        - body
+        - field_hrsa_row_content
+      label: Content
+      region: content
+      parent_name: ''
+      weight: 13
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: false
+id: node.press_release.default
+targetEntityType: node
+bundle: press_release
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 14
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  created:
+    type: datetime_timestamp
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_date_last_reviewed:
+    type: datetime_default
+    weight: 16
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_meta_tags:
+    type: metatag_firehose
+    weight: 12
+    region: content
+    settings:
+      sidebar: true
+      use_details: true
+    third_party_settings: {  }
+  field_hrsa_row_content:
+    type: paragraphs
+    weight: 15
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: closed
+      closed_mode: preview
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: '0'
+        collapse_edit_all: collapse_edit_all
+        convert: '0'
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_hrsa_translated_nodes:
+    type: paragraphs
+    weight: 26
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: '0'
+        collapse_edit_all: collapse_edit_all
+        convert: '0'
+        duplicate: duplicate
+    third_party_settings: {  }
+  group_content:
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings:
+      conditional_fields:
+        029479f0-889d-406f-9c6e-ff6fadf4a64d:
+          entity_type: node
+          bundle: press_release
+          dependee: hrsa_pr_administration
+          settings:
+            state: visible
+            reset: false
+            condition: value
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              -
+                value: hrsa
+            effect: show
+            effect_options: {  }
+            selector: ''
+            inheritance:
+              propagate: '0'
+              apply_to_parent: '0'
+              recurse: '0'
+  group_optional_header_items:
+    weight: 29
+    region: content
+    settings: {  }
+    third_party_settings:
+      conditional_fields:
+        33912a6a-2649-427c-ad86-5fe8a7f34cec:
+          entity_type: node
+          bundle: press_release
+          dependee: hrsa_display_header_fields
+          settings:
+            state: visible
+            reset: false
+            condition: checked
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              value: 1
+            effect: show
+            effect_options: {  }
+            selector: ''
+            inheritance:
+              propagate: '0'
+              apply_to_parent: '0'
+              recurse: '0'
+  hrsa_display_header_fields:
+    type: boolean_checkbox
+    weight: 11
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  hrsa_pr_administration:
+    type: options_select
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  hrsa_pr_bureau_office:
+    type: string_textarea
+    weight: 21
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  hrsa_pr_contact:
+    type: string_textfield
+    weight: 25
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  hrsa_pr_date:
+    type: datetime_default
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  hrsa_pr_email:
+    type: email_default
+    weight: 28
+    region: content
+    settings:
+      placeholder: ''
+      size: 60
+    third_party_settings: {  }
+  hrsa_pr_keywords:
+    type: string_textarea
+    weight: 14
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings:
+      conditional_fields:
+        a54589c9-0c2c-47ac-b0fc-eb6433099adb:
+          entity_type: node
+          bundle: press_release
+          dependee: hrsa_pr_administration
+          settings:
+            state: '!visible'
+            condition: value
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              -
+                value: hrsa
+            effect: show
+            effect_options: {  }
+            selector: ''
+  hrsa_pr_news_room:
+    type: link_default
+    weight: 23
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  hrsa_pr_phone:
+    type: telephone_default
+    weight: 27
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  hrsa_pr_resource_link:
+    type: link_default
+    weight: 10
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings:
+      conditional_fields:
+        4986bf68-64e1-4b1a-afaf-fe8b54ded6df:
+          entity_type: node
+          bundle: press_release
+          dependee: hrsa_pr_administration
+          settings:
+            state: '!visible'
+            condition: value
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              -
+                value: hrsa
+            effect: show
+            effect_options: {  }
+            selector: ''
+  hrsa_pr_rss_feed:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  hrsa_supporting_content:
+    type: text_textarea
+    weight: 11
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 8
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden: {  }

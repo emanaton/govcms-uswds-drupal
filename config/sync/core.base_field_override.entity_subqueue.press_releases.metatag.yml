@@ -1,0 +1,20 @@
+uuid: 1743e7a0-7fb1-4aef-a60c-b39c199cd5fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.press_releases
+  module:
+    - metatag
+id: entity_subqueue.press_releases.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: press_releases
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

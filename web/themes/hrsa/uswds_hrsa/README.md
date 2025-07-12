@@ -52,8 +52,8 @@ n/a
 ### 1.2.11
 The HRSA USWDS Alert paragraph type has been updated to include various bits of functionality, and the site needs to be updated to acoomodate this.
 1. Create the `hrsa_uswds_alert` paragraph type (see implementation on WWW).
-1. Add the `Supplemental Content` field to the `hrsa_faqs_categories` taxonomy (or create the taxonomy if it doesn't exist; follow the implementation on WWW).
-1. Reconfigure the `hrsa_faqs` view, if present (if not, then create it based on implementation on WWW, along with the associated entity queue).
+1. Add the `Supplemental Content` field to the `faqs_categories` taxonomy (or create the taxonomy if it doesn't exist; follow the implementation on WWW).
+1. Reconfigure the `faqs` view, if present (if not, then create it based on implementation on WWW, along with the associated entity queue).
     1. For each display, add a Relationship to the field_hrsa_categories taxonomy.
     1. In fields, add `Supplemental Content`:
         1. Check `Exclude from display`
@@ -110,11 +110,11 @@ Update the search settings:
 * Export config in order to capture the three new theme settings fields.
 
 ### 2.37
- Please remove any HRSA FAQ related code from the project repo that deals with generating the edit links.
-1. If present, remove the edit-link and timestamp related code within the `uswds_hrsa_custom_preprocess_node__hrsa_faq` from `web/themes/custom/uswds_hrsa_custom/preprocess/node/node.inc`. This code is now lives within the uswds_hrsa module.
-1. If present, delete `web/themes/custom/uswds_hrsa_custom/templates/views/views-view-unformatted--hrsa-faqs.html.twig`.
+ Please remove any FAQ related code from the project repo that deals with generating the edit links.
+1. If present, remove the edit-link and timestamp related code within the `uswds_hrsa_custom_preprocess_node__faq` from `web/themes/custom/uswds_hrsa_custom/preprocess/node/node.inc`. This code is now lives within the uswds_hrsa module.
+1. If present, delete `web/themes/custom/uswds_hrsa_custom/templates/views/views-view-unformatted--faqs.html.twig`.
 1. If present, delete `web/themes/custom/uswds_hrsa_custom/sass/03-components/links/_links.scss`.
-1. If present, delete `web/themes/custom/uswds_hrsa_custom/templates/node/node--hrsa-faq--teaser.html.twig`.
+1. If present, delete `web/themes/custom/uswds_hrsa_custom/templates/node/node--faq--teaser.html.twig`.
 
 ### 2.40
 Updates resource list views to accommodate multiple secondary search filter options. See implementation on WWW Events Calendar list page for a working example.

@@ -1,0 +1,18 @@
+uuid: 43e3c3ea-b308-4e69-8576-2dde6293760d
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.faqs_categories
+id: taxonomy_term.faqs_categories.name
+field_name: name
+entity_type: taxonomy_term
+bundle: faqs_categories
+label: Name
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

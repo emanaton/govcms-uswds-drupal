@@ -1,9 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_featured_content_box
-label: 'HRSA Featured Content Box'
-icon_uuid: null
-icon_default: null
-description: 'Featured resources and content. Content that used to be put in the "right rail."'
-behavior_plugins: {  }

@@ -74,11 +74,11 @@ function uswds_hrsa_preprocess_menu__sidebar_first__books_menu(&$variables) {
 /**
  * Implements hook_preprocess_HOOK().
  */
-function uswds_hrsa_preprocess_node__hrsa_faq(&$variables) {
+function uswds_hrsa_preprocess_node__faq(&$variables) {
   $node = $variables['node'];
 
   // This preprocess is used to give the user access to edit the faq node and adds an attribute class to the edit-link button
-  
+
   $edit_link = '';
   if ($node->access('update')) {
     $url = Url::fromRoute('entity.node.edit_form', ['node' => $node->id()]);
@@ -95,7 +95,7 @@ function uswds_hrsa_preprocess_node__hrsa_faq(&$variables) {
   }
   $variables['edit_link'] = $edit_link;
 
-  //This portion of code creates a timestamp flag for the hrsa date last reviewed field. 
+  //This portion of code creates a timestamp flag for the hrsa date last reviewed field.
   $num_of_days = 7;
   $created_date = DrupalDateTime::createFromTimestamp($node->getCreatedTime());
   $changed_date = DrupalDateTime::createFromTimestamp(strtotime($node->field_hrsa_date_last_reviewed->value));

@@ -1,0 +1,20 @@
+uuid: c93a12da-5246-4f38-914c-3d17857cc4a4
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.press_release
+  module:
+    - metatag
+id: node.press_release.metatag
+field_name: metatag
+entity_type: node
+bundle: press_release
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

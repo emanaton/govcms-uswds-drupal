@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: side-menu---press-releases
 label: 'Side Menu - Press Releases'
-description: 'A menu block for HRSa Press Releases'
+description: 'A menu block for Press Releases'
 locked: false

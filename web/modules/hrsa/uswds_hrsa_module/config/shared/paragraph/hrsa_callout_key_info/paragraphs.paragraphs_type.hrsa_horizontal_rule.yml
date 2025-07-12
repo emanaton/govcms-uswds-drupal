@@ -1,9 +1,0 @@
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_horizontal_rule
-label: 'HRSA Horizontal Rule'
-icon_uuid: null
-icon_default: null
-description: 'This is a horizontal rule style to separate a content section.'
-behavior_plugins: {  }

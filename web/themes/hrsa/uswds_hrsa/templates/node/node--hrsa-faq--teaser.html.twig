@@ -8,7 +8,7 @@
 <div class="usa-accordion" id="faq{{ node.id }}">
   <h3 {{ attributes.addClass("usa-accordion__heading") }}>
     <button class="usa-accordion__button" aria-expanded="false" aria-controls="a{{ node.id }}">
-      {% if tag %}<span class="usa-tag">{{ tag }}</span> {% endif %}{{ content.field_hrsa_faq_question|field_value }}
+      {% if tag %}<span class="usa-tag">{{ tag }}</span> {% endif %}{{ content.field_faq_question|field_value }}
     </button>
     {{ edit_link }}
   </h3>

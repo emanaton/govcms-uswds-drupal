@@ -1,0 +1,20 @@
+uuid: c560d6f6-15a7-4af1-b9bb-26dd58f8ff6e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.home_page
+  module:
+    - path
+id: node.home_page.path
+field_name: path
+entity_type: node
+bundle: home_page
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

@@ -16,8 +16,8 @@ entity_settings:
       hrsa_basic_page: hrsa_basic_page
       blog: blog
       book: book
-      hrsa_home_page: hrsa_home_page
-      hrsa_main_landing_page: hrsa_main_landing_page
+      home_page: home_page
+      main_landing_page: main_landing_page
     sort:
       field: _none
       direction: ASC

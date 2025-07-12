@@ -16,7 +16,7 @@ settings:
       label: 'HHS Press Release'
     -
       value: hrsa
-      label: 'HRSA Press Release'
+      label: 'Press Release'
   allowed_values_function: ''
 module: options
 locked: false

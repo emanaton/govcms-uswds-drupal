@@ -3,11 +3,11 @@ status: true
 dependencies:
   config:
     - block_content.type.hrsa_featured_block
-    - field.storage.block_content.hrsa_home_page_promotion
+    - field.storage.block_content.home_page_promotion
   module:
     - options
-id: block_content.hrsa_featured_block.hrsa_home_page_promotion
-field_name: hrsa_home_page_promotion
+id: block_content.hrsa_featured_block.home_page_promotion
+field_name: home_page_promotion
 entity_type: block_content
 bundle: hrsa_featured_block
 label: 'Promoted to'

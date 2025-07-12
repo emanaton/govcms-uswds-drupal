@@ -1,0 +1,22 @@
+uuid: 12a0416c-804a-406c-9631-ed884ecc275c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.main_landing_page
+id: node.main_landing_page.sticky
+field_name: sticky
+entity_type: node
+bundle: main_landing_page
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

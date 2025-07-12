@@ -43,7 +43,7 @@ settings:
     hrsa_explore: hrsa_explore
     hrsa_explore_blocks: hrsa_explore_blocks
     hrsa_funding_opportunity: hrsa_funding_opportunity
-    hrsa_press_releases: hrsa_press_releases
+    press_releases: press_releases
     program_areas: program_areas
     hrsa_promoted_blocks: hrsa_promoted_blocks
     block_content: 0
@@ -61,7 +61,7 @@ settings:
     hrsa_blog_author_recent_posts: 0
     hrsa_book_search: 0
     hrsa_calendar: 0
-    hrsa_faqs: 0
+    faqs: 0
     hrsa_logos: 0
     hrsa_opa_audits: 0
     map_state_export: 0

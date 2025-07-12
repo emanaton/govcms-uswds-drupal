@@ -1,0 +1,18 @@
+uuid: 011fc0e2-e5de-4fd5-943f-44d0258a3aa2
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.faqs_categories
+id: taxonomy_term.faqs_categories.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: faqs_categories
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed
