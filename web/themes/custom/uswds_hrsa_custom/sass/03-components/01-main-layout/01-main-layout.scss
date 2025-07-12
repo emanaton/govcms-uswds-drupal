@@ -46,12 +46,12 @@
   .main-content--no-sidebars > .grid-container {
     .paragraph--type--uswds-hrsa-grid-columns {
       //Remove the widescreen size from the paragraphs inside HRSA grid columns paragraph
-      .paragraph--type--hrsa-views-reference {
-        &.paragraph--type--hrsa-views-reference--press-releases,
-        &.hrsa-views-reference--hrsa-promoted-blocks--blocks_uswds_card,
-        &.paragraph--type--hrsa-views-reference--hrsa-explore.hrsa-views-reference--hrsa_explore_blocks--uswds-card-three-cols,
-        &.paragraph--type--hrsa-views-reference--hrsa-design-system-latest-updates,
-        &.paragraph--type--hrsa-views-reference.paragraph--type--hrsa-views-reference--hrsa-funding-opportunity {
+      .paragraph--type--reference-view {
+        &.paragraph--type--reference-view--press-releases,
+        &.reference-view--hrsa-promoted-blocks--blocks_uswds_card,
+        &.paragraph--type--reference-view--hrsa-explore.reference-view--hrsa_explore_blocks--uswds-card-three-cols,
+        &.paragraph--type--reference-view--hrsa-design-system-latest-updates,
+        &.paragraph--type--reference-view.paragraph--type--reference-view--hrsa-funding-opportunity {
           @include u-position("relative");
           width: initial;
           left: initial;
@@ -106,12 +106,12 @@
         }
 
         //Remove padding left and right inside the nested HRSA grid columns paragraphs
-        .paragraph--type--hrsa-views-reference {
-          &.paragraph--type--hrsa-views-reference--press-releases,
-          &.hrsa-views-reference--hrsa-promoted-blocks--blocks_uswds_card,
-          &.paragraph--type--hrsa-views-reference--hrsa-explore.hrsa-views-reference--hrsa_explore_blocks--uswds-card-three-cols,
-          &.paragraph--type--hrsa-views-reference--hrsa-design-system-latest-updates,
-          &.paragraph--type--hrsa-views-reference.paragraph--type--hrsa-views-reference--hrsa-funding-opportunity {
+        .paragraph--type--reference-view {
+          &.paragraph--type--reference-view--press-releases,
+          &.reference-view--hrsa-promoted-blocks--blocks_uswds_card,
+          &.paragraph--type--reference-view--hrsa-explore.reference-view--hrsa_explore_blocks--uswds-card-three-cols,
+          &.paragraph--type--reference-view--hrsa-design-system-latest-updates,
+          &.paragraph--type--reference-view.paragraph--type--reference-view--hrsa-funding-opportunity {
             &>.grid-container {
               @include u-padding-x(0);
             }
@@ -121,7 +121,7 @@
     }
 
     //Remove the widescreen size from the HRSA views reference paragraph that contains USWDS cards
-    .paragraph--type--hrsa-views-reference.paragraph--type--hrsa-views-reference--hrsa-promoted-blocks {
+    .paragraph--type--reference-view.paragraph--type--reference-view--hrsa-promoted-blocks {
       &:has(.view--display-uswds_card_three_cols) {
         @include u-position("relative");
         width: initial;

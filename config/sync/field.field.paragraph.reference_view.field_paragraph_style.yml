@@ -4,13 +4,13 @@ status: true
 dependencies:
   config:
     - field.storage.paragraph.field_paragraph_style
-    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.reference_view
   module:
     - uswds_hrsa_module
-id: paragraph.hrsa_views_reference.field_paragraph_style
+id: paragraph.reference_view.field_paragraph_style
 field_name: field_paragraph_style
 entity_type: paragraph
-bundle: hrsa_views_reference
+bundle: reference_view
 label: 'Paragraph Style'
 description: ''
 required: false

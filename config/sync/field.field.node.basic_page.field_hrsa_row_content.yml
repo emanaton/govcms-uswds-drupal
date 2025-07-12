@@ -15,7 +15,7 @@ dependencies:
     - paragraphs.paragraphs_type.hrsa_media_grid
     - paragraphs.paragraphs_type.hrsa_organization_chart
     - paragraphs.paragraphs_type.hrsa_uswds_alert
-    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.reference_view
     - paragraphs.paragraphs_type.uswds_hrsa_grid_columns
   module:
     - entity_reference_revisions
@@ -40,7 +40,7 @@ settings:
       hrsa_media_grid: hrsa_media_grid
       hrsa_organization_chart: hrsa_organization_chart
       hrsa_image_map: hrsa_image_map
-      hrsa_views_reference: hrsa_views_reference
+      reference_view: reference_view
       hrsa_uswds_alert: hrsa_uswds_alert
       hrsa_callout_key_info: hrsa_callout_key_info
       hrsa_email_signup_form: hrsa_email_signup_form
@@ -110,15 +110,15 @@ settings:
       hrsa_uswds_alert:
         weight: 25
         enabled: true
-      hrsa_views_reference:
-        weight: 24
-        enabled: true
       hrsa_widget_block:
         weight: 25
         enabled: false
       hrsa_widget_pair:
         weight: 26
         enabled: false
+      reference_view:
+        weight: 24
+        enabled: true
       uswds_hrsa_card:
         weight: 36
         enabled: false

@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - paragraphs.paragraphs_type.hrsa_views_reference
-id: paragraph.hrsa_views_reference.status
+    - paragraphs.paragraphs_type.reference_view
+id: paragraph.reference_view.status
 field_name: status
 entity_type: paragraph
-bundle: hrsa_views_reference
+bundle: reference_view
 label: Published
 description: ''
 required: false

@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - field.storage.paragraph.field_hrsa_title
-    - paragraphs.paragraphs_type.hrsa_views_reference
-id: paragraph.hrsa_views_reference.field_hrsa_title
+    - paragraphs.paragraphs_type.reference_view
+id: paragraph.reference_view.field_hrsa_title
 field_name: field_hrsa_title
 entity_type: paragraph
-bundle: hrsa_views_reference
+bundle: reference_view
 label: 'Override Title'
 description: 'Leave this blank to use the view''s title; if you populate this, be sure to open OPTIONS and uncheck "Include View Title".'
 required: false

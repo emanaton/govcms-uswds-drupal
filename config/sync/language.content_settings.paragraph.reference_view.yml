@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
-    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.reference_view
   module:
     - content_translation
 third_party_settings:
@@ -11,8 +11,8 @@ third_party_settings:
     enabled: true
     bundle_settings:
       untranslatable_fields_hide: '1'
-id: paragraph.hrsa_views_reference
+id: paragraph.reference_view
 target_entity_type_id: paragraph
-target_bundle: hrsa_views_reference
+target_bundle: reference_view
 default_langcode: site_default
 language_alterable: false

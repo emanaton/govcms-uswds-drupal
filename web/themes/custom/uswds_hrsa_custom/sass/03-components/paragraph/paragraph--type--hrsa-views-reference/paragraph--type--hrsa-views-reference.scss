@@ -1,4 +1,4 @@
-.paragraph--type--hrsa-views-reference--hrsa-promoted-blocks.hrsa-views-reference--hrsa-promoted-blocks--light-blue {
+.paragraph--type--reference-view--hrsa-promoted-blocks.reference-view--hrsa-promoted-blocks--light-blue {
   @include u-bg('blue-warm-5v');
   h2,
   h3,
@@ -9,9 +9,9 @@
   }
 }
 .main-content--no-sidebars>.grid-container {
-  .paragraph--type--hrsa-views-reference {
-    &.paragraph--type--hrsa-views-reference--hrsa-explore {
-      &.hrsa-views-reference--hrsa_explore_blocks--uswds-card-three-cols {
+  .paragraph--type--reference-view {
+    &.paragraph--type--reference-view--hrsa-explore {
+      &.reference-view--hrsa_explore_blocks--uswds-card-three-cols {
         @include u-bg('transparent');
         @include u-margin-left(0);
         @include u-margin-right(0);
@@ -22,7 +22,7 @@
         }
       }
     }
-    &.paragraph--type--hrsa-views-reference--hrsa-promoted-blocks {
+    &.paragraph--type--reference-view--hrsa-promoted-blocks {
       .usa-card-group {
         >.tablet\:grid-col-4 {
           @include at-media('tablet') {
@@ -39,9 +39,9 @@
     }
   }
   .paragraph--type--uswds-hrsa-grid-columns {
-    .paragraph--type--hrsa-views-reference {
-      &.paragraph--type--hrsa-views-reference--hrsa-explore {
-        &.hrsa-views-reference--hrsa_explore_blocks--uswds-card-three-cols {
+    .paragraph--type--reference-view {
+      &.paragraph--type--reference-view--hrsa-explore {
+        &.reference-view--hrsa_explore_blocks--uswds-card-three-cols {
           @include u-padding(0);
           .usa-card-group {
             >.tablet\:grid-col-6 {
@@ -57,9 +57,9 @@
           }
         }
       }
-      &.paragraph--type--hrsa-views-reference--press-releases,
-      &.paragraph--type--hrsa-views-reference--hrsa-design-system-latest-updates,
-      &.hrsa-views-reference--hrsa-promoted-blocks--blocks_uswds_card {
+      &.paragraph--type--reference-view--press-releases,
+      &.paragraph--type--reference-view--hrsa-design-system-latest-updates,
+      &.reference-view--hrsa-promoted-blocks--blocks_uswds_card {
         @include u-margin(0);
         @include u-padding(0);
 

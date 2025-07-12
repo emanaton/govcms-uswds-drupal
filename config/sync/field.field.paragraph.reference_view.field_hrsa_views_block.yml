@@ -4,14 +4,14 @@ status: true
 dependencies:
   config:
     - field.storage.paragraph.field_hrsa_views_block
-    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.reference_view
     - views.view.hrsa_explore
   module:
     - viewsreference
-id: paragraph.hrsa_views_reference.field_hrsa_views_block
+id: paragraph.reference_view.field_hrsa_views_block
 field_name: field_hrsa_views_block
 entity_type: paragraph
-bundle: hrsa_views_reference
+bundle: reference_view
 label: 'HRSA Promoted Content'
 description: ''
 required: false

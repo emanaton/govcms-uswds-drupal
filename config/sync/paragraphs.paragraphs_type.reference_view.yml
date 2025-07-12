@@ -2,7 +2,7 @@ uuid: da1ca610-d4dd-4269-a134-6100b54aa031
 langcode: en
 status: true
 dependencies: {  }
-id: hrsa_views_reference
+id: reference_view
 label: 'Content Promoted to Front Page'
 icon_uuid: null
 icon_default: null

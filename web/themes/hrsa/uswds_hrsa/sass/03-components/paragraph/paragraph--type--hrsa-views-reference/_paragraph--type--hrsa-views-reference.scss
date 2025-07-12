@@ -1,4 +1,4 @@
-.paragraph--type--hrsa-views-reference {
+.paragraph--type--reference-view {
   @include u-padding-bottom(8);
   @include u-padding-top(4);
 
@@ -46,13 +46,13 @@
 }
 
 .main-content--no-sidebars>.grid-container {
-  .paragraph--type--hrsa-views-reference {
+  .paragraph--type--reference-view {
     @extend .usa-section;
   }
 }
 
 main:not(.main-content--no-sidebars)>.grid-container .grid-row>.tablet\:grid-col-9 {
-  .paragraph--type--hrsa-views-reference {
+  .paragraph--type--reference-view {
     .grid-container {
       padding-left: 0px;
       padding-right: 0px;
@@ -60,7 +60,7 @@ main:not(.main-content--no-sidebars)>.grid-container .grid-row>.tablet\:grid-col
   }
 }
 
-.paragraph--type--hrsa-views-reference--hrsa-explore {
+.paragraph--type--reference-view--hrsa-explore {
   @include u-bg('blue-warm-5v');
 
   .usa-card__media {
@@ -68,7 +68,7 @@ main:not(.main-content--no-sidebars)>.grid-container .grid-row>.tablet\:grid-col
   }
 }
 
-.paragraph--type--hrsa-views-reference--hrsa-custom-promoted-blocks {
+.paragraph--type--reference-view--hrsa-custom-promoted-blocks {
   @include hrsa-highlight-content();
 
   .usa-card__media {

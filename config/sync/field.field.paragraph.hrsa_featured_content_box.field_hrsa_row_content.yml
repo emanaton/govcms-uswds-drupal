@@ -88,14 +88,14 @@ settings:
       hrsa_uswds_alert:
         weight: 32
         enabled: false
-      hrsa_views_reference:
-        weight: 33
-        enabled: false
       hrsa_widget_block:
         weight: 34
         enabled: false
       hrsa_widget_pair:
         weight: 35
+        enabled: false
+      reference_view:
+        weight: 33
         enabled: false
       uswds_hrsa_card:
         weight: 36

@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - paragraphs.paragraphs_type.hrsa_views_reference
-id: paragraph.hrsa_views_reference.created
+    - paragraphs.paragraphs_type.reference_view
+id: paragraph.reference_view.created
 field_name: created
 entity_type: paragraph
-bundle: hrsa_views_reference
+bundle: reference_view
 label: 'Authored on'
 description: 'The time that the Paragraph was created.'
 required: false

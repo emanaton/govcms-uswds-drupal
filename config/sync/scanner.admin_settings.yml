@@ -19,7 +19,7 @@ enabled_content_types:
   'paragraph:hrsa_featured_content_boxes': 'paragraph:hrsa_featured_content_boxes'
   'paragraph:hrsa_hero': 'paragraph:hrsa_hero'
   'paragraph:hrsa_media_block': 'paragraph:hrsa_media_block'
-  'paragraph:hrsa_views_reference': 'paragraph:hrsa_views_reference'
+  'paragraph:reference_view': 'paragraph:reference_view'
 fields_of_selected_content_type:
   'node:basic_page:title': 'node:basic_page:title'
   'node:basic_page:body': 'node:basic_page:body'
