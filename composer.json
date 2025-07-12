@@ -84,7 +84,6 @@
         "drupal/footnotes_all_block": "1.0.0-alpha2",
         "drupal/format_bytes": "^2.0",
         "drupal/fullcalendar_view": "^5.1",
-        "drupal/geofield": "^1.61",
         "drupal/gin": "^4.0",
         "drupal/hal": "^2.0",
         "drupal/honeypot": "^2.1",
