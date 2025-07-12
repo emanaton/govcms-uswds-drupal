@@ -106,8 +106,8 @@ datasource_settings:
     bundles:
       default: false
       selected:
+        - basic_page
         - book
-        - hrsa_basic_page
     languages:
       default: true
       selected: {  }

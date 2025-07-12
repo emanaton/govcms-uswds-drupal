@@ -16,7 +16,7 @@ selection_criteria:
     context_mapping:
       node: node
     bundles:
-      hrsa_basic_page: hrsa_basic_page
+      basic_page: basic_page
 selection_logic: and
 weight: 0
 relationships: {  }

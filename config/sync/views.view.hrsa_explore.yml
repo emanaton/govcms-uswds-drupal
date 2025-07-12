@@ -8,7 +8,7 @@ dependencies:
     - entityqueue.entity_queue.homepage_promoted_content
     - entityqueue.entity_queue.tribal_affairs_explore_blocks
     - field.storage.node.body
-    - node.type.hrsa_basic_page
+    - node.type.basic_page
     - node.type.main_landing_page
   module:
     - entityqueue
@@ -385,7 +385,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false
@@ -622,7 +622,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false
@@ -784,7 +784,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false
@@ -966,7 +966,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false
@@ -1125,7 +1125,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false
@@ -1265,7 +1265,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false
@@ -1387,7 +1387,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_basic_page: hrsa_basic_page
+            basic_page: basic_page
             main_landing_page: main_landing_page
           group: 1
           exposed: false

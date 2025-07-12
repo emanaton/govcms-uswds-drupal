@@ -7,7 +7,7 @@ dependencies:
     - node.type.book
     - node.type.faq
     - node.type.home_page
-    - node.type.hrsa_basic_page
+    - node.type.basic_page
     - node.type.main_landing_page
     - node.type.press_release
     - node.type.program_details
@@ -71,7 +71,7 @@ type_settings:
     node:
       - blog
       - book
-      - hrsa_basic_page
+      - basic_page
       - faq
       - home_page
       - main_landing_page

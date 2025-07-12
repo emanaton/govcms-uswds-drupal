@@ -35420,7 +35420,7 @@ body[class*=nmmhh-page].page-node-type-main-landing-page::after {
   background-image: url("/themes/hrsa/uswds_hrsa/images/mchb_hotline/hotline-bg2.png");
   background-size: 100%;
 }
-body[class*=nmmhh-page].page-node-type-hrsa-basic-page::before {
+body[class*=nmmhh-page].page-node-type-basic-page::before {
   background-image: url("/themes/hrsa/uswds_hrsa/images/mchb_hotline/hotline-bg3.png");
 }
 body[class*=nmmhh-page] .hrsa-footer .usa-button.usa-button, body[class*=nmmhh-page] .hrsa-footer .view--program-areas .more-link a, .view--program-areas .more-link body[class*=nmmhh-page] .hrsa-footer a, body[class*=nmmhh-page] .hrsa-footer .view--press-releases .more-link a, .view--press-releases .more-link body[class*=nmmhh-page] .hrsa-footer a, body[class*=nmmhh-page] .hrsa-footer .view--display-block_recent_open_grant .more-link a, .view--display-block_recent_open_grant .more-link body[class*=nmmhh-page] .hrsa-footer a, body[class*=nmmhh-page] .hrsa-footer .hrsa-event__register a, .hrsa-event__register body[class*=nmmhh-page] .hrsa-footer a, body[class*=nmmhh-page] .hrsa-footer .blog__rsscta .field--type-link a, .blog__rsscta .field--type-link body[class*=nmmhh-page] .hrsa-footer a {

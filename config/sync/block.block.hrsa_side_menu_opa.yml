@@ -42,7 +42,7 @@ visibility:
     context_mapping:
       node: '@node.node_route_context:node'
     bundles:
-      hrsa_basic_page: hrsa_basic_page
+      basic_page: basic_page
   optional_display:
     id: optional_display
     optional_display: false

@@ -9,7 +9,7 @@ dependencies:
     - node.type.book
     - node.type.faq
     - node.type.home_page
-    - node.type.hrsa_basic_page
+    - node.type.basic_page
     - node.type.main_landing_page
     - node.type.press_release
     - node.type.program_areas
@@ -39,7 +39,7 @@ settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      hrsa_basic_page: hrsa_basic_page
+      basic_page: basic_page
       blog: blog
       blog_author: blog_author
       book: book

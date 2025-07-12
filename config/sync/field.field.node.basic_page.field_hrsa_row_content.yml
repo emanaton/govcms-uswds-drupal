@@ -1,0 +1,131 @@
+uuid: f614b8a0-842a-41ee-8fe7-3c1f224a1c14
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_row_content
+    - node.type.basic_page
+    - paragraphs.paragraphs_type.file_to_table
+    - paragraphs.paragraphs_type.hrsa_accordion
+    - paragraphs.paragraphs_type.hrsa_body
+    - paragraphs.paragraphs_type.hrsa_callout_key_info
+    - paragraphs.paragraphs_type.hrsa_email_signup_form
+    - paragraphs.paragraphs_type.hrsa_featured_content_boxes
+    - paragraphs.paragraphs_type.hrsa_image_map
+    - paragraphs.paragraphs_type.hrsa_media_grid
+    - paragraphs.paragraphs_type.hrsa_organization_chart
+    - paragraphs.paragraphs_type.hrsa_uswds_alert
+    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.uswds_hrsa_grid_columns
+  module:
+    - entity_reference_revisions
+id: node.basic_page.field_hrsa_row_content
+field_name: field_hrsa_row_content
+entity_type: node
+bundle: basic_page
+label: 'HRSA Row Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hrsa_accordion: hrsa_accordion
+      hrsa_body: hrsa_body
+      hrsa_featured_content_boxes: hrsa_featured_content_boxes
+      file_to_table: file_to_table
+      hrsa_media_grid: hrsa_media_grid
+      hrsa_organization_chart: hrsa_organization_chart
+      hrsa_image_map: hrsa_image_map
+      hrsa_views_reference: hrsa_views_reference
+      hrsa_uswds_alert: hrsa_uswds_alert
+      hrsa_callout_key_info: hrsa_callout_key_info
+      hrsa_email_signup_form: hrsa_email_signup_form
+      uswds_hrsa_grid_columns: uswds_hrsa_grid_columns
+    negate: 0
+    target_bundles_drag_drop:
+      block_reference:
+        weight: 28
+        enabled: false
+      file_to_table:
+        weight: 21
+        enabled: true
+      hrsa_accordion:
+        weight: 14
+        enabled: true
+      hrsa_accordion_item:
+        weight: 15
+        enabled: false
+      hrsa_body:
+        weight: 16
+        enabled: true
+      hrsa_call_to_action:
+        weight: 17
+        enabled: false
+      hrsa_callout_buttons:
+        weight: 31
+        enabled: false
+      hrsa_callout_key_info:
+        weight: 27
+        enabled: true
+      hrsa_email_signup_form:
+        weight: 34
+        enabled: true
+      hrsa_featured_content_box:
+        weight: 18
+        enabled: false
+      hrsa_featured_content_boxes:
+        weight: 19
+        enabled: true
+      hrsa_hero:
+        weight: 20
+        enabled: false
+      hrsa_horizontal_rule:
+        weight: 38
+        enabled: false
+      hrsa_image_map:
+        weight: 24
+        enabled: true
+      hrsa_image_map_element:
+        weight: 25
+        enabled: false
+      hrsa_link:
+        weight: 41
+        enabled: false
+      hrsa_media_block:
+        weight: 21
+        enabled: false
+      hrsa_media_grid:
+        weight: 22
+        enabled: true
+      hrsa_organization_chart:
+        weight: 23
+        enabled: true
+      hrsa_translated_node:
+        weight: 37
+        enabled: false
+      hrsa_uswds_alert:
+        weight: 25
+        enabled: true
+      hrsa_views_reference:
+        weight: 24
+        enabled: true
+      hrsa_widget_block:
+        weight: 25
+        enabled: false
+      hrsa_widget_pair:
+        weight: 26
+        enabled: false
+      uswds_hrsa_card:
+        weight: 36
+        enabled: false
+      uswds_hrsa_grid_column:
+        weight: 37
+        enabled: false
+      uswds_hrsa_grid_columns:
+        weight: 38
+        enabled: true
+field_type: entity_reference_revisions

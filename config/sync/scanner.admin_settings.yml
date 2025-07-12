@@ -5,7 +5,7 @@ scanner_published: false
 scanner_pathauto: false
 scanner_language: all
 enabled_content_types:
-  'node:hrsa_basic_page': 'node:hrsa_basic_page'
+  'node:basic_page': 'node:basic_page'
   'node:faq': 'node:faq'
   'node:home_page': 'node:home_page'
   'node:main_landing_page': 'node:main_landing_page'
@@ -21,8 +21,8 @@ enabled_content_types:
   'paragraph:hrsa_media_block': 'paragraph:hrsa_media_block'
   'paragraph:hrsa_views_reference': 'paragraph:hrsa_views_reference'
 fields_of_selected_content_type:
-  'node:hrsa_basic_page:title': 'node:hrsa_basic_page:title'
-  'node:hrsa_basic_page:body': 'node:hrsa_basic_page:body'
+  'node:basic_page:title': 'node:basic_page:title'
+  'node:basic_page:body': 'node:basic_page:body'
   'node:faq:title': 'node:faq:title'
   'node:faq:body': 'node:faq:body'
   'node:home_page:title': 'node:home_page:title'
