@@ -1,0 +1,16 @@
+uuid: 10fec867-4818-4d5f-87cb-e7358edea1fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_language
+_core:
+  default_config_hash: Nv_KZgbinzm-YxQzIaDd9OeAAYtsM257dOPtwbejtGY
+id: taxonomy_vocabulary_hrsa_language
+entity_type_id: taxonomy_vocabulary
+entity_id: hrsa_language
+action: page_not_found
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

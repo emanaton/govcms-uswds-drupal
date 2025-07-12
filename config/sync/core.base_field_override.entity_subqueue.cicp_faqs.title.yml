@@ -1,0 +1,18 @@
+uuid: f4b7b662-ec62-4885-bfe7-a3b7544e1374
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.cicp_faqs
+id: entity_subqueue.cicp_faqs.title
+field_name: title
+entity_type: entity_subqueue
+bundle: cicp_faqs
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

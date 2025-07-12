@@ -1,0 +1,32 @@
+uuid: 52896be1-0a28-4b64-b167-74946d5e9ad8
+langcode: en
+status: true
+dependencies:
+  module:
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa
+id: tabs
+theme: uswds_hrsa
+region: content
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: tabs
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

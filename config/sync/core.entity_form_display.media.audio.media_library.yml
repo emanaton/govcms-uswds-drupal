@@ -1,0 +1,50 @@
+uuid: 08aacd02-d65c-4eaa-846f-59dda9b92be8
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.audio.field_hrsa_date_last_reviewed
+    - field.field.media.audio.field_hrsa_file_directory
+    - field.field.media.audio.field_hrsa_media_file_size
+    - field.field.media.audio.field_hrsa_media_mime_type
+    - field.field.media.audio.field_hrsa_media_transcript
+    - field.field.media.audio.field_hrsa_summary
+    - field.field.media.audio.field_media_file
+    - media.type.audio
+id: media.audio.media_library
+targetEntityType: media
+bundle: audio
+mode: media_library
+content:
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_hrsa_date_last_reviewed: true
+  field_hrsa_file_directory: true
+  field_hrsa_media_file_size: true
+  field_hrsa_media_mime_type: true
+  field_hrsa_media_transcript: true
+  field_hrsa_summary: true
+  field_media_file: true
+  name: true
+  path: true
+  replace_file: true
+  status: true
+  uid: true

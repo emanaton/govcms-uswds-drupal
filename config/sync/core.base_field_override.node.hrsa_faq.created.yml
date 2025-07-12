@@ -1,0 +1,18 @@
+uuid: cf0d3857-6d7f-45ad-a1d1-fc6b82185676
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_faq
+id: node.hrsa_faq.created
+field_name: created
+entity_type: node
+bundle: hrsa_faq
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

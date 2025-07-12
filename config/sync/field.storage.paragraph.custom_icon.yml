@@ -1,0 +1,28 @@
+uuid: 0b7370f0-b059-491f-9fbe-a717b570f11d
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+    - paragraphs
+    - svg_image_field
+id: paragraph.custom_icon
+field_name: custom_icon
+entity_type: paragraph
+type: svg_image_field
+settings:
+  target_type: file
+  display_field: false
+  display_default: false
+  uri_scheme: public
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+module: svg_image_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

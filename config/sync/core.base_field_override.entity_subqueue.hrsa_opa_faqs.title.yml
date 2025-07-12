@@ -1,0 +1,18 @@
+uuid: a718345e-574e-4f23-a8eb-f5d3d68f9e28
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_opa_faqs
+id: entity_subqueue.hrsa_opa_faqs.title
+field_name: title
+entity_type: entity_subqueue
+bundle: hrsa_opa_faqs
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

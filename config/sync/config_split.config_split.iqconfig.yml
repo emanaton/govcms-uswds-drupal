@@ -1,0 +1,27 @@
+uuid: 00690ed3-4b14-42d0-8572-bbb6375b6bc8
+langcode: en
+status: false
+dependencies: {  }
+id: iqconfig
+label: 'IQ Dev and QA Configuration'
+description: ''
+weight: 0
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/iqconfig
+module:
+  devel: 0
+  field_ui: 0
+  help: 0
+  registration_role: 0
+  twig_vardumper: 0
+  views_ui: 0
+  saml_sp_drupal_login: 0
+  saml_sp: 0
+  stage_file_proxy: 0
+theme: {  }
+complete_list: {  }
+partial_list:
+  - system.logging
+  - system.performance

@@ -1,0 +1,10 @@
+uuid: da1ca610-d4dd-4269-a134-6100b54aa031
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_views_reference
+label: 'Content Promoted to Front Page'
+icon_uuid: null
+icon_default: null
+description: 'Dynamically generated lists of content that HRSA wants to feature on the homepage.'
+behavior_plugins: {  }

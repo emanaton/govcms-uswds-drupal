@@ -1,0 +1,16 @@
+uuid: e04b13c7-e414-49f2-96b8-10d943e5a1d6
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+  enforced:
+    module:
+      - book
+_core:
+  default_config_hash: es9asR8rmvOZwRXJRTBJ1TlLL1hzbVn4ZGuqR1pvU0E
+id: node.print
+label: Print
+description: ''
+targetEntityType: node
+cache: true

@@ -1,0 +1,19 @@
+uuid: c8039ab4-5011-4fa5-9f8e-80fc36fb75c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_mime_type
+    - media.type.svg
+id: media.svg.field_mime_type
+field_name: field_mime_type
+entity_type: media
+bundle: svg
+label: 'Mime Type'
+description: 'This is mapped and automatically be populated by Drupal'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

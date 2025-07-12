@@ -1,0 +1,49 @@
+uuid: 070fd1d3-bfce-467c-8528-08ff831e19b5
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_pinned_tweet_block
+    - field.field.block_content.hrsa_pinned_tweet_block.body
+    - field.field.block_content.hrsa_pinned_tweet_block.field_tweet_id
+  module:
+    - text
+id: block_content.hrsa_pinned_tweet_block.default
+targetEntityType: block_content
+bundle: hrsa_pinned_tweet_block
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 26
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  field_tweet_id:
+    type: string_textarea
+    weight: 27
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+hidden: {  }

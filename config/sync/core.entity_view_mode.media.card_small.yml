@@ -1,0 +1,11 @@
+uuid: f1e3a18b-2538-49fd-94f8-1f132869c763
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card_small
+label: 'Card - small'
+description: ''
+targetEntityType: media
+cache: true

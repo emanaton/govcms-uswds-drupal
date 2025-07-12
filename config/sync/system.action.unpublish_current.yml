@@ -1,0 +1,11 @@
+uuid: 1b45f3ad-f5dd-43e0-8c3b-2bf24b46d189
+langcode: en
+status: true
+dependencies:
+  module:
+    - moderated_content_bulk_publish
+id: unpublish_current
+label: 'Unpublish current revision'
+type: node
+plugin: unpublish_current_revision_action
+configuration: {  }

@@ -1,0 +1,24 @@
+uuid: 6e73ba05-1f7e-4f1e-ab63-0ad8cc043d7f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_state
+_core:
+  default_config_hash: 9M1phiO_2Qzshn2AW8BqJjD5g4DEvd8NVOHs9GKAQOs
+id: node.usmap_state.promote
+field_name: promote
+entity_type: node
+bundle: usmap_state
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

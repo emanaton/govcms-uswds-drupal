@@ -1,0 +1,29 @@
+.view--hrsa-press-releases {
+  @include exposed-filter;
+
+  .more-link {
+    @include u-text('right');
+    a {
+      @extend .usa-button;
+    }
+  }
+  &.view--display-hrsa_news_announcements_block_uswds_collection {
+    .more-link {
+      @include u-text('left');
+    }
+  }
+}
+
+.view--display-hrsa_pr_page {
+  .view__content {
+    border-bottom: 1px solid color($theme-color-base);
+  }
+
+  .view__row {
+    border-top: 1px solid color($theme-color-base);
+    padding-top: 2rem;
+    .field--name-hrsa-pr-date {
+      @include u-margin-bottom(0);
+    }
+  }
+}

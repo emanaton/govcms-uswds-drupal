@@ -1,0 +1,8 @@
+uuid: 9481420a-03a2-446c-a9a4-9c591ba0d349
+langcode: en
+status: true
+dependencies: {  }
+id: html_week
+label: 'HTML Week'
+locked: true
+pattern: Y-\WW

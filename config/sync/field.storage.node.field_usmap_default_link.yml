@@ -1,0 +1,21 @@
+uuid: fe9d6176-9cfe-4be4-8e66-4c987b1579c0
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+_core:
+  default_config_hash: zHz7XvEVQoCd2bKz2uuLNRxO3nGcLGx7sYqS7cJM6-0
+id: node.field_usmap_default_link
+field_name: field_usmap_default_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

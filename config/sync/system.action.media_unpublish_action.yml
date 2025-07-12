@@ -1,0 +1,11 @@
+uuid: 2f2f1025-17f2-416b-b829-241791c9a9f7
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media_unpublish_action
+label: 'Unpublish media'
+type: media
+plugin: 'entity:unpublish_action:media'
+configuration: {  }

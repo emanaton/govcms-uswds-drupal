@@ -1,0 +1,11 @@
+uuid: 965f51ff-b159-4cac-af8f-eff7c1738bce
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.table_suffix
+label: 'Table Suffix'
+description: ''
+targetEntityType: node
+cache: true

@@ -1,0 +1,24 @@
+uuid: f411a08d-12a5-4b50-934d-1e12afe00226
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.hrsa_supporting_content
+    - filter.format.full_html
+    - node.type.hrsa_press_release
+  module:
+    - text
+id: node.hrsa_press_release.hrsa_supporting_content
+field_name: hrsa_supporting_content
+entity_type: node
+bundle: hrsa_press_release
+label: 'Supporting Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

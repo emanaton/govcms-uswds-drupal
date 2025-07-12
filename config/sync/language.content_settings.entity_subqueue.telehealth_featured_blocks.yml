@@ -1,0 +1,18 @@
+uuid: 239d177e-5df0-43a3-b244-95c5f2a1aa9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.telehealth_featured_blocks
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: entity_subqueue.telehealth_featured_blocks
+target_entity_type_id: entity_subqueue
+target_bundle: telehealth_featured_blocks
+default_langcode: site_default
+language_alterable: false

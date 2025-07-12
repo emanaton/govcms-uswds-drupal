@@ -1,0 +1,23 @@
+uuid: afa0a1cd-f492-4e36-be63-51c6ae7a6b19
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: U7zda-Mnta7M8rwE_uolDtj5VovoBv6yCnA0jPesuPs
+id: node.field_fedagentcontactname
+field_name: field_fedagentcontactname
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

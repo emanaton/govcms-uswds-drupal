@@ -1,0 +1,49 @@
+uuid: eb9f98d9-cfd0-4434-aa50-b8a34be79b42
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.program_details.field_bureau
+    - field.field.node.program_details.field_hrsa_authored
+    - field.field.node.program_details.field_hrsa_meta_tags
+    - field.field.node.program_details.field_hrsa_read_article
+    - field.field.node.program_details.field_hrsa_short_desc
+    - field.field.node.program_details.field_hrsa_short_description
+    - field.field.node.program_details.field_hrsa_sponsored
+    - field.field.node.program_details.field_last_updated
+    - field.field.node.program_details.field_program_type
+    - field.field.node.program_details.field_resource_type
+    - node.type.program_details
+  module:
+    - user
+id: node.program_details.teaser
+targetEntityType: node
+bundle: program_details
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_bureau: true
+  field_hrsa_authored: true
+  field_hrsa_meta_tags: true
+  field_hrsa_read_article: true
+  field_hrsa_short_desc: true
+  field_hrsa_short_description: true
+  field_hrsa_sponsored: true
+  field_last_updated: true
+  field_program_type: true
+  field_resource_type: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

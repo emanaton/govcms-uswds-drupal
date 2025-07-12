@@ -1,0 +1,12 @@
+abs_urls: false
+admin_theme: true
+roles_profiles:
+  administrator:
+    public: admin
+    private: admin
+  content_manager:
+    public: admin
+  content_editor:
+    public: member
+  site_builder:
+    public: admin

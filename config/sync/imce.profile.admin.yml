@@ -1,0 +1,21 @@
+uuid: 3d6aa9b6-e2ed-4181-a9cf-d5f76d9ddab9
+langcode: en
+status: true
+dependencies: {  }
+id: admin
+label: 'Admin profile'
+description: 'Configuration for site administrators'
+conf:
+  extensions: '*'
+  maxsize: 0.0
+  quota: 0.0
+  maxwidth: 0
+  maxheight: 0
+  replace: 1
+  thumbnail_style: thumbnail
+  thumbnail_grid_style: false
+  folders:
+    -
+      path: .
+      permissions:
+        all: true

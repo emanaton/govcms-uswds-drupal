@@ -1,0 +1,8 @@
+uuid: 34424092-e8d8-4d02-8505-ebcbaec7b666
+langcode: en
+status: true
+dependencies: {  }
+id: html_date
+label: 'HTML Date'
+locked: true
+pattern: Y-m-d

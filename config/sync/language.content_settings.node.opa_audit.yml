@@ -1,0 +1,18 @@
+uuid: e56d0175-6155-4c2f-9057-a4cdf771c691
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.opa_audit
+target_entity_type_id: node
+target_bundle: opa_audit
+default_langcode: site_default
+language_alterable: false

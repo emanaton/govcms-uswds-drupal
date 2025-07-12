@@ -1,0 +1,18 @@
+uuid: dc001980-da72-4dca-aeba-5f6c88d306e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_region
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.usmap_region
+target_entity_type_id: node
+target_bundle: usmap_region
+default_langcode: site_default
+language_alterable: false

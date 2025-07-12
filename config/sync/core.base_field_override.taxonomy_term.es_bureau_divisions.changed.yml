@@ -1,0 +1,18 @@
+uuid: 53621c5a-ec60-4e6c-ba6a-0486a7bb408c
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.es_bureau_divisions
+id: taxonomy_term.es_bureau_divisions.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: es_bureau_divisions
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

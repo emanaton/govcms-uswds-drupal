@@ -1,0 +1,18 @@
+uuid: acce1d51-5a34-4853-96d7-55b1af8b842a
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.prb_info_faq
+id: entity_subqueue.prb_info_faq.title
+field_name: title
+entity_type: entity_subqueue
+bundle: prb_info_faq
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

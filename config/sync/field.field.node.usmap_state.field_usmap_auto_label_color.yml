@@ -1,0 +1,25 @@
+uuid: c11ff0ac-5034-4d90-9047-72917d528217
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_auto_label_color
+    - node.type.usmap_state
+_core:
+  default_config_hash: yAWmhgX4pLwmnpLS1gGh0l9TmpTAdm56eRzFeidTykg
+id: node.usmap_state.field_usmap_auto_label_color
+field_name: field_usmap_auto_label_color
+entity_type: node
+bundle: usmap_state
+label: 'Use Automatic State Label Colors'
+description: 'When checked, the label color and hover color for this state will be either black or white -- whichever contrasts better with the current color. If the default color is set on the parent map node, then that will be used instead.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'Use Automatic State Label Colors'
+  off_label: "Don't Use Automatic State Label Colors"
+field_type: boolean

@@ -1,0 +1,22 @@
+uuid: 0a6729bb-3cd5-42dc-bd3c-8000df387995
+langcode: en
+status: true
+dependencies:
+  module:
+    - color_field
+    - node
+_core:
+  default_config_hash: _Uv8AiFsEcGd16hRp26mmJzbxEqSL5v2QC3TRG6ymNk
+id: node.field_usmap_override_rlh_color
+field_name: field_usmap_override_rlh_color
+entity_type: node
+type: color_field_type
+settings:
+  format: '#HEXHEX'
+module: color_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

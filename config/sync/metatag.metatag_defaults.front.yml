@@ -1,0 +1,9 @@
+uuid: 52c999b6-c64d-4fb8-a088-417d32dd4597
+langcode: en
+status: true
+dependencies: {  }
+id: front
+label: 'Front page'
+tags:
+  canonical_url: '[site:url]'
+  shortlink: '[site:url]'

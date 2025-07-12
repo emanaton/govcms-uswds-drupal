@@ -1,0 +1,18 @@
+uuid: 0216ef18-9cdd-43e3-a62d-664aff2c12c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.hrsa_program_areas
+target_entity_type_id: node
+target_bundle: hrsa_program_areas
+default_langcode: site_default
+language_alterable: false

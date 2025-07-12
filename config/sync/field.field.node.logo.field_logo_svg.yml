@@ -1,0 +1,39 @@
+uuid: f012408d-53b2-42f1-9c94-df979f2a5578
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_logo_svg
+    - media.type.svg
+    - node.type.logo
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 1
+      button_edit: 1
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.logo.field_logo_svg
+field_name: field_logo_svg
+entity_type: node
+bundle: logo
+label: 'Logo SVG'
+description: 'This SVG file can be downloaded by visitors.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      svg: svg
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

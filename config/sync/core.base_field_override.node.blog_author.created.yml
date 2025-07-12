@@ -1,0 +1,18 @@
+uuid: ebc4bdbc-d4f0-4721-a723-70766a20356e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_author
+id: node.blog_author.created
+field_name: created
+entity_type: node
+bundle: blog_author
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

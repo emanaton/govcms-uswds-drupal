@@ -1,0 +1,16 @@
+uuid: 4081243e-31c6-4e29-a547-342071157f62
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: XpgylVnekGFBSo-NbirKYyEpaomGsX0anfjuBqxmFjk
+id: node_type_funding_opportunity
+entity_type_id: node_type
+entity_id: funding_opportunity
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

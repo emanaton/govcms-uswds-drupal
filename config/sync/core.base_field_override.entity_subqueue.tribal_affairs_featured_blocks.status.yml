@@ -1,0 +1,22 @@
+uuid: 27ad97ef-c750-4fb7-90cb-52351a99f519
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.tribal_affairs_featured_blocks
+id: entity_subqueue.tribal_affairs_featured_blocks.status
+field_name: status
+entity_type: entity_subqueue
+bundle: tribal_affairs_featured_blocks
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

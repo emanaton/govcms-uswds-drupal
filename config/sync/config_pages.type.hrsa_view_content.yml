@@ -1,0 +1,17 @@
+uuid: d21e54da-6b96-4a6d-96f8-27a824838024
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_view_content
+label: 'Headers for FAQs and Lists'
+token: true
+context:
+  show_warning: true
+  group:
+    language: false
+  fallback:
+    language: ''
+menu:
+  path: /admin/content/hrsa_view_content
+  weight: 0
+  description: 'Heading text for FAQs, Libraries, and other Listings'

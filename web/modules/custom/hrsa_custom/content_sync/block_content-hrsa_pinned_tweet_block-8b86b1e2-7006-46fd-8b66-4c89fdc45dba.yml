@@ -1,0 +1,15 @@
+site_uuid: 6f94cd59-ff10-4ca6-ab90-f10770bfe705
+uuid: 8b86b1e2-7006-46fd-8b66-4c89fdc45dba
+entity_type: block_content
+bundle: hrsa_pinned_tweet_block
+base_fields:
+  info: 'Latest Pinned Tweet -- Home Page'
+  reusable: true
+  langcode: en
+  block_revision_id: '125'
+  enforce_new_revision: true
+custom_fields:
+  body: null
+  field_tweet_id:
+    -
+      value: '1863619751861240124'

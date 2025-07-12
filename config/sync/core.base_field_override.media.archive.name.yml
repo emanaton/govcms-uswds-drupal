@@ -1,0 +1,20 @@
+uuid: 364da8cc-f967-430c-ad1d-e8facc4ce1ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.archive
+id: media.archive.name
+field_name: name
+entity_type: media
+bundle: archive
+label: Name
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: string

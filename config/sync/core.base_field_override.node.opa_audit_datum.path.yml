@@ -1,0 +1,20 @@
+uuid: 8e765330-f4d3-4119-a0e5-fb42fb79bed8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit_datum
+  module:
+    - path
+id: node.opa_audit_datum.path
+field_name: path
+entity_type: node
+bundle: opa_audit_datum
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

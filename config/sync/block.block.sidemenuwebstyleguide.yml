@@ -1,0 +1,47 @@
+uuid: ed5b83e8-c6b6-4907-a68f-01f78ac23b3d
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.side-menu---web-style-guide
+  module:
+    - menu_block
+    - system
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa_custom
+id: sidemenuwebstyleguide
+theme: uswds_hrsa_custom
+region: sidebar_first
+weight: -12
+provider: null
+plugin: 'menu_block:side-menu---web-style-guide'
+settings:
+  id: 'menu_block:side-menu---web-style-guide'
+  label: 'Side menu - Web Style Guide'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: true
+  parent: 'side-menu---web-style-guide:'
+  suggestion: side_menu___web_style_guide
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: sidemenuwebstyleguide
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/design/style-guide\r\n/design/style-guide/*"

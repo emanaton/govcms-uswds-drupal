@@ -1,0 +1,10 @@
+uuid: 4391300a-ca93-4166-8fac-3cca0fff53ff
+langcode: en
+status: true
+dependencies: {  }
+id: uswds_hrsa_grid_columns
+label: 'USWDS HRSA Grid Columns'
+icon_uuid: null
+icon_default: null
+description: 'Group of USWDS HRSA Grid Columns.'
+behavior_plugins: {  }

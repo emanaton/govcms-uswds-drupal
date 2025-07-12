@@ -1,0 +1,26 @@
+.resource-card {
+  @include u-padding(3);
+  @include u-shadow(2);
+}
+
+.resource-card__media {
+  @include u-margin-bottom(4);
+  display: flex;
+  justify-content: center;
+}
+
+.resource-card__title {
+  @include u-margin-bottom(2);
+  margin-top: 0;
+  a {
+    text-decoration: none;
+  }
+}
+
+.resource-card__content {
+  > .field {
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

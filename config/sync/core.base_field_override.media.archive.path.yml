@@ -1,0 +1,20 @@
+uuid: 6c14511e-6403-4abf-be5b-3e74706b779a
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.archive
+  module:
+    - path
+id: media.archive.path
+field_name: path
+entity_type: media
+bundle: archive
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

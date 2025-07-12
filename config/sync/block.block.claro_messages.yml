@@ -1,0 +1,33 @@
+uuid: 79a4f645-ac88-48ce-9ef9-76ecd0c2cccb
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - uswds_hrsa_module
+  theme:
+    - claro
+_core:
+  default_config_hash: '-Ac3ISpIT0PQ-whzD7_dw0SdKi6dAbRFNWdSjOiVDqg'
+id: claro_messages
+theme: claro
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: claro_messages
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

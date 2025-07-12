@@ -1,0 +1,18 @@
+uuid: 156a7900-241e-487d-9782-203f6756aae4
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+id: node.hrsa_program_areas.title
+field_name: title
+entity_type: node
+bundle: hrsa_program_areas
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

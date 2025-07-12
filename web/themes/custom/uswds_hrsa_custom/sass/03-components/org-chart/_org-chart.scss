@@ -1,0 +1,478 @@
+$oc-bureau-bg: #eff6fb;
+$oc-bureau-line: #aacdec;
+$oc-office-bg: #ffffff;
+$oc-office-line: #aacdec;
+$oc-dr-bg: #f0f0f0;
+$oc-dr-line: #979797;
+$oc-line: #979797;
+
+/* Outer Frame/Grid & Basic Structure
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.org-chart {
+  @include visually-hidden;
+
+  @include at-media('tablet') {
+    @include visually-hidden-off;
+    margin: 50px 0 100px;
+    max-width: 1000px;
+    padding: 0 10px;
+  }
+  * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  ol {
+    list-style: none;
+
+    /* need padding above all children of base grid to give space for connector lines */
+    &:not(:first-child) {
+      padding-top: 25px;
+      &.org-chart__level-child {
+        padding-top: 30px;
+      }
+    }
+
+    /* do not show centerline on header or last rows */
+    &.org-chart__wrapper-header ol {
+      &::after {
+        display: none;
+      }
+    }
+  }
+}
+
+/* Don't need extra spacing from the connecting/framework grid */
+.org-chart__wrapper-split .org-chart {
+  margin: 0;
+  padding: 0;
+}
+
+/* Inner Frame/Grid
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+/* Set up each inner grid spacing; assuming a grid that's 10 parts/fractions
+wide */
+.org-chart__wrapper {
+  position: relative;
+  display: grid;
+  grid-auto-rows: minmax(min-content, max-content);
+  margin-top: 10px;
+}
+.org-chart__wrapper-single {
+  grid-template-columns: 1fr;
+}
+.org-chart__wrapper-split {
+  grid-template-columns: 1fr 1fr;
+}
+.org-chart__wrapper-header {
+  grid-template-columns: 3fr 4fr 3fr;
+}
+.org-chart__wrapper-1 {
+  grid-template-columns: 4fr 2fr 4fr;
+}
+.org-chart__wrapper-2 {
+  grid-template-columns: 3fr repeat(2, 2fr) 3fr;
+}
+.org-chart__wrapper-3 {
+  grid-template-columns: repeat(5, 2fr);
+}
+.org-chart__wrapper-4 {
+  grid-template-columns: 1fr repeat(4, 2fr) 1fr;
+}
+.org-chart__wrapper-5 {
+  grid-template-columns: repeat(5, 2fr);
+}
+
+/* Assume a 5 parts/fractions on either side of a split layout */
+.org-chart__wrapper-split {
+  .org-chart__wrapper-header {
+    grid-template-columns: 1fr 3fr 1fr;
+  }
+  .org-chart__wrapper-1 {
+    grid-template-columns: 1.25fr 2.5fr 1.25fr;
+  }
+  .org-chart__wrapper-2 {
+    grid-template-columns: 0fr 2.5fr 2.5fr 0fr;
+  }
+}
+
+/* Set the grid position for all child elements based on the spaces available
+ in the given grid. */
+.org-chart__wrapper {
+  > li:nth-child(1) {
+    grid-column: 2;
+  }
+  > li:nth-child(2) {
+    z-index: 1;
+    grid-column: 3;
+  }
+  > li:nth-child(3) {
+    grid-column: 4;
+  }
+  > li:nth-child(4) {
+    grid-column: 5;
+  }
+
+  &.org-chart__wrapper-header,
+  &.org-chart__wrapper-single,
+  &.org-chart__wrapper-5 {
+    > li {
+      grid-column: auto;
+    }
+  }
+  &.org-chart__wrapper-header {
+    margin-top: 0;
+    > li {
+      align-self: center;
+      &:nth-child(2) {
+        align-self: stretch;
+      }
+    }
+  }
+
+  /* If there's a single element at the bottom row, then remove spacing; with spacing, it looks like it's spaced more
+  than the other sections due to an optical illusion caused by the other rows having horizontal connector lines between
+  them. */
+  &.org-chart__wrapper-1.org-chart__level-last {
+    margin-top: 0;
+  }
+}
+
+.org-chart__wrapper-split.org-chart__wrapper {
+  > li {
+    grid-column: auto;
+  }
+}
+
+/* Set which column gets populate for each row based how many child elements each has */
+.org-chart__level-child-4l.org-chart__child-single > li:nth-child(1) {
+  grid-column: 3;
+}
+.org-chart__level-child-4m > li:nth-child(1) {
+  grid-column: 3;
+}
+.org-chart__level-child-4m > li:nth-child(2) {
+  grid-column: 4;
+}
+.org-chart__level-child-4r > li:nth-child(1) {
+  grid-column: 4;
+}
+.org-chart__level-child-4r.org-chart__child-single > li:nth-child(1) {
+  grid-column: 4;
+}
+.org-chart__level-child-4r > li:nth-child(2) {
+  grid-column: 5;
+}
+.org-chart__level-child-4fr > li:nth-child(1) {
+  grid-column: 4;
+}
+.org-chart__level-child-4fr > li:nth-child(2) {
+  grid-column: 5;
+}
+.org-chart__level-child-4fr.org-chart__child-single > li:nth-child(1) {
+  grid-column: 5;
+}
+
+.org-chart__level-child-5l > li:nth-child(1) {
+  grid-column: 2;
+}
+.org-chart__level-child-5l > li:nth-child(2) {
+  grid-column: 3;
+}
+.org-chart__level-child-5r > li:nth-child(1) {
+  grid-column: 3;
+}
+.org-chart__level-child-5r > li:nth-child(2) {
+  grid-column: 4;
+}
+.org-chart__level-child-5fr > li:nth-child(1) {
+  grid-column: 4;
+}
+.org-chart__level-child-5fr > li:nth-child(2) {
+  grid-column: 5;
+}
+
+.org-chart__level-child-5l > li:nth-child(1) {
+  grid-column: 2;
+}
+.org-chart__level-child-5l > li:nth-child(2) {
+  grid-column: 3;
+}
+.org-chart__level-child-5m > li:nth-child(1) {
+  grid-column: 3;
+}
+.org-chart__level-child-5r > li:nth-child(1) {
+  grid-column: 3;
+}
+.org-chart__level-child-5r.org-chart__child-single > li:nth-child(1) {
+  grid-column: 4;
+}
+.org-chart__level-child-5r > li:nth-child(2) {
+  grid-column: 4;
+}
+.org-chart__level-child-5fr > li:nth-child(1) {
+  grid-column: 4;
+}
+.org-chart__level-child-5fr.org-chart__child-single > li:nth-child(1) {
+  grid-column: 5;
+}
+.org-chart__level-child-5fr > li:nth-child(2) {
+  grid-column: 5;
+}
+
+.org-chart__wrapper > li {
+  /* so that the absolutely positioned ::before element positions correctly: */
+  position: relative;
+}
+
+
+/* Offices
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.org-chart__office {
+  position: relative;
+  padding: 5px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  border: 6px solid $oc-office-line;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  min-height: 4em;
+
+  width: 90%;
+  background: $oc-office-bg;
+  height: 100%;
+  margin: 0 auto;
+
+  &.org-chart__office-direct {
+    border-color: $oc-dr-line;
+    background-color: $oc-dr-bg;
+  }
+  &.org-chart__office-direct {
+    border-color: $oc-dr-line;
+    background-color: $oc-dr-bg;
+  }
+  &.org-chart__office-bureau {
+    border-color: $oc-bureau-line;
+    background-color: $oc-bureau-bg;
+    padding: 15px;
+    margin-bottom: 10px;
+    .org-chart__name {
+      text-transform: uppercase;
+    }
+  }
+}
+
+.org-chart__name {
+  @include u-font-weight(bold);
+}
+
+.org-chart__description {
+  margin-bottom: 1rem;
+  display: block;
+  @include at-media('tablet') {
+    margin-bottom: 0;
+  }
+}
+
+
+/* Connecting Lines
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.org-chart__child-left .org-chart__office-direct::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 6px;
+  background: $oc-line;
+  border-radius: 99px;
+}
+
+.org-chart__child-right .org-chart__office-direct::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  transform: translateX(-100%);
+  width: 40px;
+  height: 6px;
+  background: $oc-line;
+  border-radius: 99px;
+}
+
+.org-chart__child-left, .org-chart__child-right {
+  li + li {
+    margin-top: 10px;
+  }
+}
+
+/* bottom connector */
+.org-chart__child-connect {
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -32px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 32px;
+    background: $oc-line;
+    z-index: -1;
+  }
+}
+
+/* centerline */
+.org-chart__wrapper:after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  /* Firefox */
+  height: -moz-calc(100% + 20px);
+  /* WebKit */
+  height: -webkit-calc(100% + 20px);
+  /* Opera */
+  height: -o-calc(100% + 20px);
+  /* Standard */
+  height: calc(100% + 20px);
+  background: $oc-line;
+}
+
+/* Need a short connector line between the center line and the last box/line */
+.org-chart__level-last,
+.org-chart__wrapper-split {
+  &:after {
+    height: 22px;
+  }
+}
+/* do not show centerline for outermost grid, or for top layer, or for the grandchild layer */
+.org-chart__wrapper.org-chart__wrapper-header,
+.org-chart__wrapper.org-chart__level-child,
+.org-chart.org-chart__wrapper {
+  &:after {
+    display: none;
+  }
+}
+
+.org-chart {
+  /* top horizontal connector line */
+  ol:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    /* half of 25% is 12.5% */
+    left: 12.5%;
+    width: 75%;
+    height: 6px;
+    background: $oc-line;
+    border-radius: 99px;
+  }
+  ol.org-chart__level-child:not(:first-child)::before {
+    top: 10px;
+  }
+  ol.org-chart__wrapper-1::before {
+    display: none;
+  }
+  ol.org-chart__wrapper-split::before {
+    left: calc(25% - 2px);
+    width: calc(50% + 4px);
+  }
+
+  /* Horizontal child connector lines based on number of children and position. Needing to add an extra 2 pixels on each
+  end to accommodate the line rounding effects. */
+  ol.org-chart__wrapper-2::before {
+    left: calc(40% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__wrapper-3::before {
+    left: calc(30% - 2px);
+    width: calc(40% + 4px);
+  }
+  ol.org-chart__wrapper-4::before {
+    left: calc(20% - 2px);
+    width: calc(60% + 4px);
+  }
+  ol.org-chart__wrapper-5::before {
+    left: calc(10% - 2px);
+    width: calc(80% + 4px);
+  }
+  ol.org-chart__level-child-4fl::before {
+    left: calc(10% - 2px);
+    width: calc(30% + 4px);
+  }
+  ol.org-chart__level-child-4l::before {
+    left: calc(20% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__level-child-4m::before {
+    left: calc(40% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__level-child-4r::before {
+    left: calc(60% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__level-child-4fr::before {
+    left: calc(60% - 2px);
+    width: calc(30% + 4px);
+  }
+  ol.org-chart__level-child-5fl::before {
+    left: calc(10% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__level-child-5l::before {
+    left: calc(30% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__level-child-5r::before {
+    left: calc(50% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__level-child-5fr::before {
+    left: calc(70% - 2px);
+    width: calc(20% + 4px);
+  }
+  ol.org-chart__child-single::before {
+    display: none;
+  }
+
+  .org-chart__wrapper-split {
+    ol.org-chart__wrapper-2::before {
+      left: calc(25% - 2px);
+      width: calc(50% + 4px);
+    }
+
+  }
+}
+
+/* vertical line on top of each office to connect to horizontal line */
+.org-chart ol:not(:first-child) > li .org-chart__office::before {
+  content: "";
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 25px;
+  z-index: -1;
+  background: $oc-line;
+  border-radius: 99px;
+}
+.org-chart ol.org-chart__level-child > li::before {
+  display: none;
+}
+
+.hrsa-oc {
+  @include at-media('tablet') {
+    @include visually-hidden;
+  }
+}

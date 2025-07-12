@@ -1,0 +1,21 @@
+uuid: 379220ae-cb26-41b5-8cad-84bcdf9bed7d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_region_title
+    - node.type.usmap_region
+_core:
+  default_config_hash: zMkfkqipwREtTWjXsthTtp_Wcht3WV89P5oQ4KgahHQ
+id: node.usmap_region.field_usmap_region_title
+field_name: field_usmap_region_title
+entity_type: node
+bundle: usmap_region
+label: 'Region Legend Title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

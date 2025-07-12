@@ -1,0 +1,23 @@
+uuid: 1a0b5452-12a9-474b-bff6-66ada9684042
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_is_former_employee
+    - node.type.blog_author
+id: node.blog_author.field_is_former_employee
+field_name: field_is_former_employee
+entity_type: node
+bundle: blog_author
+label: 'Is former employee'
+description: 'Check if author is no longer employed at HRSA.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

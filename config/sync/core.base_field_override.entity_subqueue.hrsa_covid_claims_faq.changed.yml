@@ -1,0 +1,18 @@
+uuid: 8131e9fb-efdb-485c-a408-561b84954791
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_covid_claims_faq
+id: entity_subqueue.hrsa_covid_claims_faq.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: hrsa_covid_claims_faq
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

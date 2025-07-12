@@ -1,0 +1,22 @@
+uuid: 62d267cb-f082-4fae-803e-5b4b9fa84b54
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_grants_covid_19_grantee_faq
+id: entity_subqueue.hrsa_grants_covid_19_grantee_faq.status
+field_name: status
+entity_type: entity_subqueue
+bundle: hrsa_grants_covid_19_grantee_faq
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

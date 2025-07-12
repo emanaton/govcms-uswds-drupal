@@ -1,0 +1,18 @@
+uuid: 0e48e3b0-02bc-4fb5-b670-095d8c6bfb09
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_translated_node_languages
+id: taxonomy_term.hrsa_translated_node_languages.name
+field_name: name
+entity_type: taxonomy_term
+bundle: hrsa_translated_node_languages
+label: Name
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,26 @@
+uuid: 333e881e-9406-43c3-91f3-d9c5a3e20cba
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: hrsa_grants_covid_19_grantee_faq
+label: 'Grants COVID-19 Grantee FAQ'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_faq: hrsa_faq
+    sort:
+      field: changed
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

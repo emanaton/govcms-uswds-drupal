@@ -1,0 +1,18 @@
+uuid: b0e46f57-1ae1-469f-be77-b6f2f90c0f5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_region
+id: node.usmap_region.changed
+field_name: changed
+entity_type: node
+bundle: usmap_region
+label: Changed
+description: 'The time that the node was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

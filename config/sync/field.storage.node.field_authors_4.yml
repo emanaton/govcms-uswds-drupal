@@ -1,0 +1,19 @@
+uuid: 0da4994a-438e-4123-b510-e30b14df8918
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_authors_4
+field_name: field_authors_4
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 4
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

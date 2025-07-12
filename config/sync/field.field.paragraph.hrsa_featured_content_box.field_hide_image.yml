@@ -1,0 +1,21 @@
+uuid: 82e2893a-7c4a-4886-93aa-d6b552450b6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hide_image
+    - paragraphs.paragraphs_type.hrsa_featured_content_box
+id: paragraph.hrsa_featured_content_box.field_hide_image
+field_name: field_hide_image
+entity_type: paragraph
+bundle: hrsa_featured_content_box
+label: 'Hide image on mobile'
+description: 'Check to hide image on mobile.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

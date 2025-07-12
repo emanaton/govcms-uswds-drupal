@@ -1,0 +1,290 @@
+uuid: 04ff37ff-b0ad-4929-8cb8-134612bccaba
+langcode: en
+status: open
+dependencies: {  }
+_core:
+  default_config_hash: YhvcY373gDUi8Kdbk04PgmM_rhPQMlh_GeOYJPFDpps
+weight: 0
+open: null
+close: null
+uid: 1
+template: false
+archive: false
+id: comuniquese_con_hrsa_acerca_de_l
+title: 'Comuníquese con la HRSA acerca de la iniciativa de modernización de la OPTN'
+description: 'Spanish form for Contact HRSA about the OPTN Modernization Initiative.'
+categories:
+  - Widget
+elements: |-
+  name:
+    '#type': textfield
+    '#title': Nombre
+  checkbox_organization_behalf:
+    '#type': checkbox
+    '#title': 'Marque aquí si está comentando en nombre de una organización'
+  organization:
+    '#type': textfield
+    '#title': Organización
+    '#states':
+      required:
+        ':input[name="checkbox_organization_behalf"]':
+          checked: true
+  email:
+    '#type': email
+    '#title': 'Correo electrónico'
+  category:
+    '#type': select
+    '#title': '¿Cuál de las siguientes categorías describe mejor su relación con la comunidad de donación y trasplante de órganos?<br/><br/>Tenga en cuenta que si se necesita aclarar algo, puede incluir de qué se trata en el cuerpo de su respuesta'
+    '#options':
+      'Organización de promoción y defensa': 'Organización de promoción y defensa'
+      'Médico clínico': 'Médico clínico'
+      'Familiar (donante/receptor/paciente que necesita un trasplante)': 'Familiar (donante/receptor/paciente que necesita un trasplante)'
+      'Donante de órganos en vida': 'Donante de órganos en vida'
+      'Público en general': 'Público en general'
+      'Organización miembro': 'Organización miembro'
+      'Miembros del personal de la organización de obtención de órganos (OPO, por sus siglas en inglés)': 'Miembros del personal de la organización de obtención de órganos (OPO, por sus siglas en inglés)'
+      'Receptor de un trasplante de órganos': 'Receptor de un trasplante de órganos'
+      'Otros miembros del personal de un hospital o de un centro académico de salud': 'Otros miembros del personal de un hospital o de un centro académico de salud'
+      'Otra organización dentro de la comunidad de donación y trasplante de órganos en general': 'Otra organización dentro de la comunidad de donación y trasplante de órganos en general'
+      'Paciente que aún no está en la lista de espera': 'Paciente que aún no está en la lista de espera'
+      'Paciente en la lista de espera': 'Paciente en la lista de espera'
+      'Miembros del personal de un centro de trasplante': 'Miembros del personal de un centro de trasplante'
+      Proveedor: Proveedor
+    '#empty_option': 'Escoja una de las siguientes opciones:'
+    '#required': true
+  message:
+    '#type': textarea
+    '#title': Mensaje
+    '#required': true
+  actions:
+    '#type': webform_actions
+    '#title': 'Submit button(s)'
+    '#submit__label': ' Submit'
+    '#submit__attributes':
+      class:
+        - button
+        - js-form-submit
+        - form-submit
+        - usa-button
+css: ''
+javascript: ''
+settings:
+  ajax: false
+  ajax_scroll_top: form
+  ajax_progress_type: ''
+  ajax_effect: ''
+  ajax_speed: null
+  page: true
+  page_submit_path: /es/optn-modernization/contact
+  page_confirm_path: /es/optn-modernization/thankyou
+  page_theme_name: ''
+  form_title: source_entity_webform
+  form_submit_once: false
+  form_open_message: ''
+  form_close_message: ''
+  form_exception_message: ''
+  form_previous_submissions: false
+  form_confidential: false
+  form_confidential_message: ''
+  form_disable_remote_addr: false
+  form_convert_anonymous: false
+  form_prepopulate: false
+  form_prepopulate_source_entity: false
+  form_prepopulate_source_entity_required: false
+  form_prepopulate_source_entity_type: ''
+  form_unsaved: false
+  form_disable_back: false
+  form_submit_back: false
+  form_disable_autocomplete: false
+  form_novalidate: false
+  form_disable_inline_errors: false
+  form_required: false
+  form_autofocus: false
+  form_details_toggle: false
+  form_reset: false
+  form_access_denied: default
+  form_access_denied_title: ''
+  form_access_denied_message: ''
+  form_access_denied_attributes: {  }
+  form_file_limit: ''
+  form_attributes: {  }
+  form_method: ''
+  form_action: ''
+  share: false
+  share_node: false
+  share_theme_name: ''
+  share_title: true
+  share_page_body_attributes: {  }
+  submission_label: ''
+  submission_exception_message: ''
+  submission_locked_message: ''
+  submission_log: false
+  submission_excluded_elements: {  }
+  submission_exclude_empty: false
+  submission_exclude_empty_checkbox: false
+  submission_views: {  }
+  submission_views_replace: {  }
+  submission_user_columns: {  }
+  submission_user_duplicate: false
+  submission_access_denied: default
+  submission_access_denied_title: ''
+  submission_access_denied_message: ''
+  submission_access_denied_attributes: {  }
+  previous_submission_message: ''
+  previous_submissions_message: ''
+  autofill: false
+  autofill_message: ''
+  autofill_excluded_elements: {  }
+  wizard_progress_bar: false
+  wizard_progress_pages: false
+  wizard_progress_percentage: false
+  wizard_progress_link: false
+  wizard_progress_states: false
+  wizard_start_label: ''
+  wizard_preview_link: false
+  wizard_confirmation: true
+  wizard_confirmation_label: ''
+  wizard_auto_forward: true
+  wizard_auto_forward_hide_next_button: false
+  wizard_keyboard: true
+  wizard_track: ''
+  wizard_prev_button_label: ''
+  wizard_next_button_label: ''
+  wizard_toggle: true
+  wizard_toggle_show_label: ''
+  wizard_toggle_hide_label: ''
+  wizard_page_type: container
+  wizard_page_title_tag: h2
+  preview: 0
+  preview_label: ''
+  preview_title: ''
+  preview_message: ''
+  preview_attributes: {  }
+  preview_excluded_elements: {  }
+  preview_exclude_empty: true
+  preview_exclude_empty_checkbox: false
+  draft: none
+  draft_multiple: false
+  draft_auto_save: false
+  draft_saved_message: ''
+  draft_loaded_message: ''
+  draft_pending_single_message: ''
+  draft_pending_multiple_message: ''
+  confirmation_type: page
+  confirmation_url: /es/optn-modernization/thankyou
+  confirmation_title: ''
+  confirmation_message: "<p>Gracias por su mensaje a la Administraci&oacute;n de Recursos y Servicios de Salud (HRSA, por sus siglas en ingl&eacute;s). Agradecemos su inter&eacute;s en la OPTN y la oportunidad de escuchar sus opiniones directamente de usted. Sus comentarios son esenciales para nuestros esfuerzos dirigidos a aumentar la concientizaci&oacute;n, la rendici&oacute;n de cuentas y la equidad, as&iacute; como para mejorar los resultados de salud en el sistema de donaci&oacute;n y trasplante de &oacute;rganos. Lo alentamos a que visite los siguientes sitios web para obtener m&aacute;s informaci&oacute;n sobre este sistema:</p>\r\n\r\n<ul>\r\n\t<li>Panel de visualizaci&oacute;n de datos de OPTN de la HRSA: <a href=\"https://data.hrsa.gov/topics/health-systems/organ-donation\">https://data.hrsa.gov/topics/health-systems/organ-donation</a>(en ingl&eacute;s)</li>\r\n\t<li>Donaci&oacute;n de &oacute;rganos: <a href=\"https://donaciondeorganos.gov/\">https://donaciondeorganos.gov/</a>(en espa&ntilde;ol)</li>\r\n\t<li>Red de Obtenci&oacute;n y Trasplante de &Oacute;rganos:<a href=\"https://optn.transplant.hrsa.gov/\">https://optn.transplant.hrsa.gov/</a> (en ingl&eacute;s)<br />\r\n\t<a href=\"https://optn.transplant.hrsa.gov/media/1160/patient_info_letter_spanish.pdf\">https://optn.transplant.hrsa.gov/media/1160/patient_info_letter_spanish.pdf</a> (en espa&ntilde;ol)</li>\r\n</ul>"
+  confirmation_attributes: {  }
+  confirmation_back: true
+  confirmation_back_label: ''
+  confirmation_back_attributes: {  }
+  confirmation_exclude_query: true
+  confirmation_exclude_token: false
+  confirmation_update: false
+  limit_total: null
+  limit_total_interval: null
+  limit_total_message: ''
+  limit_total_unique: false
+  limit_user: null
+  limit_user_interval: null
+  limit_user_message: ''
+  limit_user_unique: false
+  entity_limit_total: null
+  entity_limit_total_interval: null
+  entity_limit_user: null
+  entity_limit_user_interval: null
+  purge: none
+  purge_days: 1
+  results_disabled: false
+  results_disabled_ignore: false
+  results_customize: false
+  token_view: false
+  token_update: false
+  token_delete: false
+  serial_disabled: false
+access:
+  create:
+    roles:
+      - anonymous
+      - authenticated
+    users: {  }
+    permissions: {  }
+  view_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  purge_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  view_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  administer:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  test:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  configuration:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+handlers:
+  es_optn_email_handler:
+    id: email
+    handler_id: es_optn_email_handler
+    label: 'ES OPTN Email Handler'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      states:
+        - completed
+      to_mail: contact@hrsa.gov
+      to_options: {  }
+      bcc_mail: 'hrsa-devteam@iqsolutions.com, staneja@hrsa.gov, msingh2@hrsa.gov'
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: hsboptnmodernfeedback@hrsa.gov
+      from_options: {  }
+      from_name: 'Contact Form (DO NOT REPLY) '
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: 'Contact Form Submission from [webform_submission:values:organization]'
+      body: "<p><b>Nombre:</b> {{ data.name }}</p>\r\n{% if data.organization is not null and data.organization is not empty %}\r\n  <p><b>Organización:</b> {{ data.organization }}</p>\r\n{% else %}\r\n  <p>\r\n    <b>Organización:</b> {{ 'Unspecified Organization'|t }}\r\n  </p>\r\n{% endif %}\r\n<p><b>Dirección de correo electrónico:</b> {{ data.email }}</p>\r\n<p><b>Categoría:</b> {{ data.category }}</p>\r\n<p><b>Comentario:</b> \r\n{{ data.message }}</p>\r\n"
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: true
+      theme_name: ''
+      parameters: {  }
+      debug: false
+variants: {  }

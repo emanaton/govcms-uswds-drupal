@@ -1,0 +1,19 @@
+uuid: 0ebcea35-f452-4087-b58d-204037a4532e
+langcode: en
+status: true
+dependencies:
+  module:
+    - config_pages
+    - text
+id: config_pages.hrsa_fo_view
+field_name: hrsa_fo_view
+entity_type: config_pages
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

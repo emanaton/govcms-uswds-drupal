@@ -1,0 +1,62 @@
+uuid: d828fde7-f7fc-4da4-8ca9-1d55eb071e9b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.only_image
+    - field.field.node.blog_author.body
+    - field.field.node.blog_author.field_bureau
+    - field.field.node.blog_author.field_credentials
+    - field.field.node.blog_author.field_first_name
+    - field.field.node.blog_author.field_hrsa_date_last_reviewed
+    - field.field.node.blog_author.field_is_former_employee
+    - field.field.node.blog_author.field_job_title
+    - field.field.node.blog_author.field_last_name
+    - field.field.node.blog_author.field_media_image
+    - field.field.node.blog_author.field_middle_name
+    - image.style.medium_square
+    - node.type.blog_author
+  module:
+    - fences
+    - media
+    - user
+id: node.blog_author.only_image
+targetEntityType: node
+bundle: blog_author
+mode: only_image
+content:
+  field_media_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium_square
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_bureau: true
+  field_credentials: true
+  field_first_name: true
+  field_hrsa_date_last_reviewed: true
+  field_is_former_employee: true
+  field_job_title: true
+  field_last_name: true
+  field_middle_name: true
+  footnotes_group: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

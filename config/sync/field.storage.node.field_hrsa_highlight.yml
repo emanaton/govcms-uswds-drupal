@@ -1,0 +1,27 @@
+uuid: db21139d-7542-4271-8553-d8097d4e8666
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_hrsa_highlight
+field_name: field_hrsa_highlight
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: blue
+      label: Blue
+    -
+      value: yellow
+      label: Yellow
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

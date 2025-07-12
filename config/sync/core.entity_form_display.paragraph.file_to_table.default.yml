@@ -1,0 +1,39 @@
+uuid: b5b63f33-9062-4823-a253-ae4a774c52b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.file_to_table.field_data_file
+    - field.field.paragraph.file_to_table.field_table_options
+    - paragraphs.paragraphs_type.file_to_table
+  module:
+    - file
+    - imce
+id: paragraph.file_to_table.default
+targetEntityType: paragraph
+bundle: file_to_table
+mode: default
+content:
+  field_data_file:
+    type: file_generic
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings:
+      imce:
+        enabled: false
+  field_table_options:
+    type: options_buttons
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

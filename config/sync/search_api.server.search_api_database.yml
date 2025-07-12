@@ -1,0 +1,15 @@
+uuid: b0317b46-adf2-4fab-9658-c980997f3fd4
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api_db
+id: search_api_database
+name: 'Search API Database'
+description: 'Search API Database acting as search server'
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 1
+  matching: partial
+  phrase: disabled

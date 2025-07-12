@@ -1,0 +1,11 @@
+uuid: 85f6a7c3-3ba0-405f-8004-be0d2eb930aa
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.only_image
+label: 'Only image'
+description: ''
+targetEntityType: node
+cache: true

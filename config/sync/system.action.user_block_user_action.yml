@@ -1,0 +1,11 @@
+uuid: 44484f22-7091-4670-b7ac-0dea00a1a621
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user_block_user_action
+label: 'Block the selected user(s)'
+type: user
+plugin: user_block_user_action
+configuration: {  }

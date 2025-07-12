@@ -1,0 +1,24 @@
+uuid: 106d24c0-ba67-4a37-8807-77aa3005b7e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: WTsARc_m4yzocSUuF9TJNROb1pVFtI3ESsYXTe0LQos
+id: node.funding_opportunity.status
+field_name: status
+entity_type: node
+bundle: funding_opportunity
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

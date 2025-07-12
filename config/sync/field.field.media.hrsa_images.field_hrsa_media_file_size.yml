@@ -1,0 +1,23 @@
+uuid: fb4d07b1-b292-4da9-b6ce-f4fadc8a8ab5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_media_file_size
+    - media.type.hrsa_images
+id: media.hrsa_images.field_hrsa_media_file_size
+field_name: field_hrsa_media_file_size
+entity_type: media
+bundle: hrsa_images
+label: 'File Size'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

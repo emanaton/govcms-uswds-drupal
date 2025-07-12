@@ -1,0 +1,7 @@
+adding:
+  interface:
+    default: php_mail
+    webform: webform_php_mail
+removing:
+  interface:
+    default: SMTPMailSystem

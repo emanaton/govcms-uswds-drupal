@@ -1,0 +1,21 @@
+uuid: c22bc75c-9138-4303-b948-bf657297286c
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_hrsa_cta_title
+field_name: field_hrsa_cta_title
+entity_type: paragraph
+type: string
+settings:
+  max_length: 510
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

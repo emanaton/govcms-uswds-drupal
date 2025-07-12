@@ -1,0 +1,22 @@
+uuid: 6a440ecc-ce4c-441a-a004-5cc6ffa001e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.telehealth_featured_blocks
+id: entity_subqueue.telehealth_featured_blocks.status
+field_name: status
+entity_type: entity_subqueue
+bundle: telehealth_featured_blocks
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

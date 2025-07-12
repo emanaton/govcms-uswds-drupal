@@ -1,0 +1,18 @@
+uuid: 3577f6a6-4edd-4a14-8897-ae7505d3b975
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.logo
+id: node.logo.title
+field_name: title
+entity_type: node
+bundle: logo
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,39 @@
+uuid: 418bc066-2c0c-49d2-bde9-424283ee782f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_topics_4
+    - node.type.blog
+    - taxonomy.vocabulary.topics
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.blog.field_topics_4
+field_name: field_topics_4
+entity_type: node
+bundle: blog
+label: Topics
+description: 'Select or add topics to categories the blog pages. These topics will be used as filters for the landing page.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      topics: topics
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

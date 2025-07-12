@@ -1,0 +1,22 @@
+uuid: ec701b6b-0632-4634-8b69-2718fe3f9d66
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+id: node.hrsa_program_areas.status
+field_name: status
+entity_type: node
+bundle: hrsa_program_areas
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

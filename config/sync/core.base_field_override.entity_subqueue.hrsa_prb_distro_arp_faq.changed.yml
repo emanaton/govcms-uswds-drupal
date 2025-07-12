@@ -1,0 +1,18 @@
+uuid: 6b82e62d-b04d-4291-b508-7adeb1ac1552
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_prb_distro_arp_faq
+id: entity_subqueue.hrsa_prb_distro_arp_faq.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: hrsa_prb_distro_arp_faq
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

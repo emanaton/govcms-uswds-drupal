@@ -1,0 +1,22 @@
+uuid: f2bf9e25-2988-4903-bca5-d28ec46b8dfe
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_views_reference
+id: paragraph.hrsa_views_reference.status
+field_name: status
+entity_type: paragraph
+bundle: hrsa_views_reference
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

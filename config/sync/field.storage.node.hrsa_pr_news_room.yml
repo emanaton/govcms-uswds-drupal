@@ -1,0 +1,19 @@
+uuid: 4d3c337e-dbd8-48f4-84b7-5a4c67e2a8ef
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.hrsa_pr_news_room
+field_name: hrsa_pr_news_room
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

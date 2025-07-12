@@ -1,0 +1,22 @@
+uuid: d83a837c-d728-429e-81cc-735ef4ca174d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: 3y47pMu7N-cKKga7X_1FLChoMNegX-RHlByPTRrOsaY
+id: node.field_fo_bureau
+field_name: field_fo_bureau
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

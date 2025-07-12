@@ -1,0 +1,18 @@
+uuid: ec7079dd-0d6b-4fc1-9b6c-7df830259c26
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_structural_block
+id: block_content.hrsa_structural_block.info
+field_name: info
+entity_type: block_content
+bundle: hrsa_structural_block
+label: 'Block description'
+description: 'A brief description of your block.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

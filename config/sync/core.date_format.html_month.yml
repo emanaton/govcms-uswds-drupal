@@ -1,0 +1,8 @@
+uuid: 49a7e329-fae8-40d3-9e0d-2787e5d25183
+langcode: en
+status: true
+dependencies: {  }
+id: html_month
+label: 'HTML Month'
+locked: true
+pattern: Y-m

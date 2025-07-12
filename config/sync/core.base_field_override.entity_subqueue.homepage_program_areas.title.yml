@@ -1,0 +1,18 @@
+uuid: 4bfba23b-cc3e-4172-9b1d-ef95c58048d8
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_program_areas
+id: entity_subqueue.homepage_program_areas.title
+field_name: title
+entity_type: entity_subqueue
+bundle: homepage_program_areas
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,25 @@
+uuid: c6f63572-dfcc-4920-a210-1789f88987d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_grouping_type
+    - node.type.usmap
+  module:
+    - options
+_core:
+  default_config_hash: E466cmXOkI8W0aMYIsVt1a3KLENAKUjeU7SdUpyKREA
+id: node.usmap.field_usmap_grouping_type
+field_name: field_usmap_grouping_type
+entity_type: node
+bundle: usmap
+label: 'Grouping Type'
+description: "You can either\r\n<ol> \r\n<li>Import states/regions via a csv file using the Export tool above and then select them below</li>\r\n<li>Create <a href=\"/node/add/usmap_state\">states</a> or <a href=\"/node/add/usmap_region\">regions</a> manually and then select them below</li>\r\n<li>Create state/region nodes by clicking the green + icon next to the state/region field below</li>\r\n</ol>"
+required: true
+translatable: true
+default_value:
+  -
+    value: state
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,38 @@
+uuid: a0de7b5a-0d6f-494c-b57b-5a66170170a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_coordinate
+    - node.type.oral_health_organization
+  module:
+    - geocoder_field
+    - geofield
+third_party_settings:
+  geocoder_field:
+    method: geocode
+    weight: 0
+    field: field_address
+    skip_not_empty_value: false
+    disabled: false
+    hidden: false
+    providers:
+      - googlemaps
+    dumper: wkt
+    delta_handling: default
+    failure:
+      handling: preserve
+      status_message: true
+      log: true
+id: node.oral_health_organization.field_coordinate
+field_name: field_coordinate
+entity_type: node
+bundle: oral_health_organization
+label: Coordinate
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: geofield

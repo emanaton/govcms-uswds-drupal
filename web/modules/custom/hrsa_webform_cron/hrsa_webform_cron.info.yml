@@ -1,0 +1,7 @@
+name: 'HRSA Webform Cron'
+type: module
+description: 'Handles daily export and email of speaker request submissions.'
+core_version_requirement: ^10
+package: Custom
+dependencies:
+  - drupal:webform

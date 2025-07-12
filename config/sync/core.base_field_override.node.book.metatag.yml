@@ -1,0 +1,20 @@
+uuid: feee4c76-0d90-40ca-836b-0c1c2dc2eab5
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.book
+  module:
+    - metatag
+id: node.book.metatag
+field_name: metatag
+entity_type: node
+bundle: book
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

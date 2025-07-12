@@ -1,0 +1,24 @@
+uuid: b0e30495-f145-406c-a972-d144d76706a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.hrsa_view_content
+    - field.storage.config_pages.hrsa_faqs_prb_distro
+    - filter.format.full_html
+  module:
+    - text
+id: config_pages.hrsa_view_content.hrsa_faqs_prb_distro
+field_name: hrsa_faqs_prb_distro
+entity_type: config_pages
+bundle: hrsa_view_content
+label: 'PRB General Distribution and ARP Rural FAQ'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

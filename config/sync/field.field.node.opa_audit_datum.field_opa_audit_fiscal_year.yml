@@ -1,0 +1,23 @@
+uuid: 916c1d6a-151b-4ceb-92ae-2cc363f3672c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_opa_audit_fiscal_year
+    - node.type.opa_audit_datum
+  module:
+    - yearonly
+id: node.opa_audit_datum.field_opa_audit_fiscal_year
+field_name: field_opa_audit_fiscal_year
+entity_type: node
+bundle: opa_audit_datum
+label: 'Fiscal Year'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  yearonly_from: '2012'
+  yearonly_to: now
+field_type: yearonly

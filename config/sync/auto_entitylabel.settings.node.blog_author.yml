@@ -1,0 +1,9 @@
+status: 1
+pattern: '[node:field_first_name] [node:field_middle_name] [node:field_last_name], [node:field_credentials]'
+escape: false
+preserve_titles: false
+dependencies:
+  config:
+    - node.type.blog_author
+save: 1
+chunk: '50'

@@ -1,0 +1,8 @@
+uuid: f6f880b1-8278-4ade-aaf3-7aeb5ace8e11
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_pinned_tweet_block
+label: 'HRSA Social Media Twitter Block'
+revision: false
+description: 'Social Medial Twitter Block to display the latest Pinned Tweet'

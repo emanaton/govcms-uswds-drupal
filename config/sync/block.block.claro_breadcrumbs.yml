@@ -1,0 +1,33 @@
+uuid: 0038078c-f2b4-4f47-832d-d3610047437b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - uswds_hrsa_module
+  theme:
+    - claro
+_core:
+  default_config_hash: NjcxOBrPOiK5-38t56DwFBDVY4yer7YSlbRWXFuHe7A
+id: claro_breadcrumbs
+theme: claro
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: claro_breadcrumbs
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

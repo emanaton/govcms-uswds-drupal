@@ -1,0 +1,21 @@
+uuid: 456c179f-9d14-4a10-b8cd-63a1adc7d337
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_hrsa_image_map_popup_title
+field_name: field_hrsa_image_map_popup_title
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

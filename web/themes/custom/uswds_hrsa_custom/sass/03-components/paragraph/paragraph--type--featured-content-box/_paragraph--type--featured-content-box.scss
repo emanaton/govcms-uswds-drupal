@@ -1,0 +1,16 @@
+.paragraph--type--featured-content-box {
+  .has-bg-color & {
+    // if there's a bg color, add some padding around text content in internal box paragraphs
+    .paragraph__text-content {
+      .path-frontpage & {
+        @include u-padding-y(4);
+        @include u-padding-x(0);
+      }
+    }
+    .paragraph__image-content {
+      .path-frontpage & {
+        @include u-padding-y(4);
+      }
+    }
+  }
+}

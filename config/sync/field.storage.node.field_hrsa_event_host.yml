@@ -1,0 +1,21 @@
+uuid: 389f42ae-4bfb-4433-a751-807a645d2427
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: f8Hj0Da5sJva93Y3Zr1aujBCWcjvMQOddMY-iw3n0h4
+id: node.field_hrsa_event_host
+field_name: field_hrsa_event_host
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,10 @@
+uuid: 2dd554bf-04ff-4332-838d-6ac52354ccd6
+langcode: en
+status: true
+dependencies: {  }
+id: file_to_table
+label: 'File To Table'
+icon_uuid: null
+icon_default: null
+description: 'Convert a data file to a table'
+behavior_plugins: {  }

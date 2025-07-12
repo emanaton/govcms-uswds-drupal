@@ -1,0 +1,18 @@
+uuid: dc26973c-0547-430d-a916-fa4cc688c95b
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+id: entity_subqueue.faqs_template.title
+field_name: title
+entity_type: entity_subqueue
+bundle: faqs_template
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

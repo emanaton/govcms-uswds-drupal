@@ -1,0 +1,24 @@
+uuid: 5a7a4b69-de78-4742-86fb-b7216fec4583
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_image_map_suffix
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.hrsa_image_map
+  module:
+    - text
+id: paragraph.hrsa_image_map.field_hrsa_image_map_suffix
+field_name: field_hrsa_image_map_suffix
+entity_type: paragraph
+bundle: hrsa_image_map
+label: 'Suffix Content'
+description: 'Text to appear below the image.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

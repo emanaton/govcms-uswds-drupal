@@ -1,0 +1,9 @@
+uuid: 6738ab6a-1aff-4f42-b0e6-db4eae93b058
+langcode: en
+status: true
+dependencies: {  }
+name: 'HRSA Formatting Attributes'
+vid: hrsa_formatting_attributes
+description: 'This taxonomy is used to add classes to a page layout.'
+weight: 0
+new_revision: false

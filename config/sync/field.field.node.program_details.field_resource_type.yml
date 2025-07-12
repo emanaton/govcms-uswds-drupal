@@ -1,0 +1,39 @@
+uuid: 8a16393a-1f99-47d2-b53a-198ea484a9c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_resource_type
+    - node.type.program_details
+    - taxonomy.vocabulary.resource_type
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.program_details.field_resource_type
+field_name: field_resource_type
+entity_type: node
+bundle: program_details
+label: 'Resource Type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      resource_type: resource_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: true
+    auto_create_bundle: ''
+field_type: entity_reference

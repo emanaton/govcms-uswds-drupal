@@ -1,0 +1,84 @@
+uuid: 1d9aaccb-4cfd-4d3f-8d96-72669a692d9e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog
+    - node.type.book
+    - node.type.funding_opportunity
+    - node.type.hrsa_basic_page
+    - node.type.hrsa_event
+    - node.type.hrsa_faq
+    - node.type.hrsa_home_page
+    - node.type.hrsa_main_landing_page
+    - node.type.hrsa_press_release
+    - node.type.program_details
+  module:
+    - content_moderation
+id: editorial
+label: Editorial
+type: content_moderation
+type_settings:
+  states:
+    archived:
+      label: Archived
+      weight: 5
+      published: false
+      default_revision: true
+    draft:
+      label: Draft
+      weight: -5
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 0
+      published: true
+      default_revision: true
+  transitions:
+    archive:
+      label: Archive
+      from:
+        - archived
+        - published
+      to: archived
+      weight: 2
+    archived_draft:
+      label: 'Restore to Draft'
+      from:
+        - archived
+      to: draft
+      weight: 3
+    archived_published:
+      label: Restore
+      from:
+        - archived
+      to: published
+      weight: 4
+    create_new_draft:
+      label: 'Create New Draft'
+      from:
+        - draft
+        - published
+      to: draft
+      weight: 0
+    publish:
+      label: Publish
+      from:
+        - draft
+        - published
+      to: published
+      weight: 1
+  entity_types:
+    node:
+      - blog
+      - book
+      - funding_opportunity
+      - hrsa_basic_page
+      - hrsa_event
+      - hrsa_faq
+      - hrsa_home_page
+      - hrsa_main_landing_page
+      - hrsa_press_release
+      - program_details
+  default_moderation_state: draft

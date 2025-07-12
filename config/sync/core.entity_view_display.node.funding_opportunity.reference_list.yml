@@ -1,0 +1,422 @@
+uuid: a2f45b23-9fed-4ac8-aa37-8ffd25658517
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.reference_list
+    - field.field.node.funding_opportunity.field_additionaleligibility
+    - field.field.node.funding_opportunity.field_additionaleligibility_c
+    - field.field.node.funding_opportunity.field_alertbox
+    - field.field.node.funding_opportunity.field_announcementcode
+    - field.field.node.funding_opportunity.field_announcementcode_c
+    - field.field.node.funding_opportunity.field_announcementno
+    - field.field.node.funding_opportunity.field_announcementno_c
+    - field.field.node.funding_opportunity.field_applicationavailabledate
+    - field.field.node.funding_opportunity.field_applicationavailabledate_c
+    - field.field.node.funding_opportunity.field_applynow
+    - field.field.node.funding_opportunity.field_applynow_c
+    - field.field.node.funding_opportunity.field_archivedate
+    - field.field.node.funding_opportunity.field_batch_processing_flag
+    - field.field.node.funding_opportunity.field_estawardamount
+    - field.field.node.funding_opportunity.field_estawardamount_c
+    - field.field.node.funding_opportunity.field_estnumberofawards
+    - field.field.node.funding_opportunity.field_estnumberofawards_c
+    - field.field.node.funding_opportunity.field_fedagentcontactemail
+    - field.field.node.funding_opportunity.field_fedagentcontactemail_c
+    - field.field.node.funding_opportunity.field_fedagentcontactname
+    - field.field.node.funding_opportunity.field_fedagentcontactname_c
+    - field.field.node.funding_opportunity.field_fedagentcontactphone
+    - field.field.node.funding_opportunity.field_fedagentcontactphone_c
+    - field.field.node.funding_opportunity.field_fo_bureau
+    - field.field.node.funding_opportunity.field_fo_description
+    - field.field.node.funding_opportunity.field_fo_description_c
+    - field.field.node.funding_opportunity.field_fundingcycle_id
+    - field.field.node.funding_opportunity.field_grant_award_link
+    - field.field.node.funding_opportunity.field_hrsa_meta_tags
+    - field.field.node.funding_opportunity.field_name
+    - field.field.node.funding_opportunity.field_onlineavailabilityflag
+    - field.field.node.funding_opportunity.field_postdate
+    - field.field.node.funding_opportunity.field_postdate_c
+    - field.field.node.funding_opportunity.field_projectawarddate
+    - field.field.node.funding_opportunity.field_projectawarddate_c
+    - field.field.node.funding_opportunity.field_supplementaldeadline
+    - field.field.node.funding_opportunity.field_supplementaldeadline_c
+    - node.type.funding_opportunity
+  module:
+    - datetime
+    - fences
+    - link
+    - text
+    - user
+_core:
+  default_config_hash: soIfrwl_fCTP0HxU2CzujOdTR4IMs9gty2u0wXIydFg
+id: node.funding_opportunity.reference_list
+targetEntityType: node
+bundle: funding_opportunity
+mode: reference_list
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_additionaleligibility:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 9
+    region: content
+  field_alertbox:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 5
+    region: content
+  field_announcementcode:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 6
+    region: content
+  field_announcementno:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 7
+    region: content
+  field_applicationavailabledate:
+    type: datetime_custom
+    label: above
+    settings:
+      timezone_override: ''
+      date_format: m/d/Y
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 13
+    region: content
+  field_applynow:
+    type: link_separate
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: '0'
+      target: '0'
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 16
+    region: content
+  field_estawardamount:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 11
+    region: content
+  field_estnumberofawards:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 10
+    region: content
+  field_fedagentcontactemail:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 18
+    region: content
+  field_fedagentcontactname:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 17
+    region: content
+  field_fedagentcontactphone:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 19
+    region: content
+  field_fo_bureau:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 4
+    region: content
+  field_fo_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 8
+    region: content
+  field_fundingcycle_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_grant_award_link:
+    type: link
+    label: above
+    settings:
+      trim_length: null
+      url_only: true
+      url_plain: true
+      rel: '0'
+      target: '0'
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 20
+    region: content
+  field_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
+  field_postdate:
+    type: datetime_custom
+    label: above
+    settings:
+      timezone_override: ''
+      date_format: m/d/Y
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 12
+    region: content
+  field_projectawarddate:
+    type: datetime_custom
+    label: above
+    settings:
+      timezone_override: ''
+      date_format: m/d/Y
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 15
+    region: content
+  field_supplementaldeadline:
+    type: datetime_custom
+    label: above
+    settings:
+      timezone_override: ''
+      date_format: m/d/Y
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 14
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  addtoany: true
+  field_additionaleligibility_c: true
+  field_announcementcode_c: true
+  field_announcementno_c: true
+  field_applicationavailabledate_c: true
+  field_applynow_c: true
+  field_archivedate: true
+  field_batch_processing_flag: true
+  field_estawardamount_c: true
+  field_estnumberofawards_c: true
+  field_fedagentcontactemail_c: true
+  field_fedagentcontactname_c: true
+  field_fedagentcontactphone_c: true
+  field_fo_description_c: true
+  field_hrsa_meta_tags: true
+  field_onlineavailabilityflag: true
+  field_postdate_c: true
+  field_projectawarddate_c: true
+  field_supplementaldeadline_c: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

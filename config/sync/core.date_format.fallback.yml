@@ -1,0 +1,8 @@
+uuid: 6a66fc3f-cc27-4295-b164-4fd8b9b6ba84
+langcode: en
+status: true
+dependencies: {  }
+id: fallback
+label: 'Fallback date format'
+locked: true
+pattern: 'D, m/d/Y - H:i'

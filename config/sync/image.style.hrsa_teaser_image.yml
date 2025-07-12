@@ -1,0 +1,15 @@
+uuid: fe137ef6-c5af-467a-91ad-05469417af20
+langcode: en
+status: true
+dependencies: {  }
+name: hrsa_teaser_image
+label: 'HRSA Teaser Image (161×233)'
+effects:
+  4acf9d4d-ae51-4b39-ba94-974109e67a0e:
+    uuid: 4acf9d4d-ae51-4b39-ba94-974109e67a0e
+    id: image_scale
+    weight: 1
+    data:
+      width: 161
+      height: 233
+      upscale: false

@@ -1,0 +1,14 @@
+uuid: 0a99bcab-7179-40da-8dc5-fa3eddb8f07d
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.hrsa_remote_videos
+id: media_type_hrsa_remote_videos
+entity_type_id: media_type
+entity_id: hrsa_remote_videos
+action: page_not_found
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

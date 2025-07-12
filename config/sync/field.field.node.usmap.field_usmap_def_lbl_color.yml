@@ -1,0 +1,24 @@
+uuid: e21b4c70-0fb5-480a-a186-79b97ad8984b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_def_lbl_color
+    - node.type.usmap
+  module:
+    - color_field
+_core:
+  default_config_hash: Nt1uA9Y9NyncGxR5IB6pvTaEqnn53mDUrMit9Z-R86M
+id: node.usmap.field_usmap_def_lbl_color
+field_name: field_usmap_def_lbl_color
+entity_type: node
+bundle: usmap
+label: 'Default State Label Color'
+description: 'Set the color to use for each state label on this map as a hex value (e.g. "#FF11AA"); if not set, then the default black or white label color will be used (depending on the luminosity of Hover Color).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

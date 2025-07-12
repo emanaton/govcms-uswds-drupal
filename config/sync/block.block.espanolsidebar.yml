@@ -1,0 +1,47 @@
+uuid: 4bd63541-d444-40cf-ac60-a51d4e0f1911
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.espanol-sidebar
+  module:
+    - menu_block
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa_custom
+id: espanolsidebar
+theme: uswds_hrsa_custom
+region: sidebar_first
+weight: -11
+provider: null
+plugin: 'menu_block:espanol-sidebar'
+settings:
+  id: 'menu_block:espanol-sidebar'
+  label: 'Espanol Sidebar'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'espanol-sidebar:'
+  suggestion: espanol_sidebar
+visibility:
+  formatting_attribute:
+    id: formatting_attribute
+    formatting_attributes:
+      'Consumer Page': 0
+    negate: 0
+  optional_display:
+    id: optional_display
+    optional_display: true
+    optional_display_default_hide: true
+    optional_display_id: espanolsidebar
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

@@ -1,0 +1,23 @@
+uuid: de508edb-579e-4c59-b27e-daae6f99e2cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_media_image_width
+    - media.type.hrsa_images
+id: media.hrsa_images.field_hrsa_media_image_width
+field_name: field_hrsa_media_image_width
+entity_type: media
+bundle: hrsa_images
+label: Width
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: px
+field_type: integer

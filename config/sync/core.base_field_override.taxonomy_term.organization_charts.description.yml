@@ -1,0 +1,21 @@
+uuid: 771682a4-e419-4ca4-88c2-2cb5d2378650
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.organization_charts
+  module:
+    - text
+id: taxonomy_term.organization_charts.description
+field_name: description
+entity_type: taxonomy_term
+bundle: organization_charts
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,77 @@
+uuid: 928666c1-caf7-47e5-8014-f7534db98405
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.hrsa_faq.body
+    - field.field.node.hrsa_faq.field_hrsa_categories
+    - field.field.node.hrsa_faq.field_hrsa_date_last_reviewed
+    - field.field.node.hrsa_faq.field_hrsa_faq_question
+    - node.type.hrsa_faq
+  module:
+    - fences
+    - text
+    - user
+id: node.hrsa_faq.teaser
+targetEntityType: node
+bundle: hrsa_faq
+mode: teaser
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_hrsa_categories:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_hrsa_faq_question:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+hidden:
+  addtoany: true
+  content_moderation_control: true
+  field_hrsa_date_last_reviewed: true
+  footnotes_group: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

@@ -1,0 +1,24 @@
+uuid: 0a51683f-259f-4c7f-844b-8d53ad7a4784
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_override_label_color
+    - node.type.usmap_region
+  module:
+    - color_field
+_core:
+  default_config_hash: Rvl1-gD2luzH_We4HeUqyKXMJSKEdJDIxFZTDqzVScg
+id: node.usmap_region.field_usmap_override_label_color
+field_name: field_usmap_override_label_color
+entity_type: node
+bundle: usmap_region
+label: 'State Label Color'
+description: 'Set the color to use for each state''s label as a hex value (e.g. "#FF11AA"); if not set, then the default black or white label color will be used (depending on the luminosity of Map Color).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

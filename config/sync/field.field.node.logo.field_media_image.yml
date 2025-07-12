@@ -1,0 +1,39 @@
+uuid: 39227cb3-bbfe-46f6-9f08-fff7b12fc55b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_media_image
+    - media.type.hrsa_images
+    - node.type.logo
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 1
+      button_edit: 1
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.logo.field_media_image
+field_name: field_media_image
+entity_type: node
+bundle: logo
+label: 'Logo Image'
+description: 'This image can be downloaded by visitors.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      hrsa_images: hrsa_images
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

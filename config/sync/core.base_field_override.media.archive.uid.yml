@@ -1,0 +1,20 @@
+uuid: 77842229-f8c4-415e-9732-a4ec4676a77f
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.archive
+id: media.archive.uid
+field_name: uid
+entity_type: media
+bundle: archive
+label: 'Authored by'
+description: 'The user ID of the author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

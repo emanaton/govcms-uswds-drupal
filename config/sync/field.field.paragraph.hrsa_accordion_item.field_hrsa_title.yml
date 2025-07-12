@@ -1,0 +1,19 @@
+uuid: 345afbd5-db86-40e1-ae6d-c8ec2a701765
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_title
+    - paragraphs.paragraphs_type.hrsa_accordion_item
+id: paragraph.hrsa_accordion_item.field_hrsa_title
+field_name: field_hrsa_title
+entity_type: paragraph
+bundle: hrsa_accordion_item
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

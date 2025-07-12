@@ -1,0 +1,11 @@
+uuid: 71ec9105-5b3d-4c3c-9c13-d88440753e4c
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media_save_action
+label: 'Save media'
+type: media
+plugin: 'entity:save_action:media'
+configuration: {  }

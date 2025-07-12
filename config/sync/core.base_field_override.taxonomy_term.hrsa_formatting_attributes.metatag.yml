@@ -1,0 +1,20 @@
+uuid: b92b72bf-dedf-48c0-9552-c613111d1ec1
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_formatting_attributes
+  module:
+    - metatag
+id: taxonomy_term.hrsa_formatting_attributes.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: hrsa_formatting_attributes
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

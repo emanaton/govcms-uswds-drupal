@@ -1,0 +1,23 @@
+uuid: 975f3747-4ac3-43d0-8d44-8eeeb6c00169
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_date_last_reviewed
+    - node.type.usmap
+  module:
+    - datetime
+_core:
+  default_config_hash: AwDKVeu-3N9nWGpsuPNODz4K53CQPKQ5p_MrvxQpgSA
+id: node.usmap.field_hrsa_date_last_reviewed
+field_name: field_hrsa_date_last_reviewed
+entity_type: node
+bundle: usmap
+label: 'Date Last Reviewed'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

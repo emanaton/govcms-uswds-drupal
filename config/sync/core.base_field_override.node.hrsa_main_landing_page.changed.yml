@@ -1,0 +1,18 @@
+uuid: bf0e1a2d-cac9-4d76-b591-2be8e2386f0a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_main_landing_page
+id: node.hrsa_main_landing_page.changed
+field_name: changed
+entity_type: node
+bundle: hrsa_main_landing_page
+label: Changed
+description: 'The time that the node was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

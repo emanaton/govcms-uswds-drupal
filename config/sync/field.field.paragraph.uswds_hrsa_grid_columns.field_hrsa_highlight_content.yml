@@ -1,0 +1,21 @@
+uuid: 17c5fde6-b2af-49b1-ad99-50c8a37ae2ec
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_highlight_content
+    - paragraphs.paragraphs_type.uswds_hrsa_grid_columns
+  module:
+    - options
+id: paragraph.uswds_hrsa_grid_columns.field_hrsa_highlight_content
+field_name: field_hrsa_highlight_content
+entity_type: paragraph
+bundle: uswds_hrsa_grid_columns
+label: 'HRSA Highlight Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

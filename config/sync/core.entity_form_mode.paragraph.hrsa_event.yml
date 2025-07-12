@@ -1,0 +1,11 @@
+uuid: 096ae13f-aab0-4270-9505-fa0c7529901e
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.hrsa_event
+label: 'hrsa event'
+description: ''
+targetEntityType: paragraph
+cache: true

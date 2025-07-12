@@ -1,0 +1,29 @@
+uuid: a3f637c5-82b7-4f17-a2f7-a92084cd32dc
+langcode: en
+status: true
+dependencies:
+  module:
+    - footnotes
+name: Footnote
+format: footnote
+weight: 0
+filters:
+  filter_footnotes:
+    id: filter_footnotes
+    provider: footnotes
+    status: true
+    weight: 0
+    settings:
+      footnotes_collapse: false
+      footnotes_css: true
+      footnotes_footer_disable: false
+      footnotes_dialog: false
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<br> <p> <strong> <em> <a href>'
+      filter_html_help: true
+      filter_html_nofollow: false

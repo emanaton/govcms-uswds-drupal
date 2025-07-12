@@ -1,0 +1,19 @@
+uuid: 3fe5008a-c802-487c-90ec-61d5821e8136
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.field_hrsa_video_caption
+field_name: field_hrsa_video_caption
+entity_type: media
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,22 @@
+uuid: 629f37b6-641d-46e1-ba47-2707964377f8
+langcode: en
+status: true
+dependencies:
+  module:
+    - color_field
+    - node
+_core:
+  default_config_hash: QV_xd6yAFN4ykr3sQx-UA7Os8vQIui7e9Yx149kySWo
+id: node.field_usmap_default_hover_color
+field_name: field_usmap_default_hover_color
+entity_type: node
+type: color_field_type
+settings:
+  format: '#HEXHEX'
+module: color_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

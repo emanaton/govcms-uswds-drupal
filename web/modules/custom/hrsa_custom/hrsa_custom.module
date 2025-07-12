@@ -1,0 +1,349 @@
+<?php
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Entity\EntityTypeInterface;
+use Drupal\node\Entity\Node;
+use Drupal\Core\Cache\Cache;
+
+/**
+ * Update the subject to include Unspecified Organization if Organization field is left blank.
+ * @param $message
+ * @return void
+ */
+function hrsa_custom_mail_alter(&$message) {
+  // Check if the email is from the Webform module.
+  if ($message['module'] == 'webform') {
+
+    if ($message['key'] == 'contact_hrsa_about_optn_mode_optn_email_handler' ||
+      $message['key'] == 'comuniquese_con_hrsa_acerca_de_l_es_optn_email_handler') {
+      // Get the webform submission object from the message variables.
+      $submission = $message['params']['webform_submission'];
+
+      // Get the value of the organization field.
+      $organization = $submission->getElementData('organization');
+      $message['subject'] ='Contact Form Submission From ';
+      //Check if organization form field has been populated or not
+      if (empty($organization)) {
+        $organization ='Unspecified Organization';
+        // Prepend 'From' to the organization value.
+        //$message['subject'] .= ' From '.$organization;
+      }
+      $message['subject'] .= $organization;
+    }
+  }
+}
+
+/**
+ * General use form alter for site.
+ *
+ * @param $form
+ * @param \Drupal\Core\Form\FormStateInterface $form_state
+ * @param $form_id
+ */
+function hrsa_custom_form_alter(&$form, FormStateInterface $form_state, $form_id)  {
+
+  switch ($form_id) {
+    case 'views_exposed_form':
+      if (
+        'hrsa_funding_opportunity' == $form_state->get('view')->id()
+        && array_key_exists('bureau', $form)
+      ) {
+
+        // Define the cache from which to pull $bureau_all_options.
+        $cid = 'hrsa_custom_hrsa_funding_opportunity_bureau_widget:' . \Drupal::languageManager()
+          ->getCurrentLanguage()
+          ->getId();
+
+        $bureau_all_options = array();
+
+        // If the cached object exists, pull from it.
+        if ($cache = \Drupal::cache()->get($cid)) {
+          $bureau_all_options = $cache->data;
+        }
+        // Otherwise, perform the query.
+        else {
+          // Find the attached fo_bureaus of published funding_opportunity nodes
+          // sorted by term name ASC.
+          $nids = \Drupal::entityQuery('node')
+            ->condition('type','funding_opportunity')
+            ->condition('status', 1)
+            ->accessCheck(FALSE)
+            ->execute();
+
+          // Fetch list of distinct bureau tids that are on published FOs.
+          $query = \Drupal::database()->select('node__field_fo_bureau', 'f');
+          $query->fields('f', ['field_fo_bureau_target_id']);
+          $query->condition('entity_id', $nids, 'IN');
+          $tids = $query->distinct()->execute()->fetchCol();
+
+          // Build those tids into an option list.
+          $terms = \Drupal::entityTypeManager()
+            ->getStorage('taxonomy_term')
+            ->loadMultiple($tids);
+          $bureau_taxonomy_ids = [];
+          foreach ($terms as $term) {
+            $bureau_taxonomy_ids[$term->id()] = $term->getName();
+          }
+
+          // Sort the array alphabetically by term name ASC.
+          asort($bureau_taxonomy_ids);
+          $bureau_all_options['All'] = $form['bureau']['#options']['All'];
+
+          // Merge the arrays of native bureau options with the query result.
+          $bureau_all_options = $bureau_all_options + $bureau_taxonomy_ids;
+
+          // We want to bust the cache whenever funding_opportunity nodes and
+          // bureau_divisions taxonomy terms are CRUD'ed.
+          $cache_tags = array(
+            'node_list:funding_opportunity',
+            'taxonomy_term_list:bureau_divisions'
+          );
+          \Drupal::cache()->set($cid, $bureau_all_options, Cache::PERMANENT, $cache_tags);
+        }
+
+        $form['bureau']['#options'] = $bureau_all_options;
+      }
+
+      break;
+
+    // For the CSV import form, include a custom check of the CSV file being
+    // processed in order to normalize OPA datum content.
+    case 'csv_importer_form':
+        $form['#submit'] = array_merge(
+          ['hrsa_custom_csv_importer_form_submit'],
+          $form['#submit']
+        );
+      break;
+
+      case 'webform_submission_hrsa_speaking_engagement_form_add_form':
+      case 'webform_submission_hrsa_speaking_engagement_form_test_form':
+        $form['#uswds_hrsa_suppress_required_fields_notice'] = TRUE;
+        $form['#attached']['library'][] = 'uswds_hrsa_custom/drag_drop_file_upload';
+        break;
+  }
+}
+
+/**
+ * If the audit_importer plugin is selected, then normalize the CSV header in to
+ * machine-readable field names.
+ *
+ * @param $form
+ * @param $form_state
+ */
+function hrsa_custom_csv_importer_form_submit($form, &$form_state) {
+  $field_map = [
+    'title' => [
+      'alias' => [
+        'id',
+      ],
+    ],
+    'field_opa_audit_entity' => [
+      'alias' => [
+        'entity',
+        'manufacturer',
+        'name',
+      ],
+    ],
+    'field_opa_audit_code' => [
+      'alias' => [
+        'ids',
+        'labeler codes reviewed',
+        '340b id',
+        'code',
+        'codes',
+      ],
+    ],
+    'field_opa_audit_state' => [
+      'alias' => [
+        'state',
+      ],
+    ],
+    'field_opa_audit_findings' => [
+      'format' => 'plain_text',
+      'alias' => [
+        'opa findings',
+        'findings',
+      ],
+    ],
+    'field_opa_audit_sanction' => [
+      'format' => 'plain_text',
+      'alias' => [
+        'sanction',
+        'sanctions',
+      ],
+    ],
+    'field_opa_audit_action_status' => [
+      'format' => 'plain_text',
+      'alias' => [
+        'corrective action status',
+        'corrective action',
+        'corrective actions',
+        'action',
+        'actions',
+      ],
+    ],
+    'field_opa_audit_contact_info' => [
+      'format' => 'plain_text',
+      'alias' => [
+        'contact_info',
+        'contact info',
+        'entity contact information',
+        'manufacture contact information',
+        'manufacturer contact information',
+        'contact information',
+      ],
+    ],
+    'field_opa_audit_fiscal_year' => [
+      'alias' => [
+        'fiscal year',
+        'year',
+        'fy',
+      ],
+    ],
+    'field_opa_audit_closure_date' => [
+      'alias' => [
+        'audit closure date',
+        'closure_date',
+        'closure date',
+      ],
+    ],
+    'field_opa_audit_type' => [
+      'alias' => [
+        'opa type',
+        'type',
+      ],
+    ],
+  ];
+
+  $plugin_id = $form_state->getUserInput()['plugin_id'];
+
+  if ('audit_importer' != $plugin_id) {
+    return;
+  }
+
+  $delimiter = $form_state->getUserInput()['delimiter'];
+  $csv_file_id = current($form_state->getValue('csv'));
+  $file_uri = \Drupal\file\Entity\File::load($csv_file_id)->getFileUri();
+  $handle = fopen($file_uri, 'r');
+  $headers = fgetcsv($handle, 1000, $delimiter);
+  $extra_headers = [];
+  $extra_lines = [];
+  $lines = [];
+
+  // Convert all headers to the associated machine names.
+  foreach ($headers as &$header) {
+    foreach ($field_map as $machine_name => $field_options) {
+      if (in_array(strtolower($header), $field_options['alias'])) {
+        $header = $machine_name;
+        break;
+      }
+    }
+    // If the header has a format, then accommodate that.
+    if (
+      array_key_exists($header, $field_map)
+      && array_key_exists('format', $field_map[$header])
+    ) {
+      $extra_headers[] = $header . '|format';
+      $extra_lines[] = $field_map[$header]['format'];
+      $header .= '|value';
+    }
+  }
+
+  // If no admin node title field exists, then we to add it, as it's a required
+  // field.
+  $add_title = !in_array('title', $headers);
+
+  // Look up the column positions for the three fields that make up the title
+  // for each row.
+  $title_keys = [
+    array_search('field_opa_audit_entity', $headers),
+    array_search('field_opa_audit_state', $headers),
+    array_search('field_opa_audit_fiscal_year', $headers),
+  ];
+
+
+  // If we're adding the title manually, then add it to the headers.
+  if ($add_title) {
+    array_unshift($headers, 'title');
+  }
+
+  // While we're at it, let's add the formatting headers.
+  if (!empty($extra_headers)) {
+    $headers = array_merge($extra_headers, $headers);
+  }
+
+  $lines[] = hrsa_custom_csvstr($headers, $delimiter);
+
+
+  // Process each line and populate the title and formatting columns.
+  while (($line = fgetcsv($handle, 1000, $delimiter)) !== FALSE) {
+    if ($add_title) {
+      $title = [];
+      foreach ($title_keys as $title_key) {
+        $title[] = $line[$title_key];
+      }
+
+      array_unshift(
+        $line,
+        implode(' - ', $title)
+      );
+    }
+
+    if (!empty($extra_lines)) {
+      $line = array_merge($extra_lines, $line);
+    }
+
+    $lines[] = hrsa_custom_csvstr($line, $delimiter);
+  }
+
+  // Replace the source file with this modified one.
+  file_put_contents($file_uri, $lines);
+}
+
+function hrsa_custom_csvstr(array $fields, $delimiter) : string
+{
+  $f = fopen('php://memory', 'r+');
+  if (fputcsv($f, $fields, $delimiter) === false) {
+    return false;
+  }
+  rewind($f);
+  $csv_line = stream_get_contents($f);
+  return rtrim($csv_line) . PHP_EOL;
+}
+
+function hrsa_custom_entity_bundle_field_info_alter(&$fields, EntityTypeInterface $entity_type, $bundle) {
+  if (!empty($fields['field_hrsa_accordion_id'])) {
+    $fields['field_hrsa_accordion_id']->addConstraint('IdFieldConstraint');
+  }
+}
+
+
+/**
+ * Remove the "Home" entry from the breadcrumbs for the /telehealth pages.
+ *
+ * This functionality relies on a patch from https://www.drupal.org/project/drupal/issues/2966004
+ *
+ * @param \Drupal\Core\Breadcrumb\Breadcrumb $breadcrumb
+ * @param \Drupal\Core\Routing\RouteMatchInterface $route_match
+ * @param array $context
+ *
+ * @return void
+ */
+function hrsa_custom_system_breadcrumb_alter(\Drupal\Core\Breadcrumb\Breadcrumb &$breadcrumb, \Drupal\Core\Routing\RouteMatchInterface $route_match, array $context) {
+  // only run for the telehealth theme
+  if (
+    'uswds_hrsa_custom_oat'
+      == \Drupal::service('theme.manager')->getActiveTheme()->getName()
+  ) {
+    // filter out any key that's equal to zero/false (i.e. the first breadcrumb,
+    // which is the "Home" link)
+    $breadcrumb->filterLinks(fn($v, $k) => !!$k);
+  }
+}
+
+function hrsa_custom_preprocess_field(&$variables, $hook) {
+  $element = $variables['element'];
+  $parentEntity = $element['#object'];
+  if ($parentEntity && $parentEntity->getEntityTypeId() == 'paragraph' ) {
+    $variables['attributes']['data-parent-paragraph'] = $parentEntity->id();
+  }
+}

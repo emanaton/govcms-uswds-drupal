@@ -1,0 +1,20 @@
+uuid: 7fa9a854-5116-46a7-9f2b-3e53a8945463
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.bureau_divisions
+  module:
+    - path
+id: taxonomy_term.bureau_divisions.path
+field_name: path
+entity_type: taxonomy_term
+bundle: bureau_divisions
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

@@ -1,0 +1,21 @@
+uuid: 2d72d745-e1ef-4cbe-9e36-a4fe52a50c31
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.media_background_color
+    - paragraphs.paragraphs_type.uswds_hrsa_card
+id: paragraph.uswds_hrsa_card.media_background_color
+field_name: media_background_color
+entity_type: paragraph
+bundle: uswds_hrsa_card
+label: 'Add background color to media only?'
+description: 'Select to add a background color to media only. Therefore, the background color will not apply to the whole card as the default setting.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,38 @@
+uuid: 8fcedfaf-10d8-4969-bb0c-006c9b4b43b7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: DB10mov9O_gUj3l6JHmwrvFPTr6v_hMFpAHku6zG1gg
+id: node.field_usmap_legend_title
+field_name: field_usmap_legend_title
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: label
+      label: 'Region Label'
+    -
+      value: title
+      label: 'Region Title'
+    -
+      value: states
+      label: 'State Abbreviations'
+    -
+      value: states_full
+      label: 'State Names'
+    -
+      value: custom
+      label: 'Custom Text'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

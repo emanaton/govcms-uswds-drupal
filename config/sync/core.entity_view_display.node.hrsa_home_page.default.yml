@@ -1,0 +1,76 @@
+uuid: ea2a811e-8df0-4c6b-a0ad-e03f00d95330
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.hrsa_home_page.field_hrsa_design_system
+    - field.field.node.hrsa_home_page.field_hrsa_design_system_desc
+    - field.field.node.hrsa_home_page.field_hrsa_hero
+    - field.field.node.hrsa_home_page.field_hrsa_meta_tags
+    - field.field.node.hrsa_home_page.field_hrsa_promoted_blocks
+    - field.field.node.hrsa_home_page.field_hrsa_translated_nodes
+    - node.type.hrsa_home_page
+  module:
+    - entity_reference_revisions
+    - fences
+    - user
+id: node.hrsa_home_page.default
+targetEntityType: node
+bundle: hrsa_home_page
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_hrsa_hero:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: none
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: none
+        fences_field_item_classes: ''
+        fences_label_tag: none
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_hrsa_promoted_blocks:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  addtoany: true
+  field_hrsa_design_system: true
+  field_hrsa_design_system_desc: true
+  field_hrsa_meta_tags: true
+  field_hrsa_translated_nodes: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

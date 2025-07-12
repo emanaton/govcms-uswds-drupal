@@ -1,0 +1,21 @@
+uuid: c33ffcea-632b-4e82-875e-32d194aaff46
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_table_options
+    - paragraphs.paragraphs_type.file_to_table
+  module:
+    - options
+id: paragraph.file_to_table.field_table_options
+field_name: field_table_options
+entity_type: paragraph
+bundle: file_to_table
+label: 'Table Options'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,20 @@
+uuid: 39039683-7abb-4af0-b8ba-aa3a81e4e695
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_bureau
+field_name: field_bureau
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

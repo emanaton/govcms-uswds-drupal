@@ -1,0 +1,24 @@
+uuid: a7c12961-1889-4b24-a511-653394ed682a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_date_last_reviewed
+    - node.type.opa_audit
+  module:
+    - datetime
+id: node.opa_audit.field_hrsa_date_last_reviewed
+field_name: field_hrsa_date_last_reviewed
+entity_type: node
+bundle: opa_audit
+label: 'Date Last Reviewed'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

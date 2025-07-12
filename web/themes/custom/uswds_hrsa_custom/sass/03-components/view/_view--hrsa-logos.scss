@@ -1,0 +1,35 @@
+.view--hrsa-logos {
+  @include exposed-filter;
+
+  .view__filters {
+    @include u-margin-bottom(2);
+  }
+
+  .view__header {
+    @include u-margin-bottom(2);
+    @include u-font('body', 'xs');
+  }
+
+  .view__content {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    .view__row {
+      width: 100%;
+      align-self: stretch;
+      @include u-border(2px);
+      @include u-border("base-lighter");
+      @include u-padding(2);
+
+      @include at-media("tablet") {
+        width: 48%;
+      }
+
+      img {
+        max-width: 100%;
+      }
+    }
+  }
+}

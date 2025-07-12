@@ -1,0 +1,9 @@
+uuid: fe15c289-abed-4e45-a521-ca077feb2c31
+langcode: en
+status: true
+dependencies: {  }
+name: Topics
+vid: topics
+description: 'Topics to tag blog pages with.'
+weight: 0
+new_revision: false

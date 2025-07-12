@@ -1,0 +1,22 @@
+uuid: 3cda00f5-736a-4aae-91a2-3825e85f1513
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_author
+id: node.blog_author.status
+field_name: status
+entity_type: node
+bundle: blog_author
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

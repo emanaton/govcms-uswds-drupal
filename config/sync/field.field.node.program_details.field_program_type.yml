@@ -1,0 +1,39 @@
+uuid: 7a201575-a1e8-4791-831c-8cb69e438e4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_program_type
+    - node.type.program_details
+    - taxonomy.vocabulary.program_types
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.program_details.field_program_type
+field_name: field_program_type
+entity_type: node
+bundle: program_details
+label: 'Program Type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      program_types: program_types
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

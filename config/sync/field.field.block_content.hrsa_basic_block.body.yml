@@ -1,0 +1,24 @@
+uuid: d96e6cb8-08f8-4a32-a563-620de42d53da
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_basic_block
+    - field.storage.block_content.body
+  module:
+    - text
+id: block_content.hrsa_basic_block.body
+field_name: body
+entity_type: block_content
+bundle: hrsa_basic_block
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

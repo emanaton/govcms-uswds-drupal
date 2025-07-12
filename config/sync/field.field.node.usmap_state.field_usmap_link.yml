@@ -1,0 +1,25 @@
+uuid: 513809da-0f7b-4eff-a8f0-d8439de93085
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_link
+    - node.type.usmap_state
+  module:
+    - link
+_core:
+  default_config_hash: K_eczCIPVuX7hlRKyyGYHKgbSqtN83wZ8u53JCld8DU
+id: node.usmap_state.field_usmap_link
+field_name: field_usmap_link
+entity_type: node
+bundle: usmap_state
+label: Link
+description: 'URL to forward user to when they click on this region. Be sure to enter a <code>https://</code> prefix for external links.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

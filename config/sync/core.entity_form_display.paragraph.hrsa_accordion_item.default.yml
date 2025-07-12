@@ -1,0 +1,55 @@
+uuid: 54d56556-fda9-4c6b-ad6d-d5f651202ff9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_accordion_item.field_hrsa_accordion_id
+    - field.field.paragraph.hrsa_accordion_item.field_hrsa_text
+    - field.field.paragraph.hrsa_accordion_item.field_hrsa_title
+    - field.field.paragraph.hrsa_accordion_item.field_title_element
+    - paragraphs.paragraphs_type.hrsa_accordion_item
+  module:
+    - text
+id: paragraph.hrsa_accordion_item.default
+targetEntityType: paragraph
+bundle: hrsa_accordion_item
+mode: default
+content:
+  field_hrsa_accordion_id:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_hrsa_text:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_hrsa_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_title_element:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,26 @@
+uuid: e828324b-ef4c-4e74-a50a-5bd2968c2ad4
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: hrsa_prb_targeted_distro_faq
+label: 'PRB Targeted Distribution FAQ'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_faq: hrsa_faq
+    sort:
+      field: changed
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

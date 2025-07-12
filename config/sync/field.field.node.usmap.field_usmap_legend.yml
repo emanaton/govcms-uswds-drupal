@@ -1,0 +1,25 @@
+uuid: 7fa8273c-0fb0-4416-9d25-2756d852c6a2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_legend
+    - node.type.usmap
+_core:
+  default_config_hash: xCXeJxUVU3SfxgOvPAFbemZSz9ij1td6fKvtqAkf1WM
+id: node.usmap.field_usmap_legend
+field_name: field_usmap_legend
+entity_type: node
+bundle: usmap
+label: 'Include Legend'
+description: 'Include a legend defining Regions in this map.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Include Legend'
+  off_label: "Don't Include Legend"
+field_type: boolean

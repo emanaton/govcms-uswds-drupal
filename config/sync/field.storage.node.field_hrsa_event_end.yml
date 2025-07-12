@@ -1,0 +1,22 @@
+uuid: d7dfc175-fcf8-4a50-b22b-ed5b72e875a7
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+_core:
+  default_config_hash: ZzEQHOEWmpwBIRWmLeHfMFly07I5HiCbJH_F2L2wMps
+id: node.field_hrsa_event_end
+field_name: field_hrsa_event_end
+entity_type: node
+type: datetime
+settings:
+  datetime_type: datetime
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

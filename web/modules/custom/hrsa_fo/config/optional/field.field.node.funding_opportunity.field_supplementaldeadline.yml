@@ -1,0 +1,23 @@
+uuid: b2e16771-6ed8-4352-a463-4516a9e5dec4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_supplementaldeadline
+    - node.type.funding_opportunity
+  module:
+    - datetime
+_core:
+  default_config_hash: wssGbbsWUV-nOGt55EY6z8R-NnDSScYSkWodM2yot4Y
+id: node.funding_opportunity.field_supplementaldeadline
+field_name: field_supplementaldeadline
+entity_type: node
+bundle: funding_opportunity
+label: 'Supplemental Application Deadline'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

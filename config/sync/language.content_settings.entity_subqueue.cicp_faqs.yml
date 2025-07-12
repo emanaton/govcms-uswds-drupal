@@ -1,0 +1,18 @@
+uuid: 644c7575-aef5-4f0d-9831-bb6a09bcc1cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.cicp_faqs
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: entity_subqueue.cicp_faqs
+target_entity_type_id: entity_subqueue
+target_bundle: cicp_faqs
+default_langcode: site_default
+language_alterable: false

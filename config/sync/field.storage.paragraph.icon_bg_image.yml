@@ -1,0 +1,33 @@
+uuid: 07406349-8880-4c6f-888b-a64af48713b1
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.icon_bg_image
+field_name: icon_bg_image
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: lightbulb_icon
+      label: 'Lightbulb Icon'
+    -
+      value: quote_icon
+      label: 'Quote Icon'
+    -
+      value: treatment_icon
+      label: 'Treatment Icon'
+    -
+      value: custom_icon
+      label: 'Custom Icon'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,13 @@
+uuid: ee52ed17-c8f1-48ca-90ab-f7daab18cba0
+langcode: zxx
+status: true
+dependencies:
+  module:
+    - sitemap
+third_party_settings:
+  sitemap:
+    sitemap_display_name: 'Language Assistance'
+id: language-assistance
+label: 'Language Assistance'
+description: 'Language Assistance links to be displayed on footer'
+locked: false

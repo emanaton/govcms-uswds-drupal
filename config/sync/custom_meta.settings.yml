@@ -1,0 +1,9 @@
+_core:
+  default_config_hash: zlYsJc9w0TXTkEWcEQlK8ZAEi0PRx4iSjKt8LzXBBWU
+tag:
+  sitename:
+    attribute: name
+    name: sitename
+    label: Sitename
+    description: Sitename
+prefix: ''

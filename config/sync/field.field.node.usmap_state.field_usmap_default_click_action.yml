@@ -1,0 +1,25 @@
+uuid: 5841fe0f-ca85-46a8-a554-410750bec6e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_default_click_action
+    - node.type.usmap_state
+  module:
+    - options
+_core:
+  default_config_hash: mDcvkZtcd7Z_CU-83GqGli3wv3LhzgaH1ItcPxJiKY0
+id: node.usmap_state.field_usmap_default_click_action
+field_name: field_usmap_default_click_action
+entity_type: node
+bundle: usmap_state
+label: 'Click Action'
+description: 'Select desired behavior when a user clicks on a State.  For these options to work the Link or Pop-up option must be selected in the parent Map under User Actions > Click Behavior'
+required: true
+translatable: true
+default_value:
+  -
+    value: none
+default_value_callback: ''
+settings: {  }
+field_type: list_string

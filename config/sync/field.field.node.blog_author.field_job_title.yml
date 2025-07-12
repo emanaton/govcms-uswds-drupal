@@ -1,0 +1,19 @@
+uuid: 9ab9cf96-0c1e-4ce5-884d-59112f137eb3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_job_title
+    - node.type.blog_author
+id: node.blog_author.field_job_title
+field_name: field_job_title
+entity_type: node
+bundle: blog_author
+label: 'Job Title'
+description: "The author's current job title."
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

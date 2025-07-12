@@ -1,0 +1,26 @@
+uuid: 4e117206-a404-4ea5-bfac-6b2713712669
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: faqs_template
+label: 'FAQs Template'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_faq: hrsa_faq
+    sort:
+      field: changed
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

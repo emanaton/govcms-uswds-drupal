@@ -1,0 +1,20 @@
+uuid: b4249743-de90-4daa-83a2-f8e039910fe1
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+id: entity_subqueue.faqs_template.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: faqs_template
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

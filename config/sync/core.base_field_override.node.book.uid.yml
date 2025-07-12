@@ -1,0 +1,20 @@
+uuid: f0ec2ca3-0219-401b-9dab-fa0b45c17a0a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.book
+id: node.book.uid
+field_name: uid
+entity_type: node
+bundle: book
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

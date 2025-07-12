@@ -1,0 +1,11 @@
+uuid: 8d5f61c9-33a8-4501-8280-c27827525201
+langcode: en
+status: false
+dependencies:
+  module:
+    - block_content
+id: block_content.full
+label: Full
+description: ''
+targetEntityType: block_content
+cache: true

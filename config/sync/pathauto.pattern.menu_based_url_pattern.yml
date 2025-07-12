@@ -1,0 +1,22 @@
+uuid: 08cbf2e1-3afd-467d-8519-d7b81109a900
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: menu_based_url_pattern
+label: 'Menu-based URL pattern'
+type: 'canonical_entities:node'
+pattern: '[node:menu-link:parent:url:path]/[node:title]'
+selection_criteria:
+  d7dc13c5-5463-42bb-a939-4f757709032a:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: d7dc13c5-5463-42bb-a939-4f757709032a
+    context_mapping:
+      node: node
+    bundles:
+      hrsa_basic_page: hrsa_basic_page
+selection_logic: and
+weight: 0
+relationships: {  }

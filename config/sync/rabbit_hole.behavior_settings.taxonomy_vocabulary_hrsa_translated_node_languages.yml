@@ -1,0 +1,14 @@
+uuid: 4541aa55-5d7b-4f82-b2d1-ee6ad213243e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_translated_node_languages
+id: taxonomy_vocabulary_hrsa_translated_node_languages
+entity_type_id: taxonomy_vocabulary
+entity_id: hrsa_translated_node_languages
+action: page_not_found
+allow_override: 0
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

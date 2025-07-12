@@ -1,0 +1,21 @@
+uuid: abced9cb-da76-42d7-8ab9-156e08744442
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_estnumberofawards
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: wSSCNbuhz5d9FlsE3wqDazszpMSfAsGuKEt-8RfjkXQ
+id: node.funding_opportunity.field_estnumberofawards
+field_name: field_estnumberofawards
+entity_type: node
+bundle: funding_opportunity
+label: 'Estimate Number of Awards'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

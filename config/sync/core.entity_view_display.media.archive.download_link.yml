@@ -1,0 +1,49 @@
+uuid: 508a18dd-d666-4f55-85f5-2f0ba55620fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.download_link
+    - field.field.media.archive.field_file_size
+    - field.field.media.archive.field_media_file_1
+    - field.field.media.archive.field_mime_type
+    - media.type.archive
+  module:
+    - fences
+    - media_entity_download
+id: media.archive.download_link
+targetEntityType: media
+bundle: archive
+mode: download_link
+content:
+  field_media_file_1:
+    type: media_entity_download_download_link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: '0'
+      target: '0'
+      disposition: attachment
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_file_size: true
+  field_mime_type: true
+  langcode: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

@@ -1,0 +1,21 @@
+uuid: 98290040-11f9-46ce-97d9-c34fb1adb9f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_name
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: dnxIlH1F6B76RqW6V64NXZl2F85TGMbywpTlsR7X6zM
+id: node.funding_opportunity.field_name
+field_name: field_name
+entity_type: node
+bundle: funding_opportunity
+label: Name
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

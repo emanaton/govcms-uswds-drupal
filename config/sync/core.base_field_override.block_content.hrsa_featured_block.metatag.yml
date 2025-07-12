@@ -1,0 +1,20 @@
+uuid: dfc012a7-5350-427e-b419-009d16e7cc52
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_featured_block
+  module:
+    - metatag
+id: block_content.hrsa_featured_block.metatag
+field_name: metatag
+entity_type: block_content
+bundle: hrsa_featured_block
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

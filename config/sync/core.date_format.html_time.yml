@@ -1,0 +1,8 @@
+uuid: eee9f62d-c8d9-46bc-b5dd-34b8f065aa93
+langcode: en
+status: true
+dependencies: {  }
+id: html_time
+label: 'HTML Time'
+locked: true
+pattern: 'H:i:s'

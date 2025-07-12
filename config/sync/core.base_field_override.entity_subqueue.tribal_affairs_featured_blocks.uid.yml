@@ -1,0 +1,20 @@
+uuid: 09ad0fad-fdf8-4dc5-ab24-43f7232221c5
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.tribal_affairs_featured_blocks
+id: entity_subqueue.tribal_affairs_featured_blocks.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: tribal_affairs_featured_blocks
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

@@ -1,0 +1,20 @@
+uuid: 1bd752fd-9e1b-44b0-b423-ef2f38a557c8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_oh_dental_services_virtual
+field_name: field_oh_dental_services_virtual
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

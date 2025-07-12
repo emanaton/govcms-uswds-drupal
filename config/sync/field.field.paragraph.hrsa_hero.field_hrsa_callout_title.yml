@@ -1,0 +1,19 @@
+uuid: f242ed3a-afc7-442f-9cec-14224fdadc4e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_callout_title
+    - paragraphs.paragraphs_type.hrsa_hero
+id: paragraph.hrsa_hero.field_hrsa_callout_title
+field_name: field_hrsa_callout_title
+entity_type: paragraph
+bundle: hrsa_hero
+label: 'HRSA callout title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

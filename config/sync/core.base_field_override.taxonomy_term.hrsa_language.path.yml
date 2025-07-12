@@ -1,0 +1,20 @@
+uuid: 1d5fb837-c33b-4a76-a907-fff334af0aa1
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_language
+  module:
+    - path
+id: taxonomy_term.hrsa_language.path
+field_name: path
+entity_type: taxonomy_term
+bundle: hrsa_language
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

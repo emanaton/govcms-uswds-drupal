@@ -1,0 +1,130 @@
+// Most sites just use yellow or blue.  However, some sites (e.g. OD) use
+// the larger list of options below instead of the basic yellow/blue from
+// themes/hrsa/uswds_hrsa/sass/03-components/
+// paragraph--type--featured-content-boxes/
+// _paragraph--type--featured-content-boxes.scss.
+
+// .paragraph--type--featured-content-boxes--blue {
+//   @include u-bg('blue-60');
+//   @include u-color('white');
+//   * {
+//     @include u-color('white');
+//   }
+//   a {
+//     @include u-color('white');
+//     &:hover, &:focus {
+//       @include u-color('gray-10');
+//     }
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--light-blue {
+//   @include u-bg('blue-warm-5v');
+//   h2, h3, h4, h5, h6 {
+//     @include u-text('accent-cool-dark');
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--purple {
+//   @include u-bg('violet-warm-60v');
+//   @include u-color('white');
+//   * {
+//     @include u-color('white');
+//   }
+//   a {
+//     @include u-color('white');
+//     &:hover, &:focus {
+//       @include u-color('gray-10');
+//     }
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--light-purple {
+//   @include u-bg('violet-warm-5v');
+//   h2, h3, h4, h5, h6 {
+//     @include u-text('accent-cool-dark');
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--green {
+//   @include u-bg('mint-cool-20');
+//   h2, h3, h4, h5, h6 {
+//     @include u-text('accent-cool-dark');
+//   }
+//   a {
+//     @include u-text('accent-cool-darker');
+//     &:hover, &:focus {
+//       @include u-text('accent-cool-dark');
+//     }
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--light-green {
+//   @include u-bg('mint-cool-5');
+//   h2, h3, h4, h5, h6 {
+//     @include u-text('accent-cool-dark');
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--indigo {
+//   @include u-bg('indigo-cool-60');
+//   @include u-color('white');
+//   * {
+//     @include u-color('white');
+//   }
+//   a {
+//     @include u-color('white');
+//     &:hover, &:focus {
+//       @include u-color('gray-10');
+//     }
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--light-indigo {
+//   @include u-bg('indigo-cool-5v');
+//   h2, h3, h4, h5, h6 {
+//     @include u-text('accent-cool-dark');
+//   }
+// }
+
+// .paragraph--type--featured-content-boxes--yellow {
+//   @include u-bg('transparent');
+// }
+
+.paragraph--type--featured-content-boxes--gray {
+  @include u-bg('base-lighter');
+}
+
+.paragraph--type--featured-content-boxes {
+  &.boxes-2x1 .grid-row div:first-child {
+    flex-grow: 2;
+  }
+  &.boxes-1x2 .grid-row div:last-child {
+    flex-grow: 2;
+  }
+  &.boxes-3x1 .grid-row div:first-child {
+    flex-grow: 3;
+  }
+  &.boxes-1x3 .grid-row div:last-child {
+    flex-grow: 3;
+  }
+  &.has-bg-color {
+    .path-frontpage .main-content--no-sidebars .grid-container & {
+      margin-left: -#{units(2)};
+      margin-right: -#{units(2)};
+      @include at-media('desktop') {
+        margin-left: calc( (100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2 );
+        margin-right: calc( (100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2 );
+      }
+      @include breakpoint(1800px) {
+        margin-left: -40%;
+        margin-right: -40%;
+      }
+    }
+    .featured-content-box__grid-container {
+      .path-frontpage & {
+        @extend .grid-container;
+      }
+    }
+  }
+}

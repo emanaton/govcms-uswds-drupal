@@ -1,0 +1,39 @@
+uuid: cdfdee76-044f-4863-a791-c1e091fd84c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_file_directory
+    - media.type.hrsa_documents
+    - taxonomy.vocabulary.hrsa_file_path_segments
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: media.hrsa_documents.field_hrsa_file_directory
+field_name: field_hrsa_file_directory
+entity_type: media
+bundle: hrsa_documents
+label: 'File Directory'
+description: 'Select the directory to which this file should be saved.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      hrsa_file_path_segments: hrsa_file_path_segments
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

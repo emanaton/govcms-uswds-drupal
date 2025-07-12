@@ -1,0 +1,21 @@
+uuid: 428a25d3-7ed0-48c8-9a01-9a4010d334c8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+_core:
+  default_config_hash: eEmDlFQAsQPQpVAavizxEcHQI_0a6UwY7R91fmknox4
+id: node.field_usmap_popup_text
+field_name: field_usmap_popup_text
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

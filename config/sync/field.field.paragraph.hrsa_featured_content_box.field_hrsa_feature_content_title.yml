@@ -1,0 +1,22 @@
+uuid: e2fef638-2631-4d3a-bbed-dcb2332dbc02
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_feature_content_title
+    - paragraphs.paragraphs_type.hrsa_featured_content_box
+  module:
+    - text
+id: paragraph.hrsa_featured_content_box.field_hrsa_feature_content_title
+field_name: field_hrsa_feature_content_title
+entity_type: paragraph
+bundle: hrsa_featured_content_box
+label: 'HRSA Feature Content Title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text

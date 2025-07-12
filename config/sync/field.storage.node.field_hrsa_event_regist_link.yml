@@ -1,0 +1,21 @@
+uuid: 086536a1-5225-4c05-b8f8-8bfeeb66b7d5
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - node
+_core:
+  default_config_hash: 4W6D68DeOzshcEB1vMh23tKoDNpWFgFVpo11zRy5L4s
+id: node.field_hrsa_event_regist_link
+field_name: field_hrsa_event_regist_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

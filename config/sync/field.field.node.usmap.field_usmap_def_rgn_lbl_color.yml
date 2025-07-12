@@ -1,0 +1,24 @@
+uuid: fe3c96d4-0e6e-4033-a580-d79b3fdcfdb3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_def_rgn_lbl_color
+    - node.type.usmap
+  module:
+    - color_field
+_core:
+  default_config_hash: 6Dmt-ShHldGwqEi7icoVLnw7QrHIZlkSmnX3WbIKHnI
+id: node.usmap.field_usmap_def_rgn_lbl_color
+field_name: field_usmap_def_rgn_lbl_color
+entity_type: node
+bundle: usmap
+label: 'Default Region Label Color'
+description: 'Set the color to use for each region label on this map as a hex value (e.g. "#FF11AA"); if not set, then the default black or white label color will be used (depending on the luminosity of Hover Color).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

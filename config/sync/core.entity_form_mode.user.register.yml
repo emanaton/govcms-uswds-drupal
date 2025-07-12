@@ -1,0 +1,11 @@
+uuid: f702c490-4868-4d70-ba23-5284619081ee
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.register
+label: Register
+description: ''
+targetEntityType: user
+cache: true

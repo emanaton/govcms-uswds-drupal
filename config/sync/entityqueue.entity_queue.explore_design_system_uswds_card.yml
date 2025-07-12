@@ -1,0 +1,28 @@
+uuid: 1cbdccb5-1a22-4d07-a5d0-bc15ef5a7352
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: explore_design_system_uswds_card
+label: 'Explore - Design System USWDS Cards'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_basic_page: hrsa_basic_page
+      hrsa_home_page: hrsa_home_page
+      hrsa_main_landing_page: hrsa_main_landing_page
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: hrsa_basic_page
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

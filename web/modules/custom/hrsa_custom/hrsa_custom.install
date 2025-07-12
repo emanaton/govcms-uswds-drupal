@@ -1,0 +1,310 @@
+<?php
+
+use Drupal\menu_link_content\Entity\MenuLinkContent;
+use Drupal\structure_sync\StructureSyncHelper;
+use Drupal\taxonomy\Entity\Term;
+
+/**
+ * Add the available custom blocks.
+ */
+function hrsa_custom_update_8001() {
+  StructureSyncHelper::importCustomBlocks(
+    [
+      'style' => 'safe',
+    ]
+  );
+}
+
+/**
+ * Populate the two blocks imported in hrsa_custom_update_8001.
+ *
+ * This is being done in separate hook because otherwise the newly created
+ * blocks aren't available for update; two runs of "drush deploy" (or of
+ * "drush updb") are needed to complete this import.
+ */
+function hrsa_custom_update_8002() {
+  uswds_hrsa_module_copy_config_field_to_header_block(
+    'hrsa_fo_view',
+    'hrsa_body',
+    'field_text',
+    'field_hrsa_row_content',
+    ['uuid' => '6a7dddd1-65f8-42b8-b4d9-fd99671beaef']
+  );
+  uswds_hrsa_module_content_to_header_block(
+    '<p>No content found using these filters.</p>',
+    'hrsa_body',
+    'field_text',
+    'field_hrsa_row_content',
+    ['uuid' => 'c747b126-914d-4b3f-bbde-2ad4b9f369b8']
+  );
+}
+
+/**
+ * Update the available custom blocks.
+ */
+function hrsa_custom_update_8003() {
+  StructureSyncHelper::importCustomBlocks([
+    'style' => 'safe',
+  ]);
+}
+
+/**
+ * Add the available custom blocks.
+ */
+function hrsa_custom_update_8004() {
+  StructureSyncHelper::importCustomBlocks(
+    [
+      'style' => 'safe',
+    ]
+  );
+}
+
+/**
+ * Add the available custom blocks.
+ */
+function hrsa_custom_update_8005() {
+  StructureSyncHelper::importCustomBlocks(
+    [
+      'style' => 'safe',
+    ]
+  );
+}
+
+/**
+ * Update the content of the new hotline button block with the needed markup.
+ */
+function hrsa_custom_update_8006() {
+  uswds_hrsa_module_content_to_basic_block(
+    '<div class="hotline__content">
+    <p class="button-wrapper mchb-crisis-line-logox">
+        <a class="usa-button usa-button--accent-warm" href="#hotline-modal" aria-controls="hotline-modal" data-open-modal="">Call or Text the Maternal Mental Health Hotline</a>
+    </p>
+    <div class="usa-modal usa-modal--lg" style="display:none;" id="hotline-modal" aria-labelledby="hotline-modal-heading" aria-describedby="hotline-start-a-call">
+        <div class="usa-modal__content">
+            <div class="usa-modal__main">
+                <div class="usa-modal__header">
+                    <h2 class="usa-modal__heading" id="hotline-modal-heading">
+                        Parents: don’t struggle alone
+                    </h2>
+                    <p>
+                        The National Maternal Mental Health Hotline provides free, confidential mental health support. Pregnant people, moms, and new parents can call or text any time, every day.
+                    </p>
+                </div>
+                <div class="usa-prose">
+                    <p class="hotline__start-a-call">
+                        <a href="tel:1-833-852-6262"><strong>Start a call:</strong> 1-833-TLC-MAMA (1-833-852-6262)</a>
+                    </p>
+                    <p class="hotline__text">
+                        <a href="sms:1-833-852-6262"><strong>Text now:</strong> 1-833-TLC-MAMA (1-833-852-6262)</a>
+                    </p>
+                    <p class="hotline__tty">
+                        <strong>Use TTY:</strong> Use your preferred relay service or dial <a href="tel:711">711</a>, then <a href="tel:1-833-852-6262">1-833-852-6262</a>.
+                    </p>
+                    <p class="hotline__info">
+                        <a href="https://mchb.hrsa.gov/national-maternal-mental-health-hotline"><strong>Learn more about the Hotline</strong></a>
+                    </p>
+                </div>
+            </div>
+            <div class="close-button-section">
+                <button class="usa-button usa-modal__close" type="button" aria-label="Close this window" data-close-modal="">
+                  <svg class="usa-icon" aria-hidden="true" focusable="false" role="img">
+                    <use xlink:href="/themes/hrsa/uswds_hrsa/lib/uswds/img/sprite.svg#close"></use>
+                  </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>',
+    ['uuid' => '9a198835-1f53-41c6-bba0-df91d61551b6']
+  );
+}
+
+/**
+ * Convert old Program Details (now Spanish Resources) description field to new WYSIWYG one.
+ */
+function hrsa_custom_update_8007(&$sandbox) {
+  uswds_hrsa_module_copy_field_values($sandbox, 'program_details', 'field_hrsa_short_description', 'field_hrsa_short_desc');
+}
+
+/**
+ * Import View header block for HRSA logo view.
+ */
+function hrsa_custom_update_8008() {
+  uswds_hrsa_module_single_content_sync_importer('block_content-hrsa_list_header_text-302ebc0c-e138-4f8a-8a53-643064f8922e.yml');
+}
+
+/**
+ * Populates the HRSA Design Systems vocabulary with the Foundation, Component, Content terms.
+ */
+function hrsa_custom_update_8009() {
+  $term_names = array(
+    'Foundation',
+    'Component',
+    'Content'
+  );
+
+  foreach ($term_names as $term_name) {
+    $new_term = Term::create([
+      'vid' => 'hrsa_design_systems',
+      'name' => $term_name,
+    ]);
+
+    $new_term->enforceIsNew();
+    $new_term->save();
+  }
+}
+
+/**
+ * Import View header block for HRSA logo view.
+ */
+function hrsa_custom_update_8010() {
+  $term = Term::create(
+    [
+      'name' => 'Consumer Page',
+      'vid' => 'hrsa_formatting_attributes',
+      'field_css_body_class' => 'consumer-page',
+      'field_uswds_government_banner' => TRUE,
+    ]
+  );
+  $term->save();
+}
+
+
+/**
+ * Import HRSA Formatting Attributes terms.
+ */
+function hrsa_custom_update_8011() {
+  $term = Term::create(
+    [
+      'name' => 'Consumer Page Brown',
+      'vid' => 'hrsa_formatting_attributes',
+      'field_css_body_class' => 'consumer-page-brown',
+      'field_uswds_government_banner' => TRUE,
+    ]
+  );
+  $term->save();
+}
+
+/**
+ * Import HRSA Formatting Attributes terms.
+ */
+function hrsa_custom_update_8012() {
+  $term = Term::create(
+    [
+      'name' => 'Consumer Page Green',
+      'vid' => 'hrsa_formatting_attributes',
+      'field_css_body_class' => 'consumer-page-green',
+      'field_uswds_government_banner' => TRUE,
+    ]
+  );
+  $term->save();
+}
+
+/**
+ * Import Twitter Block for HRSA Homepage.
+ */
+function hrsa_custom_update_8013() {
+  uswds_hrsa_module_single_content_sync_importer('block_content-hrsa_pinned_tweet_block-8b86b1e2-7006-46fd-8b66-4c89fdc45dba.yml');
+}
+
+/**
+ * Add the home page link back to the main menu.
+ */
+function hrsa_custom_update_8014() {
+  MenuLinkContent::create([
+    'title' => 'Home',
+    'link' => ['uri' => 'internal:'],
+    'menu_name' => 'main',
+    'expanded' => TRUE,
+    'weight' => -100,
+  ])->save();
+}
+
+/**
+ * Populate the HRSA Featured Block entity queue.
+ */
+function hrsa_custom_update_8015()
+{
+  $query = \Drupal::entityQuery('block_content')
+    ->condition('type', 'hrsa_featured_block')
+    ->sort('changed', 'DESC')
+    ->range(0, 2)
+    ->accessCheck(FALSE);
+
+  uswds_hrsa_module_populate_entity_queue('homepage_hrsa_featured_blocks', $query);
+}
+
+/**
+ * Populate the HRSA Featured Block entity queue.
+ */
+function hrsa_custom_update_8016()
+{
+  $query = \Drupal::entityQuery('block_content')
+    ->condition('type', 'hrsa_featured_block')
+    ->sort('changed', 'DESC')
+    ->range(0, 1)
+    ->accessCheck(FALSE);
+
+  uswds_hrsa_module_populate_entity_queue('provider_relief_featured_blocks', $query);
+}
+
+/**
+ * Import 404 page
+ */
+function hrsa_custom_update_8017() {
+  uswds_hrsa_module_single_content_sync_importer('node-hrsa_basic_page-custom-403-as-404-1f73e2b3-6a32-4d34-b072-7db171c4e2b4.yml');
+}
+
+/**
+ * Populates the 'site-specific-footer-menu---optn' menu with HRSA links.
+ */
+function hrsa_custom_update_8018()
+{
+  $links = [
+    [
+      'title' => 'Bureaus & Offices',
+      'link' => 'https://www.hrsa.gov/about/organization/bureaus',
+      'weight' => 1,
+    ],
+    [
+      'title' => 'Budget',
+      'link' => 'https://www.hrsa.gov/about/budget',
+      'weight' => 2,
+    ],
+    [
+      'title' => 'EEO/Civil Rights',
+      'link' => 'https://www.hrsa.gov/about/eeo-civil-rights',
+      'weight' => 3,
+    ],
+    [
+      'title' => 'Working at HRSA',
+      'link' => 'https://www.hrsa.gov/hr',
+      'weight' => 4,
+    ],
+    [
+      'title' => 'About HRSA',
+      'link' => 'https://www.hrsa.gov/about',
+      'weight' => 5,
+    ],
+  ];
+
+  foreach ($links as $link) {
+    MenuLinkContent::create([
+      'title' => $link['title'],
+      // Use the URL directly without adding 'external:' prefix
+      'link' => ['uri' => $link['link']],
+      'menu_name' => 'site-specific-footer-menu---optn',
+      'expanded' => FALSE,
+      'weight' => $link['weight'],
+    ])->save();
+  }
+}
+
+/**
+ * Delete 'homepage_two_promoted_blocks' entity queue and its subqueues.
+ */
+function hrsa_custom_update_8019()
+{
+  return uswds_hrsa_module_delete_entity_queue('homepage_two_promoted_blocks');
+}
+

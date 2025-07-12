@@ -1,0 +1,22 @@
+uuid: 952be158-27b3-4dfd-b773-95b7b00295f2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: blog_author
+label: 'Blog Author'
+type: 'canonical_entities:node'
+pattern: 'blog/authors/[node:field_first_name:value]_[node:field_middle_name:value]_[node:field_last_name:value]'
+selection_criteria:
+  6fe557b5-36a8-4d6a-b1b0-2b444ca7373e:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 6fe557b5-36a8-4d6a-b1b0-2b444ca7373e
+    context_mapping:
+      node: node
+    bundles:
+      blog_author: blog_author
+selection_logic: and
+weight: -5
+relationships: {  }

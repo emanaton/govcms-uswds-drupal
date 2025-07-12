@@ -1,0 +1,16 @@
+uuid: ed7d4877-aaa0-4775-b82d-2b56cf0851c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_state
+_core:
+  default_config_hash: k6fDywrubLiiU79Rp1jbXBSecEOVfBdKGD7dav-dmxM
+id: node_type_usmap_state
+entity_type_id: node_type
+entity_id: usmap_state
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

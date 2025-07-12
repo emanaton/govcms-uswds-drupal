@@ -1,0 +1,20 @@
+uuid: fae1221c-6112-444d-853b-5b37467c6a94
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_prb_distro_arp_faq
+id: entity_subqueue.hrsa_prb_distro_arp_faq.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: hrsa_prb_distro_arp_faq
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

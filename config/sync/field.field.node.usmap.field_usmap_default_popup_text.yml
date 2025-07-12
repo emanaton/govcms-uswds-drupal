@@ -1,0 +1,24 @@
+uuid: 1b9f0e01-fafb-4f72-9ca6-b253af64ba6e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_default_popup_text
+    - node.type.usmap
+  module:
+    - text
+_core:
+  default_config_hash: oAgoNJkn-TduNgAF2BvY-MARjJv1zDp2sCr0ahnlSU8
+id: node.usmap.field_usmap_default_popup_text
+field_name: field_usmap_default_popup_text
+entity_type: node
+bundle: usmap
+label: 'Default Popup Text'
+description: "Default text to display for any State or Territory which doesn't have popup text defined."
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

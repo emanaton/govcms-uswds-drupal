@@ -1,0 +1,23 @@
+uuid: 04b830d4-9a0c-4548-a8cb-02f2258c31b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_reference_type
+    - paragraphs.paragraphs_type.hrsa_translated_node
+  module:
+    - options
+id: paragraph.hrsa_translated_node.field_reference_type
+field_name: field_reference_type
+entity_type: paragraph
+bundle: hrsa_translated_node
+label: 'Node Reference Type'
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: lookup
+default_value_callback: ''
+settings: {  }
+field_type: list_string

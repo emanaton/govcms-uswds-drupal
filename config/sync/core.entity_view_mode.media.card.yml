@@ -1,0 +1,11 @@
+uuid: caca799b-fe40-4fc6-955f-fccf1b20d07f
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.card
+label: 'card - default'
+description: ''
+targetEntityType: media
+cache: true

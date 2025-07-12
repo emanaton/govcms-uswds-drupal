@@ -1,0 +1,25 @@
+uuid: 1f2f1563-9c58-49de-a59d-51d42ff5e976
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - node_revision_delete
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+    link_enabled: false
+  node_revision_delete:
+    minimum_revisions_to_keep: 30
+    minimum_age_to_delete: 6
+    when_to_delete: 1
+_core:
+  default_config_hash: rjbJy9IH0X4UhbaYzPl7_7dwZtOcOIaYIn6OTL0mTm4
+name: Event
+type: hrsa_event
+description: 'Event content type used on the calendar view. '
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

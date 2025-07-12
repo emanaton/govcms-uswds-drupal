@@ -1,0 +1,8 @@
+uuid: d6ab9d28-70a8-4b35-a13f-6e3c4705cd0e
+langcode: en
+status: true
+dependencies: {  }
+id: medium
+label: 'Default medium date'
+locked: false
+pattern: 'D, m/d/Y - H:i'

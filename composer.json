@@ -1,0 +1,306 @@
+{
+    "name": "drupal/recommended-project",
+    "description": "Project template for Drupal 9 projects with a relocated document root",
+    "type": "project",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/drupal",
+    "support": {
+        "docs": "https://www.drupal.org/docs/user_guide/en/index.html",
+        "chat": "https://www.drupal.org/node/314178"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:IQ-Solutions/uswds-hrsa.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:IQ-Solutions/uswds-hrsa-module.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:IQ-Solutions/hrsa-search-api-book.git"
+        }
+    ],
+    "require": {
+        "composer/installers": "^1.9",
+        "cweagans/composer-patches": "^1.7",
+        "drupal-ckeditor-libraries-group/fakeobjects": "^4.20",
+        "drupal/address": "^1.12",
+        "drupal/addtoany": "^2.0",
+        "drupal/admin_toolbar": "^3.4",
+        "drupal/admin_toolbar_links_access_filter": "^3.0",
+        "drupal/admin_user_language": "^1.2",
+        "drupal/allowed_formats": "^3.0",
+        "drupal/auditfiles": "^4.1@beta",
+        "drupal/auto_entitylabel": "^3.0",
+        "drupal/backup_migrate": "^5.0@RC",
+        "drupal/better_exposed_filters": "^6.0",
+        "drupal/block_class": "^4.0",
+        "drupal/block_content_permissions": "^1.11",
+        "drupal/block_content_suggestions": "^1.0",
+        "drupal/block_exclude_pages": "^2.1@beta",
+        "drupal/block_field": "^1.0@RC",
+        "drupal/block_permissions": "^1.3",
+        "drupal/calendar_link": "^3.0",
+        "drupal/ckeditor": "^1.0",
+        "drupal/ckeditor5_show_block": "^1.9",
+        "drupal/color_field": "^3.0",
+        "drupal/conditional_fields": "^4.0@alpha",
+        "drupal/config_filter": "^2.4",
+        "drupal/config_ignore": "^3.3",
+        "drupal/config_pages": "^2.15",
+        "drupal/config_split": "^2.0@beta",
+        "drupal/core-composer-scaffold": "10.3.13",
+        "drupal/core-project-message": "10.3.13",
+        "drupal/core-recommended": "10.3.13",
+        "drupal/csv_importer": "^1.16",
+        "drupal/csv_serialization": "^4.0",
+        "drupal/ctools": "^4.1",
+        "drupal/custom_meta": "^2.1",
+        "drupal/devel": "^5.1",
+        "drupal/devel_entity_updates": "^4.2",
+        "drupal/diff": "^1.1",
+        "drupal/easy_breadcrumb": "^2.0",
+        "drupal/entity_clone": "^2.0@beta",
+        "drupal/entityconnect": "^2.0@RC",
+        "drupal/entityqueue": "^1.7",
+        "drupal/environment_indicator": "^4.0",
+        "drupal/extlink": "1.7",
+        "drupal/fakeobjects": "^1.2",
+        "drupal/feeds": "^3.0@beta",
+        "drupal/feeds_ex": "^1.0@beta",
+        "drupal/feeds_tamper": "^2.0@beta",
+        "drupal/fences": "^3.0",
+        "drupal/field_group": "^3.4",
+        "drupal/file_replace": "^1.3",
+        "drupal/filefield_paths": "^1.0@beta",
+        "drupal/filter_perms": "^2.0@RC",
+        "drupal/footnotes": "^3.1",
+        "drupal/footnotes_all_block": "1.0.0-alpha2",
+        "drupal/format_bytes": "^2.0",
+        "drupal/fullcalendar_view": "^5.1",
+        "drupal/geocoder": "^4.25",
+        "drupal/geofield": "^1.61",
+        "drupal/gin": "^4.0",
+        "drupal/hal": "^2.0",
+        "drupal/honeypot": "^2.1",
+        "drupal/hreflang": "^1.14",
+        "drupal/imce": "^3.1",
+        "drupal/imce_rename_plugin": "^2.0",
+        "drupal/jquery_ui_autocomplete": "^2.0",
+        "drupal/jsonapi_extras": "^3.24",
+        "drupal/linkit": "^6.0",
+        "drupal/masquerade": "^2.0@RC",
+        "drupal/media_entity_download": "^2.3",
+        "drupal/media_entity_file_replace": "^1.1",
+        "drupal/menu_admin_per_menu": "^1.5",
+        "drupal/menu_block": "^1.10",
+        "drupal/menu_link_attributes": "^1.3",
+        "drupal/metatag": "^2.0",
+        "drupal/metatag_webform": "^1.0",
+        "drupal/migrate_plus": "^6.0",
+        "drupal/migrate_source_csv": "^3.4",
+        "drupal/migrate_source_ui": "^1.0@RC",
+        "drupal/migrate_tools": "^6.0",
+        "drupal/moderated_content_bulk_publish": "^2.0",
+        "drupal/moderation_sidebar": "^1.7",
+        "drupal/node_revision_delete": "^1.0@RC",
+        "drupal/override_node_options": "^2.7",
+        "drupal/paragraphs": "^1.18",
+        "drupal/paragraphs_asymmetric_translation_widgets": "^1.3",
+        "drupal/pathauto": "^1.11",
+        "drupal/pluginformalter": "^1.7",
+        "drupal/purge": "^3.4",
+        "drupal/quickedit": "^1.0",
+        "drupal/rabbit_hole": "^1.0@beta",
+        "drupal/redirect": "^1.6",
+        "drupal/scanner": "^1.0@RC",
+        "drupal/schema_metatag": "^3.0",
+        "drupal/search_api": "^1.30",
+        "drupal/search_api_location": "1.x-dev@dev",
+        "drupal/selective_better_exposed_filters": "^3.0@beta",
+        "drupal/semanticviews": "^3.1",
+        "drupal/simple_sitemap": "^4.2",
+        "drupal/single_content_sync": "^1.4",
+        "drupal/sitemap": "^2.0@beta",
+        "drupal/sitewide_alert": "^3.0",
+        "drupal/structure_sync": "^2.0",
+        "drupal/svg_image_field": "^2.2",
+        "drupal/tamper": "^1.0@alpha",
+        "drupal/title_length": "^2.1",
+        "drupal/token": "^1.9",
+        "drupal/token_filter": "^2.2",
+        "drupal/translatable_menu_link_uri": "^2.1",
+        "drupal/transliterate_filenames": "^2.0",
+        "drupal/twig_field_value": "^2.0",
+        "drupal/twig_tweak": "^3.4",
+        "drupal/twig_vardumper": "^3.1",
+        "drupal/twig_xdebug": "^1.3",
+        "drupal/ultimate_cron": "^2.0@beta",
+        "drupal/uswds": "^2",
+        "drupal/views_bulk_operations": "^4.3",
+        "drupal/views_data_export": "^1.5",
+        "drupal/viewsreference": "^2.0@beta",
+        "drupal/webform": "^6.2.9",
+        "drupal/webform_validation": "^2.0@alpha",
+        "drupal/yaml_editor": "^1.2",
+        "drupal/yearonly": "^9.1",
+        "drush/drush": "^12.4.1",
+        "geocoder-php/google-maps-provider": "^4.7",
+        "hrsa/hrsa_search_api_book": "^2.0",
+        "hrsa/uswds_hrsa": "dev-hrsa-stage",
+        "hrsa/uswds_hrsa_module": "dev-hrsa-stage",
+        "mglaman/composer-drupal-lenient": "^1.0",
+        "oomphinc/composer-installers-extender": "^2.0",
+        "vlucas/phpdotenv": "^5.3",
+        "webflo/drupal-finder": "^1.2"
+    },
+    "conflict": {
+        "drupal/drupal": "*"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "discard-changes": true,
+        "allow-plugins": {
+            "composer/installers": true,
+            "cweagans/composer-patches": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "drupal/core-composer-scaffold": true,
+            "drupal/console-extend-plugin": true,
+            "drupal/core-project-message": true,
+            "oomphinc/composer-installers-extender": true,
+            "zaporylie/composer-drupal-optimizations": true,
+            "phpstan/extension-installer": true,
+            "mglaman/composer-drupal-lenient": true,
+            "php-http/discovery": true
+        }
+    },
+    "autoload": {
+        "files": [
+            "load.environment.php"
+        ]
+    },
+    "scripts": {
+        "post-root-package-install": [
+            "rm README.md && mv README.md.dist README.md",
+            "rm .gitignore && mv .gitignore.dist .gitignore"
+        ]
+    },
+    "extra": {
+        "composer-exit-on-patch-failure": true,
+        "patchLevel": {
+            "drupal/core": "-p2"
+        },
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "./web/"
+            },
+            "file-mapping": {
+                "[web-root]/robots.txt": {
+                    "append": "assets/misc-files/robots-additions.txt"
+                },
+                "[web-root]/sites/default/services.yml": "assets/services-files/services.yml",
+                "[web-root]/sites/development.services.yml": "assets/services-files/development.services.yml"
+            }
+        },
+        "installer-paths": {
+            "web/core": [
+                "type:drupal-core"
+            ],
+            "web/libraries/{$name}": [
+                "type:drupal-library"
+            ],
+            "web/modules/contrib/temp/{$name}": [
+                "drupal/simple_sitemap"
+            ],
+            "web/modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "web/modules/hrsa/{$name}": [
+                "type:drupal-custom-module"
+            ],
+            "web/profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "web/profiles/hrsa/{$name}": [
+                "type:drupal-custom-profile"
+            ],
+            "web/themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ],
+            "web/themes/hrsa/{$name}": [
+                "type:drupal-custom-theme"
+            ],
+            "drush/Commands/contrib/{$name}": [
+                "type:drupal-drush"
+            ]
+        },
+        "patches": {
+            "drupal/core": {
+                "Allow Multiline Table Headers": "https://www.drupal.org/files/issues/2023-03-03/893530-72-10-1-x.patch",
+                "Cache Permissions": "https://www.drupal.org/files/issues/2025-02-10/system-add-clear-caches-permission-3001408-36.patch",
+                "Default moderation state": "https://www.drupal.org/files/issues/2021-12-13/3180709-5-default-state-content-moderation.patch",
+                "Empty Image Alt Text": "https://www.drupal.org/files/issues/2023-09-22/allow_double_quotes_empty_media-3056888-27.patch",
+                "[PP-2] Use form element of type date instead textfield": "https://www.drupal.org/files/issues/2024-08-21/2648950-284.patch",
+                "[PP-1] Views Date Filter Datetime Granularity Option": "https://www.drupal.org/files/issues/2021-04-27/2868014-110-after-2648950-247-applied.patch",
+                "Move missing db message to error log": "https://www.drupal.org/files/issues/2022-05-18/3198339-avoid-printing-database-connection-error-4.patch",
+                "Provide menu link with disable option": "https://www.drupal.org/files/issues/2022-10-07/3075230-48_1.patch",
+                "Allow users to reference unpublished content when they have access to it": "https://www.drupal.org/files/issues/2024-02-13/2845144-87.patch",
+                "Add filter function to breadcrumbs object": "https://www.drupal.org/files/issues/2019-07-23/2966004-17.patch",
+                "https://www.drupal.org/project/drupal/issues/2941092": "https://www.drupal.org/files/issues/2021-06-06/2941092-23.patch",
+                "RuntimeException: Adding non-existent permissions to a role is not allowed. To fix footnotes 4.0 update issue": "https://www.drupal.org/files/issues/2024-06-03/3358586-36.patch",
+                "patches unserialize null value warning https://www.drupal.org/project/drupal/issues/3300404": "https://www.drupal.org/files/issues/2024-06-08/3300404-63.patch",
+                "https://www.drupal.org/project/drupal/issues/3466462": "https://git.drupalcode.org/project/drupal/-/merge_requests/9114.diff",
+                "path alias sql performance improvement https://www.drupal.org/project/drupal/issues/3164889": "https://www.drupal.org/files/issues/2023-03-08/drupal-chunk_preloaded_aliases-3164889-29.patch"
+            },
+            "drupal/admin_toolbar": {
+                "Cache Permissions": "https://www.drupal.org/files/issues/2018-09-21/admin_toolbar_tools-use-clear-caches-permission-3001423-4.patch"
+            },
+            "drupal/csv_importer": {
+                "Allowing windows files to be imported": "https://www.drupal.org/files/issues/2023-02-16/fix-missing-field-due-to-user-and-microsoft-error-3327671-6.patch"
+            },
+            "drupal/entityqueue": {
+                "null entity queue issue": "https://www.drupal.org/files/issues/2022-12-16/3124403-11-empty-subqueue-fix.patch"
+            },
+            "drupal/filefield_paths": {
+                "Replace comma with slash in taxonomy hierarchy": "https://www.drupal.org/files/issues/2020-11-16/taxonomy-hierarchy-folders-3182718-1.patch"
+            },
+            "drupal/media_entity_download": {
+                "Make link title editable / add token support": "https://www.drupal.org/files/issues/2024-06-03/3059830-make-link-title-20.patch"
+            },
+            "drupal/menu_block": {
+                "menu_block calling get_class https://www.drupal.org/project/menu_block/issues/3432416": "https://www.drupal.org/files/issues/2024-03-21/menuBlock-3432416-4.patch"
+            },
+            "drupal/scanner": {
+                "Fixing title and paragraph enteries not being found": "https://www.drupal.org/files/issues/2023-08-04/nestedParagraphFix-3196119-30-rc7.patch"
+            },
+            "drupal/footnotes": {
+                "fixing the number for the footnote in a paragraph": "https://www.drupal.org/files/issues/2023-10-24/footnotes-All-footnotes-available-as-block-for-Layout-Builder-3098138-80.patch"
+            },
+            "drupal/better_exposed_filters": {
+                "Provide configurable key for combined filter": "https://www.drupal.org/files/issues/2023-05-12/enable_changing_sort_combine_key-3359254-6.patch"
+            },
+            "drupal/entityconnect": {
+                "D10 rector patch": "https://www.drupal.org/files/issues/2023-09-12/3297104-10_0.patch"
+            },
+            "drupal/uswds": {
+                "D10 rector patch": "https://www.drupal.org/files/issues/2024-04-11/pass-options-to-uswds_process_pager-3440368-1.patch"
+            },
+            "drupal/webform_validation": {
+                "Undefined array key title https://www.drupal.org/project/webform_validation/issues/3380283": "https://www.drupal.org/files/issues/2023-08-10/3380283-3.patch"
+            }
+        },
+        "drupal-lenient": {
+            "allowed-list": [
+                "drupal/entityconnect"
+            ]
+        }
+    }
+}

@@ -1,0 +1,25 @@
+uuid: 5d4a1d64-3274-4f0c-82d7-2e0f80ea00e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_enable_hover_text
+    - node.type.usmap
+_core:
+  default_config_hash: 5ZiKz3U0Pz2loiHVl2C46NLpzTcQQTBbNwffMS5tvOk
+id: node.usmap.field_usmap_enable_hover_text
+field_name: field_usmap_enable_hover_text
+entity_type: node
+bundle: usmap
+label: 'Enable Hover Text'
+description: 'Display hover text when user hovers over a State or Region. '
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'Enable Hover Text'
+  off_label: "Don't Enable Hover Text"
+field_type: boolean

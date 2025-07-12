@@ -1,0 +1,20 @@
+uuid: 1653ec5f-7008-4ad3-abea-e13be80403d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit_datum
+id: node.opa_audit_datum.menu_link
+field_name: menu_link
+entity_type: node
+bundle: opa_audit_datum
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

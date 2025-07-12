@@ -1,0 +1,53 @@
+{% if node.field_hrsa_read_article.0.url and not node.field_hrsa_row_content|field_value %}
+  {% set header_uri = node.field_hrsa_read_article.0.url %}
+{% else %}
+  {% set header_uri = url %}
+{% endif %}
+
+{% set head %}
+  {% include '@uswds_hrsa/templates/reference-list/reference-list.header.html.twig' with {
+    attr: title_attributes,
+    lbl: label,
+    uri: header_uri,
+  } %}
+{% endset %}
+
+{% set desc %}
+  {% include '@uswds_hrsa/templates/reference-list/reference-list.description-field.html.twig' with {
+    fld: content.field_hrsa_short_desc,
+  } %}
+{% endset %}
+
+{# c1..n values picked up by the reference-list.content twig and displayed as
+ # columns (unless the fullWidth flag is passed).
+#}
+{% set c1 %}
+  {% include '@uswds_hrsa/templates/reference-list/reference-list.meta-field.html.twig' with {
+    lbl: 'Tipo de recurso:',
+    fld: content.field_resource_type,
+  } %}
+{% endset %}
+
+{% set c2 %}
+  {% include '@uswds_hrsa/templates/reference-list/reference-list.meta-field.html.twig' with {
+    lbl: 'Oficina:',
+    fld: content.field_bureau,
+  } %}
+{% endset %}
+
+{% set c3 %}
+  {% include '@uswds_hrsa/templates/reference-list/reference-list.meta-field.html.twig' with {
+    lbl: 'Tipo de programa:',
+    fld: content.field_program_type,
+    fullWidth: true,
+  } %}
+{% endset %}
+
+{% include '@uswds_hrsa/templates/reference-list/reference-list.content.html.twig' with {
+  isFeatured: node.isSticky(),
+  edit_button: true,
+  isHrsaFunded: 1 == node.field_hrsa_sponsored.value,
+  isHrsaAuthored: node.field_hrsa_authored.value,
+} %}
+
+

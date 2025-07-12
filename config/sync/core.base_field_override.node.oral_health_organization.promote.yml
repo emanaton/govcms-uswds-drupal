@@ -1,0 +1,22 @@
+uuid: 5640424b-c1e4-4f30-b1bd-bb632e48154d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.oral_health_organization
+id: node.oral_health_organization.promote
+field_name: promote
+entity_type: node
+bundle: oral_health_organization
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

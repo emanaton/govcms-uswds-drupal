@@ -1,0 +1,22 @@
+uuid: fe3b3b7c-c919-4148-bdf3-04a716cb7349
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+id: node.hrsa_program_areas.sticky
+field_name: sticky
+entity_type: node
+bundle: hrsa_program_areas
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

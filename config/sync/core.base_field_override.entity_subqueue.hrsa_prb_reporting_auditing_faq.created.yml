@@ -1,0 +1,18 @@
+uuid: a6575722-96a8-48f3-a685-0c1789b5b479
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_prb_reporting_auditing_faq
+id: entity_subqueue.hrsa_prb_reporting_auditing_faq.created
+field_name: created
+entity_type: entity_subqueue
+bundle: hrsa_prb_reporting_auditing_faq
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

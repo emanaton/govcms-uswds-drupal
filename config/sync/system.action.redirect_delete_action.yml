@@ -1,0 +1,14 @@
+uuid: 3b344e48-16dc-4a85-8645-4280c42fc695
+langcode: en
+status: true
+dependencies:
+  module:
+    - redirect
+  enforced:
+    module:
+      - redirect
+id: redirect_delete_action
+label: 'Delete redirect'
+type: redirect
+plugin: redirect_delete_action
+configuration: {  }

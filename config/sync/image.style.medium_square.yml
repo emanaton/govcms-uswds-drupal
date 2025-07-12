@@ -1,0 +1,15 @@
+uuid: 70c44d58-1756-4717-80b0-bc5182c1908b
+langcode: en
+status: true
+dependencies: {  }
+name: medium_square
+label: 'Medium Square (220x220)'
+effects:
+  8f9f0d43-f910-414b-af75-1b3118e65298:
+    uuid: 8f9f0d43-f910-414b-af75-1b3118e65298
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 220
+      height: 220
+      anchor: center-center

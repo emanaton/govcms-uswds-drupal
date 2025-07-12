@@ -1,0 +1,15 @@
+<div class="grid-row grid-gap">
+  {% for row in rows %}
+    <div class="tablet:grid-col-4">
+      <article class="teaser">
+        <div class="teaser__content">
+          {{ row.content.field_hrsa_teaser_image|field_value }}
+          <h2 class="teaser__title">
+            {{ row.content.field_hrsa_teaser_title_and_link|field_value }}
+          </h2>
+          {{ row.content.body|field_value }}
+        </div>
+      </article>
+    </div>
+  {% endfor %}
+</div>

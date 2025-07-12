@@ -1,0 +1,52 @@
+uuid: c9d03972-5a9e-43fe-8092-560c0c87c7c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_views_reference.field_hrsa_title
+    - field.field.paragraph.hrsa_views_reference.field_hrsa_views_block
+    - field.field.paragraph.hrsa_views_reference.field_paragraph_style
+    - field.field.paragraph.hrsa_views_reference.field_title_element
+    - paragraphs.paragraphs_type.hrsa_views_reference
+  module:
+    - uswds_hrsa_module
+    - viewsreference
+id: paragraph.hrsa_views_reference.default
+targetEntityType: paragraph
+bundle: hrsa_views_reference
+mode: default
+content:
+  field_hrsa_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_hrsa_views_block:
+    type: viewsreference_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_paragraph_style:
+    type: uswds_hrsa_paragrahh_style_radio_widget
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_title_element:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

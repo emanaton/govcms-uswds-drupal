@@ -1,0 +1,52 @@
+uuid: 7fae7a29-816c-4be9-962d-91ebd84c8937
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_media_file_1
+    - media.type.archive
+  module:
+    - content_translation
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: '[date:custom:Y]-[date:custom:m]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    redirect: false
+    retroactive_update: false
+    active_updating: false
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
+id: media.archive.field_media_file_1
+field_name: field_media_file_1
+entity_type: media
+bundle: archive
+label: File
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'zip rar 7z'
+  max_filesize: ''
+  description_field: false
+field_type: file

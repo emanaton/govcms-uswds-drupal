@@ -1,0 +1,18 @@
+uuid: 575d59aa-2397-4145-b099-ec366f4d658b
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.program_types
+id: taxonomy_term.program_types.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: program_types
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

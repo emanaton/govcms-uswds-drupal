@@ -1,0 +1,22 @@
+uuid: 63588ac9-ad3e-4c60-99a8-0af8d8e8833c
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.organization_charts
+id: taxonomy_term.organization_charts.status
+field_name: status
+entity_type: taxonomy_term
+bundle: organization_charts
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

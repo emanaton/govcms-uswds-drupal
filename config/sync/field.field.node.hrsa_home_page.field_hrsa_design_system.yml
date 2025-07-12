@@ -1,0 +1,39 @@
+uuid: 1e8a4d48-3f08-46e7-a842-a0718b48dc0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_design_system
+    - node.type.hrsa_home_page
+    - taxonomy.vocabulary.hrsa_design_systems
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 1
+      button_edit: 1
+    icons:
+      icon_add: 2
+      icon_edit: 2
+id: node.hrsa_home_page.field_hrsa_design_system
+field_name: field_hrsa_design_system
+entity_type: node
+bundle: hrsa_home_page
+label: Tag
+description: 'Design System entity queue content will display this badge on the frontend.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      hrsa_design_systems: hrsa_design_systems
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,22 @@
+uuid: db9be995-d628-4cde-8b7c-7dcbe70d8b53
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.oral_health_featured_blocks
+id: entity_subqueue.oral_health_featured_blocks.status
+field_name: status
+entity_type: entity_subqueue
+bundle: oral_health_featured_blocks
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

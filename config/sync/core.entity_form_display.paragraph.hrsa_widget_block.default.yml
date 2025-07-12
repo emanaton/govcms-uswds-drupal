@@ -1,0 +1,28 @@
+uuid: aa764409-f409-4c05-8774-b1acd78d6d24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_widget_block.field_widget
+    - paragraphs.paragraphs_type.hrsa_widget_block
+_core:
+  default_config_hash: obitJh42mMWoMRouWy7gjTJaw1lXyWuj9PgZDf-TFvM
+id: paragraph.hrsa_widget_block.default
+targetEntityType: paragraph
+bundle: hrsa_widget_block
+mode: default
+content:
+  field_widget:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

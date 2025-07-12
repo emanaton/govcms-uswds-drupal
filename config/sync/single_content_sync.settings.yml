@@ -1,0 +1,10 @@
+allowed_entity_types:
+  block_content: {  }
+  config_pages: {  }
+  media: {  }
+  menu_link_content: {  }
+  node: {  }
+  redirect: {  }
+  sitewide_alert: {  }
+  taxonomy_term: {  }
+site_uuid_check: true

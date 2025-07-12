@@ -1,0 +1,18 @@
+uuid: c91566ad-0a39-4f45-9d60-9201755277ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.prb_info_faq
+id: entity_subqueue.prb_info_faq.created
+field_name: created
+entity_type: entity_subqueue
+bundle: prb_info_faq
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

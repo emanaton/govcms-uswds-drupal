@@ -1,0 +1,8 @@
+uuid: fdd4f352-b43c-45da-a01e-2110da16b179
+langcode: zxx
+status: true
+dependencies: {  }
+id: account
+label: 'User account menu'
+description: 'Links related to the active user account'
+locked: true

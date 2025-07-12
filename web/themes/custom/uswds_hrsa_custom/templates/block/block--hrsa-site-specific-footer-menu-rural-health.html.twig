@@ -1,0 +1,19 @@
+{%
+  set classes = [
+    'block',
+    'block--' ~ derivative_plugin_id|clean_class,
+  ]
+%}
+{% set heading_id = attributes.id ~ '-menu'|clean_id %}
+<nav role="navigation" aria-labelledby="{{ heading_id }}"{{ attributes.addClass(classes)|without('role', 'aria-labelledby') }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes.setAttribute('id', heading_id).addClass('block__title') }}>{{ configuration.label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  <div class="block__content">
+    {% block content %}
+      {{ content }}
+    {% endblock %}
+  </div>
+</nav>

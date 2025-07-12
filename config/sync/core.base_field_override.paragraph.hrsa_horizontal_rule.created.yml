@@ -1,0 +1,18 @@
+uuid: 0f37a6a8-616c-4868-aec0-8b02b90c478d
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_horizontal_rule
+id: paragraph.hrsa_horizontal_rule.created
+field_name: created
+entity_type: paragraph
+bundle: hrsa_horizontal_rule
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

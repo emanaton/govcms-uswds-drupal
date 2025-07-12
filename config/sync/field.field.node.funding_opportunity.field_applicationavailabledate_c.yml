@@ -1,0 +1,25 @@
+uuid: fca91e7b-8708-486f-8555-67f15e796092
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_applicationavailabledate_c
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: x7O6H3WtEfC7VNzpLD173uuTF4HlnVqbwImLe7sMScs
+id: node.funding_opportunity.field_applicationavailabledate_c
+field_name: field_applicationavailabledate_c
+entity_type: node
+bundle: funding_opportunity
+label: 'Application Available Date Override'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

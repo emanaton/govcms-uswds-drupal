@@ -1,0 +1,19 @@
+uuid: d0577bf3-3690-4fac-a369-b6d211d6d9ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_pinned_tweet_block
+    - field.storage.block_content.field_tweet_id
+id: block_content.hrsa_pinned_tweet_block.field_tweet_id
+field_name: field_tweet_id
+entity_type: block_content
+bundle: hrsa_pinned_tweet_block
+label: 'Tweet Id'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

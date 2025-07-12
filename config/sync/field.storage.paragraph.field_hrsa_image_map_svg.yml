@@ -1,0 +1,28 @@
+uuid: e6cc7e89-5131-4412-b2d5-87d06bda4128
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+    - paragraphs
+    - svg_image_field
+id: paragraph.field_hrsa_image_map_svg
+field_name: field_hrsa_image_map_svg
+entity_type: paragraph
+type: svg_image_field
+settings:
+  target_type: file
+  display_field: false
+  display_default: false
+  uri_scheme: public
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+module: svg_image_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

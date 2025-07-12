@@ -1,0 +1,16 @@
+// make sure sort arrow doesn't break line
+table.views-table {
+  .views-field-field-opa-audit-state {
+    a {
+      white-space: nowrap;
+    }
+  }
+
+  details {
+    font-weight: normal;
+    summary {
+      @include typeset-link;
+      cursor: pointer;
+    }
+  }
+}

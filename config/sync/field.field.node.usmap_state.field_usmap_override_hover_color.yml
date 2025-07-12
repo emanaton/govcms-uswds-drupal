@@ -1,0 +1,24 @@
+uuid: e942d7cd-cb77-40a0-9914-b9e301917cfd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_override_hover_color
+    - node.type.usmap_state
+  module:
+    - color_field
+_core:
+  default_config_hash: R6Q4miiOz1eBPl1ST8x2IlKbCnARkZrqQpj-mJpJ3-c
+id: node.usmap_state.field_usmap_override_hover_color
+field_name: field_usmap_override_hover_color
+entity_type: node
+bundle: usmap_state
+label: 'Hover Color'
+description: 'Set the hover color to use for this state as a hex value (e.g. "#FF11AA"); if not set, then the default color on the parent map node will be used.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

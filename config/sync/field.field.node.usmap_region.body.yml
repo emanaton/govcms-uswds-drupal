@@ -1,0 +1,26 @@
+uuid: f9df76ef-9c2b-4f60-8e8d-ae4bc4563106
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.usmap_region
+  module:
+    - text
+_core:
+  default_config_hash: rJp9RilBsRDkneO25xhP4bMT-4RbJolwFFSPqIIa3fA
+id: node.usmap_region.body
+field_name: body
+entity_type: node
+bundle: usmap_region
+label: 'Region Page Text'
+description: 'Text/body to display on the Region node page. '
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

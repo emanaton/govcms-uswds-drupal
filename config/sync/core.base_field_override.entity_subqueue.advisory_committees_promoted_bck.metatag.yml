@@ -1,0 +1,20 @@
+uuid: a4c4d0c6-6fbd-4229-a0f3-1c91b983e5f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.advisory_committees_promoted_bck
+  module:
+    - metatag
+id: entity_subqueue.advisory_committees_promoted_bck.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: advisory_committees_promoted_bck
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

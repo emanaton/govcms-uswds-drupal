@@ -1,0 +1,22 @@
+uuid: b0ae5973-0588-407a-8d5c-64c9e35bf17a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_design_system_desc
+    - node.type.hrsa_main_landing_page
+  module:
+    - text
+id: node.hrsa_main_landing_page.field_hrsa_design_system_desc
+field_name: field_hrsa_design_system_desc
+entity_type: node
+bundle: hrsa_main_landing_page
+label: Description
+description: 'This text will appear on the entity queue this content is added to.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

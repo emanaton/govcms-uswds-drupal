@@ -1,0 +1,18 @@
+uuid: 894bf6b7-9efa-484c-a22e-776875477fdf
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_grants_ffr_pms_faqs
+id: entity_subqueue.hrsa_grants_ffr_pms_faqs.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: hrsa_grants_ffr_pms_faqs
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

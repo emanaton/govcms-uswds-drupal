@@ -1,0 +1,28 @@
+uuid: 5bc3e67b-b562-4044-9715-772912bd0dec
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_highlighted_text
+    - filter.format.full_html
+    - filter.format.plain_text
+    - filter.format.restricted_text
+    - paragraphs.paragraphs_type.hrsa_hero
+  module:
+    - text
+id: paragraph.hrsa_hero.field_highlighted_text
+field_name: field_highlighted_text
+entity_type: paragraph
+bundle: hrsa_hero
+label: 'Highlighted text'
+description: 'Display at the bottom of the hero.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+    - restricted_text
+    - plain_text
+field_type: text_long

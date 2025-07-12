@@ -1,0 +1,77 @@
+uuid: 03420a4b-df62-4665-9b35-9267f9af99f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser_no_image
+    - field.field.node.blog.body
+    - field.field.node.blog.field_authors_4
+    - field.field.node.blog.field_bureau
+    - field.field.node.blog.field_hrsa_date_last_reviewed
+    - field.field.node.blog.field_hrsa_design_system
+    - field.field.node.blog.field_hrsa_design_system_desc
+    - field.field.node.blog.field_hrsa_meta_tags
+    - field.field.node.blog.field_hrsa_translated_nodes
+    - field.field.node.blog.field_topics_4
+    - node.type.blog
+  module:
+    - fences
+    - text
+    - user
+id: node.blog.teaser_no_image
+targetEntityType: node
+bundle: blog
+mode: teaser_no_image
+content:
+  body:
+    type: text_trimmed
+    label: hidden
+    settings:
+      trim_length: 160
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_topics_4:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: 'resource-teaser__tag usa-tag'
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+hidden:
+  addtoany: true
+  field_authors_4: true
+  field_bureau: true
+  field_hrsa_date_last_reviewed: true
+  field_hrsa_design_system: true
+  field_hrsa_design_system_desc: true
+  field_hrsa_meta_tags: true
+  field_hrsa_translated_nodes: true
+  footnotes_group: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

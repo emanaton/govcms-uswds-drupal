@@ -1,0 +1,18 @@
+uuid: 7da60846-5d93-4712-8f8e-99776af1220e
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_featured_content_boxes
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.hrsa_featured_content_boxes
+target_entity_type_id: paragraph
+target_bundle: hrsa_featured_content_boxes
+default_langcode: site_default
+language_alterable: false

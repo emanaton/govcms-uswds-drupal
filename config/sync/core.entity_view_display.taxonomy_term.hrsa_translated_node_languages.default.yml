@@ -1,0 +1,33 @@
+uuid: 67173e48-7dda-437e-844b-a4f7d4a58f25
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_translated_node_languages
+  module:
+    - fences
+    - text
+id: taxonomy_term.hrsa_translated_node_languages.default
+targetEntityType: taxonomy_term
+bundle: hrsa_translated_node_languages
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

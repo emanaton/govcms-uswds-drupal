@@ -1,0 +1,11 @@
+uuid: fcf14f5f-9934-407f-a8eb-b1c5f6f7e134
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user_cancel_user_action
+label: 'Cancel the selected user account(s)'
+type: user
+plugin: user_cancel_user_action
+configuration: {  }

@@ -1,0 +1,35 @@
+uuid: 2eb837e9-52a9-44ad-a3cd-695ee2bc8d24
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: a5X0O3lCU3CgB1-3dOEfrno7XaE3tjU3OC0JY_GBeKQ
+id: node.field_usmap_default_click_action
+field_name: field_usmap_default_click_action
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: none
+      label: None
+    -
+      value: link
+      label: Link
+    -
+      value: file
+      label: File
+    -
+      value: body
+      label: 'Page Text'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,25 @@
+uuid: 5d1053df-4c39-45bd-8c9d-d53e4941a034
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: explore_provider_relief
+label: 'Explore - Provider Relief'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: block_content
+  handler: 'default:node'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

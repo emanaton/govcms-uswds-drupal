@@ -1,0 +1,20 @@
+uuid: bcdc970c-b313-489a-9943-047ff49139cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.svg
+id: media.svg.name
+field_name: name
+entity_type: media
+bundle: svg
+label: Name
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: string

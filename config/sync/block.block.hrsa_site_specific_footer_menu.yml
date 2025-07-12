@@ -1,0 +1,47 @@
+uuid: 3de85651-7004-4173-8d3e-86b43afd3b34
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.site-specific-footer-menu
+  module:
+    - menu_block
+    - system
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa_custom
+id: hrsa_site_specific_footer_menu
+theme: uswds_hrsa_custom
+region: footer
+weight: -11
+provider: null
+plugin: 'menu_block:site-specific-footer-menu'
+settings:
+  id: 'menu_block:site-specific-footer-menu'
+  label: 'About HRSA'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 2
+  expand_all_items: false
+  parent: 'site-specific-footer-menu:'
+  suggestion: site_specific_footer_menu
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/rural-health*'
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: hrsa_site_specific_footer_menu
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

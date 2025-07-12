@@ -1,0 +1,8 @@
+uuid: 8ef7cac3-dcb4-48d0-9b85-877e8c1c317d
+langcode: zxx
+status: true
+dependencies: {  }
+id: design-foundation
+label: 'Side menu - Design Foundation'
+description: ' Side Menu for Design Foundation page(s)'
+locked: false

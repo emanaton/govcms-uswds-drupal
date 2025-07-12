@@ -1,0 +1,22 @@
+uuid: 60c74bc8-e5c2-4249-b571-25c5c139f1be
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_author
+id: node.blog_author.sticky
+field_name: sticky
+entity_type: node
+bundle: blog_author
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

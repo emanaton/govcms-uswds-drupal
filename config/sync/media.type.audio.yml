@@ -1,0 +1,15 @@
+uuid: 2a0b88a6-cb87-4300-b84a-595df4b2d25c
+langcode: en
+status: true
+dependencies: {  }
+id: audio
+label: Audio
+description: 'Radio or other audio file'
+source: audio_file
+queue_thumbnail_downloads: false
+new_revision: true
+source_configuration:
+  source_field: field_media_file
+field_map:
+  mimetype: field_hrsa_media_mime_type
+  filesize: field_hrsa_media_file_size

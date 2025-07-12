@@ -1,0 +1,24 @@
+uuid: 4a0a2ba8-4f0f-40d5-a5f1-35ca39fbd308
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - node_revision_delete
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - side-menu---oral-health-spanish
+    parent: 'side-menu---oral-health-spanish:'
+    link_enabled: false
+  node_revision_delete:
+    minimum_revisions_to_keep: 30
+    minimum_age_to_delete: 6
+    when_to_delete: 1
+name: 'Program Areas'
+type: hrsa_program_areas
+description: 'Program Areas that appear on the homepage and sortable by content editors via Entity Queue'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,23 @@
+uuid: f801d01d-8c5c-4290-945e-6c369070f2f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.office_type
+    - taxonomy.vocabulary.organization_charts
+  module:
+    - options
+id: taxonomy_term.organization_charts.office_type
+field_name: office_type
+entity_type: taxonomy_term
+bundle: organization_charts
+label: 'Office Type'
+description: 'Typically, this will be set to Bureau Office for the top level, then Division or Section for the next level, and Direct Report for third level items.'
+required: true
+translatable: true
+default_value:
+  -
+    value: bureau
+default_value_callback: ''
+settings: {  }
+field_type: list_string

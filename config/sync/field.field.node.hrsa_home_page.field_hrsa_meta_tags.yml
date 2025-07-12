@@ -1,0 +1,21 @@
+uuid: 9015d9e8-13cf-4b0f-974d-98e3e46762a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_meta_tags
+    - node.type.hrsa_home_page
+  module:
+    - metatag
+id: node.hrsa_home_page.field_hrsa_meta_tags
+field_name: field_hrsa_meta_tags
+entity_type: node
+bundle: hrsa_home_page
+label: 'Meta Tags'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

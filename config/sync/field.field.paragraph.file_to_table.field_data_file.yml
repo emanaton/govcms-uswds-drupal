@@ -1,0 +1,52 @@
+uuid: 0b3ba16a-5225-4348-93c5-5466f8eabed0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_data_file
+    - paragraphs.paragraphs_type.file_to_table
+  module:
+    - content_translation
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: 'hrsa/file_to_table/[date:custom:Y]-[date:custom:m]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    redirect: false
+    retroactive_update: false
+    active_updating: false
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
+id: paragraph.file_to_table.field_data_file
+field_name: field_data_file
+entity_type: paragraph
+bundle: file_to_table
+label: 'Data File'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: json
+  max_filesize: ''
+  description_field: false
+field_type: file

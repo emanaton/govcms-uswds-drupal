@@ -1,0 +1,26 @@
+uuid: cc11ffcb-9292-4c68-b242-2b2272a76d63
+langcode: en
+status: true
+dependencies: {  }
+id: member
+label: 'Member profile'
+description: 'Configuration for site members'
+conf:
+  extensions: 'bmp jpg jpeg png gif pdf doc docx txt xls xlsx ppt pptx json js csv xml zip ics svg'
+  maxsize: 0.0
+  quota: 0.0
+  maxwidth: 0
+  maxheight: 0
+  replace: 1
+  thumbnail_style: thumbnail
+  thumbnail_grid_style: false
+  ignore_usage: false
+  folders:
+    -
+      path: hrsa
+      permissions:
+        all: true
+    -
+      path: images
+      permissions:
+        all: true

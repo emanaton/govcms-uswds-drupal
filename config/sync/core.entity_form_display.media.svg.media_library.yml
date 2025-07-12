@@ -1,0 +1,38 @@
+uuid: 4779f71e-eec2-4212-b852-5470c1592852
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.svg.field_file_size
+    - field.field.media.svg.field_media_svg
+    - field.field.media.svg.field_mime_type
+    - media.type.svg
+id: media.svg.media_library
+targetEntityType: media
+bundle: svg
+mode: media_library
+content:
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_file_size: true
+  field_media_svg: true
+  field_mime_type: true
+  name: true
+  path: true
+  replace_file: true
+  simple_sitemap: true
+  status: true
+  uid: true

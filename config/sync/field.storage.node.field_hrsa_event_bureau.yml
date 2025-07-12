@@ -1,0 +1,22 @@
+uuid: 13b5af40-ea6c-4389-9aee-41aa4bbe204f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: djEMGOc0lnBy0UXlEdKlZn1O0qWNBTFMGqu25FA4f-o
+id: node.field_hrsa_event_bureau
+field_name: field_hrsa_event_bureau
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

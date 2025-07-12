@@ -1,0 +1,100 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a org chart.
+ *
+ * Available variables:
+ * - items: A nested list of org chart items. Each org chart item contains:
+ *   - attributes: HTML attributes for the org chart item.
+ *   - children: The org chart item child items.
+ *   - weight: The org chart link title.
+ *
+ * @ingroup themeable
+ */
+#}
+
+{% import _self as orgchart %}
+
+{#
+We call a macro which calls itself to render the full tree.
+@see https://twig.symfony.com/doc/1.x/tags/macro.html
+#}
+{{ orgchart.oc_chart(oc_chart, 0) }}
+
+{% macro oc_chart(items, oc_level) %}
+  {% import _self as orgchart %}
+  {% for item in items %}
+
+    {% if oc_level > 0 %}
+      <li>
+    {% endif %}
+    {% if item.type == 'wrapper' %}
+      <div{{ item.attributes }} aria-hidden="true">
+        {{ orgchart.oc_chart(item.children, 0) }}
+      </div>
+    {% endif %}
+
+    {% if item.type == 'grid' %}
+      <ol{{ item.attributes }}>
+        {{ orgchart.oc_chart(item.children, oc_level + 1) }}
+      </ol>
+    {% endif %}
+
+    {% if item.type == 'office' %}
+      <div{{ item.attributes }}>
+         <span class="org-chart__name">
+        {% if item.url %}
+          <a href="{{ item.url }}">{{ item.name }}</a>
+        {% else %}
+          {{ item.name }}
+        {% endif %}
+        </span>
+
+        {% if item.description %}
+          <span class="org-chart__description">{{ item.description|raw }}</span>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    {% if oc_level > 0 %}
+      </li>
+    {% endif %}
+
+  {% endfor %}
+{% endmacro %}
+
+{#
+We call a macro which calls itself to render the full tree.
+@see https://twig.symfony.com/doc/1.x/tags/macro.html
+#}
+{{ orgchart.oc_list(oc_list, attributes, 0) }}
+
+{% macro oc_list(items, attributes, oc_level) %}
+  {% import _self as orgchart %}
+  {% if items %}
+    {% if oc_level == 0 %}
+      <ul{{ attributes.addClass('hrsa-oc-level-' ~ oc_level) }}>
+    {% else %}
+      <ul class="{{ 'hrsa-oc-level-' ~ oc_level }}">
+    {% endif %}
+    {% for item in items %}
+      <li{{ item.attributes.addClass('hrsa-oc-level-' ~ oc_level) }}>
+        <span class="org-chart__name">
+          {% if item.url %}
+            <a href="{{ item.url }}">{{ item.name }}</a>
+          {% else %}
+            {{ item.name }}
+          {% endif %}
+        </span>
+{# Removing for now       <span class="org-chart__office-type">({{ item.office_type }})</span>#}
+        {% if item.description %}
+          <span class="org-chart__description">{{ item.description|raw }}</span>
+        {% endif %}
+        {% if item.children %}
+          {{ orgchart.oc_list(item.children, attributes, oc_level + 1) }}
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+{% endmacro %}

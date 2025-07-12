@@ -1,0 +1,16 @@
+uuid: efed2b04-a94d-4507-9786-1a221ddd81ec
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_event_type
+_core:
+  default_config_hash: 2I9Sb9NvT2EYYgtUYfjHynYCELp1p2RpxejiqtL2vQ4
+id: taxonomy_vocabulary_hrsa_event_type
+entity_type_id: taxonomy_vocabulary
+entity_id: hrsa_event_type
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

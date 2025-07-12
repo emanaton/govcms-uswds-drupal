@@ -1,0 +1,24 @@
+uuid: 32403258-d0c3-4199-b21d-54445bc23480
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_override_lhvr_color
+    - node.type.usmap_state
+  module:
+    - color_field
+_core:
+  default_config_hash: LvzPyMakbTlE_YlqSg7SkwBBE8GJau0N_xBJJS76C_Y
+id: node.usmap_state.field_usmap_override_lhvr_color
+field_name: field_usmap_override_lhvr_color
+entity_type: node
+bundle: usmap_state
+label: 'State Label Hover Color'
+description: 'Set the color to use for this state''s label on hover as a hex value (e.g. "#FF11AA"); if not set, then the default black or white label color will be used (depending on the luminosity of Hover Color).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

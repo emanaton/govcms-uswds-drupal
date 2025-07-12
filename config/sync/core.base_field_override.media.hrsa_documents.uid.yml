@@ -1,0 +1,20 @@
+uuid: 53521c93-5099-4be5-84e9-b261237536c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.hrsa_documents
+id: media.hrsa_documents.uid
+field_name: uid
+entity_type: media
+bundle: hrsa_documents
+label: 'Authored by'
+description: 'The user ID of the author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

@@ -1,0 +1,78 @@
+.resource-teaser {
+  @include u-border-top(1px, 'base');
+  @include u-padding-top(4);
+  position: relative;
+  z-index: 1;
+
+  .field--name-field-hrsa-authors {
+    @include u-font-weight(bold);
+  }
+}
+
+.resource-teaser__media {
+  @include u-margin-right(4);
+  float: left;
+  margin-bottom: 0;
+  width: 150px;
+}
+
+.resource-teaser__title {
+  @include h3;
+  clear: none;
+  margin-top: 0;
+  a {
+    text-decoration: none;
+    &:visited {
+      color: color($theme-link-color);
+    }
+    &:hover, &:focus {
+      color: color($theme-link-hover-color);
+    }
+  }
+}
+
+.resource-teaser__content {
+  > * {
+    &:last-child {
+      @include u-margin-bottom(0);
+    }
+  }
+}
+
+.resource-teaser__sticky {
+  @include u-padding-x(4);
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.resource-teaser__tags {
+  display: flex;
+  position: absolute;
+  right: 0;
+  top: 0;
+  * {
+    margin: 0;
+    + * {
+      @include u-margin-left(2);
+    }
+  }
+}
+
+.resource-teaser__meta {
+  font-size: 0.8em;
+  margin-bottom: 1rem;
+  span + span {
+    margin-left: 0.5em;
+  }
+  a {
+    text-transform: uppercase;
+  }
+}
+
+.resource-teaser__tag.usa-tag {
+  background: color($theme-color-primary-lighter);
+  color: color($theme-link-color);
+  display: inline-block;
+  text-transform: none;
+}

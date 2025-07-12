@@ -1,0 +1,15 @@
+uuid: 4a96b7a5-4a1e-4276-8c9a-58d2df7ee1be
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+  enforced:
+    module:
+      - node
+      - diff
+id: node.diff
+label: 'Revision comparison'
+description: ''
+targetEntityType: node
+cache: true

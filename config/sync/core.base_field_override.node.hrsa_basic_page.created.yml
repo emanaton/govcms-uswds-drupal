@@ -1,0 +1,18 @@
+uuid: c4fe7720-4217-4189-9605-5bb986b24b54
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_basic_page
+id: node.hrsa_basic_page.created
+field_name: created
+entity_type: node
+bundle: hrsa_basic_page
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

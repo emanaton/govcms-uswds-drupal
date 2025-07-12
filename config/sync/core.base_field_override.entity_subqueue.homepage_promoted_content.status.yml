@@ -1,0 +1,22 @@
+uuid: b0f1d37d-ef39-4d8c-ada8-2f689cd963c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_promoted_content
+id: entity_subqueue.homepage_promoted_content.status
+field_name: status
+entity_type: entity_subqueue
+bundle: homepage_promoted_content
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

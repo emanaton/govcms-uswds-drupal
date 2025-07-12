@@ -1,0 +1,21 @@
+uuid: 6b1bac73-40aa-4eb2-8937-92bb0ff854f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.resource_type
+  module:
+    - text
+id: taxonomy_term.resource_type.description
+field_name: description
+entity_type: taxonomy_term
+bundle: resource_type
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

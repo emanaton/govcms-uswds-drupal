@@ -1,0 +1,9 @@
+purgers:
+  -
+    instance_id: 249939ac57
+    plugin_id: akamai
+    order_index: 2
+  -
+    instance_id: 31336d424f
+    plugin_id: akamai_tag
+    order_index: 3

@@ -1,0 +1,18 @@
+uuid: 906f2a95-3fba-4fda-a585-4abd302f8b75
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.cicp_faqs
+id: entity_subqueue.cicp_faqs.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: cicp_faqs
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

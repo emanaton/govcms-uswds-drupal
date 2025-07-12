@@ -1,0 +1,14 @@
+name: HRSA Funding Opportunities
+type: module
+description: HRSA Funding Opportunities content type and import.
+package: HRSA
+version: '2.0.0'
+core_version_requirement: ^8 || ^9 || ^10
+configure: hrsa_fo.settings_form
+dependencies:
+  - drupal:feeds
+  - drupal:feeds_ex
+  - drupal:feeds_tamper
+  - drupal:search_api
+  - drupal:search_api_db
+  - hrsa:hrsa_bureaus

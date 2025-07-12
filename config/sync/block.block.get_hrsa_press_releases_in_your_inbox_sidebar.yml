@@ -1,0 +1,41 @@
+uuid: 3e0cc875-62d8-42c9-be9f-99bed0935b2a
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:hrsa_structural_block:289ec86b-d3d0-4875-87a6-2fc9219e36ae'
+  module:
+    - block_content
+    - system
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa_custom
+id: get_hrsa_press_releases_in_your_inbox_sidebar
+theme: uswds_hrsa_custom
+region: sidebar_first
+weight: -18
+provider: null
+plugin: 'block_content:289ec86b-d3d0-4875-87a6-2fc9219e36ae'
+settings:
+  id: 'block_content:289ec86b-d3d0-4875-87a6-2fc9219e36ae'
+  label: 'Get HRSA Press Releases In Your Inbox'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/about/news/press-releases?*\r\n/about/news/press-releases\r\n/about/news/press-releases/2030\r\n/about/news/press-releases/2029\r\n/about/news/press-releases/2028\r\n/about/news/press-releases/2027\r\n/about/news/press-releases/2026\r\n/about/news/press-releases/2025\r\n/about/news/press-releases/2024\r\n/about/news/press-releases/2023\r\n/about/news/press-releases/2022\r\n/about/news/press-releases/2021\r\n/about/news/press-releases/2020\r\n/about/news/press-releases/2019\r\n/about/news/press-releases/archive"
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: get_hrsa_press_releases_in_your_inbox_sidebar
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

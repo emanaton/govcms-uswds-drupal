@@ -1,0 +1,6 @@
+name: hrsa_blog_block
+description: Creates a page showing "hrsa_blog_block".
+package: Custom
+
+type: module
+core_version_requirement: ^9.4 || ^10

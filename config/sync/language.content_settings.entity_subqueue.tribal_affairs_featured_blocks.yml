@@ -1,0 +1,18 @@
+uuid: bb9e25f5-223c-4fb3-9b88-e96cb0a2a7a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.tribal_affairs_featured_blocks
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: entity_subqueue.tribal_affairs_featured_blocks
+target_entity_type_id: entity_subqueue
+target_bundle: tribal_affairs_featured_blocks
+default_langcode: site_default
+language_alterable: false

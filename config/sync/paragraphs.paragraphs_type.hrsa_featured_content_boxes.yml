@@ -1,0 +1,10 @@
+uuid: 83e7d89c-594f-4506-98a1-b48895709114
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_featured_content_boxes
+label: 'HRSA Featured Content Boxes'
+icon_uuid: null
+icon_default: null
+description: 'Grid of Featured Content Boxes with the option to highlight with a simple blue or yellow background color.'
+behavior_plugins: {  }

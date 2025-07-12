@@ -1,0 +1,19 @@
+uuid: d77642eb-f8e1-4f31-8c11-939472a44f1b
+langcode: en
+status: true
+dependencies: {  }
+id: prod
+label: 'Production Configuration'
+description: ''
+weight: 0
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/prod
+module:
+  google_tag: 0
+theme: {  }
+complete_list: {  }
+partial_list:
+  - system.logging
+  - system.performance

@@ -1,0 +1,6 @@
+hrsa_fo.settings_form:
+  title: HRSA Funding Opportunities
+  description: Configure HRSA Funding Opportunities.
+  parent: system.admin_config_services
+  route_name: hrsa_fo.settings_form
+  weight: 10

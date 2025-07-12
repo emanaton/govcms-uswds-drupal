@@ -1,0 +1,27 @@
+uuid: 0766a71f-448d-4e55-a354-e7c7594dda2a
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: homepage_two_promoted_blocks
+label: 'Homepage Two Promoted Blocks'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: block_content
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      hrsa_featured_block: hrsa_featured_block
+      hrsa_pinned_tweet_block: hrsa_pinned_tweet_block
+    sort:
+      field: changed
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: hrsa_featured_block
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

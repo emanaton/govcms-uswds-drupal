@@ -1,0 +1,10 @@
+uuid: fc951978-1734-4477-b512-0152b9657ad5
+langcode: en
+status: true
+dependencies: {  }
+id: taxonomy_term
+label: 'Taxonomy term'
+tags:
+  canonical_url: '[term:url]'
+  description: '[term:description]'
+  title: '[term:name] | [site:name]'

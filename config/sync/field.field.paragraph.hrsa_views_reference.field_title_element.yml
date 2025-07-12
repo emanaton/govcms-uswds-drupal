@@ -1,0 +1,23 @@
+uuid: 0bcfd060-35c8-4a27-b86d-111b5dab5a0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title_element
+    - paragraphs.paragraphs_type.hrsa_views_reference
+  module:
+    - options
+id: paragraph.hrsa_views_reference.field_title_element
+field_name: field_title_element
+entity_type: paragraph
+bundle: hrsa_views_reference
+label: 'Title Element'
+description: 'If a title is entered, then this will be its element type.'
+required: false
+translatable: true
+default_value:
+  -
+    value: h2
+default_value_callback: ''
+settings: {  }
+field_type: list_string

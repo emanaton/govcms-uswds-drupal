@@ -1,0 +1,11 @@
+uuid: 37476862-0d63-495c-9994-6f12145f4f35
+langcode: en
+status: false
+dependencies:
+  module:
+    - user
+id: user.full
+label: 'User account'
+description: ''
+targetEntityType: user
+cache: true

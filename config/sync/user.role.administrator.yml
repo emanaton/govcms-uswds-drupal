@@ -1,0 +1,9 @@
+uuid: ed633268-493e-48cc-ac4a-d229a64ed046
+langcode: en
+status: true
+dependencies: {  }
+id: administrator
+label: Administrator
+weight: 2
+is_admin: true
+permissions: {  }

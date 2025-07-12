@@ -1,0 +1,30 @@
+uuid: 64c15e3c-290e-42ae-9d32-94349396ad4d
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.reference_list
+    - field.field.node.logo.body
+    - field.field.node.logo.field_archive
+    - field.field.node.logo.field_display_image
+    - field.field.node.logo.field_logo_svg
+    - field.field.node.logo.field_media_image
+    - node.type.logo
+  module:
+    - user
+id: node.logo.reference_list
+targetEntityType: node
+bundle: logo
+mode: reference_list
+content: {  }
+hidden:
+  addtoany: true
+  body: true
+  field_archive: true
+  field_display_image: true
+  field_logo_svg: true
+  field_media_image: true
+  footnotes_group: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

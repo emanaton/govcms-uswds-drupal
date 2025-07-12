@@ -1,0 +1,656 @@
+uuid: ea62e96e-2767-4e03-bd88-242b389b7fe2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.usmap_region.body
+    - field.field.node.usmap_region.field_hrsa_date_last_reviewed
+    - field.field.node.usmap_region.field_usmap_auto_label_color
+    - field.field.node.usmap_region.field_usmap_auto_rgn_lbl_color
+    - field.field.node.usmap_region.field_usmap_default_click_action
+    - field.field.node.usmap_region.field_usmap_display_label
+    - field.field.node.usmap_region.field_usmap_file
+    - field.field.node.usmap_region.field_usmap_hover_text
+    - field.field.node.usmap_region.field_usmap_label_x
+    - field.field.node.usmap_region.field_usmap_label_y
+    - field.field.node.usmap_region.field_usmap_legend_text
+    - field.field.node.usmap_region.field_usmap_link
+    - field.field.node.usmap_region.field_usmap_override_hover_color
+    - field.field.node.usmap_region.field_usmap_override_label_color
+    - field.field.node.usmap_region.field_usmap_override_lhvr_color
+    - field.field.node.usmap_region.field_usmap_override_map_color
+    - field.field.node.usmap_region.field_usmap_override_rl_color
+    - field.field.node.usmap_region.field_usmap_override_rlh_color
+    - field.field.node.usmap_region.field_usmap_page_title
+    - field.field.node.usmap_region.field_usmap_popup_text
+    - field.field.node.usmap_region.field_usmap_region_label
+    - field.field.node.usmap_region.field_usmap_region_title
+    - field.field.node.usmap_region.field_usmap_state
+    - field.field.node.usmap_region.field_usmap_states
+    - node.type.usmap_region
+  module:
+    - color_field
+    - conditional_fields
+    - content_moderation
+    - datetime
+    - field_group
+    - file
+    - imce
+    - link
+    - path
+    - text
+third_party_settings:
+  field_group:
+    group_usmap_region_id:
+      children:
+        - field_usmap_states
+        - field_usmap_region_label
+        - field_usmap_display_label
+        - field_usmap_label_x
+        - field_usmap_label_y
+      label: 'Region ID'
+      region: content
+      parent_name: ''
+      weight: 1
+      format_type: fieldset
+      format_settings:
+        classes: 'group-usmap-region-id field-group-fieldset'
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_usmap_region_colors:
+      children:
+        - field_usmap_override_map_color
+        - field_usmap_override_hover_color
+        - group_usmap_region_label_colors
+        - group_usmap_auto_rgn_lbl_color
+      label: Colors
+      region: content
+      parent_name: ''
+      weight: 6
+      format_type: fieldset
+      format_settings:
+        classes: 'group-usmap-region-colors field-group-fieldset'
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_usmap_region_label_colors:
+      children:
+        - field_usmap_auto_label_color
+        - field_usmap_override_label_color
+        - field_usmap_override_lhvr_color
+      label: 'State Label Colors'
+      region: content
+      parent_name: group_usmap_region_colors
+      weight: 8
+      format_type: fieldset
+      format_settings:
+        classes: 'group-usmap-region-label-colors field-group-fieldset'
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_usmap_auto_rgn_lbl_color:
+      children:
+        - field_usmap_auto_rgn_lbl_color
+        - field_usmap_override_rl_color
+        - field_usmap_override_rlh_color
+      label: 'Region Label Colors'
+      region: content
+      parent_name: group_usmap_region_colors
+      weight: 10
+      format_type: fieldset
+      format_settings:
+        classes: 'group-usmap-auto-rgn-lbl-color field-group-fieldset'
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_usmap_region_click:
+      children:
+        - field_usmap_default_click_action
+        - field_usmap_link
+        - field_usmap_file
+        - field_usmap_page_title
+        - body
+        - field_usmap_popup_text
+      label: Click
+      region: content
+      parent_name: group_user_actions
+      weight: 8
+      format_type: fieldset
+      format_settings:
+        classes: 'group-usmap-region-click field-group-fieldset'
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_region_legend:
+      children:
+        - field_usmap_region_title
+        - field_usmap_legend_text
+      label: 'Region Legend'
+      region: content
+      parent_name: ''
+      weight: 2
+      format_type: fieldset
+      format_settings:
+        classes: field-group-fieldset
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_user_actions:
+      children:
+        - group_usmap_region_click
+        - field_usmap_hover_text
+      label: 'User Actions'
+      region: content
+      parent_name: ''
+      weight: 3
+      format_type: fieldset
+      format_settings:
+        classes: field-group-fieldset
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+_core:
+  default_config_hash: rfo5haxoL6ODTDAGdwtqUqbmZkv_wJ50F-AOWfY2fYw
+id: node.usmap_region.default
+targetEntityType: node
+bundle: usmap_region
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 12
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings:
+      conditional_fields:
+        e78b199f-6f09-44a7-822a-52da47c3939a:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_default_click_action
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: "auto\r\nbody"
+            value_form:
+              -
+                value: auto
+            effect: show
+            effect_options: {  }
+            selector: ''
+  created:
+    type: datetime_timestamp
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_date_last_reviewed:
+    type: datetime_default
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_usmap_auto_label_color:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_usmap_auto_rgn_lbl_color:
+    type: boolean_checkbox
+    weight: 26
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_usmap_default_click_action:
+    type: options_select
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_usmap_display_label:
+    type: options_select
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_usmap_file:
+    type: file_generic
+    weight: 10
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings:
+      conditional_fields:
+        139e551c-bcaf-45d2-90ea-ed2d6853fe11:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_default_click_action
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: "auto\r\nfile"
+            value_form:
+              -
+                value: auto
+            effect: show
+            effect_options: {  }
+            selector: ''
+      imce:
+        enabled: false
+  field_usmap_hover_text:
+    type: text_textarea
+    weight: 9
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_usmap_label_x:
+    type: number
+    weight: 10
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings:
+      conditional_fields:
+        60f04a57-72ee-4910-8614-5c6cc3ee3cd4:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_display_label
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: manual
+            value_form:
+              -
+                value: manual
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_label_y:
+    type: number
+    weight: 11
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings:
+      conditional_fields:
+        5ae4c7e0-d99a-47c7-91df-8281734d7c94:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_display_label
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: manual
+            value_form:
+              -
+                value: manual
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_legend_text:
+    type: text_textarea
+    weight: 16
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_usmap_link:
+    type: link_default
+    weight: 9
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings:
+      conditional_fields:
+        ab0d87cf-5be3-4d72-90dd-bd83d327b5c8:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_default_click_action
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: "auto\r\nlink"
+            value_form:
+              -
+                value: auto
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_override_hover_color:
+    type: color_field_widget_default
+    weight: 7
+    region: content
+    settings:
+      placeholder_color: ''
+      placeholder_opacity: ''
+    third_party_settings: {  }
+  field_usmap_override_label_color:
+    type: color_field_widget_default
+    weight: 8
+    region: content
+    settings:
+      placeholder_color: ''
+      placeholder_opacity: ''
+    third_party_settings:
+      conditional_fields:
+        28ef76cd-bc64-4ad6-8490-29bb83147ae2:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_auto_label_color
+          settings:
+            state: visible
+            condition: '!checked'
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              value: 1
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_override_lhvr_color:
+    type: color_field_widget_default
+    weight: 9
+    region: content
+    settings:
+      placeholder_color: ''
+      placeholder_opacity: ''
+    third_party_settings:
+      conditional_fields:
+        b391a39a-b21d-4a07-a29d-0ed463675b76:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_auto_label_color
+          settings:
+            state: visible
+            condition: '!checked'
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              value: 1
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_override_map_color:
+    type: color_field_widget_default
+    weight: 6
+    region: content
+    settings:
+      placeholder_color: ''
+      placeholder_opacity: ''
+    third_party_settings: {  }
+  field_usmap_override_rl_color:
+    type: color_field_widget_default
+    weight: 27
+    region: content
+    settings:
+      placeholder_color: ''
+      placeholder_opacity: ''
+    third_party_settings:
+      conditional_fields:
+        2ab4abcf-1c8a-4345-808d-971d98d7e548:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_auto_rgn_lbl_color
+          settings:
+            state: visible
+            condition: '!checked'
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              -
+                color: ''
+                opacity: null
+            effect: show
+            effect_options: {  }
+            selector: ''
+        ba98ab2b-34bd-4c3e-9834-bfea3b3c5687:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_auto_rgn_lbl_color
+          settings:
+            state: visible
+            condition: '!checked'
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              value: 1
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_override_rlh_color:
+    type: color_field_widget_default
+    weight: 28
+    region: content
+    settings:
+      placeholder_color: ''
+      placeholder_opacity: ''
+    third_party_settings:
+      conditional_fields:
+        261f4c23-3e2a-4742-9e1f-f70973fa45e2:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_auto_rgn_lbl_color
+          settings:
+            state: visible
+            condition: '!checked'
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              -
+                color: ''
+                opacity: null
+            effect: show
+            effect_options: {  }
+            selector: ''
+        bbf28e3b-2aac-4070-ab45-16997945b78a:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_auto_rgn_lbl_color
+          settings:
+            state: visible
+            condition: '!checked'
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              value: 1
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_page_title:
+    type: string_textfield
+    weight: 11
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings:
+      conditional_fields:
+        d2bbdf0e-3b66-4db7-a458-e3be1ad438fa:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_default_click_action
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: body
+            value_form:
+              -
+                value: body
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_popup_text:
+    type: text_textarea
+    weight: 13
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings:
+      conditional_fields:
+        0214008b-8742-4382-8eb5-46beaa90bb33:
+          entity_type: node
+          bundle: usmap_region
+          dependee: field_usmap_default_click_action
+          settings:
+            state: visible
+            condition: value
+            grouping: AND
+            values_set: 3
+            value: ''
+            values: none
+            value_form:
+              -
+                value: none
+            effect: show
+            effect_options: {  }
+            selector: ''
+  field_usmap_region_label:
+    type: string_textfield
+    weight: 8
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_usmap_region_title:
+    type: string_textfield
+    weight: 15
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_usmap_states:
+    type: entity_reference_autocomplete
+    weight: 7
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 14
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 10
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 11
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 8
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_usmap_state: true

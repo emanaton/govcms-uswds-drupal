@@ -1,0 +1,22 @@
+uuid: b445949e-23ca-4559-9a97-f0028fe6bd0e
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.hrsa_view_content
+    - field.storage.config_pages.hrsa_fo_view
+  module:
+    - text
+id: config_pages.hrsa_view_content.hrsa_fo_view
+field_name: hrsa_fo_view
+entity_type: config_pages
+bundle: hrsa_view_content
+label: 'Funding Opportunities View'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

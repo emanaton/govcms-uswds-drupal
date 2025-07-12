@@ -1,0 +1,107 @@
+uuid: 2495e8e5-954f-4753-b25b-3e00a23f5302
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_email_signup_form.field_email_field_label
+    - field.field.paragraph.hrsa_email_signup_form.field_email_list
+    - field.field.paragraph.hrsa_email_signup_form.field_header_override
+    - field.field.paragraph.hrsa_email_signup_form.field_hrsa_row_content
+    - field.field.paragraph.hrsa_email_signup_form.field_submit_button_label
+    - paragraphs.paragraphs_type.hrsa_email_signup_form
+  module:
+    - entity_reference_revisions
+    - fences
+    - options
+id: paragraph.hrsa_email_signup_form.default
+targetEntityType: paragraph
+bundle: hrsa_email_signup_form
+mode: default
+content:
+  field_email_field_label:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 6
+    region: content
+  field_email_list:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 9
+    region: content
+  field_header_override:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 10
+    region: content
+  field_hrsa_row_content:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 5
+    region: content
+  field_submit_button_label:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 8
+    region: content
+hidden:
+  search_api_excerpt: true

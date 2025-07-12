@@ -1,0 +1,19 @@
+uuid: 5bc5cd23-247d-4037-9880-9c3bf05a604c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_oh_project_director
+    - node.type.oral_health_organization
+id: node.oral_health_organization.field_oh_project_director
+field_name: field_oh_project_director
+entity_type: node
+bundle: oral_health_organization
+label: 'Project Director'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

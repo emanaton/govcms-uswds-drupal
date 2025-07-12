@@ -1,0 +1,11 @@
+uuid: 21bdf91a-e7f3-437e-946f-eacf59ace2fa
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.wysiwyg
+label: WYSIWYG
+description: ''
+targetEntityType: media
+cache: true

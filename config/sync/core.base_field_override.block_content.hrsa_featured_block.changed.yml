@@ -1,0 +1,18 @@
+uuid: 599bd118-f4c0-4d7f-b6ff-cd1086e9f225
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_featured_block
+id: block_content.hrsa_featured_block.changed
+field_name: changed
+entity_type: block_content
+bundle: hrsa_featured_block
+label: Changed
+description: 'The time that the content block was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

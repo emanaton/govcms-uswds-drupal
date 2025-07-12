@@ -1,0 +1,22 @@
+uuid: b16a7abf-8243-4c45-8b83-bec4e2521a72
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.archive
+id: media.archive.status
+field_name: status
+entity_type: media
+bundle: archive
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

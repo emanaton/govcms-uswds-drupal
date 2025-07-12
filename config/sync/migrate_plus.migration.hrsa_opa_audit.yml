@@ -1,0 +1,119 @@
+uuid: 9f3e043c-35a7-4556-ac7a-2f0096543bc5
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_opa_audit
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: null
+migration_group: hrsa_opa_audits
+label: 'HRSA OPA Audit'
+source:
+  plugin: csv
+  path: 'public://opa_audits.csv'
+  delimiter: ','
+  enclosure: '"'
+  header_row_count: 1
+  constants:
+    AUDITDATEPREFIX: 'Audit closure date: '
+  ids:
+    - entity
+    - year
+  fields:
+    -
+      name: entity
+      label: Entity
+    -
+      name: ids
+      label: IDs
+    -
+      name: state
+      label: State
+    -
+      name: findings
+      label: 'OPA findings'
+    -
+      name: sanction
+      label: Sanction
+    -
+      name: action
+      label: 'Corrective action'
+    -
+      name: contact_info
+      label: 'Contact Information'
+    -
+      name: year
+      label: 'Fiscal year'
+    -
+      name: closure_date
+      label: 'Audit Closure Date'
+    -
+      name: type
+      label: 'OPA type'
+process:
+  pseudo_entity: entity
+  pseudo_year: year
+  pseudo_date_format:
+    -
+      plugin: format_date
+      from_format: Y-m-d
+      to_format: 'F j, Y'
+      source: closure_date
+  pseudo_date:
+    -
+      plugin: skip_on_empty
+      method: process
+      source: closure_date
+    -
+      plugin: concat
+      source:
+        - constants/AUDITDATEPREFIX
+        - '@pseudo_date_format'
+  title:
+    -
+      plugin: concat
+      source:
+        - '@pseudo_entity'
+        - '@pseudo_year'
+      delimiter: ' - '
+  field_opa_audit_code:
+    -
+      plugin: explode
+      delimiter: '|'
+      source: ids
+  field_opa_audit_action_status:
+    -
+      plugin: concat
+      source:
+        - action
+        - '@pseudo_date'
+  field_opa_audit_entity: entity
+  field_opa_audit_contact_info: contact_info
+  field_opa_audit_fiscal_year: year
+  field_opa_audit_findings: findings
+  field_opa_audit_sanction: sanction
+  field_opa_audit_closure_date: closure_date
+  field_opa_audit_type: type
+  field_opa_audit_state/target_id:
+    -
+      plugin: entity_lookup
+      source: state
+      value_key: field_usps_code
+      bundle: us_map_states
+      entity_type: taxonomy_term
+      ignore_case: true
+destination:
+  plugin: 'entity:node'
+  default_bundle: opa_audit_datum
+  overwrite_properties:
+    - field_opa_audit_entity
+    - field_opa_audit_code
+    - field_opa_audit_fiscal_year
+    - field_opa_audit_findings
+    - field_opa_audit_sanction
+    - field_opa_audit_closure_date
+    - field_opa_audit_type
+    - field_opa_audit_contact_info
+    - field_opa_audit_action_status
+migration_dependencies: null

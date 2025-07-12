@@ -1,0 +1,18 @@
+uuid: 2341d600-330a-4290-b671-0e2e095189f2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.hrsa_pr_email
+field_name: hrsa_pr_email
+entity_type: node
+type: email
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

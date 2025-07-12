@@ -1,0 +1,21 @@
+uuid: ebda5107-c4e6-408a-9873-700ab26f9b18
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_estawardamount
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: z34HlN62S148ikL1GMjtUGUBE7t7Z7PUWyrYHmUv87I
+id: node.funding_opportunity.field_estawardamount
+field_name: field_estawardamount
+entity_type: node
+bundle: funding_opportunity
+label: 'Estimate Award Amount'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

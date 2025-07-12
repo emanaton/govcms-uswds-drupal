@@ -1,0 +1,18 @@
+uuid: ce9ffb2d-0226-4cb2-8973-ecf2feabda2b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+id: node.funding_opportunity.title
+field_name: title
+entity_type: node
+bundle: funding_opportunity
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

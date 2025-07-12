@@ -1,0 +1,20 @@
+uuid: 9936556b-fc2a-4a05-bc34-214a6f4dcdfb
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+  module:
+    - metatag
+id: entity_subqueue.faqs_template.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: faqs_template
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

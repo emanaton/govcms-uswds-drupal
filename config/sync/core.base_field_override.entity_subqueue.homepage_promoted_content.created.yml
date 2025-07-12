@@ -1,0 +1,18 @@
+uuid: 54d1551d-e7c3-41fa-b71f-d2427bbf6823
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_promoted_content
+id: entity_subqueue.homepage_promoted_content.created
+field_name: created
+entity_type: entity_subqueue
+bundle: homepage_promoted_content
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

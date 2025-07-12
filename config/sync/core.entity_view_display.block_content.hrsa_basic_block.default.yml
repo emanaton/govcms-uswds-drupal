@@ -1,0 +1,34 @@
+uuid: 44a7681c-8db2-495e-87bc-17d8aee6f337
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_basic_block
+    - field.field.block_content.hrsa_basic_block.body
+  module:
+    - fences
+    - text
+id: block_content.hrsa_basic_block.default
+targetEntityType: block_content
+bundle: hrsa_basic_block
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

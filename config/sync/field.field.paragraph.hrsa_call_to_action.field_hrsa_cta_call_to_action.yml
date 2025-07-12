@@ -1,0 +1,22 @@
+uuid: f58ecec2-83cd-4881-9867-a3969ca4e6f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_cta_call_to_action
+    - paragraphs.paragraphs_type.hrsa_call_to_action
+  module:
+    - text
+id: paragraph.hrsa_call_to_action.field_hrsa_cta_call_to_action
+field_name: field_hrsa_cta_call_to_action
+entity_type: paragraph
+bundle: hrsa_call_to_action
+label: 'HRSA Call to Action'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

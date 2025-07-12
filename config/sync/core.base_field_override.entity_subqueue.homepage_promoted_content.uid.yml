@@ -1,0 +1,20 @@
+uuid: fdcab85d-6350-4887-b27b-a20a080161b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_promoted_content
+id: entity_subqueue.homepage_promoted_content.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: homepage_promoted_content
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

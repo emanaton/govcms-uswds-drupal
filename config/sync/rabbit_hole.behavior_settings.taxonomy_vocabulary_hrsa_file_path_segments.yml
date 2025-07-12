@@ -1,0 +1,14 @@
+uuid: c4e71c76-655d-406e-ba85-e4d8ebd31995
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_file_path_segments
+id: taxonomy_vocabulary_hrsa_file_path_segments
+entity_type_id: taxonomy_vocabulary
+entity_id: hrsa_file_path_segments
+action: page_not_found
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

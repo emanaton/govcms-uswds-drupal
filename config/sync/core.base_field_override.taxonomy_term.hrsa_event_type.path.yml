@@ -1,0 +1,20 @@
+uuid: 4cad4406-d2a7-42ad-8b36-35ec7bda99bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_event_type
+  module:
+    - path
+id: taxonomy_term.hrsa_event_type.path
+field_name: path
+entity_type: taxonomy_term
+bundle: hrsa_event_type
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

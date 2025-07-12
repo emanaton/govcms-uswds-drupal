@@ -1,0 +1,24 @@
+uuid: 15a65aee-7eb6-45cf-8bd7-49d21542329a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_date_last_reviewed
+    - media.type.hrsa_documents
+  module:
+    - datetime
+id: media.hrsa_documents.field_hrsa_date_last_reviewed
+field_name: field_hrsa_date_last_reviewed
+entity_type: media
+bundle: hrsa_documents
+label: 'Date Last Reviewed'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

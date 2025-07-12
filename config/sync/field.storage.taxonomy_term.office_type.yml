@@ -1,0 +1,33 @@
+uuid: 83238284-d307-458e-9baa-e7ae78e228e1
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - taxonomy
+id: taxonomy_term.office_type
+field_name: office_type
+entity_type: taxonomy_term
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: bureau
+      label: 'Bureau Office'
+    -
+      value: division
+      label: Division
+    -
+      value: section
+      label: Section
+    -
+      value: direct
+      label: 'Direct Report'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

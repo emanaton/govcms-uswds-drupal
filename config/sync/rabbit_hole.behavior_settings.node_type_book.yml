@@ -1,0 +1,14 @@
+uuid: 21c31c72-cb8d-4ed3-816d-f996dcf60094
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.book
+id: node_type_book
+entity_type_id: node_type
+entity_id: book
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

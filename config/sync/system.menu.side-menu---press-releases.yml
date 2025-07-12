@@ -1,0 +1,8 @@
+uuid: e258e8b6-e1aa-4fd6-bb2a-8ee66db06af8
+langcode: zxx
+status: true
+dependencies: {  }
+id: side-menu---press-releases
+label: 'Side Menu - Press Releases'
+description: 'A menu block for HRSa Press Releases'
+locked: false

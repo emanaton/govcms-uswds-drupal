@@ -1,0 +1,11 @@
+uuid: a3a96ae4-cd89-44fc-99e9-845a1d5a7662
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node_save_action
+label: 'Save content'
+type: node
+plugin: 'entity:save_action:node'
+configuration: {  }

@@ -1,0 +1,8 @@
+uuid: f180bf58-09df-4cdc-aa3c-a94826058d22
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_list_header_text
+label: 'HRSA List Header Text'
+revision: true
+description: 'Text that goes at the top of List pages such as Libraries, FAQs, Health Center Stories'

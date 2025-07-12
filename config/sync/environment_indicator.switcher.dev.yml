@@ -1,0 +1,10 @@
+uuid: 8cd9198c-7e7c-4d8c-8a80-65f8e730f546
+langcode: en
+status: true
+dependencies: {  }
+machine: dev
+description: null
+name: dev
+url: 'https://dev-hrsagov.cloud.hhs.gov'
+fg_color: '#fafafa'
+bg_color: '#055500'

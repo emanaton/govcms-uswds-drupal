@@ -1,0 +1,10 @@
+uuid: 4b2d0f06-fb07-4ad5-a40a-c7386884c918
+langcode: en
+status: true
+dependencies: {  }
+id: global
+label: Global
+tags:
+  title: '[current-page:title] | [site:name]'
+  canonical_url: '[current-page:url]'
+  image_src: /themes/hrsa/uswds_hrsa/images/hrsa-logo.png

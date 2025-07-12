@@ -1,0 +1,18 @@
+uuid: ddb7ce88-e7a1-4eea-92c5-480f851ee750
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.rural_health_featured_blocks
+id: entity_subqueue.rural_health_featured_blocks.created
+field_name: created
+entity_type: entity_subqueue
+bundle: rural_health_featured_blocks
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

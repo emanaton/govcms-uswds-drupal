@@ -1,0 +1,11 @@
+uuid: bad1d275-fb75-4e53-9fce-445adbe217d2
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media_publish_action
+label: 'Publish media'
+type: media
+plugin: 'entity:publish_action:media'
+configuration: {  }

@@ -1,0 +1,65 @@
+uuid: d3856723-d007-45d3-b385-55f149f6db5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_translated_node
+    - node.type.blog
+    - node.type.blog_author
+    - node.type.book
+    - node.type.funding_opportunity
+    - node.type.hrsa_basic_page
+    - node.type.hrsa_event
+    - node.type.hrsa_faq
+    - node.type.hrsa_home_page
+    - node.type.hrsa_main_landing_page
+    - node.type.hrsa_press_release
+    - node.type.hrsa_program_areas
+    - node.type.opa_audit
+    - node.type.opa_audit_datum
+    - node.type.program_details
+    - paragraphs.paragraphs_type.hrsa_translated_node
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 1
+      button_edit: 1
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: paragraph.hrsa_translated_node.field_hrsa_translated_node
+field_name: field_hrsa_translated_node
+entity_type: paragraph
+bundle: hrsa_translated_node
+label: 'Node Title'
+description: "Type some part of the target node's title, then select the target node from the list."
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_basic_page: hrsa_basic_page
+      blog: blog
+      blog_author: blog_author
+      book: book
+      hrsa_event: hrsa_event
+      hrsa_faq: hrsa_faq
+      funding_opportunity: funding_opportunity
+      hrsa_home_page: hrsa_home_page
+      hrsa_main_landing_page: hrsa_main_landing_page
+      opa_audit: opa_audit
+      opa_audit_datum: opa_audit_datum
+      hrsa_press_release: hrsa_press_release
+      hrsa_program_areas: hrsa_program_areas
+      program_details: program_details
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: blog
+field_type: entity_reference

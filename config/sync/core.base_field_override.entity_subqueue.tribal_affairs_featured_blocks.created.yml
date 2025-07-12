@@ -1,0 +1,18 @@
+uuid: 9bbd27a8-fcd9-4835-abd5-e0fcd2080c58
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.tribal_affairs_featured_blocks
+id: entity_subqueue.tribal_affairs_featured_blocks.created
+field_name: created
+entity_type: entity_subqueue
+bundle: tribal_affairs_featured_blocks
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

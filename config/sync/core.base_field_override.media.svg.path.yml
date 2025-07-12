@@ -1,0 +1,20 @@
+uuid: 09866b7a-7cdf-41cf-9874-6fcebfa34d80
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.svg
+  module:
+    - path
+id: media.svg.path
+field_name: path
+entity_type: media
+bundle: svg
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

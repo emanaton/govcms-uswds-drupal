@@ -1,0 +1,13 @@
+uuid: 9a88f2ec-fa3a-40c6-aae9-197f3ad4fd10
+langcode: zxx
+status: true
+dependencies:
+  module:
+    - sitemap
+third_party_settings:
+  sitemap:
+    sitemap_display_name: Explore
+id: site-specific-footer-menu
+label: 'Site Specific Footer Menu - HRSA'
+description: 'Links specific to the site located in the footer'
+locked: false

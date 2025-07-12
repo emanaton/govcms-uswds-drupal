@@ -1,0 +1,33 @@
+uuid: 2392aa83-f194-4bfd-b98c-6993140c4c6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_organization_chart.organization_chart_parent
+    - paragraphs.paragraphs_type.hrsa_organization_chart
+  module:
+    - fences
+id: paragraph.hrsa_organization_chart.default
+targetEntityType: paragraph
+bundle: hrsa_organization_chart
+mode: default
+content:
+  organization_chart_parent:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

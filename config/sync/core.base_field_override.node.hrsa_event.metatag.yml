@@ -1,0 +1,20 @@
+uuid: 2ef615a9-0a9b-478e-96e3-d92e046115c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_event
+  module:
+    - metatag
+id: node.hrsa_event.metatag
+field_name: metatag
+entity_type: node
+bundle: hrsa_event
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

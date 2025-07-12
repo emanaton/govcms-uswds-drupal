@@ -1,0 +1,22 @@
+uuid: d8238077-ffa5-496d-83b2-7239ce5462c6
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap
+id: node.usmap.sticky
+field_name: sticky
+entity_type: node
+bundle: usmap
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

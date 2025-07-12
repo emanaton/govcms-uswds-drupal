@@ -1,0 +1,18 @@
+uuid: 3fa24365-e7d6-4316-9c95-65aa48424c00
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.media_background_color
+field_name: media_background_color
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

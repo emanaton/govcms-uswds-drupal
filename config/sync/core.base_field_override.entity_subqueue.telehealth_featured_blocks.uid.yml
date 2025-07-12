@@ -1,0 +1,20 @@
+uuid: 8da84bd1-b612-4855-983d-0acc40c08dfd
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.telehealth_featured_blocks
+id: entity_subqueue.telehealth_featured_blocks.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: telehealth_featured_blocks
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

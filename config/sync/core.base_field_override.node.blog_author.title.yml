@@ -1,0 +1,18 @@
+uuid: f40086f3-1ac6-4b52-bae5-3380edfaa6ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_author
+id: node.blog_author.title
+field_name: title
+entity_type: node
+bundle: blog_author
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

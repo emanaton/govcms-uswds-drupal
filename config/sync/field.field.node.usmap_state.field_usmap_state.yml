@@ -1,0 +1,37 @@
+uuid: 3aff6fc7-aaca-4fec-b901-9d9fc636da5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_state
+    - node.type.usmap_state
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.usmap_state.field_usmap_state
+field_name: field_usmap_state
+entity_type: node
+bundle: usmap_state
+label: State/Territory
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles: {  }
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

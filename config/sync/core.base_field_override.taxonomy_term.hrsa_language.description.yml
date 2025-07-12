@@ -1,0 +1,21 @@
+uuid: 9d7156c5-ba9e-4ab5-a1ae-c7678bcca20e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_language
+  module:
+    - text
+id: taxonomy_term.hrsa_language.description
+field_name: description
+entity_type: taxonomy_term
+bundle: hrsa_language
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

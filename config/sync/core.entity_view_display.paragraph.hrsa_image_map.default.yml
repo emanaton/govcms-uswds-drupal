@@ -1,0 +1,102 @@
+uuid: 93749201-5187-4c6e-b1d3-f16e11d29cdb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_image_map.field_hrsa_image_map_background
+    - field.field.paragraph.hrsa_image_map.field_hrsa_image_map_elements
+    - field.field.paragraph.hrsa_image_map.field_hrsa_image_map_prefix
+    - field.field.paragraph.hrsa_image_map.field_hrsa_image_map_suffix
+    - field.field.paragraph.hrsa_image_map.field_hrsa_image_map_svg
+    - paragraphs.paragraphs_type.hrsa_image_map
+  module:
+    - fences
+    - image
+    - svg_image_field
+    - text
+id: paragraph.hrsa_image_map.default
+targetEntityType: paragraph
+bundle: hrsa_image_map
+mode: default
+content:
+  field_hrsa_image_map_background:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_hrsa_image_map_prefix:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_hrsa_image_map_suffix:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
+  field_hrsa_image_map_svg:
+    type: svg_image_field_formatter
+    label: hidden
+    settings:
+      inline: true
+      apply_dimensions: false
+      width: 25
+      height: 25
+      enable_alt: false
+      enable_title: false
+      link: ''
+      force_fill: false
+      sanitize: false
+      sanitize_remote: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+hidden:
+  field_hrsa_image_map_elements: true
+  search_api_excerpt: true

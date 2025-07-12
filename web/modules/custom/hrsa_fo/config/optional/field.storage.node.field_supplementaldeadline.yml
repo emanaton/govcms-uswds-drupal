@@ -1,0 +1,22 @@
+uuid: c6add164-957b-4c87-bca9-c337b36f1932
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+_core:
+  default_config_hash: 4yXKG_PWIyeK7RD7qU45yYe7kLnER59P7mVLPgODAy8
+id: node.field_supplementaldeadline
+field_name: field_supplementaldeadline
+entity_type: node
+type: datetime
+settings:
+  datetime_type: date
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

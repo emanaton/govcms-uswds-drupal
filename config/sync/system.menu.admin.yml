@@ -1,0 +1,8 @@
+uuid: 666181f7-2628-4fba-acfb-f003d6f0d883
+langcode: zxx
+status: true
+dependencies: {  }
+id: admin
+label: Administration
+description: 'Administrative task links'
+locked: true

@@ -1,0 +1,24 @@
+uuid: 9fb17b07-907b-40ac-90fd-efd6d747cc60
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.hrsa_press_release
+  module:
+    - text
+id: node.hrsa_press_release.body
+field_name: body
+entity_type: node
+bundle: hrsa_press_release
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

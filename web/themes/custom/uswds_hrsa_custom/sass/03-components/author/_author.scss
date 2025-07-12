@@ -1,0 +1,22 @@
+.author {}
+
+.author__media {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  @include breakpoint(720px) {
+    @include u-margin-right(4);
+    float: left;
+    width: 240px;
+  }
+}
+
+.author__title {
+  clear: none;
+  margin-top: 0;
+}
+
+.author__meta {
+  @include u-font-weight(bold);
+  @include u-margin-bottom(2);
+}

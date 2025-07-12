@@ -1,0 +1,17 @@
+uuid: fb31ad8a-9104-4de6-bb4e-1489357063a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.file_to_table.field_data_file
+    - field.field.paragraph.file_to_table.field_table_options
+    - paragraphs.paragraphs_type.file_to_table
+id: paragraph.file_to_table.default
+targetEntityType: paragraph
+bundle: file_to_table
+mode: default
+content: {  }
+hidden:
+  field_data_file: true
+  field_table_options: true
+  search_api_excerpt: true

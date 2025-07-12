@@ -1,0 +1,24 @@
+uuid: bd7263a9-466e-482d-ab40-c644a98bff3b
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - node_revision_delete
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+  node_revision_delete:
+    minimum_revisions_to_keep: 30
+    minimum_age_to_delete: 6
+    when_to_delete: 1
+_core:
+  default_config_hash: tHtrTxaXeKqG-QzIdrPm0CohzfdbN9ni-aC7rqLGlH0
+name: 'US Map Region'
+type: usmap_region
+description: 'Configuration for an individual region within a US Map node.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

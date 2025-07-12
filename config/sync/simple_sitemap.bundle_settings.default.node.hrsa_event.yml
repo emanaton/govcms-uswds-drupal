@@ -1,0 +1,7 @@
+_core:
+  default_config_hash: D_Rea66uUiLL_feyw1R4Twi1WtQX25pgiGrP7knY5p0
+index: true
+priority: '0.5'
+changefreq: hourly
+include_images: false
+file_mimetypes: {  }

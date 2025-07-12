@@ -1,0 +1,60 @@
+.hrsa-event {
+}
+
+.hrsa-event__sidebar {
+  margin-bottom: 2rem;
+}
+
+.hrsa-event__featured-content-box {
+  @include u-padding(2);
+}
+
+.hrsa-event__register {
+  text-align: center;
+  a {
+    @extend .usa-button;
+  }
+}
+
+.hrsa-event__add-to-calendar {
+  a {
+    &:before {
+      @include add-background-svg("usa-icons/calendar_today");
+      background-size: 100% 100%;
+      content: "";
+      display: inline-block;
+      height: 1rem;
+      margin-right: 0.25rem;
+      vertical-align: middle;
+      width: 1rem;
+    }
+  }
+}
+
+.hrsa-event__related-events {
+  border-top: 1px solid color(base-lighter);
+  margin-top: 2rem;
+  padding-top: 2rem;
+  .field__item {
+    + .field__item {
+      margin-top: 2rem;
+    }
+  }
+}
+
+.hrsa-event--teaser {
+  .hrsa-event__title {
+    margin-bottom: 1rem;
+    a {
+      text-decoration: none;
+      &:hover,
+      &:active,
+      &:focus {
+        text-decoration: underline;
+      }
+    }
+  }
+  > .field {
+    margin-bottom: 0.5rem;
+  }
+}

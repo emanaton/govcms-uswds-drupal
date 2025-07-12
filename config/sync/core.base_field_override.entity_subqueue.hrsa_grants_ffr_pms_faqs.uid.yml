@@ -1,0 +1,20 @@
+uuid: f6a23b2d-3b1b-4d52-ba86-beb57c5ec99a
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_grants_ffr_pms_faqs
+id: entity_subqueue.hrsa_grants_ffr_pms_faqs.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: hrsa_grants_ffr_pms_faqs
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

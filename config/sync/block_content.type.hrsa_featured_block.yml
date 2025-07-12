@@ -1,0 +1,8 @@
+uuid: acaa1e92-6ceb-4cec-b689-fb40484fd10a
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_featured_block
+label: 'HRSA Promoted Block'
+revision: false
+description: 'Blocks promoted to the home page.'

@@ -1,0 +1,10 @@
+uuid: eb3bf754-25be-4c05-8f0f-e5ea30e9c8aa
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_image_map
+label: 'HRSA Image Map'
+icon_uuid: null
+icon_default: null
+description: 'Augments an image with interactive elements.'
+behavior_plugins: {  }

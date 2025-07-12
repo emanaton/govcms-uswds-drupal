@@ -1,0 +1,8 @@
+uuid: 004f5153-b98a-4b50-8db6-4c8bf12759f0
+langcode: en
+status: true
+dependencies: {  }
+id: short
+label: 'Default short date'
+locked: false
+pattern: 'm/d/Y - H:i'

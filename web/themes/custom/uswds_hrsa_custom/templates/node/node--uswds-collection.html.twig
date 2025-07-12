@@ -1,0 +1,27 @@
+{% set classes = [
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+  'press-release',
+  node.bundle|clean_class ~ '--uswds-collection'
+]
+%}
+
+{% set attributes = attributes.addClass(classes) %}
+
+<article{{ attributes }}>
+  {% include '@uswds_hrsa/templates/uswds_hrsa/uswds-hrsa--collection.html.twig' with {
+    header_level: 'h3',
+    external_url: external_url,
+    collection_title: pr_title,
+    url: url,
+    title: label,
+    tag: content.field_hrsa_design_system[0],
+    description: content.field_hrsa_design_system_desc,
+    date: content.field_hrsa_date_last_reviewed,
+    hhs_admin: administration,
+  } %}
+</article>

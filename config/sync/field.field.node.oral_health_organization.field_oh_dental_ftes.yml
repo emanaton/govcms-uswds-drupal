@@ -1,0 +1,23 @@
+uuid: 3c684bda-955f-4a5d-bdc4-6896e6571023
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_oh_dental_ftes
+    - node.type.oral_health_organization
+id: node.oral_health_organization.field_oh_dental_ftes
+field_name: field_oh_dental_ftes
+entity_type: node
+bundle: oral_health_organization
+label: 'Dental FTEs'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: decimal

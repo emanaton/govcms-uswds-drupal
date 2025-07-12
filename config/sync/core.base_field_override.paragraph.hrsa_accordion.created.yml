@@ -1,0 +1,18 @@
+uuid: bd87f2d9-effa-4d1e-8018-12d058076c18
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_accordion
+id: paragraph.hrsa_accordion.created
+field_name: created
+entity_type: paragraph
+bundle: hrsa_accordion
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

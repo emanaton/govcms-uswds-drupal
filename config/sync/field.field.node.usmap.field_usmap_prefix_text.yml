@@ -1,0 +1,24 @@
+uuid: ea51a032-73da-497b-a416-76e9206f8d70
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_prefix_text
+    - node.type.usmap
+  module:
+    - text
+_core:
+  default_config_hash: IJbbXV5iKnyyW-G8NUEhvJqGIMNRqfELVQZ0P82_Al0
+id: node.usmap.field_usmap_prefix_text
+field_name: field_usmap_prefix_text
+entity_type: node
+bundle: usmap
+label: 'Map Prefix Text'
+description: 'Text to display before/above the map.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

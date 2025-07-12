@@ -1,0 +1,21 @@
+uuid: ffca1b83-45e9-4b75-b67a-be58d1af7c39
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_hrsa_limit_lines_label_exp
+field_name: field_hrsa_limit_lines_label_exp
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

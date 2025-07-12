@@ -1,0 +1,23 @@
+uuid: b6a958d8-40e2-41f8-bebe-337fd44bd4e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.hrsa_pr_rss_feed
+    - node.type.hrsa_press_release
+id: node.hrsa_press_release.hrsa_pr_rss_feed
+field_name: hrsa_pr_rss_feed
+entity_type: node
+bundle: hrsa_press_release
+label: 'Include in RSS Feed?'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

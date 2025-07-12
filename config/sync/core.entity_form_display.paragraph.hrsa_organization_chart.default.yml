@@ -1,0 +1,30 @@
+uuid: 4ddbe20c-0718-40e2-b7f8-76bece73da3e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_organization_chart.organization_chart_parent
+    - paragraphs.paragraphs_type.hrsa_organization_chart
+id: paragraph.hrsa_organization_chart.default
+targetEntityType: paragraph
+bundle: hrsa_organization_chart
+mode: default
+content:
+  organization_chart_parent:
+    type: entity_reference_autocomplete
+    weight: 0
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

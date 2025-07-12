@@ -1,0 +1,20 @@
+uuid: 9019725d-4c77-4ec8-bd4c-c4fded3ea756
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.program_types
+  module:
+    - metatag
+id: taxonomy_term.program_types.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: program_types
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

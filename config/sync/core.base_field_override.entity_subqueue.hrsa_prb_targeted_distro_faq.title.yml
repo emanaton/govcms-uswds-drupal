@@ -1,0 +1,18 @@
+uuid: 0f4e2d8d-729d-4b73-98c1-130decf342e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_prb_targeted_distro_faq
+id: entity_subqueue.hrsa_prb_targeted_distro_faq.title
+field_name: title
+entity_type: entity_subqueue
+bundle: hrsa_prb_targeted_distro_faq
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

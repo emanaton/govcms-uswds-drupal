@@ -1,0 +1,25 @@
+uuid: 20af0ba4-c771-4a90-aac5-46c21ed0c576
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_block
+    - paragraphs.paragraphs_type.block_reference
+  module:
+    - block_field
+id: paragraph.block_reference.field_block
+field_name: field_block
+entity_type: paragraph
+bundle: block_reference
+label: Block
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  selection: blocks
+  selection_settings:
+    plugin_ids:
+      'block_content:8b86b1e2-7006-46fd-8b66-4c89fdc45dba': 'block_content:8b86b1e2-7006-46fd-8b66-4c89fdc45dba'
+field_type: block_field

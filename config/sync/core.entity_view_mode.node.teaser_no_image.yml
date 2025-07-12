@@ -1,0 +1,11 @@
+uuid: c16e579d-b7dc-43bc-8129-76659d054319
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.teaser_no_image
+label: 'Teaser no image'
+description: ''
+targetEntityType: node
+cache: true

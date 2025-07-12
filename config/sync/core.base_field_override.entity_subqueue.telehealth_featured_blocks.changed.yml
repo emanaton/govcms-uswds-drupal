@@ -1,0 +1,18 @@
+uuid: 987ab48d-c0f7-4747-8f66-baeef56516b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.telehealth_featured_blocks
+id: entity_subqueue.telehealth_featured_blocks.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: telehealth_featured_blocks
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

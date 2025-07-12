@@ -1,0 +1,15 @@
+uuid: 7de85742-c16b-4b68-81f4-c6fda657ace5
+langcode: en
+status: true
+dependencies: {  }
+name: hrsa_full_content_width
+label: 'HRSA Full Content Width (930×523)'
+effects:
+  15f395b1-2be6-447c-a4cf-af3460cdacfb:
+    uuid: 15f395b1-2be6-447c-a4cf-af3460cdacfb
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 930
+      height: 523
+      anchor: center-center

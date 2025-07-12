@@ -1,0 +1,20 @@
+uuid: 18b3a958-2b9f-4714-b26d-c1bd59590a51
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+  module:
+    - path
+id: node.hrsa_program_areas.path
+field_name: path
+entity_type: node
+bundle: hrsa_program_areas
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

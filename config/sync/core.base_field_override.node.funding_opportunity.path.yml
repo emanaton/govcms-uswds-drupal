@@ -1,0 +1,20 @@
+uuid: a233221d-0281-4757-a777-30c3476b2b75
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+  module:
+    - path
+id: node.funding_opportunity.path
+field_name: path
+entity_type: node
+bundle: funding_opportunity
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

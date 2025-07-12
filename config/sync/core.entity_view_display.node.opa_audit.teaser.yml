@@ -1,0 +1,55 @@
+uuid: 39d49838-e01f-4939-97d4-250f8ade87c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.opa_audit.body
+    - field.field.node.opa_audit.field_datum_view
+    - field.field.node.opa_audit.field_hrsa_date_last_reviewed
+    - field.field.node.opa_audit.field_opa_audit_content_suffix
+    - node.type.opa_audit
+  module:
+    - fences
+    - text
+    - user
+id: node.opa_audit.teaser
+targetEntityType: node
+bundle: opa_audit
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  opa_audit_view:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  field_datum_view: true
+  field_hrsa_date_last_reviewed: true
+  field_opa_audit_content_suffix: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

@@ -1,0 +1,26 @@
+uuid: 7706522e-945b-4e9a-9f72-d4a988247037
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: design_system_featured_blocks
+label: 'Design System Featured Blocks'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: block_content
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      hrsa_featured_block: hrsa_featured_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

@@ -1,0 +1,41 @@
+uuid: f4a00a8f-1341-44ee-bee3-6e6d9ebab9a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fo_bureau
+    - node.type.funding_opportunity
+    - taxonomy.vocabulary.bureau_divisions
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+_core:
+  default_config_hash: 78dN_vhr4iwvDBc2SDA7ingCSZVA3k90oBFw2hFyd8Y
+id: node.funding_opportunity.field_fo_bureau
+field_name: field_fo_bureau
+entity_type: node
+bundle: funding_opportunity
+label: Bureau
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      bureau_divisions: bureau_divisions
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

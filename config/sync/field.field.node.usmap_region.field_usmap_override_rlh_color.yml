@@ -1,0 +1,24 @@
+uuid: ae7bcfe2-5af6-4032-b867-0c62ebc06c06
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_override_rlh_color
+    - node.type.usmap_region
+  module:
+    - color_field
+_core:
+  default_config_hash: vDaqZRXi9XKfne1BnGpl7rtQJw22enqg3u0HWqPaavQ
+id: node.usmap_region.field_usmap_override_rlh_color
+field_name: field_usmap_override_rlh_color
+entity_type: node
+bundle: usmap_region
+label: 'Region Label Hover Color'
+description: 'Set the hover color to use for the region label as a hex value (e.g. "#FF11AA"); if not set, then the default black or white label color will be used (depending on the luminosity of Map Color).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

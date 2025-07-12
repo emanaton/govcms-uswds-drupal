@@ -1,0 +1,15 @@
+uuid: e9998c84-9340-4e57-a2bb-8389538746a9
+langcode: en
+status: true
+dependencies: {  }
+name: large_square
+label: 'Large Square (440x440)'
+effects:
+  bd1fc08d-7fb1-4c48-a519-69ebd27bd765:
+    uuid: bd1fc08d-7fb1-4c48-a519-69ebd27bd765
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 440
+      height: 440
+      anchor: center-center

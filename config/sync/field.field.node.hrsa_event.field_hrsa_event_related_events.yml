@@ -1,0 +1,40 @@
+uuid: 6c8f01c6-0434-4a1c-88c6-81b48d444d80
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_event_related_events
+    - node.type.hrsa_event
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+_core:
+  default_config_hash: uAMS9Wel8W6zLQkskJK4DQXdt3jj3Z0UX_Zbgl33pa0
+id: node.hrsa_event.field_hrsa_event_related_events
+field_name: field_hrsa_event_related_events
+entity_type: node
+bundle: hrsa_event
+label: 'Related Events'
+description: 'Use this field to relate events together so they display on the detail page.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_event: hrsa_event
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

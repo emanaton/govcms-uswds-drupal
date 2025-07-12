@@ -1,0 +1,8 @@
+uuid: 769c46c7-a399-4534-aebc-6b4a9a3e6009
+langcode: en
+status: true
+dependencies: {  }
+id: html_yearless_date
+label: 'HTML Yearless date'
+locked: true
+pattern: m-d

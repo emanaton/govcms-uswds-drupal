@@ -1,0 +1,1549 @@
+uuid: 308e2b00-7b49-42ab-8584-f07a169af890
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_featured_block
+    - core.entity_view_mode.block_content.full
+    - core.entity_view_mode.block_content.uswds_card
+    - entityqueue.entity_queue.advisory_committees_promoted_bck
+    - entityqueue.entity_queue.design_system_featured_blocks
+    - entityqueue.entity_queue.get_to_know_hrsa_spanish
+    - entityqueue.entity_queue.homepage_hrsa_featured_blocks
+    - entityqueue.entity_queue.homepage_three_promoted_blocks
+    - entityqueue.entity_queue.optn_featured_blocks
+    - entityqueue.entity_queue.oral_health_featured_blocks
+    - entityqueue.entity_queue.provider_relief_featured_blocks
+    - entityqueue.entity_queue.rural_health_featured_blocks
+    - entityqueue.entity_queue.telehealth_featured_blocks
+    - entityqueue.entity_queue.tribal_affairs_featured_blocks
+  module:
+    - block_content
+    - entityqueue
+    - options
+    - user
+    - uswds_hrsa_module
+id: hrsa_promoted_blocks
+label: 'HRSA Custom Promoted Blocks'
+module: views
+description: 'Custom Blocks Promoted to Front page'
+tag: HRSA
+base_table: block_content_field_data
+base_field: id
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Featured
+      fields:
+        info:
+          id: info
+          table: block_content_field_data
+          field: info
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: null
+          entity_field: info
+          plugin_id: field
+          label: ''
+          exclude: false
+          alter:
+            alter_text: false
+            text: ''
+            make_link: false
+            path: ''
+            absolute: false
+            external: false
+            replace_spaces: false
+            path_case: none
+            trim_whitespace: false
+            alt: ''
+            rel: ''
+            link_class: ''
+            prefix: ''
+            suffix: ''
+            target: ''
+            nl2br: false
+            max_length: 0
+            word_boundary: true
+            ellipsis: true
+            more_link: false
+            more_link_text: ''
+            more_link_path: ''
+            strip_tags: false
+            trim: false
+            preserve_tags: ''
+            html: false
+          element_type: ''
+          element_class: ''
+          element_label_type: ''
+          element_label_class: ''
+          element_label_colon: true
+          element_wrapper_type: ''
+          element_wrapper_class: ''
+          element_default_classes: true
+          empty: ''
+          hide_empty: false
+          empty_zero: false
+          hide_alter_empty: true
+          click_sort_column: value
+          type: string
+          settings: {  }
+          group_column: value
+          group_columns: {  }
+          group_rows: true
+          delta_limit: 0
+          delta_offset: 0
+          delta_reversed: false
+          delta_first_last: false
+          multi_type: separator
+          separator: ', '
+          field_api_classes: false
+      pager:
+        type: none
+        options:
+          offset: 0
+      exposed_form:
+        type: basic
+        options:
+          submit_button: Apply
+          reset_button: false
+          reset_button_label: Reset
+          exposed_sorts_label: 'Sort by'
+          expose_sort_order: true
+          sort_asc_label: Asc
+          sort_desc_label: Desc
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      empty: {  }
+      sorts: {  }
+      arguments: {  }
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        reusable:
+          id: reusable
+          table: block_content_field_data
+          field: reusable
+          entity_type: block_content
+          entity_field: reusable
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: block_content_field_data
+          field: type
+          entity_type: block_content
+          entity_field: type
+          plugin_id: bundle
+          value:
+            hrsa_featured_block: hrsa_featured_block
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        hrsa_home_page_promotion_value:
+          id: hrsa_home_page_promotion_value
+          table: block_content__hrsa_home_page_promotion
+          field: hrsa_home_page_promotion_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: list_field
+          operator: or
+          value:
+            3: '3'
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: uswds_card
+      query:
+        type: views_query
+        options:
+          query_comment: ''
+          disable_sql_rewrite: false
+          distinct: false
+          replica: false
+          query_tags: {  }
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          entity_type: block_content
+          plugin_id: entity_queue
+      header: {  }
+      footer: {  }
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags: {  }
+  advisory_committees_home_page_promoted_blocks:
+    id: advisory_committees_home_page_promoted_blocks
+    display_title: 'Advisory Committees Featured Blocks'
+    display_plugin: block
+    position: 5
+    display_options:
+      title: 'Advisory Committees topics'
+      pager:
+        type: none
+        options:
+          offset: 0
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        pager: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: advisory_committees_promoted_bck
+      display_description: 'Custom block content Promoted to Advisory Committees front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          display_title: {  }
+          title: {  }
+          block_description: {  }
+          display_id: {  }
+      block_description: 'HRSA Featured Blocks Promoted to Front (FAC)'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.advisory_committees_promoted_bck'
+        - entity_field_info
+        - views_data
+  block_1:
+    id: block_1
+    display_title: 'Telehealth Featured Blocks'
+    display_plugin: block
+    position: 5
+    display_options:
+      title: 'Oral Health Topics'
+      pager:
+        type: none
+        options:
+          offset: 0
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        pager: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: telehealth_featured_blocks
+      display_description: 'Custom block content Promoted to Telehealth front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+      block_description: 'HRSA Featured Blocks Promoted to Front (OAT)'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.telehealth_featured_blocks'
+        - entity_field_info
+        - views_data
+  blocks_uswds_card:
+    id: blocks_uswds_card
+    display_title: 'HRSA Featured Blocks - USWDS Card'
+    display_plugin: block
+    position: 2
+    display_options:
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options: {  }
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: uswds_card
+      defaults:
+        style: false
+        row: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: homepage_hrsa_featured_blocks
+      display_description: 'Custom block content Promoted to Front of Main Site - USWDS Card style'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          display_title: {  }
+          row_options: {  }
+          display_id: {  }
+          block_description: {  }
+      block_description: 'HRSA Featured Blocks Promoted to Front (HRSA)'
+      block_hide_empty: true
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.homepage_hrsa_featured_blocks'
+        - entity_field_info
+        - views_data
+  design_system_featured_block_cards:
+    id: design_system_featured_block_cards
+    display_title: 'Design System Featured Blocks - USWDS Card'
+    display_plugin: block
+    position: 2
+    display_options:
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        reusable:
+          id: reusable
+          table: block_content_field_data
+          field: reusable
+          entity_type: block_content
+          entity_field: reusable
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        type:
+          id: type
+          table: block_content_field_data
+          field: type
+          entity_type: block_content
+          entity_field: type
+          plugin_id: bundle
+          value:
+            hrsa_featured_block: hrsa_featured_block
+          group: 1
+          expose:
+            operator_limit_selection: false
+            operator_list: {  }
+        hrsa_home_page_promotion_value:
+          id: hrsa_home_page_promotion_value
+          table: block_content__hrsa_home_page_promotion
+          field: hrsa_home_page_promotion_value
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: list_field
+          operator: or
+          value:
+            5: '5'
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options: {  }
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: uswds_card
+      defaults:
+        css_class: false
+        style: false
+        row: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: design_system_featured_blocks
+      css_class: ''
+      display_description: 'Custom block content Promoted to Design System Landing page - USWDS Card style'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          display_title: {  }
+          row_options: {  }
+          display_id: {  }
+          block_description: {  }
+          css_class: {  }
+      block_description: 'Blocks Promoted to Design System Front Cards'
+      block_hide_empty: true
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.design_system_featured_blocks'
+        - entity_field_info
+        - views_data
+  get_to_know_hrsa_spanish:
+    id: get_to_know_hrsa_spanish
+    display_title: 'Get To Know HRSA (Spanish)'
+    display_plugin: block
+    position: 5
+    display_options:
+      title: 'Oral health topics'
+      pager:
+        type: none
+        options:
+          offset: 0
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        langcode:
+          id: langcode
+          table: block_content_field_data
+          field: langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        pager: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: get_to_know_hrsa_spanish
+      display_description: 'Custom block content Get To Know HRSA (Spanish)'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          display_title: {  }
+          display_id: {  }
+      block_description: 'Two Custom Blocks Promoted to Front (OHFA)'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.get_to_know_hrsa_spanish'
+        - entity_field_info
+        - views_data
+  home_page_featured_blocks:
+    id: home_page_featured_blocks
+    display_title: 'Two Custom Blocks'
+    display_plugin: block
+    position: 2
+    display_options:
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options: {  }
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: default
+      defaults:
+        style: false
+        row: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: homepage_two_promoted_blocks
+      display_description: 'Custom block content Promoted to Front of Main Site'
+      display_extenders: {  }
+      block_description: 'Two Custom Blocks Promoted to Front (HRSA)'
+      block_hide_empty: true
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.homepage_two_promoted_blocks'
+        - entity_field_info
+        - views_data
+  homepage_featured_blocks_3:
+    id: homepage_featured_blocks_3
+    display_title: 'Three Custom Blocks'
+    display_plugin: block
+    position: 1
+    display_options:
+      title: ''
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 3
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options: {  }
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: full
+      defaults:
+        title: false
+        pager: false
+        style: false
+        row: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: homepage_three_promoted_blocks
+      display_description: 'Three custom blocks promoted to front'
+      display_extenders: {  }
+      block_description: 'Three Custom Blocks Promoted to Front (HRSA)'
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.homepage_three_promoted_blocks'
+        - entity_field_info
+        - views_data
+  optn_featured_block:
+    id: optn_featured_block
+    display_title: 'OPTN Featured Blocks - USWDS Card'
+    display_plugin: block
+    position: 4
+    display_options:
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: hrsa_uswds_cards
+        options:
+          uses_fields: false
+          column-mobile: ''
+          column-mobile-lg: ''
+          column-tablet: '6'
+          column-tablet-lg: ''
+          column-desktop: ''
+          column-desktop-lg: ''
+          column-widescreen: ''
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: uswds_card
+      defaults:
+        style: false
+        row: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: optn_featured_blocks
+      display_description: 'Custom block content Promoted to OPTN front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          optional_display:
+            optional_block_display: {  }
+            optional_block_hide: {  }
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          hrsa_settings:
+            hrsa_formatting_attributes: false
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: 'Filter Resources'
+            reference_list_suppress_headers: 'Suppress Headers'
+            reference_list_show_more: none
+            reference_list_show_more_prefix_collapsed: 'Show More'
+            reference_list_show_more_suffix: 'Entry Info'
+            reference_list_show_more_prefix_expanded: 'Show Less'
+          display_title: {  }
+          block_description: {  }
+          style: {  }
+          style_options: {  }
+          display_id: {  }
+      block_description: 'USWDS Custom Blocks Promoted to Front (OPTN)'
+      block_hide_empty: true
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.optn_featured_blocks'
+        - entity_field_info
+        - views_data
+  oral_health_for_adults_home_page_featured_blocks:
+    id: oral_health_for_adults_home_page_featured_blocks
+    display_title: 'Oral Health Featured Blocks'
+    display_plugin: block
+    position: 5
+    display_options:
+      title: 'Oral health topics'
+      pager:
+        type: none
+        options:
+          offset: 0
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+        langcode:
+          id: langcode
+          table: block_content_field_data
+          field: langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+          expose:
+            operator_id: ''
+            label: ''
+            description: ''
+            use_operator: false
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: ''
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        pager: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: oral_health_featured_blocks
+      display_description: 'Custom block content Promoted to Oral Health front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+      block_description: 'HRSA Featured Blocks Promoted to Front (OHFA)'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.oral_health_featured_blocks'
+        - entity_field_info
+        - views_data
+  provider_relief_home_page_featured_blocks:
+    id: provider_relief_home_page_featured_blocks
+    display_title: 'Provider Relief Featured Blocks'
+    display_plugin: block
+    position: 3
+    display_options:
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Content block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: provider_relief_featured_blocks
+      display_description: 'Custom block content Promoted to Provider Relief front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          anchor_tag:
+            anchor_tag: false
+            anchor_tag_text: ''
+            anchor_tag_fragment: ''
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          relationships: {  }
+          row_options: {  }
+          display_id: {  }
+          block_description: {  }
+      block_description: 'HRSA Featured Blocks Promoted to Front (PRB)'
+      block_hide_empty: true
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.provider_relief_featured_blocks'
+        - entity_field_info
+        - views_data
+  tribal_affairs_home_page_featured_blocks:
+    id: tribal_affairs_home_page_featured_blocks
+    display_title: 'Tribal Affairs Featured Blocks'
+    display_plugin: block
+    position: 5
+    display_options:
+      title: 'Tribal Affairs topics'
+      pager:
+        type: none
+        options:
+          offset: 0
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        pager: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: tribal_affairs_featured_blocks
+      display_description: 'Custom block content Promoted to Tribal Affairs front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          token_eval_field_rewrite:
+            token_eval_field_rewrite: false
+          combine_checkbox_filter:
+            combine_checkbox_filter: false
+            combine_checkbox_filter_label: ''
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: ''
+            reference_list_suppress_headers: {  }
+            reference_list_show_more: {  }
+            reference_list_show_more_prefix_collapsed: ''
+            reference_list_show_more_suffix: ''
+            reference_list_show_more_prefix_expanded: ''
+          display_title: {  }
+          title: {  }
+          display_id: {  }
+      block_description: 'HRSA Featured Blocks Promoted to Front (OHFA)'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.tribal_affairs_featured_blocks'
+        - entity_field_info
+        - views_data
+  uswds_card_three_cols:
+    id: uswds_card_three_cols
+    display_title: 'Rural Health Featured Blocks - USWDS Card'
+    display_plugin: block
+    position: 4
+    display_options:
+      sorts:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: block_content
+          plugin_id: entity_queue_position
+          order: ASC
+          expose:
+            label: ''
+            field_identifier: ''
+          exposed: false
+      filters:
+        status:
+          id: status
+          table: block_content_field_data
+          field: status
+          entity_type: block_content
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+            operator_limit_selection: false
+            operator_list: {  }
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options: {  }
+      row:
+        type: 'entity:block_content'
+        options:
+          relationship: none
+          view_mode: uswds_card
+      defaults:
+        style: false
+        row: false
+        relationships: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        entityqueue_relationship:
+          id: entityqueue_relationship
+          table: block_content_field_data
+          field: entityqueue_relationship
+          relationship: none
+          group_type: group
+          admin_label: 'Custom block queue'
+          entity_type: block_content
+          plugin_id: entity_queue
+          required: true
+          limit_queue: rural_health_featured_blocks
+      display_description: 'Custom block content Promoted to Rural Health front page'
+      display_extenders:
+        metatag_display_extender:
+          metatags: {  }
+          tokenize: false
+        hrsa_display_extender:
+          reference_list:
+            reference_list_enabled: false
+            reference_list_exposed_title: 'Filter Resources'
+            reference_list_suppress_headers: 'Suppress Headers'
+            reference_list_show_more: none
+            reference_list_show_more_prefix_collapsed: 'Show More'
+            reference_list_show_more_prefix_expanded: 'Show Less'
+            reference_list_show_more_suffix: 'Entry Info'
+      block_description: 'USWDS Custom Blocks Promoted to Front (RH)'
+      block_hide_empty: true
+      allow:
+        items_per_page: false
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags:
+        - 'config:entityqueue.entity_queue.rural_health_featured_blocks'
+        - entity_field_info
+        - views_data

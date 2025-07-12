@@ -1,0 +1,47 @@
+uuid: 9f3d313f-69ac-4e2e-b92b-7097f7cbe6e6
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: WSaTeIdqsAymfBr_eQsKnL7lXaDAglV7ueIUBiAeo0U
+id: node.field_usmap_legend_columns
+field_name: field_usmap_legend_columns
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: '1'
+      label: One
+    -
+      value: '2'
+      label: Two
+    -
+      value: '3'
+      label: Three
+    -
+      value: '4'
+      label: Four
+    -
+      value: '5'
+      label: Five
+    -
+      value: '6'
+      label: Six
+    -
+      value: '7'
+      label: Seven
+    -
+      value: '8'
+      label: Eight
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

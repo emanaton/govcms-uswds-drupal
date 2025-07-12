@@ -1,0 +1,20 @@
+uuid: ae92e43f-3b8a-4c78-a1ef-d1c197bec501
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - taxonomy
+id: paragraph.organization_chart_parent
+field_name: organization_chart_parent
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

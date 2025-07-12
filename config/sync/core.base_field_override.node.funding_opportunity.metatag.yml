@@ -1,0 +1,20 @@
+uuid: 7748fcc1-9b2c-4dee-9fc4-1d358de63eeb
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+  module:
+    - metatag
+id: node.funding_opportunity.metatag
+field_name: metatag
+entity_type: node
+bundle: funding_opportunity
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

@@ -1,0 +1,22 @@
+uuid: bac9f6b1-57ee-4951-968e-65a7b7849f50
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit_datum
+id: node.opa_audit_datum.promote
+field_name: promote
+entity_type: node
+bundle: opa_audit_datum
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

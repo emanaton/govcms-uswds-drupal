@@ -1,0 +1,20 @@
+uuid: 2dc4c063-c397-4bb8-801f-a9b23ec357ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_state
+  module:
+    - path
+id: node.usmap_state.path
+field_name: path
+entity_type: node
+bundle: usmap_state
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

@@ -1,0 +1,20 @@
+uuid: 5f4e8b3d-b258-465b-acb3-6beccce66e23
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_press_releases
+id: entity_subqueue.hrsa_press_releases.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: hrsa_press_releases
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

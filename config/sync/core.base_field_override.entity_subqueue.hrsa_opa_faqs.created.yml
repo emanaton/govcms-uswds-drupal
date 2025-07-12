@@ -1,0 +1,18 @@
+uuid: 3cbea730-00b9-46e6-8517-2cb7b80ef470
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_opa_faqs
+id: entity_subqueue.hrsa_opa_faqs.created
+field_name: created
+entity_type: entity_subqueue
+bundle: hrsa_opa_faqs
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

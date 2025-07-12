@@ -1,0 +1,35 @@
+uuid: a906dc0d-c06f-460a-9fc8-3fd244010995
+langcode: en
+status: false
+dependencies: {  }
+id: local
+label: 'Local Configuration'
+description: ''
+weight: 0
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/local
+module:
+  config_update: 0
+  devel: 0
+  devel_entity_updates: 0
+  field_ui: 0
+  help: 0
+  registration_role: 0
+  twig_vardumper: 0
+  views_ui: 0
+  features: 0
+  features_ui: 0
+  saml_sp_drupal_login: 0
+  saml_sp: 0
+  stage_file_proxy: 0
+theme: {  }
+complete_list:
+  - features.bundle.default
+  - features.settings
+  - stage_file_proxy.settings
+partial_list:
+  - system.logging
+  - system.mail
+  - system.performance

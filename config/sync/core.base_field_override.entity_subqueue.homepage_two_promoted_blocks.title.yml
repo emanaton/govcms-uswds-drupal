@@ -1,0 +1,18 @@
+uuid: 998069ee-b201-419e-aea7-9a500be9f7c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_two_promoted_blocks
+id: entity_subqueue.homepage_two_promoted_blocks.title
+field_name: title
+entity_type: entity_subqueue
+bundle: homepage_two_promoted_blocks
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,247 @@
+uuid: b49b5d87-3871-40d3-a38d-2d94002d4b01
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_bureau
+    - field.storage.node.field_last_updated
+    - field.storage.node.field_program_type
+    - field.storage.node.field_resource_type
+    - search_api.server.search_api_database
+  module:
+    - node
+    - taxonomy
+    - search_api
+id: program_details
+name: 'Spanish Resources'
+description: ''
+read_only: false
+field_settings:
+  aggregated_field:
+    label: 'Aggregated field'
+    property_path: aggregated_field
+    type: text
+    configuration:
+      type: union
+      fields:
+        - 'entity:node/field_bureau'
+        - 'entity:node/field_description'
+        - 'entity:node/field_hrsa_meta_description'
+        - 'entity:node/field_program_type'
+        - 'entity:node/field_resource_title'
+        - 'entity:node/field_resource_type'
+        - 'entity:node/title'
+  created:
+    label: 'Authored on'
+    datasource_id: 'entity:node'
+    property_path: created
+    type: date
+    dependencies:
+      module:
+        - node
+  field_bureau:
+    label: Bureau
+    datasource_id: 'entity:node'
+    property_path: field_bureau
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_bureau
+  field_last_updated:
+    label: 'Last Updated'
+    datasource_id: 'entity:node'
+    property_path: field_last_updated
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_last_updated
+  field_program_type:
+    label: 'Program Type'
+    datasource_id: 'entity:node'
+    property_path: field_program_type
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_program_type
+  field_resource_type:
+    label: 'Resource Type'
+    datasource_id: 'entity:node'
+    property_path: field_resource_type
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_resource_type
+  name:
+    label: 'Bureau » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_bureau:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_bureau
+      module:
+        - taxonomy
+  name_1:
+    label: 'Program Type » Taxonomy term » Name'
+    datasource_id: 'entity:node'
+    property_path: 'field_program_type:entity:name'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_program_type
+      module:
+        - taxonomy
+  node_grants:
+    label: 'Node access information'
+    property_path: search_api_node_grants
+    type: string
+    indexed_locked: true
+    type_locked: true
+    hidden: true
+  status:
+    label: status
+    datasource_id: 'entity:node'
+    property_path: status
+    type: boolean
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+  status_1:
+    label: Published
+    datasource_id: 'entity:node'
+    property_path: status
+    type: boolean
+    dependencies:
+      module:
+        - node
+  sticky:
+    label: 'Sticky at top of lists'
+    datasource_id: 'entity:node'
+    property_path: sticky
+    type: boolean
+    dependencies:
+      module:
+        - node
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    dependencies:
+      module:
+        - node
+  uid:
+    label: uid
+    datasource_id: 'entity:node'
+    property_path: uid
+    type: integer
+    indexed_locked: true
+    type_locked: true
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - program_details
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  content_access:
+    weights:
+      preprocess_query: -30
+  custom_value: {  }
+  entity_type: {  }
+  html_filter:
+    weights:
+      preprocess_index: -15
+      preprocess_query: -15
+    all_fields: false
+    fields:
+      - aggregated_field
+      - name
+      - name_1
+      - title
+    title: true
+    alt: true
+    tags:
+      b: 2
+      h1: 5
+      h2: 3
+      h3: 2
+      strong: 2
+  ignore_character:
+    weights:
+      preprocess_index: -10
+      preprocess_query: -10
+    all_fields: false
+    fields:
+      - aggregated_field
+      - name
+      - name_1
+      - title
+    ignorable: "['¿¡!?,.:;]"
+    ignorable_classes:
+      - Pc
+      - Pd
+      - Pe
+      - Pf
+      - Pi
+      - Po
+      - Ps
+  ignorecase:
+    weights:
+      preprocess_index: -20
+      preprocess_query: -20
+    all_fields: false
+    fields:
+      - aggregated_field
+      - name
+      - name_1
+      - title
+  language_with_fallback: {  }
+  rendered_item: {  }
+  stemmer:
+    weights:
+      preprocess_index: 0
+      preprocess_query: 0
+    all_fields: false
+    fields: {  }
+    exceptions:
+      mexican: mexic
+      texan: texa
+  tokenizer:
+    weights:
+      preprocess_index: -6
+      preprocess_query: -6
+    all_fields: false
+    fields: {  }
+    spaces: ''
+    ignored: ._-
+    overlap_cjk: 1
+    minimum_word_size: '3'
+  transliteration:
+    weights:
+      preprocess_index: -20
+      preprocess_query: -20
+    all_fields: false
+    fields:
+      - aggregated_field
+      - name
+      - name_1
+      - title
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: search_api_database

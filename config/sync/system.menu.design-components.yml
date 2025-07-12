@@ -1,0 +1,8 @@
+uuid: 400fb548-03e5-47ae-bb9b-c1a57cfc3ee5
+langcode: zxx
+status: true
+dependencies: {  }
+id: design-components
+label: 'Side Menu - Design Components'
+description: 'Side Menu for Design Components page(s)'
+locked: false

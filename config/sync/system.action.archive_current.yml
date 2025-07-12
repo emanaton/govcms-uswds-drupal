@@ -1,0 +1,11 @@
+uuid: f29ec754-5bc9-4201-b42d-f23a072a549c
+langcode: en
+status: true
+dependencies:
+  module:
+    - moderated_content_bulk_publish
+id: archive_current
+label: 'Archive current revision'
+type: node
+plugin: archive_current_revision_action
+configuration: {  }

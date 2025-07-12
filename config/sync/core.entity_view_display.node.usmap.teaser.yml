@@ -1,0 +1,96 @@
+uuid: 8eb5be67-9720-4818-b894-11e4e9819084
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.usmap.field_hrsa_date_last_reviewed
+    - field.field.node.usmap.field_hrsa_meta_tags
+    - field.field.node.usmap.field_usmap_auto_lbl_colors
+    - field.field.node.usmap.field_usmap_auto_rgn_lbl_colors
+    - field.field.node.usmap.field_usmap_click_behavior
+    - field.field.node.usmap.field_usmap_def_lbl_color
+    - field.field.node.usmap.field_usmap_def_lbl_hvr_color
+    - field.field.node.usmap.field_usmap_def_rgn_lbl_color
+    - field.field.node.usmap.field_usmap_def_rgn_lbl_hvr_colr
+    - field.field.node.usmap.field_usmap_default_hover_color
+    - field.field.node.usmap.field_usmap_default_hover_text
+    - field.field.node.usmap.field_usmap_default_link
+    - field.field.node.usmap.field_usmap_default_map_color
+    - field.field.node.usmap.field_usmap_default_popup_text
+    - field.field.node.usmap.field_usmap_enable_hover_text
+    - field.field.node.usmap.field_usmap_grouping_type
+    - field.field.node.usmap.field_usmap_legend
+    - field.field.node.usmap.field_usmap_legend_columns
+    - field.field.node.usmap.field_usmap_legend_title
+    - field.field.node.usmap.field_usmap_name_in_hover
+    - field.field.node.usmap.field_usmap_name_in_popup
+    - field.field.node.usmap.field_usmap_prefix_text
+    - field.field.node.usmap.field_usmap_region_nodes
+    - field.field.node.usmap.field_usmap_select_field_content
+    - field.field.node.usmap.field_usmap_show_region_name
+    - field.field.node.usmap.field_usmap_show_territories
+    - field.field.node.usmap.field_usmap_state_nodes
+    - field.field.node.usmap.field_usmap_suffix_text
+    - field.field.node.usmap.field_usmaps_override_child_urls
+    - field.field.node.usmap.field_usmaps_undefined_inactive
+    - node.type.usmap
+  module:
+    - user
+_core:
+  default_config_hash: O0scLZJWPAP4HYj5rVa4yyYoHMzEB9CyW_Ax_t2Uqj4
+id: node.usmap.teaser
+targetEntityType: node
+bundle: usmap
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  map:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  field_hrsa_date_last_reviewed: true
+  field_hrsa_meta_tags: true
+  field_usmap_auto_lbl_colors: true
+  field_usmap_auto_rgn_lbl_colors: true
+  field_usmap_click_behavior: true
+  field_usmap_def_lbl_color: true
+  field_usmap_def_lbl_hvr_color: true
+  field_usmap_def_rgn_lbl_color: true
+  field_usmap_def_rgn_lbl_hvr_colr: true
+  field_usmap_default_hover_color: true
+  field_usmap_default_hover_text: true
+  field_usmap_default_link: true
+  field_usmap_default_map_color: true
+  field_usmap_default_popup_text: true
+  field_usmap_enable_hover_text: true
+  field_usmap_grouping_type: true
+  field_usmap_legend: true
+  field_usmap_legend_columns: true
+  field_usmap_legend_title: true
+  field_usmap_name_in_hover: true
+  field_usmap_name_in_popup: true
+  field_usmap_prefix_text: true
+  field_usmap_region_nodes: true
+  field_usmap_select_field_content: true
+  field_usmap_show_region_name: true
+  field_usmap_show_territories: true
+  field_usmap_state_nodes: true
+  field_usmap_suffix_text: true
+  field_usmaps_override_child_urls: true
+  field_usmaps_undefined_inactive: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

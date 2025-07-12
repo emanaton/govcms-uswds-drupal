@@ -1,0 +1,8 @@
+uuid: 14b4714a-2e5e-4b36-9091-8aec098c3b49
+langcode: zxx
+status: true
+dependencies: {  }
+id: hrsa-vaccine-compensation
+label: 'Side Menu - Vaccine Compensation'
+description: 'Side menu: Vaccine Compensation'
+locked: false

@@ -1,0 +1,21 @@
+uuid: b03e61f1-895f-4229-880f-a05ce1c823cd
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_oh_street_address
+field_name: field_oh_street_address
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

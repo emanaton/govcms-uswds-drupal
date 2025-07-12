@@ -1,0 +1,11 @@
+services:
+  logger.channel.hrsa_custom:
+    parent: logger.channel_base
+    arguments: ['hrsa_custom']
+  hrsa_custom.menu.link_tree:
+    class: Drupal\hrsa_custom\Menu\HrsaMenuLinkTree
+    arguments: ['@hrsa_custom.menu.tree_storage', '@plugin.manager.menu.link', '@router.route_provider', '@menu.active_trail', '@callable_resolver']
+  hrsa_custom.menu.tree_storage:
+    class: Drupal\hrsa_custom\Menu\HrsaMenuTreeStorage
+    arguments: ['@database', '@cache.menu', '@cache_tags.invalidator', 'menu_tree', '@language_manager', '@logger.channel.hrsa_custom']
+    public: false  # Private to plugin.manager.menu.link and menu.link_tree

@@ -1,0 +1,39 @@
+uuid: 0d564516-4cd9-412e-b000-dbd9c242ecd0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_featured_media_doc
+    - media.type.hrsa_documents
+    - paragraphs.paragraphs_type.hrsa_featured_content_box
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: paragraph.hrsa_featured_content_box.field_hrsa_featured_media_doc
+field_name: field_hrsa_featured_media_doc
+entity_type: paragraph
+bundle: hrsa_featured_content_box
+label: 'HRSA Featured Media Document'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      hrsa_documents: hrsa_documents
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

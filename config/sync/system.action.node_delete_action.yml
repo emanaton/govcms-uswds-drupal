@@ -1,0 +1,11 @@
+uuid: 24d6bb2c-8ee5-4f08-873e-99e0eb6e7dcb
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node_delete_action
+label: 'Delete content'
+type: node
+plugin: 'entity:delete_action:node'
+configuration: {  }

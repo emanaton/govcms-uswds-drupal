@@ -1,0 +1,14 @@
+global_css:
+  version: 1.0.0
+  css:
+    theme:
+      css/styles.css: {}
+funding_opportunities:
+  js:
+    js/funding-opportunities.js: {}
+drag_drop_file_upload:
+  js:
+    js/drag-drop-file.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal

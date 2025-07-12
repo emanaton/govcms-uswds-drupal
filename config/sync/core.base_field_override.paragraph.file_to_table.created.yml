@@ -1,0 +1,18 @@
+uuid: 4dbb9359-64dc-4e86-a42c-482654360577
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.file_to_table
+id: paragraph.file_to_table.created
+field_name: created
+entity_type: paragraph
+bundle: file_to_table
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

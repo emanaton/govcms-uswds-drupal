@@ -1,0 +1,5 @@
+// HRSA cobranded background: after applying this update to all HRSA sites,
+// we'll integrate the updated into web/modules/hrsa/hrsa_cobranded_header_block/css/hrsa-cobranded-header.css
+.hrsa-cobranded-header {
+  @include u-bg('primary');
+}

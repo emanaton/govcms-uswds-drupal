@@ -1,0 +1,13 @@
+uuid: 07d6b91a-3b40-4a7c-80c6-6878b6675b0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_horizontal_rule
+id: paragraph.hrsa_horizontal_rule.default
+targetEntityType: paragraph
+bundle: hrsa_horizontal_rule
+mode: default
+content: {  }
+hidden:
+  search_api_excerpt: true

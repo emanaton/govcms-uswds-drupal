@@ -1,0 +1,22 @@
+uuid: ddd2bf6b-565c-41f3-9043-7e72115cadfd
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_opa_faqs
+id: entity_subqueue.hrsa_opa_faqs.status
+field_name: status
+entity_type: entity_subqueue
+bundle: hrsa_opa_faqs
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

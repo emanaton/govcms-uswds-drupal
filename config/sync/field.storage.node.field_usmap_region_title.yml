@@ -1,0 +1,23 @@
+uuid: 8b14a164-7ac0-44a5-8808-fa7ea04b82f2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: LrC40vIA3O5AAmu_Ii1e-snF4q90CZeoaJ_Fnd8bqcE
+id: node.field_usmap_region_title
+field_name: field_usmap_region_title
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

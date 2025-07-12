@@ -1,0 +1,16 @@
+index: true
+priority: '0.5'
+changefreq: always
+include_images: false
+file_mimetypes:
+  - application/gzip
+  - application/msword
+  - application/pdf
+  - application/vnd.ms-excel
+  - application/vnd.ms-powerpoint
+  - application/zip
+  - audio/mp4
+  - text/csv
+  - text/plain
+  - text/richtext
+  - video/mp4

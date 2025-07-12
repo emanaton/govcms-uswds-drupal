@@ -1,0 +1,34 @@
+uuid: b18e9a0d-4cb7-47bf-949d-8be2a0ad7b72
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.bureau_divisions.field_fo_code
+    - taxonomy.vocabulary.bureau_divisions
+  module:
+    - text
+_core:
+  default_config_hash: 9z7B_YxLslQJ54wiZ0uE8PwHBIaeEcNgeMEEClOT6YU
+id: taxonomy_term.bureau_divisions.default
+targetEntityType: taxonomy_term
+bundle: bureau_divisions
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_fo_code:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  search_api_excerpt: true

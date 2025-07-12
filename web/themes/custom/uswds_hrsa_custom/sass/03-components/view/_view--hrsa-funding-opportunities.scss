@@ -1,0 +1,17 @@
+.view--funding-opportunities {
+  //@include exposed-filter;
+
+  .view__row {
+    border-top: 1px solid color($theme-color-base);
+    padding-top: 2rem;
+  }
+}
+
+.view--display-block_recent_open_grant {
+  .more-link {
+    @include u-text('left');
+    a {
+      @extend .usa-button;
+    }
+  }
+}

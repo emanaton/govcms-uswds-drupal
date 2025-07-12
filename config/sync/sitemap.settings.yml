@@ -1,0 +1,66 @@
+langcode: en
+page_title: Sitemap
+message:
+  value: ''
+  format: full_html
+plugins:
+  'menu:main':
+    enabled: true
+    weight: 0
+    settings:
+      title: 'Main navigation'
+      show_disabled: true
+    id: 'menu:main'
+    provider: sitemap
+  'menu:hrsa-vaccine-compensation':
+    enabled: true
+    weight: 0
+    settings:
+      title: 'Side Menu - Vaccine Compensation'
+      show_disabled: false
+    id: 'menu:hrsa-vaccine-compensation'
+    provider: sitemap
+  frontpage:
+    enabled: false
+include_css: false
+show_front: false
+show_titles: true
+show_books: {  }
+books_expanded: true
+show_menus:
+  main: main
+  account: '0'
+  admin: '0'
+  cobranded-header-menu: '0'
+  devel: '0'
+  footer: '0'
+  language-assistance: '0'
+  site-specific-footer-menu: '0'
+  site-specific-header-menu: '0'
+  tools: '0'
+show_menus_hidden: true
+show_vocabularies:
+  tags: '0'
+show_description: true
+show_count: true
+vocabulary_show_links: false
+vocabulary_depth: -1
+term_threshold: 0
+forum_threshold: -1
+rss_front: rss.xml
+show_rss_links: 1
+rss_taxonomy: -1
+css: true
+order:
+  menus_main: -50
+  front: -49
+  menus_account: -48
+  menus_admin: -47
+  menus_site-specific-header-menu: -46
+  menus_site-specific-footer-menu: -45
+  menus_cobranded-header-menu: -44
+  menus_devel: -43
+  menus_footer: -42
+  menus_language-assistance: -41
+  menus_tools: -39
+  vocabularies_tags: -38

@@ -1,0 +1,18 @@
+uuid: 0c4a0047-277a-4ab2-9e2c-b78a2b411c61
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_margin_top
+field_name: field_margin_top
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

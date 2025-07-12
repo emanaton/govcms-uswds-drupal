@@ -1,0 +1,27 @@
+uuid: fd9bfa61-aac1-4557-bcc2-6022d9b9703d
+langcode: en
+status: false
+dependencies:
+  module:
+    - token_filter
+name: TokenFormat
+format: tokenformat
+weight: 0
+filters:
+  filter_footnotes:
+    settings:
+      footnotes_footer_disable: false
+      footnotes_dialog: false
+  filter_html_escape:
+    id: filter_html_escape
+    provider: filter
+    status: true
+    weight: -10
+    settings: {  }
+  token_filter:
+    id: token_filter
+    provider: token_filter
+    status: true
+    weight: 0
+    settings:
+      replace_empty: true

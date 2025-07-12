@@ -1,0 +1,18 @@
+uuid: 744d3777-ca9f-4967-a0fe-3d2ce4971690
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.organization_charts
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: taxonomy_term.organization_charts
+target_entity_type_id: taxonomy_term
+target_bundle: organization_charts
+default_langcode: site_default
+language_alterable: false

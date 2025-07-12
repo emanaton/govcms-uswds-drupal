@@ -1,0 +1,20 @@
+uuid: 6dc3e287-827f-482e-b7ae-6bdc71674e41
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_home_page
+id: node.hrsa_home_page.uid
+field_name: uid
+entity_type: node
+bundle: hrsa_home_page
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

@@ -1,0 +1,18 @@
+uuid: df360942-5f01-435f-892a-157d772eac0d
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.hrsa_remote_videos
+id: media.hrsa_remote_videos.created
+field_name: created
+entity_type: media
+bundle: hrsa_remote_videos
+label: 'Authored on'
+description: 'The time the media item was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getRequestTime'
+settings: {  }
+field_type: created

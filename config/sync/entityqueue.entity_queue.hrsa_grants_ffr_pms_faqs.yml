@@ -1,0 +1,26 @@
+uuid: 898d6f6d-8d6c-462d-a433-0c2070043745
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: hrsa_grants_ffr_pms_faqs
+label: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_faq: hrsa_faq
+    sort:
+      field: changed
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

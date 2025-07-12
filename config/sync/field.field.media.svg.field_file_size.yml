@@ -1,0 +1,19 @@
+uuid: a109b321-d72f-497e-bf5c-adf74034b821
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_file_size
+    - media.type.svg
+id: media.svg.field_file_size
+field_name: field_file_size
+entity_type: media
+bundle: svg
+label: 'File Size'
+description: 'This is mapped and automatically populated by Drupal.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

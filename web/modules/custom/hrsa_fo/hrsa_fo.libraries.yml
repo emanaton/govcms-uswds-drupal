@@ -1,0 +1,4 @@
+# Custom module library for general purposes.
+funding_opportunity_page:
+  js:
+    js/hrsa-fo.js: {}

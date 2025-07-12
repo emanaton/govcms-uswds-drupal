@@ -1,0 +1,21 @@
+uuid: 8adb5dd2-e183-4b66-9319-f4b3859d7488
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_header_override
+field_name: field_header_override
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

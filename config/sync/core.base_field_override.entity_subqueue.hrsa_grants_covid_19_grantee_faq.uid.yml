@@ -1,0 +1,20 @@
+uuid: bf172876-6e21-4fde-87d0-f0a9654bb75c
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_grants_covid_19_grantee_faq
+id: entity_subqueue.hrsa_grants_covid_19_grantee_faq.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: hrsa_grants_covid_19_grantee_faq
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

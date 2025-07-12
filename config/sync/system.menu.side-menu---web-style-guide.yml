@@ -1,0 +1,8 @@
+uuid: b57fdb3b-88a8-4424-ba7e-a07875364817
+langcode: zxx
+status: true
+dependencies: {  }
+id: side-menu---web-style-guide
+label: 'Side menu - Web Style Guide'
+description: 'HRSA Web Style Guide'
+locked: false

@@ -1,0 +1,37 @@
+uuid: fb99a562-6f82-4be9-84a4-4d243a10799f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_opa_audit_state
+    - node.type.opa_audit_datum
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.opa_audit_datum.field_opa_audit_state
+field_name: field_opa_audit_state
+entity_type: node
+bundle: opa_audit_datum
+label: State
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles: {  }
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

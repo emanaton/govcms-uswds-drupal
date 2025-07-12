@@ -1,0 +1,14 @@
+uuid: 91bc3a30-329e-43ae-86db-e1889069d74e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_design_systems
+id: taxonomy_vocabulary_hrsa_design_systems
+entity_type_id: taxonomy_vocabulary
+entity_id: hrsa_design_systems
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

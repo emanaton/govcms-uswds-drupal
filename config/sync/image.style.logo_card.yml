@@ -1,0 +1,15 @@
+uuid: 3a88c203-0b53-490d-bf01-6a8f498c39a1
+langcode: en
+status: true
+dependencies: {  }
+name: logo_card
+label: 'Logo Card (320x127)'
+effects:
+  804595b8-4862-4984-b8de-804d1a78c169:
+    uuid: 804595b8-4862-4984-b8de-804d1a78c169
+    id: image_scale
+    weight: 1
+    data:
+      width: 320
+      height: 127
+      upscale: false

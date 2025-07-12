@@ -1,0 +1,24 @@
+uuid: e72659f6-259e-4f32-a608-eae953cae37d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.blog_author
+  module:
+    - text
+id: node.blog_author.body
+field_name: body
+entity_type: node
+bundle: blog_author
+label: Bio
+description: 'One paragraph bio of the author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

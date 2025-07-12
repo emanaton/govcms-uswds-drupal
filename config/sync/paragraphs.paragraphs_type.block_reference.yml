@@ -1,0 +1,10 @@
+uuid: 65771049-3096-4797-8e79-2a759b931f9f
+langcode: en
+status: true
+dependencies: {  }
+id: block_reference
+label: 'Block Reference'
+icon_uuid: null
+icon_default: null
+description: 'Block in Content'
+behavior_plugins: {  }

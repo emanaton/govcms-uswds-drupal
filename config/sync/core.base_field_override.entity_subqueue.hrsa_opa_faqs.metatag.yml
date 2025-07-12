@@ -1,0 +1,20 @@
+uuid: 47c363d6-4079-4d23-94aa-09e5db887dde
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_opa_faqs
+  module:
+    - metatag
+id: entity_subqueue.hrsa_opa_faqs.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: hrsa_opa_faqs
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

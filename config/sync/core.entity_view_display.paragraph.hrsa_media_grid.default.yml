@@ -1,0 +1,35 @@
+uuid: 098e506f-629d-4d0f-bf0d-b4d9156a00c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_media_grid.field_hrsa_media_blocks
+    - paragraphs.paragraphs_type.hrsa_media_grid
+  module:
+    - entity_reference_revisions
+    - fences
+id: paragraph.hrsa_media_grid.default
+targetEntityType: paragraph
+bundle: hrsa_media_grid
+mode: default
+content:
+  field_hrsa_media_blocks:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

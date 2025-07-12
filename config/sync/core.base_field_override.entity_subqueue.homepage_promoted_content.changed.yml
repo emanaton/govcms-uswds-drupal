@@ -1,0 +1,18 @@
+uuid: 177b9662-2693-4811-89db-7977317a8092
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_promoted_content
+id: entity_subqueue.homepage_promoted_content.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: homepage_promoted_content
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,11 @@
+uuid: 01b231b6-172e-4699-b2fb-eaa68ab975f4
+langcode: en
+status: true
+dependencies:
+  module:
+    - moderated_content_bulk_publish
+id: pin
+label: 'Pin Content'
+type: node
+plugin: pin_content_action
+configuration: {  }

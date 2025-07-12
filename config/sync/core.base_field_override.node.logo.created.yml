@@ -1,0 +1,18 @@
+uuid: e04d5a66-1519-4e78-9b96-e381ac2b0215
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.logo
+id: node.logo.created
+field_name: created
+entity_type: node
+bundle: logo
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

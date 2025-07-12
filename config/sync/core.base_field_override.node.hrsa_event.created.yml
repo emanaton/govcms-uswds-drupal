@@ -1,0 +1,18 @@
+uuid: a97a3561-c760-44f4-92d5-01bf7b97d14f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_event
+id: node.hrsa_event.created
+field_name: created
+entity_type: node
+bundle: hrsa_event
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

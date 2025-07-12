@@ -1,0 +1,22 @@
+uuid: 733ae8af-e045-48eb-841b-1062256c7a0c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.logo
+id: node.logo.sticky
+field_name: sticky
+entity_type: node
+bundle: logo
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

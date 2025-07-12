@@ -1,0 +1,8 @@
+uuid: c689818d-cfb6-4ab1-a30c-5436c289d6f1
+langcode: zxx
+status: true
+dependencies: {  }
+id: site-specific-footer-rh-menu
+label: 'Site Specific Footer Menu - Rural Health '
+description: 'Links specific to the site located in the Rural Health footer'
+locked: false

@@ -1,0 +1,104 @@
+uuid: be0e35d9-2c68-491b-869d-7803f1c4bcdf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.media.audio.field_hrsa_date_last_reviewed
+    - field.field.media.audio.field_hrsa_file_directory
+    - field.field.media.audio.field_hrsa_media_file_size
+    - field.field.media.audio.field_hrsa_media_mime_type
+    - field.field.media.audio.field_hrsa_media_transcript
+    - field.field.media.audio.field_hrsa_summary
+    - field.field.media.audio.field_media_file
+    - media.type.audio
+  module:
+    - datetime
+    - file
+    - imce
+    - text
+id: media.audio.default
+targetEntityType: media
+bundle: audio
+mode: default
+content:
+  field_hrsa_date_last_reviewed:
+    type: datetime_default
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_file_directory:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_media_transcript:
+    type: file_generic
+    weight: 4
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings:
+      imce:
+        enabled: false
+  field_hrsa_summary:
+    type: text_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_media_file:
+    type: file_generic
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings:
+      imce:
+        enabled: true
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  replace_file:
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 7
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_hrsa_media_file_size: true
+  field_hrsa_media_mime_type: true
+  path: true
+  uid: true

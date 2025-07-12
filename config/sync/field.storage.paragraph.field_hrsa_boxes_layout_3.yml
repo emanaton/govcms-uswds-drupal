@@ -1,0 +1,33 @@
+uuid: 3fd6fa8e-bb28-4b25-b620-d100ef264f5f
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_hrsa_boxes_layout_3
+field_name: field_hrsa_boxes_layout_3
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: boxes-1x1x1
+      label: '33% x 33% x 33% (⅓ x ⅓ x ⅓)'
+    -
+      value: boxes-1x2x1
+      label: '25% x 50% x 25% (¼ x ½ x ¼)'
+    -
+      value: boxes-2x1x1
+      label: '50% x 25% x 25% (½ x ¼ x ¼)'
+    -
+      value: boxes-1x1x2
+      label: '25% x 25% x 50% (¼ x ¼ x ½)'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

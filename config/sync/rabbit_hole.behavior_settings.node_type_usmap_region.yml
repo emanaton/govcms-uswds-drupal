@@ -1,0 +1,16 @@
+uuid: 801f4669-dfa4-416a-b080-dd86a1deeb1c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_region
+_core:
+  default_config_hash: ze-vKBIi3r_BRlVhlCFcPYz69YLXodta7zrfH_vwTss
+id: node_type_usmap_region
+entity_type_id: node_type
+entity_id: usmap_region
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

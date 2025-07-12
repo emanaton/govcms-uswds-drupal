@@ -1,0 +1,21 @@
+uuid: 0a2d9695-0f10-4115-b6c4-6a07298dd760
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_onlineavailabilityflag
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: TcoXgO5HFtflkOcwx4UHrakSy9sVq7Tw906jkmB5Y74
+id: node.funding_opportunity.field_onlineavailabilityflag
+field_name: field_onlineavailabilityflag
+entity_type: node
+bundle: funding_opportunity
+label: 'Online Availability Flag'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

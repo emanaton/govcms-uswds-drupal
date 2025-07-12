@@ -1,0 +1,18 @@
+uuid: ad6e0703-5df0-4cbd-8d4d-bc9a6b66ec7c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_home_page
+id: node.hrsa_home_page.title
+field_name: title
+entity_type: node
+bundle: hrsa_home_page
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

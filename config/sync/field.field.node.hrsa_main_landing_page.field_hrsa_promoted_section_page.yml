@@ -1,0 +1,23 @@
+uuid: 29d8d8e7-3a30-4341-89fc-e1a48e2476a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_promoted_section_page
+    - node.type.hrsa_main_landing_page
+id: node.hrsa_main_landing_page.field_hrsa_promoted_section_page
+field_name: field_hrsa_promoted_section_page
+entity_type: node
+bundle: hrsa_main_landing_page
+label: 'Promoted to Rural Health home page'
+description: 'This is similar to Promote to Front Page except that this promotes to Rural Health''s "front" page.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,20 @@
+uuid: 8bacdde1-2ffe-401a-aba7-b61e7d576eba
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit
+id: node.opa_audit.uid
+field_name: uid
+entity_type: node
+bundle: opa_audit
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

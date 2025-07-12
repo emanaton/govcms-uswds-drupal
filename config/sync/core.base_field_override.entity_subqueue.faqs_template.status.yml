@@ -1,0 +1,22 @@
+uuid: 8511ffc9-ed24-415e-ab4f-ad511d07f927
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+id: entity_subqueue.faqs_template.status
+field_name: status
+entity_type: entity_subqueue
+bundle: faqs_template
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,22 @@
+uuid: d639669b-022c-4fc4-bc36-3b01061889fc
+langcode: en
+status: true
+dependencies:
+  module:
+    - sitewide_alert
+    - text
+id: sitewide_alert.sitewide_alert.message
+field_name: message
+entity_type: sitewide_alert
+bundle: sitewide_alert
+label: 'Alert Message'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

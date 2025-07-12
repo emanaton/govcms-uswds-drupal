@@ -1,0 +1,23 @@
+uuid: 84cff6e1-9521-42d7-8b4d-0532244439ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_promoted_to_oat_home
+    - node.type.hrsa_basic_page
+id: node.hrsa_basic_page.field_promoted_to_oat_home
+field_name: field_promoted_to_oat_home
+entity_type: node
+bundle: hrsa_basic_page
+label: 'Promoted to Telehealth home page'
+description: 'This is similar to Promote to Front Page except that this promotes to Telehealth''s "front" page.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

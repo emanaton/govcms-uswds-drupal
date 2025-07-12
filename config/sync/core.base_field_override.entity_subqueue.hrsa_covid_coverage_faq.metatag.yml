@@ -1,0 +1,20 @@
+uuid: c829ad3b-5b29-4829-88da-662985f3d169
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_covid_coverage_faq
+  module:
+    - metatag
+id: entity_subqueue.hrsa_covid_coverage_faq.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: hrsa_covid_coverage_faq
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

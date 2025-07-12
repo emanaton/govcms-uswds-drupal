@@ -1,0 +1,25 @@
+uuid: d2f47164-6617-4244-8eaa-99e798be5a18
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmaps_undefined_inactive
+    - node.type.usmap
+_core:
+  default_config_hash: GVmyiIJ5zSQGXLGm0lx4R40vlLSXF_UIHpp-_Tph9dE
+id: node.usmap.field_usmaps_undefined_inactive
+field_name: field_usmaps_undefined_inactive
+entity_type: node
+bundle: usmap
+label: 'Make Undefined States Inactive'
+description: "Check to make undefined States inactive on the Map.  Uncheck to enable the default user actions for undefined States.\r\n"
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'Make Undefined States Inactive'
+  off_label: "Don't Make Undefined States Inactive"
+field_type: boolean

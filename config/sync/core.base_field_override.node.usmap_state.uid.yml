@@ -1,0 +1,20 @@
+uuid: f8d8ef3e-2d37-4eee-87e3-30b77d5391d8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_state
+id: node.usmap_state.uid
+field_name: uid
+entity_type: node
+bundle: usmap_state
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

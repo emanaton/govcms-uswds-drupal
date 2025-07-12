@@ -1,0 +1,18 @@
+uuid: 56e6fc20-d98c-467e-a4e5-003c913443d8
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.tribal_affairs_explore_blocks
+id: entity_subqueue.tribal_affairs_explore_blocks.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: tribal_affairs_explore_blocks
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

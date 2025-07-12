@@ -1,0 +1,10 @@
+uuid: c12c7d92-48f6-49ee-935e-30419eecabca
+langcode: en
+status: true
+dependencies: {  }
+machine: local
+description: null
+name: local
+url: 'http://www9.localhost'
+fg_color: '#ffffff'
+bg_color: '#45ba97'

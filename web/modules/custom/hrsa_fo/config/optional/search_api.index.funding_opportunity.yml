@@ -1,0 +1,144 @@
+uuid: 08b1c89d-6511-4e74-9703-43404d6b1bb2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_additionaleligibility
+    - field.storage.node.field_announcementcode
+    - field.storage.node.field_announcementno
+    - field.storage.node.field_fo_bureau
+    - field.storage.node.field_fo_description
+    - field.storage.node.field_fundingcycle_id
+    - field.storage.node.field_supplementaldeadline
+    - search_api.server.search_api_database
+    - core.entity_view_mode.node.teaser
+  module:
+    - content_moderation
+    - node
+    - search_api
+    - hrsa_fo
+_core:
+  default_config_hash: 22trlni0ZYEo52mK3QqydAAtcYkRvdJsontqYF-M4z0
+id: funding_opportunity
+name: 'Funding Opportunity'
+description: ''
+read_only: false
+field_settings:
+  field_additionaleligibility:
+    label: 'Additional Eligibility'
+    datasource_id: 'entity:node'
+    property_path: field_additionaleligibility
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_additionaleligibility
+  field_announcementcode:
+    label: 'Announcement Code'
+    datasource_id: 'entity:node'
+    property_path: field_announcementcode
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_announcementcode
+  field_announcementno:
+    label: 'Announcement Number'
+    datasource_id: 'entity:node'
+    property_path: field_announcementno
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_announcementno
+  field_fo_bureau:
+    label: Bureau
+    datasource_id: 'entity:node'
+    property_path: field_fo_bureau
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_fo_bureau
+  field_fo_description:
+    label: Description
+    datasource_id: 'entity:node'
+    property_path: field_fo_description
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_fo_description
+  field_fundingcycle_id:
+    label: 'Funding Cycle ID'
+    datasource_id: 'entity:node'
+    property_path: field_fundingcycle_id
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_fundingcycle_id
+  field_supplementaldeadline:
+    label: 'Supplemental Application Deadline'
+    datasource_id: 'entity:node'
+    property_path: field_supplementaldeadline
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_supplementaldeadline
+  moderation_state:
+    label: 'Moderation state'
+    datasource_id: 'entity:node'
+    property_path: moderation_state
+    type: string
+    dependencies:
+      module:
+        - content_moderation
+  opportunity_status:
+    label: 'Opportunity Status'
+    property_path: search_api_opportunity_status
+    type: string
+  rendered_item:
+    label: 'Rendered HTML output'
+    property_path: rendered_item
+    type: text
+    configuration:
+      roles:
+        anonymous: anonymous
+      view_mode:
+        'entity:node':
+          funding_opportunity: teaser
+  status:
+    label: Published
+    datasource_id: 'entity:node'
+    property_path: status
+    type: boolean
+    dependencies:
+      module:
+        - node
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - funding_opportunity
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  entity_type: {  }
+  hrsa_opportunity_status: {  }
+  language_with_fallback: {  }
+  rendered_item: {  }
+tracker_settings:
+  default:
+    indexing_order: lifo
+options:
+  cron_limit: 50
+  index_directly: true
+  track_changes_in_references: true
+server: search_api_database

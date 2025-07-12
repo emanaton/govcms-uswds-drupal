@@ -1,0 +1,30 @@
+attributes:
+  class:
+    label: ''
+    description: ''
+  target:
+    label: ''
+    description: ''
+    options:
+      _blank: 'New window (_blank)'
+      _self: 'Same window (_self)'
+      _parent: 'Parent window (_parent)'
+  lang:
+    label: ''
+    description: ''
+    options:
+      ar: Arabic
+      zh: Chinese
+      sg: Creole
+      en: English
+      fa: Farsi
+      fr: French
+      de: German
+      it: Italian
+      ja: Japanese
+      ko: Korean
+      pl: Polish
+      pt: Portugues
+      ru: Russian
+      tl: Tagalog
+      vi: Vietnamese

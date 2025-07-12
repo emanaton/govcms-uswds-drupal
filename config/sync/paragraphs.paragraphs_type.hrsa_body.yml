@@ -1,0 +1,10 @@
+uuid: 949c6274-402b-409e-8475-d5f48e924bf6
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_body
+label: 'HRSA Body'
+icon_uuid: null
+icon_default: null
+description: 'Text field for paragraphs/cards/row content'
+behavior_plugins: {  }

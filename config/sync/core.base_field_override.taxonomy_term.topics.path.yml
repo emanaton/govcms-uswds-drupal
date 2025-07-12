@@ -1,0 +1,20 @@
+uuid: a18079ce-284a-417d-b34d-a335f189c46e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.topics
+  module:
+    - path
+id: taxonomy_term.topics.path
+field_name: path
+entity_type: taxonomy_term
+bundle: topics
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

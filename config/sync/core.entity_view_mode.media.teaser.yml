@@ -1,0 +1,11 @@
+uuid: be4dadec-39e8-4a86-bc4b-e10f1526d08d
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.teaser
+label: Teaser
+description: ''
+targetEntityType: media
+cache: true

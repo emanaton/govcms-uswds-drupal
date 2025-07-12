@@ -1,0 +1,8 @@
+uuid: 89a7c45a-7b70-4bb9-958d-7ea5fe285e57
+langcode: zxx
+status: true
+dependencies: {  }
+id: side-menu---cicp-home
+label: 'Side menu - CICP Home'
+description: 'Side Menu: CICP'
+locked: false

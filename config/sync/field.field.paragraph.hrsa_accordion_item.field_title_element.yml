@@ -1,0 +1,23 @@
+uuid: b569db60-28c5-45b3-ba96-b83bcf326c84
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title_element
+    - paragraphs.paragraphs_type.hrsa_accordion_item
+  module:
+    - options
+id: paragraph.hrsa_accordion_item.field_title_element
+field_name: field_title_element
+entity_type: paragraph
+bundle: hrsa_accordion_item
+label: 'Title Element'
+description: 'The type of HTML element wrapped around the title.'
+required: true
+translatable: true
+default_value:
+  -
+    value: div
+default_value_callback: ''
+settings: {  }
+field_type: list_string

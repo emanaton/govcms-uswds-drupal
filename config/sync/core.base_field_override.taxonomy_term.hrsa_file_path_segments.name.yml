@@ -1,0 +1,18 @@
+uuid: debf2327-b13f-4d91-b3a0-9c7fcb980154
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_file_path_segments
+id: taxonomy_term.hrsa_file_path_segments.name
+field_name: name
+entity_type: taxonomy_term
+bundle: hrsa_file_path_segments
+label: Name
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

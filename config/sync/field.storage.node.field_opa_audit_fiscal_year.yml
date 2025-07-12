@@ -1,0 +1,19 @@
+uuid: e6c7d2af-cbf6-4772-9008-a1c1a183e93f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - yearonly
+id: node.field_opa_audit_fiscal_year
+field_name: field_opa_audit_fiscal_year
+entity_type: node
+type: yearonly
+settings: {  }
+module: yearonly
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

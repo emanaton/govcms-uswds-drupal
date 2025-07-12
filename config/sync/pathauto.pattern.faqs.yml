@@ -1,0 +1,22 @@
+uuid: eea298dd-de93-4f86-9718-612de06da0fe
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: faqs
+label: FAQs
+type: 'canonical_entities:node'
+pattern: 'about/faqs/[node:title]'
+selection_criteria:
+  a848b7bb-1c9c-497e-82a0-187e6ff65c79:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: a848b7bb-1c9c-497e-82a0-187e6ff65c79
+    context_mapping:
+      node: node
+    bundles:
+      hrsa_faq: hrsa_faq
+selection_logic: and
+weight: -5
+relationships: {  }

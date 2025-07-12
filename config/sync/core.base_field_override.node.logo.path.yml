@@ -1,0 +1,20 @@
+uuid: 7cacfaf2-a8ab-4bd9-9f31-907d45a4ad8d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.logo
+  module:
+    - path
+id: node.logo.path
+field_name: path
+entity_type: node
+bundle: logo
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

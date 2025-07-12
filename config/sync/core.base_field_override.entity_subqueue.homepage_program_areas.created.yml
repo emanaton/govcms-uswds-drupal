@@ -1,0 +1,18 @@
+uuid: c28dab02-5369-4673-8cf7-a733f6695c32
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_program_areas
+id: entity_subqueue.homepage_program_areas.created
+field_name: created
+entity_type: entity_subqueue
+bundle: homepage_program_areas
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

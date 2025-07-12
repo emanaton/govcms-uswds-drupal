@@ -1,0 +1,20 @@
+uuid: 340b6f46-aff6-4bc6-8ccb-6e1fdef8d1b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.telehealth_featured_blocks
+  module:
+    - metatag
+id: entity_subqueue.telehealth_featured_blocks.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: telehealth_featured_blocks
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

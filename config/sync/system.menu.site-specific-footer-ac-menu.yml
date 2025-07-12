@@ -1,0 +1,8 @@
+uuid: ed5ce2a4-3d4c-43d6-b494-b1cbf1856a52
+langcode: zxx
+status: true
+dependencies: {  }
+id: site-specific-footer-ac-menu
+label: 'Site Specific Footer Menu - Advisory Committees'
+description: 'Site Specific Footer Menu - Advisory Committees'
+locked: false

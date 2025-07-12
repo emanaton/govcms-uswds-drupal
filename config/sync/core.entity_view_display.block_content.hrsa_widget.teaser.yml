@@ -1,0 +1,21 @@
+uuid: a1f5b71c-f7e8-4503-a885-6984ad16f2cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_widget
+    - core.entity_view_mode.block_content.teaser
+    - field.field.block_content.hrsa_widget.field_widget_image
+    - field.field.block_content.hrsa_widget.field_widget_pair
+_core:
+  default_config_hash: TmjFybLxAbOzP8cttXs_XvBC1U6QF3A_C_4kHTN9jdI
+id: block_content.hrsa_widget.teaser
+targetEntityType: block_content
+bundle: hrsa_widget
+mode: teaser
+content: {  }
+hidden:
+  field_widget_image: true
+  field_widget_pair: true
+  langcode: true
+  search_api_excerpt: true

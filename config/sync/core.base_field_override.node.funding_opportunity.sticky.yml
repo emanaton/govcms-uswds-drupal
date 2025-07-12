@@ -1,0 +1,22 @@
+uuid: 49592828-aa8f-41d4-8830-95015143b1ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+id: node.funding_opportunity.sticky
+field_name: sticky
+entity_type: node
+bundle: funding_opportunity
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

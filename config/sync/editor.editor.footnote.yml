@@ -1,0 +1,21 @@
+uuid: f3ba8d35-9a04-4342-ada1-9110057eefdb
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.footnote
+  module:
+    - ckeditor5
+format: footnote
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - link
+  plugins:
+    linkit_extension:
+      linkit_enabled: false
+image_upload:
+  status: false

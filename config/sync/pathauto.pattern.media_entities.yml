@@ -1,0 +1,26 @@
+uuid: ec8539db-3a88-4983-b432-43cedb4dd485
+langcode: en
+status: true
+dependencies:
+  module:
+    - ctools
+    - media
+id: media_entities
+label: 'Media Entities'
+type: 'canonical_entities:media'
+pattern: '[media:bundle]/[media:name]'
+selection_criteria:
+  e2ead195-b1e0-4a7b-ba76-ddbf1699ae85:
+    id: 'entity_bundle:media'
+    negate: false
+    uuid: e2ead195-b1e0-4a7b-ba76-ddbf1699ae85
+    context_mapping:
+      media: media
+    bundles:
+      audio: audio
+      hrsa_documents: hrsa_documents
+      hrsa_images: hrsa_images
+      hrsa_remote_videos: hrsa_remote_videos
+selection_logic: and
+weight: -5
+relationships: {  }

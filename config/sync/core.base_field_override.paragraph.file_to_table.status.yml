@@ -1,0 +1,22 @@
+uuid: 5907ee01-067f-4908-93d9-e4b1b50ba802
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.file_to_table
+id: paragraph.file_to_table.status
+field_name: status
+entity_type: paragraph
+bundle: file_to_table
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,9 @@
+.view--hrsa-faqs {
+  @include exposed-filter;
+  .view__more {
+    text-align: right;
+  }
+  .view__row {
+    @include u-margin-bottom(1);
+  }
+}

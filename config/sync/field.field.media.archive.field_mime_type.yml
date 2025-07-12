@@ -1,0 +1,19 @@
+uuid: c14774a0-9c67-4136-9123-6ae5b0851968
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_mime_type
+    - media.type.archive
+id: media.archive.field_mime_type
+field_name: field_mime_type
+entity_type: media
+bundle: archive
+label: 'Mime Type'
+description: 'This is mapped and automatically be populated by Drupal'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

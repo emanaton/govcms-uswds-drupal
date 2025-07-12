@@ -1,0 +1,7 @@
+hrsa_pinned_tweet.settings:
+  path: '/admin/config/hrsa-pinned-tweet'
+  defaults:
+    _form: '\Drupal\hrsa_pinned_tweet\Form\HrsaPinnedTweetSettingsForm'
+    _title: 'HRSA Pinned Tweet Settings'
+  requirements:
+    _permission: 'administer site configuration'

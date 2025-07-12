@@ -1,0 +1,20 @@
+uuid: ced14c5c-be3b-4ebd-993a-2bb95c8b7f4e
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+id: node.field_archive
+field_name: field_archive
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

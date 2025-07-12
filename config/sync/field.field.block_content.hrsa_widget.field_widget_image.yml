@@ -1,0 +1,41 @@
+uuid: 342893b5-7d07-41eb-9664-dcfe182c6f03
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_widget
+    - field.storage.block_content.field_widget_image
+    - media.type.hrsa_images
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+_core:
+  default_config_hash: 1PO6aj8lOhg6Hsc24YK2gnbNauOcj-J2n9WBC4-jO-k
+id: block_content.hrsa_widget.field_widget_image
+field_name: field_widget_image
+entity_type: block_content
+bundle: hrsa_widget
+label: 'Widget Image'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      hrsa_images: hrsa_images
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

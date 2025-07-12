@@ -1,0 +1,14 @@
+uuid: c1c638ec-14b5-459a-8e1d-f3baaf550771
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.oral_health_organization
+id: node_type_oral_health_organization
+entity_type_id: node_type
+entity_id: oral_health_organization
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

@@ -1,0 +1,52 @@
+uuid: 375cc357-bf80-4985-8115-fca57ba5bd7e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_media_transcript
+    - media.type.audio
+  module:
+    - content_translation
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: 'audio/transcripts/[date:custom:Y]-[date:custom:m]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    redirect: false
+    retroactive_update: false
+    active_updating: false
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
+id: media.audio.field_hrsa_media_transcript
+field_name: field_hrsa_media_transcript
+entity_type: media
+bundle: audio
+label: Transcript
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'doc docx pdf txt'
+  max_filesize: ''
+  description_field: true
+field_type: file

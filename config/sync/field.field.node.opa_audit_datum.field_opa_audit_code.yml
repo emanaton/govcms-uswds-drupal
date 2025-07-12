@@ -1,0 +1,19 @@
+uuid: 2cee7ac6-efce-4694-a59e-c5821dc06f57
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_opa_audit_code
+    - node.type.opa_audit_datum
+id: node.opa_audit_datum.field_opa_audit_code
+field_name: field_opa_audit_code
+entity_type: node
+bundle: opa_audit_datum
+label: Code
+description: 'Custom tracking code with letters, numbers, and sometimes dashes.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

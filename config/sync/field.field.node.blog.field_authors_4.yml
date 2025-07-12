@@ -1,0 +1,39 @@
+uuid: 7db64669-9431-4165-9d01-fcb86c3b3dff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_authors_4
+    - node.type.blog
+    - node.type.blog_author
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.blog.field_authors_4
+field_name: field_authors_4
+entity_type: node
+bundle: blog
+label: Authors
+description: 'The authors for the blog. The first author will be displayed on teasers while all authors will be displayed on the detail page.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      blog_author: blog_author
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: blog
+field_type: entity_reference

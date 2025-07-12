@@ -1,0 +1,18 @@
+uuid: 9ae18a2b-4f5e-44cd-a7e3-e18413287624
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_event_type
+id: taxonomy_term.hrsa_event_type.name
+field_name: name
+entity_type: taxonomy_term
+bundle: hrsa_event_type
+label: Name
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

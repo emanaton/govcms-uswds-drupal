@@ -1,0 +1,23 @@
+uuid: 4b50452b-56c4-4cd4-9909-7b10c848a638
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_event_end
+    - node.type.hrsa_event
+  module:
+    - datetime
+_core:
+  default_config_hash: Y2tYcvEx5ReOCWf5hVLH6TyvsFUxdwm_qyhzXiLfjZY
+id: node.hrsa_event.field_hrsa_event_end
+field_name: field_hrsa_event_end
+entity_type: node
+bundle: hrsa_event
+label: End
+description: 'The date and time the event ends.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

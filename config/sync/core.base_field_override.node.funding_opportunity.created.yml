@@ -1,0 +1,18 @@
+uuid: c131ed52-12dd-46ed-a5eb-27da8445b64c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunity
+id: node.funding_opportunity.created
+field_name: created
+entity_type: node
+bundle: funding_opportunity
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

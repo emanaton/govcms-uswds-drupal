@@ -1,0 +1,22 @@
+uuid: 02f77db8-c560-4e31-8092-a0cff762563c
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.bureau_divisions
+id: taxonomy_term.bureau_divisions.status
+field_name: status
+entity_type: taxonomy_term
+bundle: bureau_divisions
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,26 @@
+uuid: 88c858e4-e292-4485-b484-d4453a52d0fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.hrsa_event
+  module:
+    - text
+_core:
+  default_config_hash: 6wJ0qqHj_rEqJ5pgX-XzcA-9UgHuE73rxkgumHpG2g8
+id: node.hrsa_event.body
+field_name: body
+entity_type: node
+bundle: hrsa_event
+label: Description
+description: 'The description for the event.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

@@ -1,0 +1,22 @@
+uuid: c3e1fd35-15e2-4480-b484-895180fa979e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_summary
+    - media.type.hrsa_remote_videos
+  module:
+    - text
+id: media.hrsa_remote_videos.field_hrsa_summary
+field_name: field_hrsa_summary
+entity_type: media
+bundle: hrsa_remote_videos
+label: Summary
+description: 'Full meta description about this file.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,18 @@
+uuid: 388f717c-2ef9-4547-8e7a-c2d5bf9414bf
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+id: node.hrsa_program_areas.created
+field_name: created
+entity_type: node
+bundle: hrsa_program_areas
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

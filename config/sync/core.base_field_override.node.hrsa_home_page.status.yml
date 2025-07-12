@@ -1,0 +1,22 @@
+uuid: ac2a8a5b-40c5-4d9f-9e0f-be931e433716
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_home_page
+id: node.hrsa_home_page.status
+field_name: status
+entity_type: node
+bundle: hrsa_home_page
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

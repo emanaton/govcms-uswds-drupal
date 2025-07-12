@@ -1,0 +1,11 @@
+uuid: c8143022-4506-4581-b00b-e075c97cb195
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+id: media.download_link
+label: 'Download Link'
+description: ''
+targetEntityType: media
+cache: true

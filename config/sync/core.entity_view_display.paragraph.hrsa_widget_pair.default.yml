@@ -1,0 +1,39 @@
+uuid: f691be0a-ef70-4d5f-83ee-b6d6b42a6706
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_widget_pair.field_widget_form
+    - field.field.paragraph.hrsa_widget_pair.field_widget_language
+    - paragraphs.paragraphs_type.hrsa_widget_pair
+  module:
+    - fences
+    - webform
+_core:
+  default_config_hash: '-pLQxsRxHN4uZfcVwaz09ABzIMkD3BfnselzsvwO0CE'
+id: paragraph.hrsa_widget_pair.default
+targetEntityType: paragraph
+bundle: hrsa_widget_pair
+mode: default
+content:
+  field_widget_form:
+    type: webform_entity_reference_entity_view
+    label: hidden
+    settings:
+      source_entity: true
+      lazy: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  field_widget_language: true
+  search_api_excerpt: true

@@ -1,0 +1,22 @@
+uuid: 1ddf10a9-4703-4ce4-96fe-ae13ed2a046e
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.uswds_hrsa_grid_column
+id: paragraph.uswds_hrsa_grid_column.status
+field_name: status
+entity_type: paragraph
+bundle: uswds_hrsa_grid_column
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

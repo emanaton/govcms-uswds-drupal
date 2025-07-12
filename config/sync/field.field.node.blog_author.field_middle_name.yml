@@ -1,0 +1,19 @@
+uuid: a6ed2d7d-f290-44d7-b28a-3be12772221a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_middle_name
+    - node.type.blog_author
+id: node.blog_author.field_middle_name
+field_name: field_middle_name
+entity_type: node
+bundle: blog_author
+label: 'Middle Name'
+description: 'The middle name of the blog author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

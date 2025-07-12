@@ -1,0 +1,20 @@
+uuid: fe433952-2917-420a-8cd4-5e2c058dd7ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_basic_page
+id: node.hrsa_basic_page.menu_link
+field_name: menu_link
+entity_type: node
+bundle: hrsa_basic_page
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

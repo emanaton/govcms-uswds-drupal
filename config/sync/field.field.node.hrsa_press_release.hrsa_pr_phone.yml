@@ -1,0 +1,23 @@
+uuid: 029416e9-9f2c-4673-8f23-d1400e9933c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.hrsa_pr_phone
+    - node.type.hrsa_press_release
+  module:
+    - telephone
+id: node.hrsa_press_release.hrsa_pr_phone
+field_name: hrsa_pr_phone
+entity_type: node
+bundle: hrsa_press_release
+label: Phone
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 301-443-3376
+default_value_callback: ''
+settings: {  }
+field_type: telephone

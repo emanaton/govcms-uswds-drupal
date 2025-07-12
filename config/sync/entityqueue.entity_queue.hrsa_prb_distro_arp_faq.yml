@@ -1,0 +1,26 @@
+uuid: ad225299-1104-4c83-bb55-fb39eba6ac0d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: hrsa_prb_distro_arp_faq
+label: 'PRB General Distribution and ARP Rural FAQ'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_faq: hrsa_faq
+    sort:
+      field: changed
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

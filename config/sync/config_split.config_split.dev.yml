@@ -1,0 +1,23 @@
+uuid: 047acc53-aa36-4483-b67a-0adb0f4f441a
+langcode: en
+status: false
+dependencies: {  }
+id: dev
+label: 'Dev and Staging Configuration'
+description: ''
+weight: 0
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/dev
+module:
+  devel: 0
+  field_ui: 0
+  help: 0
+  twig_vardumper: 0
+  views_ui: 0
+theme: {  }
+complete_list: {  }
+partial_list:
+  - system.logging
+  - system.performance

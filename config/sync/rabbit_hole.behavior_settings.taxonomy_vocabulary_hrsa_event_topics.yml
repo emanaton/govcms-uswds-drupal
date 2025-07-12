@@ -1,0 +1,14 @@
+uuid: 50e9c72f-b3f6-4d47-ad02-e8b72ca47c35
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_event_topics
+id: taxonomy_vocabulary_hrsa_event_topics
+entity_type_id: taxonomy_vocabulary
+entity_id: hrsa_event_topics
+action: access_denied
+allow_override: 0
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

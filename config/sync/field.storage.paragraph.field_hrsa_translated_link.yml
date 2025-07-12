@@ -1,0 +1,19 @@
+uuid: 3203e66d-c504-4a0b-8068-12b7c144c0e6
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - paragraphs
+id: paragraph.field_hrsa_translated_link
+field_name: field_hrsa_translated_link
+entity_type: paragraph
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

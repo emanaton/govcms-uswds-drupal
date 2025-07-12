@@ -1,0 +1,23 @@
+uuid: 59a76cb4-4aa6-4a8b-afa2-9dbdf79367fe
+langcode: en
+status: true
+dependencies:
+  module:
+    - ctools
+    - taxonomy
+id: file_path_segments
+label: 'File Path Segments'
+type: 'canonical_entities:taxonomy_term'
+pattern: '[term:parents:join-path]/[term:name]'
+selection_criteria:
+  bf6203e7-9e60-402e-b90f-eb994e7755a3:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    uuid: bf6203e7-9e60-402e-b90f-eb994e7755a3
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      hrsa_file_path_segments: hrsa_file_path_segments
+selection_logic: and
+weight: -5
+relationships: {  }

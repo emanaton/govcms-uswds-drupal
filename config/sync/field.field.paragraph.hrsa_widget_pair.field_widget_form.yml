@@ -1,0 +1,27 @@
+uuid: e4c67f27-db45-4d06-acc3-4f9a703eda1b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_widget_form
+    - paragraphs.paragraphs_type.hrsa_widget_pair
+  module:
+    - webform
+_core:
+  default_config_hash: id6OgjYaYk1NQgK-7h_7uBLO4R-6sps42zh41knPh10
+id: paragraph.hrsa_widget_pair.field_widget_form
+field_name: field_widget_form
+entity_type: paragraph
+bundle: hrsa_widget_pair
+label: 'Widget form'
+description: 'The form to be displayed.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:webform'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: webform

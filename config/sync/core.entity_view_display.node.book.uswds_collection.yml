@@ -1,0 +1,80 @@
+uuid: 2dc4f2ce-ec54-4680-ae91-5120b0ccaccf
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.uswds_collection
+    - field.field.node.book.field_hrsa_book_printable_pdf
+    - field.field.node.book.field_hrsa_date_last_reviewed
+    - field.field.node.book.field_hrsa_design_system
+    - field.field.node.book.field_hrsa_design_system_desc
+    - field.field.node.book.field_hrsa_hero
+    - field.field.node.book.field_hrsa_menu_options
+    - field.field.node.book.field_hrsa_meta_tags
+    - field.field.node.book.field_hrsa_row_content
+    - field.field.node.book.field_hrsa_translated_nodes
+    - node.type.book
+  module:
+    - fences
+    - text
+    - user
+id: node.book.uswds_collection
+targetEntityType: node
+bundle: book
+mode: uswds_collection
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_hrsa_design_system:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_hrsa_design_system_desc:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  addtoany: true
+  field_hrsa_book_printable_pdf: true
+  field_hrsa_date_last_reviewed: true
+  field_hrsa_hero: true
+  field_hrsa_menu_options: true
+  field_hrsa_meta_tags: true
+  field_hrsa_row_content: true
+  field_hrsa_translated_nodes: true
+  footnotes_group: true
+  langcode: true
+  search_api_excerpt: true

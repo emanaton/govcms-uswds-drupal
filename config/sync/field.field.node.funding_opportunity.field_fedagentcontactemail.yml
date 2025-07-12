@@ -1,0 +1,21 @@
+uuid: 627278fc-bc4b-4344-9d51-3122c28d79f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fedagentcontactemail
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: Mpfa01dSKz7A53uzdJaAtFxSVtZdoqobBah_JNuiWKQ
+id: node.funding_opportunity.field_fedagentcontactemail
+field_name: field_fedagentcontactemail
+entity_type: node
+bundle: funding_opportunity
+label: 'Fed Agent Contact Email'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

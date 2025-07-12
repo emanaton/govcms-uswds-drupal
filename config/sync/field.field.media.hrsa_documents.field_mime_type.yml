@@ -1,0 +1,19 @@
+uuid: d06d8cb1-2eaf-4f06-92b8-36af0e6f18e7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_mime_type
+    - media.type.hrsa_documents
+id: media.hrsa_documents.field_mime_type
+field_name: field_mime_type
+entity_type: media
+bundle: hrsa_documents
+label: 'Mime Type'
+description: 'This is mapped and automatically be populated by Drupal'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

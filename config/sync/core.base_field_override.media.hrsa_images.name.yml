@@ -1,0 +1,20 @@
+uuid: 5d227996-05b5-4085-b1af-02b2f21a014b
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.hrsa_images
+id: media.hrsa_images.name
+field_name: name
+entity_type: media
+bundle: hrsa_images
+label: Name
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: string

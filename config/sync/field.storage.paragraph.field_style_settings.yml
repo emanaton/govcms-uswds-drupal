@@ -1,0 +1,27 @@
+uuid: 66929817-8dbe-4282-beda-8cd42d7d84c8
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_style_settings
+field_name: field_style_settings
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: no_border
+      label: 'No Border'
+    -
+      value: no_margin
+      label: 'No Margin'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

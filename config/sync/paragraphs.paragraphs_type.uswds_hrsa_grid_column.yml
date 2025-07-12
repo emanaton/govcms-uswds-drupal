@@ -1,0 +1,10 @@
+uuid: 51cf05a4-d3fc-4e64-9244-f9e335e2b866
+langcode: en
+status: true
+dependencies: {  }
+id: uswds_hrsa_grid_column
+label: 'USWDS HRSA Grid Column'
+icon_uuid: null
+icon_default: null
+description: 'Provides HRSA Row Content and Desktop/tablet widths.'
+behavior_plugins: {  }

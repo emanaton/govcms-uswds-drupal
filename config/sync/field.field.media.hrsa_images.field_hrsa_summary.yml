@@ -1,0 +1,22 @@
+uuid: 6ff58277-47d3-45d5-8cc4-d856c542f5c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_summary
+    - media.type.hrsa_images
+  module:
+    - text
+id: media.hrsa_images.field_hrsa_summary
+field_name: field_hrsa_summary
+entity_type: media
+bundle: hrsa_images
+label: Summary
+description: 'Full meta description about this file.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

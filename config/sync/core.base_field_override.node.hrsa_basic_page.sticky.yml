@@ -1,0 +1,22 @@
+uuid: 6784ab55-3dd9-49fb-8802-506b35330e7c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_basic_page
+id: node.hrsa_basic_page.sticky
+field_name: sticky
+entity_type: node
+bundle: hrsa_basic_page
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

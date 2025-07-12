@@ -1,0 +1,25 @@
+uuid: c2d2efb0-1e51-442f-84c0-76937b560dc0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_name_in_hover
+    - node.type.usmap
+_core:
+  default_config_hash: 3F7eRmV0iCL97-ODRFNBmiizzbe4n1DWSQRs0hTdnoE
+id: node.usmap.field_usmap_name_in_hover
+field_name: field_usmap_name_in_hover
+entity_type: node
+bundle: usmap
+label: 'Display Region or State Name'
+description: "Display the State's Name or the Region's Label as a header above the hover text."
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Include Name In Hover'
+  off_label: "Don't Include Name In Hover"
+field_type: boolean

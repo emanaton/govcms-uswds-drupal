@@ -1,0 +1,20 @@
+uuid: b39f2dc4-3dda-40fa-8c90-868fd1741640
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_translated_node_languages
+  module:
+    - metatag
+id: taxonomy_term.hrsa_translated_node_languages.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: hrsa_translated_node_languages
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

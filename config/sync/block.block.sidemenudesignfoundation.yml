@@ -1,0 +1,47 @@
+uuid: 82538a2e-1cc5-4ba4-9018-5039e4886a93
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.design-foundation
+  module:
+    - menu_block
+    - system
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa_custom
+id: sidemenudesignfoundation
+theme: uswds_hrsa_custom
+region: sidebar_first
+weight: -8
+provider: null
+plugin: 'menu_block:design-foundation'
+settings:
+  id: 'menu_block:design-foundation'
+  label: 'Side menu - Design Foundation'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'design-foundation:'
+  suggestion: design_foundation
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/design/foundation\r\n/design/foundation/*"
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: sidemenudesignfoundation
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

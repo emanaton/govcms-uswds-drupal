@@ -1,0 +1,52 @@
+uuid: f8d3546f-bae0-493c-bff3-88aef5f62c5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.logo.body
+    - field.field.node.logo.field_archive
+    - field.field.node.logo.field_display_image
+    - field.field.node.logo.field_logo_svg
+    - field.field.node.logo.field_media_image
+    - image.style.thumbnail
+    - node.type.logo
+  module:
+    - fences
+    - media
+    - user
+id: node.logo.teaser
+targetEntityType: node
+bundle: logo
+mode: teaser
+content:
+  field_display_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: thumbnail
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_archive: true
+  field_logo_svg: true
+  field_media_image: true
+  footnotes_group: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

@@ -1,0 +1,20 @@
+uuid: 30b3cc5c-71e3-4114-a70f-f0980146074f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_basic_block
+  module:
+    - metatag
+id: block_content.hrsa_basic_block.metatag
+field_name: metatag
+entity_type: block_content
+bundle: hrsa_basic_block
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

@@ -1,0 +1,68 @@
+.node--type-logo {
+  .field--name-field-display-image {
+    @include u-margin-bottom(0);
+
+    .field__item {
+      img {
+        width: 100%;
+      }
+    }
+  }
+
+  .field--name-body {
+    @include u-font("body", "xs");
+    @include u-margin-bottom(2);
+  }
+
+  .field--name-field-archive {
+    @include u-margin-bottom(2);
+
+    .field {
+      @include u-margin-bottom(2);
+    }
+
+    a.file {
+      @include u-font("body", "xl");
+      @include u-text("bold");
+      @include u-text("primary");
+      @include u-text("no-underline");
+
+      &:before {
+        @include add-background-svg("usa-icons/file_download");
+        background-size: 100% 100%;
+        content: "";
+        display: inline-block;
+        width: 1.75rem;
+        height: 1.75rem;
+        margin-right: 0.25rem;
+        vertical-align: middle;
+      }
+    }
+  }
+
+  .field--name-field-logo-svg,
+  .field--name-field-media-image {
+    @include u-margin-bottom(0);
+    @include u-font("body", "xs");
+
+    .field {
+      @include u-margin-bottom(0);
+    }
+
+    a.file {
+      @include u-font("body", "xs");
+      @include u-text("primary");
+
+      &:before {
+        @include add-background-svg("usa-icons/file_download");
+        background-size: 100% 100%;
+        content: "";
+        display: inline-block;
+        width: 1rem;
+        height: 1rem;
+        margin-right: 0.25rem;
+        vertical-align: middle;
+      }
+    }
+  }
+}

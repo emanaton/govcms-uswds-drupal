@@ -1,0 +1,20 @@
+uuid: 62cd2f2e-6e84-4631-9002-8968d92119cf
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 5eFy7HSoXXu5gSDgRZuU7D4-aeX3cwKkP9MAQ0DnQwc
+id: node.field_usmap_auto_lbl_colors
+field_name: field_usmap_auto_lbl_colors
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

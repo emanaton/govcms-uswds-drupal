@@ -1,0 +1,8 @@
+uuid: b345fb94-c79a-471d-860b-c4f465fce023
+langcode: en
+status: true
+dependencies: {  }
+id: side-menu---optn
+label: 'Side menu - OPTN'
+description: 'Side Menu: OPTN'
+locked: false

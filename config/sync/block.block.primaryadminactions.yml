@@ -1,0 +1,30 @@
+uuid: 6f46037d-1ef7-4f81-8360-24fb948af7dd
+langcode: en
+status: true
+dependencies:
+  module:
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa
+id: primaryadminactions
+theme: uswds_hrsa
+region: content
+weight: -2
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: primaryadminactions
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

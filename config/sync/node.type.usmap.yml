@@ -1,0 +1,26 @@
+uuid: 415ec07d-479b-47f7-b639-42b034038d4e
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - node_revision_delete
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+      - side-menu---oral-health-spanish
+    parent: 'main:'
+  node_revision_delete:
+    minimum_revisions_to_keep: 30
+    minimum_age_to_delete: 6
+    when_to_delete: 1
+_core:
+  default_config_hash: LTn7ocV-d9RDjxxLZ4nd4iZKpSDSzNkVDzdIgX_CkvY
+name: 'US Map'
+type: usmap
+description: 'US Map with custom behaviors per map and pop-up text per state or region.  You will need to create regions and/or states before you can create a map.  You can either import states/regions and then select them here, or create regions and/or states manually and then select them here.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

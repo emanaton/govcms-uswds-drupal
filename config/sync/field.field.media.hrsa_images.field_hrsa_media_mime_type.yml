@@ -1,0 +1,19 @@
+uuid: 38a1b676-098d-4751-b249-9e13c723d9bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_media_mime_type
+    - media.type.hrsa_images
+id: media.hrsa_images.field_hrsa_media_mime_type
+field_name: field_hrsa_media_mime_type
+entity_type: media
+bundle: hrsa_images
+label: 'Mime Type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

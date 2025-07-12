@@ -1,0 +1,19 @@
+uuid: 93e73dee-827a-4acb-9f42-65b89e000d07
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.hrsa_pr_bureau_office
+field_name: hrsa_pr_bureau_office
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

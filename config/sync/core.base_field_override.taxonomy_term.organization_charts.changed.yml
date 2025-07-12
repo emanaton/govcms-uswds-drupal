@@ -1,0 +1,18 @@
+uuid: a65963b3-1d88-49bc-b244-be54a205c389
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.organization_charts
+id: taxonomy_term.organization_charts.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: organization_charts
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

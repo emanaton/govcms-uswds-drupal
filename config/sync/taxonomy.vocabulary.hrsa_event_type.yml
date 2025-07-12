@@ -1,0 +1,11 @@
+uuid: ccf9e95f-f6a9-4a1b-823e-f588967665fb
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: DTCkaWGRaoZzPc7al_wAvl6bOnk-kgCQkm8EEVjaZgA
+name: 'Event Type'
+vid: hrsa_event_type
+description: 'The event type associated to the event node. '
+weight: 0
+new_revision: false

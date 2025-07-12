@@ -1,0 +1,21 @@
+uuid: b3894dcf-0fec-49fc-9863-315bd61536fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_categories
+  module:
+    - text
+id: taxonomy_term.hrsa_categories.description
+field_name: description
+entity_type: taxonomy_term
+bundle: hrsa_categories
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

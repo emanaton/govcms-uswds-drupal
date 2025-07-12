@@ -1,0 +1,25 @@
+uuid: 2b958480-066d-4046-9e93-c51c07eb72c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_select_field_content
+    - node.type.usmap
+  module:
+    - options
+_core:
+  default_config_hash: gt-ZGmIuwmQT1GM8rw66QxoUs5lZrulkrZRlYXsrOvw
+id: node.usmap.field_usmap_select_field_content
+field_name: field_usmap_select_field_content
+entity_type: node
+bundle: usmap
+label: 'Select Field Dropdown Options'
+description: 'Select whether the select field dropdown box should display an alphabetical list of States only, or States organized by Region.'
+required: true
+translatable: true
+default_value:
+  -
+    value: 'states only'
+default_value_callback: ''
+settings: {  }
+field_type: list_string

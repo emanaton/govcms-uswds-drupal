@@ -1,0 +1,11 @@
+uuid: ddb0643c-2d0f-4a83-9605-b267191eeff3
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.preview
+label: Preview
+description: ''
+targetEntityType: paragraph
+cache: true

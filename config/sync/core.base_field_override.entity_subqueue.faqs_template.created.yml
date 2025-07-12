@@ -1,0 +1,18 @@
+uuid: 7fe2af20-9d2d-47d9-a017-113b34fa3b43
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+id: entity_subqueue.faqs_template.created
+field_name: created
+entity_type: entity_subqueue
+bundle: faqs_template
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

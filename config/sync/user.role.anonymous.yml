@@ -1,0 +1,22 @@
+uuid: c2d7ffdf-b712-4dbb-a29a-1912f6850c88
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - media_entity_download
+    - search
+    - sitemap
+    - sitewide_alert
+    - system
+id: anonymous
+label: 'Anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access sitemap'
+  - 'download media'
+  - 'search content'
+  - 'view media'
+  - 'view published sitewide alert entities'

@@ -1,0 +1,25 @@
+uuid: fe8222cb-af03-40f5-946a-342109c4e9ed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_announcementcode_c
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: OV-4Boo2gLg6vlbPa4XVm0JH77ZRGzUwtu9UL_kM2xQ
+id: node.funding_opportunity.field_announcementcode_c
+field_name: field_announcementcode_c
+entity_type: node
+bundle: funding_opportunity
+label: 'Announcement Code Override'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

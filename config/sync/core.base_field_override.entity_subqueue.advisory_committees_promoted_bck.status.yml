@@ -1,0 +1,22 @@
+uuid: d0f478de-c2fe-4e92-8ae4-67b4d7f664ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.advisory_committees_promoted_bck
+id: entity_subqueue.advisory_committees_promoted_bck.status
+field_name: status
+entity_type: entity_subqueue
+bundle: advisory_committees_promoted_bck
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

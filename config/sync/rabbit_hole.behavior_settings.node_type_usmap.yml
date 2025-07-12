@@ -1,0 +1,14 @@
+uuid: 4793ea38-b7fb-4ff0-9537-9f3667505f9a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap
+id: node_type_usmap
+entity_type_id: node_type
+entity_id: usmap
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

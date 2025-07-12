@@ -1,0 +1,20 @@
+uuid: 29bda0f3-f529-4fa0-9c28-25d46952f915
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: Riv5saTV-2sj4GWK1KB6KWSi9Q0zDuAEW7dq9KucBjw
+id: node.field_postdate_c
+field_name: field_postdate_c
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,25 @@
+uuid: bdfe2cfb-b0c5-4765-b3ac-335b6ebf1293
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_auto_rgn_lbl_color
+    - node.type.usmap_region
+_core:
+  default_config_hash: mTUIYZiwAkemZLMYv19sZy-kuJJL0JdU7nsBAm1d-WI
+id: node.usmap_region.field_usmap_auto_rgn_lbl_color
+field_name: field_usmap_auto_rgn_lbl_color
+entity_type: node
+bundle: usmap_region
+label: 'Use Automatic Region Label Colors'
+description: 'When checked, the label color and hover color for this region will be either black or white -- whichever contrasts better with the current color. If the default color is set on the parent map node, then that will be used instead.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'Use Automatic Region Label Colors'
+  off_label: "Don't Use Automatic Region Label Colors"
+field_type: boolean

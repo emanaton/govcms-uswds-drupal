@@ -1,0 +1,18 @@
+uuid: 123e170d-831f-4aef-893e-9e0b27aebf52
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_widget_block
+id: paragraph.hrsa_widget_block.created
+field_name: created
+entity_type: paragraph
+bundle: hrsa_widget_block
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

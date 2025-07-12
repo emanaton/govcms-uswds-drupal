@@ -1,0 +1,20 @@
+uuid: 834b71f1-05e6-46e9-81c8-ab1b35fecbe1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit
+  module:
+    - metatag
+id: node.opa_audit.metatag
+field_name: metatag
+entity_type: node
+bundle: opa_audit
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

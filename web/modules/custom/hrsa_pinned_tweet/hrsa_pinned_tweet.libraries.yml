@@ -1,0 +1,6 @@
+hrsa_pinned_tweet:
+  version: 1.x
+  js:
+    js/hrsa_pinned_tweet.js: {preprocess: false}
+  dependencies:
+    - core/drupalSettings

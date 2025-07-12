@@ -1,0 +1,81 @@
+uuid: 95994685-da2d-411d-84df-9d2d6eb61d22
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_email_list
+field_name: field_email_list
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: USHHSHRSA_105
+      label: 'Health Professions Funding Opportunities (NOFOs)'
+    -
+      value: USHHSHRSA_69
+      label: 'National Health Service Corps (NHSC) Scholarship Program'
+    -
+      value: USHHSHRSA_22
+      label: 'Nurse Corps Scholarship Program'
+    -
+      value: USHHSHRSA_64
+      label: 'National Health Service Corps (NHSC) Students to Service Loan Repayment Program'
+    -
+      value: USHHSHRSA_66
+      label: 'Nurse Corps Loan Repayment Program'
+    -
+      value: USHHSHRSA_67
+      label: 'Faculty Loan Repayment Program'
+    -
+      value: USHHSHRSA_68
+      label: 'National Health Service Corps (NHSC) Loan Repayment Program'
+    -
+      value: USHHSHRSA_986
+      label: 'National Health Service Corps (NHSC) Substance Use Disorder Workforce Loan Repayment Program'
+    -
+      value: USHHSHRSA_1126
+      label: 'National Health Service Corps (NHSC) Rural Community Loan Repayment Program'
+    -
+      value: USHHSHRSA_1443
+      label: 'Substance Use Disorder Treatment and Recovery Loan Repayment Program'
+    -
+      value: USHHSHRSA_2189
+      label: 'Pediatric Specialty Loan Repayment Program'
+    -
+      value: USHHSHRSA_1463
+      label: 'School-Based Loan Programs'
+    -
+      value: USHHSHRSA_134
+      label: 'National Health Service Corps (NHSC) Sites'
+    -
+      value: USHHSHRSA_1447
+      label: 'Substance Use Disorder Treatment and Recovery Loan Repayment Program Facilities'
+    -
+      value: USHHSHRSA_2423
+      label: 'Pediatric Specialty Loan Repayment Program Facilities'
+    -
+      value: USHHSHRSA_6
+      label: 'Health Professions Workforce'
+    -
+      value: USHHSHRSA_10
+      label: 'Nursing Health Workforce Updates'
+    -
+      value: USHHSHRSA_142
+      label: 'HRSA Virtual Job Fairs'
+    -
+      value: USHHSHRSA_171
+      label: 'Workforce Connections Newsletter'
+    -
+      value: HRSA-subscribe
+      label: 'HRSA eNews'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

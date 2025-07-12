@@ -1,0 +1,44 @@
+uuid: 1c6c4013-7dbb-4b38-9e99-1450ade339df
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.media_library
+    - field.field.media.archive.field_file_size
+    - field.field.media.archive.field_media_file_1
+    - field.field.media.archive.field_mime_type
+    - media.type.archive
+  module:
+    - fences
+    - file
+id: media.archive.media_library
+targetEntityType: media
+bundle: archive
+mode: media_library
+content:
+  field_media_file_1:
+    type: file_default
+    label: hidden
+    settings:
+      use_description_as_link_text: true
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_file_size: true
+  field_mime_type: true
+  langcode: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

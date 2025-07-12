@@ -1,0 +1,24 @@
+uuid: af4f7735-7d7a-4ae9-82e8-e93ffa0eae88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_popup_text
+    - node.type.usmap_region
+  module:
+    - text
+_core:
+  default_config_hash: dw5th5qJcXhgjPD2li_B1w_LnkssUuoVRX-2o8vvheE
+id: node.usmap_region.field_usmap_popup_text
+field_name: field_usmap_popup_text
+entity_type: node
+bundle: usmap_region
+label: 'Popup Text'
+description: 'If popup text is enabled on the parent map node, then this text will be displayed for this Region; if no text is entered here, then the default popup text on the parent map will be used instead.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

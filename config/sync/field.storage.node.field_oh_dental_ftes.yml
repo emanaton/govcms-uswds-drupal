@@ -1,0 +1,20 @@
+uuid: 729211b2-452d-4d2b-8cbe-9b457b42cb61
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_oh_dental_ftes
+field_name: field_oh_dental_ftes
+entity_type: node
+type: decimal
+settings:
+  precision: 10
+  scale: 2
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

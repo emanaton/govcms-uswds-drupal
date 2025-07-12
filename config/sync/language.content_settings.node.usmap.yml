@@ -1,0 +1,18 @@
+uuid: 6382b0a3-b1b8-4cd1-a028-b4cd4bf2595f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.usmap
+target_entity_type_id: node
+target_bundle: usmap
+default_langcode: site_default
+language_alterable: false

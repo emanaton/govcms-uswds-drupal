@@ -1,0 +1,12 @@
+uuid: c93e68b6-e6f6-4af2-9f73-a2510fee05d5
+langcode: en
+status: true
+dependencies: {  }
+id: default_bundle
+entity_type_id: null
+entity_id: null
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 0
+redirect_fallback_action: access_denied

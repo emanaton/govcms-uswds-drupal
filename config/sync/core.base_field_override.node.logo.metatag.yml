@@ -1,0 +1,20 @@
+uuid: 2aa16270-7ca4-49c1-99ee-325697be63f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.logo
+  module:
+    - metatag
+id: node.logo.metatag
+field_name: metatag
+entity_type: node
+bundle: logo
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

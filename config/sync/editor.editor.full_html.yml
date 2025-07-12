@@ -1,0 +1,248 @@
+uuid: fc815ac6-0d64-4454-b0ae-b174f85c79ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+  module:
+    - ckeditor5
+format: full_html
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - strikethrough
+      - superscript
+      - subscript
+      - Footnotes
+      - specialCharacters
+      - removeFormat
+      - '|'
+      - alignment
+      - outdent
+      - indent
+      - textPartLanguage
+      - '|'
+      - undo
+      - redo
+      - '|'
+      - link
+      - '|'
+      - bulletedList
+      - numberedList
+      - '|'
+      - blockQuote
+      - drupalMedia
+      - insertTable
+      - horizontalLine
+      - '|'
+      - heading
+      - style
+      - '|'
+      - ShowBlocks
+      - sourceEditing
+  plugins:
+    ckeditor5_alignment:
+      enabled_alignments:
+        - center
+        - justify
+        - left
+        - right
+    ckeditor5_heading:
+      enabled_headings:
+        - heading2
+        - heading3
+        - heading4
+        - heading5
+        - heading6
+    ckeditor5_language:
+      language_list: un
+    ckeditor5_list:
+      properties:
+        reversed: true
+        startIndex: true
+      multiBlock: true
+    ckeditor5_show_block_show_block:
+      enable_show_block_default: 0
+    ckeditor5_sourceEditing:
+      allowed_tags:
+        - '<div class id>'
+    ckeditor5_style:
+      styles:
+        -
+          label: 'Arrow Anchor'
+          element: '<a class="arrow-link">'
+        -
+          label: 'Ordered List'
+          element: '<ol class="usa-list">'
+        -
+          label: 'Unordered List'
+          element: '<ul class="usa-list">'
+        -
+          label: 'Unstyled List'
+          element: '<ul class="usa-list usa-list--unstyled">'
+        -
+          label: 'Disc List Style'
+          element: '<ul class="list-type-disc">'
+        -
+          label: 'Circle List Style'
+          element: '<ul class="list-type-circle">'
+        -
+          label: 'Border List'
+          element: '<ul class="list list--border">'
+        -
+          label: 'Arrow List'
+          element: '<ul class="list list--arrows">'
+        -
+          label: 'Two Column List'
+          element: '<ul class="list list--two-column">'
+        -
+          label: 'Compact Table'
+          element: '<table class="usa-table usa-table--compact">'
+        -
+          label: 'Borderless Table'
+          element: '<table class="usa-table usa-table--borderless">'
+        -
+          label: 'Striped Table'
+          element: '<table class="usa-table usa-table--striped">'
+        -
+          label: 'Table data align right'
+          element: '<table class="is-data-aligned-right">'
+        -
+          label: 'Responsive Scroll Table with Manual Line Breaks'
+          element: '<table class="manual-linebreaks">'
+        -
+          label: 'Stacked Table on Mobile'
+          element: '<table class="responsive-stacktable">'
+        -
+          label: 'Table with Print Button'
+          element: '<table class="printable">'
+        -
+          label: 'Responsive Scroll Table with Manual Line Breaks and Print Button'
+          element: '<table class="printable manual-linebreaks">'
+        -
+          label: 'Responsive Stack Table with Print Button'
+          element: '<table class="printable responsive-stacktable">'
+        -
+          label: 'Learn More Link'
+          element: '<a class="learn-more">'
+        -
+          label: 'Accessible Text'
+          element: '<span class="usa-sr-only">'
+        -
+          label: Button
+          element: '<a class="usa-button">'
+        -
+          label: 'Accent Cool Button'
+          element: '<a class="usa-button usa-button--accent-cool">'
+        -
+          label: 'Secondary Button'
+          element: '<a class="usa-button usa-button--secondary">'
+        -
+          label: 'Outline Button'
+          element: '<a class="usa-button usa-button--outline">'
+        -
+          label: 'Big Button'
+          element: '<a class="usa-button usa-button--big">'
+        -
+          label: 'Browse All Link'
+          element: '<a class="browse-all-link">'
+        -
+          label: 'Column: One Half'
+          element: '<div class="grid-col-6">'
+        -
+          label: 'Column: One Third'
+          element: '<div class="grid-col-4">'
+        -
+          label: 'Column: Two Thirds'
+          element: '<div class="grid-col-8">'
+        -
+          label: 'Column: One Fourth'
+          element: '<div class="grid-col-3">'
+        -
+          label: 'Column: Three Fourths'
+          element: '<div class="grid-col-9">'
+        -
+          label: 'HRSA Horizontal Rule'
+          element: '<div class="hrsa-hr">'
+        -
+          label: 'Unstyled List Format'
+          element: '<ul class="usa-list--unstyled">'
+        -
+          label: 'Tooltip Text'
+          element: '<span class="tooltip-text">'
+        -
+          label: 'Underlined H2'
+          element: '<h2 class="heading-underlined">'
+        -
+          label: 'Underlined H3'
+          element: '<h3 class="heading-underlined">'
+        -
+          label: 'Callout heading H3'
+          element: '<h3 class="callout-key-info__title">'
+        -
+          label: 'Hotline Heading H3'
+          element: '<h3 class="hotline-heading">'
+        -
+          label: 'Hotline Heading Large H3'
+          element: '<h3 class="hotline-heading-large">'
+        -
+          label: Display
+          element: '<span class="wysiwyg-display-text">'
+        -
+          label: 'Display on Dark'
+          element: '<span class="wysiwyg-display-text on-dark">'
+        -
+          label: Supporting
+          element: '<span class="wysiwyg-supporting-text">'
+        -
+          label: 'Supporting on Dark'
+          element: '<span class="wysiwyg-supporting-text on-dark">'
+        -
+          label: Stats
+          element: '<span class="wysiwyg-stats-text">'
+        -
+          label: 'Call to Action'
+          element: '<span class="wysiwyg-call-to-action-text">'
+        -
+          label: 'Hide text on mobile'
+          element: '<span class="wysiwyg-mobile-hidden-all">'
+        -
+          label: 'Hide text on desktop'
+          element: '<span class="wysiwyg-desktop-hidden-all">'
+        -
+          label: 'No Margin Top'
+          element: '<p class="margin-top-0">'
+        -
+          label: 'Public Icon'
+          element: '<p class="uswds-public-icon">'
+        -
+          label: 'Open Icon'
+          element: '<p class="hrsa-open-icon">'
+        -
+          label: 'Close Icon'
+          element: '<p class="hrsa-close-icon">'
+        -
+          label: 'Lead Paragraph'
+          element: '<p class="usa-intro">'
+        -
+          label: 'Hotline Emphasized Text'
+          element: '<p class="emphasized-text">'
+        -
+          label: 'HRSA Quote Text'
+          element: '<p class="hrsa-quote-text">'
+    linkit_extension:
+      linkit_enabled: true
+      linkit_profile: default
+    media_media:
+      allow_view_mode_override: false
+image_upload:
+  status: true
+  scheme: public
+  directory: organ-donor/inline-images
+  max_size: null
+  max_dimensions:
+    width: null
+    height: null

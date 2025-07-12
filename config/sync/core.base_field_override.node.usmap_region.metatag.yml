@@ -1,0 +1,20 @@
+uuid: d5af5945-ede3-4394-8e7f-630e57620bc1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap_region
+  module:
+    - metatag
+id: node.usmap_region.metatag
+field_name: metatag
+entity_type: node
+bundle: usmap_region
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

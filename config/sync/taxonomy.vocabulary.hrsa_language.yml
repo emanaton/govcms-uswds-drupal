@@ -1,0 +1,11 @@
+uuid: 76e05583-c52d-4ead-bec0-886cc2d8af07
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: YblBq-H9SDaHKLjmTjsVwAu_hDtycEnYjNEmYwolsLk
+name: 'HRSA Language'
+vid: hrsa_language
+description: 'The languages HRSA supports.'
+weight: 0
+new_revision: false

@@ -1,0 +1,10 @@
+uuid: 3e60d7d1-1101-4d4e-981b-48433616c763
+langcode: en
+status: true
+dependencies: {  }
+id: public_files_directory
+label: 'Public Files Directory'
+type: Directory
+config:
+  name: 'Public Files Directory'
+  directory: 'public://backup-migrate'

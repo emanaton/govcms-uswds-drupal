@@ -1,0 +1,22 @@
+uuid: 4e80c8c9-1f3a-4cb6-a841-5e48f456d2ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_event
+id: node.hrsa_event.sticky
+field_name: sticky
+entity_type: node
+bundle: hrsa_event
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

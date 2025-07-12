@@ -1,0 +1,14 @@
+<?php
+
+/**
+ * @file
+ * Importing theme functions.
+ */
+
+// Scan the preprocess sub folders and include all the files that end with *.inc
+foreach (glob(dirname(__FILE__) . '/preprocess/*') as $dirname) {
+  foreach (glob($dirname . '/*.inc') as $filename) {
+      include_once($filename);
+  }
+}
+

@@ -1,0 +1,18 @@
+uuid: 1e30b846-2efc-4da8-a6bd-1d86aed40542
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.rural_health_featured_blocks
+id: entity_subqueue.rural_health_featured_blocks.title
+field_name: title
+entity_type: entity_subqueue
+bundle: rural_health_featured_blocks
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

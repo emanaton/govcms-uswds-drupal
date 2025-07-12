@@ -1,0 +1,13 @@
+uuid: 3dd5af60-0000-462d-8c14-c1947608ebf2
+langcode: zxx
+status: true
+dependencies:
+  module:
+    - sitemap
+third_party_settings:
+  sitemap:
+    sitemap_display_name: 'Government policies and sites'
+id: footer
+label: Footer
+description: 'Links to external government sites and policies and resources'
+locked: true

@@ -1,0 +1,18 @@
+uuid: 212e0de1-4c46-48e3-bc16-5892c339078f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit
+id: node.opa_audit.moderation_state
+field_name: moderation_state
+entity_type: node
+bundle: opa_audit
+label: 'Moderation state'
+description: 'The moderation state of this piece of content.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,26 @@
+uuid: cf60df8d-9abc-4147-af29-67972531cb6c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: homepage_program_areas
+label: 'Homepage Program Areas'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: node
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      hrsa_program_areas: hrsa_program_areas
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

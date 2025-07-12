@@ -1,0 +1,18 @@
+uuid: 80ad2b58-adb2-42c0-92d8-90592794b80e
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_covid_claims_faq
+id: entity_subqueue.hrsa_covid_claims_faq.title
+field_name: title
+entity_type: entity_subqueue
+bundle: hrsa_covid_claims_faq
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

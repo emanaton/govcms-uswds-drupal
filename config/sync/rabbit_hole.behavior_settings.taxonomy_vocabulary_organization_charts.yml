@@ -1,0 +1,14 @@
+uuid: d76fa060-39cf-44f0-b795-2f88ff8ed94c
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.organization_charts
+id: taxonomy_vocabulary_organization_charts
+entity_type_id: taxonomy_vocabulary
+entity_id: organization_charts
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

@@ -1,0 +1,17 @@
+uuid: dbbdd54a-43c4-40da-9764-5f7b53fefeae
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Oral Health Organization'
+type: oral_health_organization
+description: 'Content type for Oral Health Organization'
+help: null
+new_revision: false
+preview_mode: 1
+display_submitted: false

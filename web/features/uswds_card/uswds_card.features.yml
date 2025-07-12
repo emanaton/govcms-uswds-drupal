@@ -1,0 +1,6 @@
+excluded:
+  - block.block.views_block__hrsa_funding_opportunities_block_1
+  - jsonapi_extras.jsonapi_resource_config.backup_migrate_destination--backup_migrate_destination
+  - jsonapi_extras.jsonapi_resource_config.file--file
+  - jsonapi_extras.jsonapi_resource_config.taxonomy_term--bureau_divisions
+required: true

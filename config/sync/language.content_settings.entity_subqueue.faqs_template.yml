@@ -1,0 +1,18 @@
+uuid: ead515ca-6516-47a9-aab3-77f88d8a6027
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: entity_subqueue.faqs_template
+target_entity_type_id: entity_subqueue
+target_bundle: faqs_template
+default_langcode: site_default
+language_alterable: false

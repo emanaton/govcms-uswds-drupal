@@ -1,0 +1,18 @@
+uuid: b40bdd7f-7a14-488e-8e5c-5333aa566ac4
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.program
+id: taxonomy_term.program.name
+field_name: name
+entity_type: taxonomy_term
+bundle: program
+label: Name
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

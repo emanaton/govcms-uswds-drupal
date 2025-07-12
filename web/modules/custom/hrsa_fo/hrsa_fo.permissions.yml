@@ -1,0 +1,4 @@
+administer hrsa_fo configuration:
+  title: 'Administer HRSA Funding Opportunities'
+  description: 'Administer HRSA Funding Opportunities configuration'
+  restrict access: true

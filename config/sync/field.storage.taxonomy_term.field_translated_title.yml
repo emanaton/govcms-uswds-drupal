@@ -1,0 +1,23 @@
+uuid: 1ec886c8-f880-4ef3-a3f7-1863aaacb6d2
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy
+_core:
+  default_config_hash: 2ST1rkghWWEPlP_e8jDfye94tHO0nXIAqQzhDgzPlUo
+id: taxonomy_term.field_translated_title
+field_name: field_translated_title
+entity_type: taxonomy_term
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

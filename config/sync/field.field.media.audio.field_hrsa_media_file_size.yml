@@ -1,0 +1,23 @@
+uuid: 96ad4d01-86b2-4a32-bd26-fdec1f02c22d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_media_file_size
+    - media.type.audio
+id: media.audio.field_hrsa_media_file_size
+field_name: field_hrsa_media_file_size
+entity_type: media
+bundle: audio
+label: 'File Size'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

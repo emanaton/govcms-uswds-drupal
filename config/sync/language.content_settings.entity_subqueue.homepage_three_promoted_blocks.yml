@@ -1,0 +1,18 @@
+uuid: 954a8a7b-935c-4150-85f1-ac844a8a6153
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.homepage_three_promoted_blocks
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: entity_subqueue.homepage_three_promoted_blocks
+target_entity_type_id: entity_subqueue
+target_bundle: homepage_three_promoted_blocks
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,45 @@
+uuid: 9a68e37b-6249-4a11-976a-f9dfc5006632
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_hrsa_highlight_content
+field_name: field_hrsa_highlight_content
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: blue
+      label: Blue
+    -
+      value: blue_gradient
+      label: 'Blue Gradient'
+    -
+      value: yellow
+      label: Yellow
+    -
+      value: yellow_gradient
+      label: 'Yellow Gradient'
+    -
+      value: dark_yellow_gradient
+      label: 'Dark Yellow Gradient'
+    -
+      value: gray
+      label: Gray
+    -
+      value: green_yellow_gradient
+      label: 'Green Yellow Gradient'
+    -
+      value: blue_wave_image
+      label: 'Blue wave image'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

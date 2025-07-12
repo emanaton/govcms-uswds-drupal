@@ -1,0 +1,20 @@
+uuid: 01d29145-e509-484e-88ed-d2153b7e806f
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.bureau_divisions
+  module:
+    - metatag
+id: taxonomy_term.bureau_divisions.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: bureau_divisions
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

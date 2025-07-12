@@ -1,0 +1,19 @@
+uuid: fb91cbfb-8c80-49fc-89f0-f24c23b47259
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_last_name
+    - node.type.blog_author
+id: node.blog_author.field_last_name
+field_name: field_last_name
+entity_type: node
+bundle: blog_author
+label: 'Last Name'
+description: 'The last name of the blog author.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

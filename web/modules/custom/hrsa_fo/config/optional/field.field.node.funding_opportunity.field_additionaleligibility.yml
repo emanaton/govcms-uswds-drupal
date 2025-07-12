@@ -1,0 +1,29 @@
+uuid: 98741f3f-4140-4366-8c6b-af7ef6828aad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_additionaleligibility
+    - node.type.funding_opportunity
+  module:
+    - allowed_formats
+    - text
+third_party_settings:
+  allowed_formats:
+    restricted_text: restricted_text
+    full_html: '0'
+    plain_text: '0'
+_core:
+  default_config_hash: 2hGTPx9X-mUrmu0LlAuaX6rTvT2m-IOHmEAQPKjiZPg
+id: node.funding_opportunity.field_additionaleligibility
+field_name: field_additionaleligibility
+entity_type: node
+bundle: funding_opportunity
+label: 'Additional Eligibility'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

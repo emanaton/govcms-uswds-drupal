@@ -1,0 +1,28 @@
+uuid: f224fbed-7838-43c0-94c2-e263e4242565
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.hrsa_funding_opportunities
+  module:
+    - system
+    - views
+  theme:
+    - uswds_hrsa
+id: exposedformhrsa_funding_opportunitiesblock_1
+theme: uswds_hrsa
+region: content
+weight: -3
+provider: null
+plugin: 'views_exposed_filter_block:hrsa_funding_opportunities-block_1'
+settings:
+  id: 'views_exposed_filter_block:hrsa_funding_opportunities-block_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /grants/find-funding

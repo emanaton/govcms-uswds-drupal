@@ -1,0 +1,20 @@
+uuid: 1fb0e030-8021-466f-abba-ccde69c1038d
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_prb_reporting_auditing_faq
+  module:
+    - metatag
+id: entity_subqueue.hrsa_prb_reporting_auditing_faq.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: hrsa_prb_reporting_auditing_faq
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

@@ -1,0 +1,18 @@
+uuid: f143189f-d8ee-4493-8835-120f5e61e659
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.archive
+id: media.archive.changed
+field_name: changed
+entity_type: media
+bundle: archive
+label: Changed
+description: 'The time the media item was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

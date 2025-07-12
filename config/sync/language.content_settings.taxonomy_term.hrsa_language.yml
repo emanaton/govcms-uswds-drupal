@@ -1,0 +1,18 @@
+uuid: d9fe0b51-df70-4985-96cd-e8b2abb1eeec
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_language
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: taxonomy_term.hrsa_language
+target_entity_type_id: taxonomy_term
+target_bundle: hrsa_language
+default_langcode: site_default
+language_alterable: false

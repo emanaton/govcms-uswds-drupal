@@ -1,0 +1,10 @@
+uuid: 66c625a4-0dde-47bb-919e-541a7cb9c13f
+langcode: en
+status: true
+dependencies: {  }
+id: node
+label: Content
+tags:
+  canonical_url: '[node:url]'
+  description: '[node:summary][node:field_hrsa_meta_description:value]'
+  title: '[node:title] | [site:name]'

@@ -1,0 +1,23 @@
+uuid: dc1c5d91-b0f4-4e58-9d88-c00b122830e6
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: Eina5NrZG05Cik2lPyarD8Yqam0nrfPedQ-0Yq22d4g
+id: node.field_announcementno
+field_name: field_announcementno
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

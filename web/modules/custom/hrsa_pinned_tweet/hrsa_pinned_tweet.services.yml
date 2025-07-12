@@ -1,0 +1,4 @@
+services:
+  hrsa_pinned_tweet.manager:
+    class: Drupal\hrsa_pinned_tweet\HrsaPinnedTweetManager
+    arguments: ['@config.factory']

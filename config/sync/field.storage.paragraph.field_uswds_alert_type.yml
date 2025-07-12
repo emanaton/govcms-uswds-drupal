@@ -1,0 +1,33 @@
+uuid: cdc44d22-2f3c-42a8-9385-146456e713ce
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_uswds_alert_type
+field_name: field_uswds_alert_type
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: info
+      label: 'Information (blue)'
+    -
+      value: warning
+      label: 'Warning (yellow)'
+    -
+      value: error
+      label: 'Error (red)'
+    -
+      value: success
+      label: 'Success (green)'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

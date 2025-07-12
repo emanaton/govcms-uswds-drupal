@@ -1,0 +1,18 @@
+uuid: edfefe76-e962-4d68-8b89-e5ecaa1bec44
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.usmap
+id: node.usmap.created
+field_name: created
+entity_type: node
+bundle: usmap
+label: 'Authored on'
+description: 'The date and time that the content was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

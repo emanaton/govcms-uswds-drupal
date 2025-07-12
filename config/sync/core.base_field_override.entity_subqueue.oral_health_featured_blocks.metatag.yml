@@ -1,0 +1,20 @@
+uuid: cbb006a5-2a46-4a02-be71-41dff1413d5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.oral_health_featured_blocks
+  module:
+    - metatag
+id: entity_subqueue.oral_health_featured_blocks.metatag
+field_name: metatag
+entity_type: entity_subqueue
+bundle: oral_health_featured_blocks
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

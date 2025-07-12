@@ -1,0 +1,136 @@
+uuid: 9b66d5d5-75eb-4ad9-b1f8-c7f697ad36dc
+langcode: en
+status: true
+dependencies:
+  module:
+    - feeds_tamper
+    - user
+third_party_settings:
+  feeds_tamper:
+    tampers:
+      56ee4e98-eaae-43c4-b170-b4a9db4011aa:
+        default_value: '1'
+        only_if_empty: true
+        uuid: 56ee4e98-eaae-43c4-b170-b4a9db4011aa
+        plugin: default_value
+        source: '1'
+        weight: 0
+        label: 'Set value or default value'
+      818de1e9-9c0b-4d5d-ad8b-ffa91641317f:
+        default_value: summer-please
+        only_if_empty: false
+        uuid: 818de1e9-9c0b-4d5d-ad8b-ffa91641317f
+        plugin: default_value
+        source: default_pass
+        weight: 0
+        label: 'Set value or default value'
+      ceb241a4-5ce2-4196-92c5-45f1472976e8:
+        separator: ','
+        limit: null
+        uuid: ceb241a4-5ce2-4196-92c5-45f1472976e8
+        plugin: explode
+        source: role
+        weight: 0
+        label: Explode
+label: 'User Import'
+id: user_import
+description: 'Import or Update users'
+help: ''
+import_period: -1
+fetcher: upload
+fetcher_configuration:
+  allowed_extensions: 'txt csv tsv xml opml'
+  directory: 'private://feeds'
+parser: csv
+parser_configuration:
+  delimiter: ','
+  no_headers: false
+  line_limit: 100
+processor: 'entity:user'
+processor_configuration:
+  values: {  }
+  langcode: en
+  insert_new: 1
+  update_existing: 2
+  update_non_existent: _keep
+  skip_hash_check: false
+  skip_validation: false
+  skip_validation_types: {  }
+  authorize: false
+  revision: false
+  expire: -1
+  owner_feed_author: false
+  owner_id: 0
+custom_sources:
+  username:
+    value: UserName
+    label: UserName
+    machine_name: username
+    type: csv
+  '':
+    value: ''
+    label: ''
+    machine_name: ''
+    type: blank
+  password:
+    value: Password
+    label: Password
+    machine_name: password
+    type: blank
+  role:
+    value: Role
+    label: Role
+    machine_name: role
+    type: csv
+  email:
+    value: Email
+    label: Email
+    machine_name: email
+    type: csv
+  1:
+    value: '1'
+    label: '1'
+    machine_name: '1'
+    type: blank
+  default_pass:
+    value: Password
+    label: Password
+    machine_name: default_pass
+    type: blank
+mappings:
+  -
+    target: name
+    map:
+      value: username
+    settings: {  }
+    unique:
+      value: 1
+  -
+    target: pass
+    map:
+      value: default_pass
+    settings:
+      pass_encryption: plain
+  -
+    target: roles
+    map:
+      target_id: role
+    settings:
+      reference_by: id
+      allowed_roles:
+        administrator: administrator
+        content_editor: content_editor
+      autocreate: false
+      revoke_roles: false
+  -
+    target: mail
+    map:
+      value: email
+    settings:
+      defuse: false
+    unique: {  }
+  -
+    target: status
+    map:
+      value: '1'
+    settings: {  }

@@ -1,0 +1,18 @@
+uuid: 2d0e42e2-dd5a-489a-9b6e-f8b90e40f1f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.faqs_template
+id: entity_subqueue.faqs_template.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: faqs_template
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,45 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the hrsa_fo module.
+ */
+
+/**
+ * Implements hook_install().
+ */
+function hrsa_fo_install() {
+  \Drupal::messenger()->addStatus(__FUNCTION__);
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function hrsa_fo_uninstall() {
+  \Drupal::messenger()->addStatus(__FUNCTION__);
+}
+
+/**
+ * Implements hook_requirements().
+ */
+function hrsa_fo_requirements($phase) {
+  if ($phase != 'runtime') {
+    return [];
+  }
+
+  $requirements = [];
+
+  $hrsa_config = \Drupal::config('hrsa_fo.settings');
+  if (empty($hrsa_config->get('fo_feeds_soap_wsdl'))) {
+    $requirements['fo_feeds_soap_wsdl'] = [
+      'title' => t('HRSA Feeds Soap WSDL'),
+      'value' => t('Missing'),
+      'description' => t('You must configure the <a href=":url">HRSA Feeds Soap WSDL</a>.', [
+        ':url' => '/admin/config/services/hrsa_funding_opportunities'
+      ]),
+      'severity' => REQUIREMENT_ERROR,
+    ];
+  }
+
+  return $requirements;
+}

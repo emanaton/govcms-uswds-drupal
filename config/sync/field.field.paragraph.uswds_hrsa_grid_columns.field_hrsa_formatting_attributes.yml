@@ -1,0 +1,39 @@
+uuid: 5f88f470-a732-4c36-8f44-b7577226222b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_formatting_attributes
+    - paragraphs.paragraphs_type.uswds_hrsa_grid_columns
+    - taxonomy.vocabulary.hrsa_formatting_attributes
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: paragraph.uswds_hrsa_grid_columns.field_hrsa_formatting_attributes
+field_name: field_hrsa_formatting_attributes
+entity_type: paragraph
+bundle: uswds_hrsa_grid_columns
+label: 'HRSA Formatting Attributes'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      hrsa_formatting_attributes: hrsa_formatting_attributes
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

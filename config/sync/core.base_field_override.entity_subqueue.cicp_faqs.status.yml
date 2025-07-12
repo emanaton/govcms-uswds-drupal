@@ -1,0 +1,22 @@
+uuid: 0a21cf5e-a020-49d0-b8a0-f3de6bb56ee1
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.cicp_faqs
+id: entity_subqueue.cicp_faqs.status
+field_name: status
+entity_type: entity_subqueue
+bundle: cicp_faqs
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,14 @@
+uuid: b0c95aad-250a-4071-9424-cb6b562f6bf1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.hrsa_program_areas
+id: node_type_hrsa_program_areas
+entity_type_id: node_type
+entity_id: hrsa_program_areas
+action: page_not_found
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

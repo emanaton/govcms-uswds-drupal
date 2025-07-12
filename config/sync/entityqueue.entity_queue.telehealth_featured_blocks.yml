@@ -1,0 +1,26 @@
+uuid: 77a53826-8fb6-4f3c-9ddb-8bfb8abfa679
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: telehealth_featured_blocks
+label: 'Telehealth Featured Blocks'
+handler: simple
+handler_configuration: {  }
+entity_settings:
+  target_type: block_content
+  handler: 'default:block_content'
+  handler_settings:
+    target_bundles:
+      hrsa_featured_block: hrsa_featured_block
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+queue_settings:
+  min_size: 0
+  max_size: 0
+  act_as_queue: false
+  reverse: false

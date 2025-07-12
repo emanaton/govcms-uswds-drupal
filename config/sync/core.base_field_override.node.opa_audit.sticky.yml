@@ -1,0 +1,22 @@
+uuid: cc58bdd3-a1d3-41d6-87e5-8a5a0ef1277f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.opa_audit
+id: node.opa_audit.sticky
+field_name: sticky
+entity_type: node
+bundle: opa_audit
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

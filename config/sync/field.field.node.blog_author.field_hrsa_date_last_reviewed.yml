@@ -1,0 +1,24 @@
+uuid: c82a6352-c75e-41c1-8c60-0ba3baf92eca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_date_last_reviewed
+    - node.type.blog_author
+  module:
+    - datetime
+id: node.blog_author.field_hrsa_date_last_reviewed
+field_name: field_hrsa_date_last_reviewed
+entity_type: node
+bundle: blog_author
+label: 'Date Last Reviewed'
+description: 'The date this page was last reviewed.'
+required: false
+translatable: true
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

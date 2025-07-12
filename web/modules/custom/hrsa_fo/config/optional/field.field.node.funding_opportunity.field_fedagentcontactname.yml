@@ -1,0 +1,21 @@
+uuid: 99ec36ff-84a2-4c73-adfa-20c06da807e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fedagentcontactname
+    - node.type.funding_opportunity
+_core:
+  default_config_hash: QXv_NafLvbDXdCA0XUOlPCnhTH8i1Tg9ycIJwEX1Jtk
+id: node.funding_opportunity.field_fedagentcontactname
+field_name: field_fedagentcontactname
+entity_type: node
+bundle: funding_opportunity
+label: 'Fed Agent Contact Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

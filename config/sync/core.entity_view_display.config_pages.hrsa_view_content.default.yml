@@ -1,0 +1,111 @@
+uuid: 5e4e1ad2-094d-4467-8df8-57a26c179238
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.hrsa_view_content
+    - field.field.config_pages.hrsa_view_content.blog_view_description
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_covid_claims
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_covid_coverage
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_ffr_pms
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_grantee
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_opa_
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_prb_audit_fund
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_prb_distro
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_prb_info
+    - field.field.config_pages.hrsa_view_content.hrsa_faqs_prb_targeted_dist
+    - field.field.config_pages.hrsa_view_content.hrsa_fo_view
+    - field.field.config_pages.hrsa_view_content.press_release_view_description
+  module:
+    - text
+id: config_pages.hrsa_view_content.default
+targetEntityType: config_pages
+bundle: hrsa_view_content
+mode: default
+content:
+  blog_view_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  hrsa_faqs_covid_claims:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  hrsa_faqs_covid_coverage:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  hrsa_faqs_ffr_pms:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  hrsa_faqs_grantee:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  hrsa_faqs_opa_:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  hrsa_faqs_prb_audit_fund:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  hrsa_faqs_prb_distro:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  hrsa_faqs_prb_info:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  hrsa_faqs_prb_targeted_dist:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  hrsa_fo_view:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  press_release_view_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  search_api_excerpt: true

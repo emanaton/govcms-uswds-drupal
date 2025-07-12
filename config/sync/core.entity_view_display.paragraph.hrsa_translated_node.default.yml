@@ -1,0 +1,76 @@
+uuid: 3813f340-f98d-4791-939b-4973110d5411
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_translated_node.field_hrsa_node_language
+    - field.field.paragraph.hrsa_translated_node.field_hrsa_translated_link
+    - field.field.paragraph.hrsa_translated_node.field_hrsa_translated_node
+    - field.field.paragraph.hrsa_translated_node.field_reference_type
+    - paragraphs.paragraphs_type.hrsa_translated_node
+  module:
+    - fences
+    - link
+id: paragraph.hrsa_translated_node.default
+targetEntityType: paragraph
+bundle: hrsa_translated_node
+mode: default
+content:
+  field_hrsa_node_language:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_hrsa_translated_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: '0'
+      target: '0'
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_hrsa_translated_node:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+hidden:
+  field_reference_type: true
+  search_api_excerpt: true

@@ -1,0 +1,14 @@
+uuid: 4b249e64-c8c5-4265-b48a-c9f1f16530b0
+langcode: en
+status: true
+dependencies: {  }
+id: googlemaps
+label: GoogleMaps
+plugin: googlemaps
+configuration:
+  throttle:
+    period: null
+    limit: null
+  geocoder:
+    locale: ''
+  region: us

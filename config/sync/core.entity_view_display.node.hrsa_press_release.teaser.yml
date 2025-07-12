@@ -1,0 +1,131 @@
+uuid: d8c2b749-f167-4c44-9c9f-4ba38a921a01
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.hrsa_press_release.body
+    - field.field.node.hrsa_press_release.field_hrsa_date_last_reviewed
+    - field.field.node.hrsa_press_release.field_hrsa_meta_tags
+    - field.field.node.hrsa_press_release.field_hrsa_row_content
+    - field.field.node.hrsa_press_release.field_hrsa_translated_nodes
+    - field.field.node.hrsa_press_release.hrsa_display_header_fields
+    - field.field.node.hrsa_press_release.hrsa_pr_administration
+    - field.field.node.hrsa_press_release.hrsa_pr_bureau_office
+    - field.field.node.hrsa_press_release.hrsa_pr_contact
+    - field.field.node.hrsa_press_release.hrsa_pr_date
+    - field.field.node.hrsa_press_release.hrsa_pr_email
+    - field.field.node.hrsa_press_release.hrsa_pr_keywords
+    - field.field.node.hrsa_press_release.hrsa_pr_news_room
+    - field.field.node.hrsa_press_release.hrsa_pr_phone
+    - field.field.node.hrsa_press_release.hrsa_pr_resource_link
+    - field.field.node.hrsa_press_release.hrsa_pr_rss_feed
+    - field.field.node.hrsa_press_release.hrsa_supporting_content
+    - node.type.hrsa_press_release
+  module:
+    - datetime
+    - fences
+    - link
+    - options
+    - text
+    - user
+id: node.hrsa_press_release.teaser
+targetEntityType: node
+bundle: hrsa_press_release
+mode: teaser
+content:
+  hrsa_pr_administration:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  hrsa_pr_date:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: hrsa_month_day_year
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
+  hrsa_pr_resource_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: null
+      url_only: true
+      url_plain: true
+      rel: '0'
+      target: '0'
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  hrsa_supporting_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 4
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  content_moderation_control: true
+  field_hrsa_date_last_reviewed: true
+  field_hrsa_meta_tags: true
+  field_hrsa_row_content: true
+  field_hrsa_translated_nodes: true
+  footnotes_group: true
+  hrsa_display_header_fields: true
+  hrsa_pr_bureau_office: true
+  hrsa_pr_contact: true
+  hrsa_pr_email: true
+  hrsa_pr_keywords: true
+  hrsa_pr_news_room: true
+  hrsa_pr_phone: true
+  hrsa_pr_rss_feed: true
+  langcode: true
+  search_api_excerpt: true

@@ -1,0 +1,21 @@
+uuid: 732d33b0-2e6f-42e2-aa0b-170763ac3274
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_uswds_alert_options
+    - paragraphs.paragraphs_type.hrsa_uswds_alert
+  module:
+    - options
+id: paragraph.hrsa_uswds_alert.field_uswds_alert_options
+field_name: field_uswds_alert_options
+entity_type: paragraph
+bundle: hrsa_uswds_alert
+label: 'USWDS Alert Options'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

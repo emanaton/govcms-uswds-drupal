@@ -1,0 +1,22 @@
+uuid: 639cf1d6-bfaf-47d8-afc6-cb967bc4809b
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_covid_coverage_faq
+id: entity_subqueue.hrsa_covid_coverage_faq.status
+field_name: status
+entity_type: entity_subqueue
+bundle: hrsa_covid_coverage_faq
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,37 @@
+uuid: a722465d-59ff-45f7-911b-616036907661
+langcode: en
+status: true
+dependencies:
+  module:
+    - uswds_hrsa_module
+  theme:
+    - uswds_hrsa_custom
+id: uswds_hrsa_custom_hrsatranslatednodes
+theme: uswds_hrsa_custom
+region: breadcrumb
+weight: 0
+provider: null
+plugin: hrsa_translated_nodes
+settings:
+  id: hrsa_translated_nodes
+  label: 'HRSA Translated Nodes'
+  label_display: '0'
+  provider: uswds_hrsa_module
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: 1
+    optional_display_default_hide: 0
+    optional_display_id: uswds_hrsa_custom_hrsatranslatednodes
+    optional_display_show_theme: 0
+    optional_display_override_title: ''
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+  formatting_attribute:
+    id: formatting_attribute
+    formatting_attributes:
+      'Consumer Page': 0
+      'Consumer Page Brown': 0
+      'Consumer Page Green': 0
+    negate: 0

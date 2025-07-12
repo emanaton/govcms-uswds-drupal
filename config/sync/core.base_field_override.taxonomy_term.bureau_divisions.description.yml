@@ -1,0 +1,21 @@
+uuid: 59f1546f-6ab9-453e-be7b-d1ad93416550
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.bureau_divisions
+  module:
+    - text
+id: taxonomy_term.bureau_divisions.description
+field_name: description
+entity_type: taxonomy_term
+bundle: bureau_divisions
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

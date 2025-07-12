@@ -1,0 +1,14 @@
+uuid: 2e40159b-8f77-446f-aa4c-27b87d446736
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.bureau_divisions
+id: taxonomy_vocabulary_bureau_divisions
+entity_type_id: taxonomy_vocabulary
+entity_id: bureau_divisions
+action: page_not_found
+allow_override: 1
+redirect: /
+redirect_code: 307
+redirect_fallback_action: access_denied

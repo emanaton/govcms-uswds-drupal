@@ -1,0 +1,8 @@
+_core:
+  default_config_hash: GnciVSpJGwXtuBeAb60PIb2f1e3gGcwKpoyRpxgQ3gM
+show_on_admin: false
+alert_styles: "usa-alert--info|Blue\r\nusa-alert--warning|Yellow\r\nusa-alert--error|Red\r\nusa-alert--success|Green"
+display_order: ascending
+automatic_refresh: true
+refresh_interval: 15
+cache_max_age: 15

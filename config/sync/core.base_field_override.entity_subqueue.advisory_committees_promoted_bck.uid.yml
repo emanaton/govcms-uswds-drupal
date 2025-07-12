@@ -1,0 +1,20 @@
+uuid: 9a65ef34-b9bd-4ce1-8605-a70c9df85e97
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.advisory_committees_promoted_bck
+id: entity_subqueue.advisory_committees_promoted_bck.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: advisory_committees_promoted_bck
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

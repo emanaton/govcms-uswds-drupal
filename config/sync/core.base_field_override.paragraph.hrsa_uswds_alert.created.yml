@@ -1,0 +1,18 @@
+uuid: 60b662a3-399d-4f8b-9074-c2b49d18a618
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hrsa_uswds_alert
+id: paragraph.hrsa_uswds_alert.created
+field_name: created
+entity_type: paragraph
+bundle: hrsa_uswds_alert
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

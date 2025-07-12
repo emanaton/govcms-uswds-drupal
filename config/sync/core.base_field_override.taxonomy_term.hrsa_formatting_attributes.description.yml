@@ -1,0 +1,21 @@
+uuid: d3a68b3d-ef80-4553-a1c7-2c6c9e0b8a14
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_formatting_attributes
+  module:
+    - text
+id: taxonomy_term.hrsa_formatting_attributes.description
+field_name: description
+entity_type: taxonomy_term
+bundle: hrsa_formatting_attributes
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,22 @@
+.view--hrsa-program-areas {
+  .more-link {
+    @include u-text('left');
+    a {
+      @extend .usa-button;
+    }
+  }
+  .program-area--teaser {
+    margin-bottom: 0.67rem;
+  }
+  .teaser__title {
+    margin-bottom: 0.67rem;
+    a {
+      text-decoration: none;
+      &:hover,
+      &:focus,
+      &:active {
+        text-decoration: underline;
+      }
+    }
+  }
+}

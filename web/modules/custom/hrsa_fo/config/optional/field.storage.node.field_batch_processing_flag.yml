@@ -1,0 +1,23 @@
+uuid: b575d10d-0d93-4203-8a91-2b02858d9b6e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: mLUewL0MzlxXWLC9WeUJD5bADmUXNlYN_Ri42KrRzYs
+id: node.field_batch_processing_flag
+field_name: field_batch_processing_flag
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

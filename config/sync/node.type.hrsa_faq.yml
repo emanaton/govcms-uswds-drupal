@@ -1,0 +1,33 @@
+uuid: 78267a7e-33cf-4247-b074-48f699e90c90
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+    - node_revision_delete
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - hrsa-default-menu
+      - ac-main-navigation
+      - hrsa-design-system
+      - main
+      - prb-main-navigation
+      - rural-health-main-navigation
+      - hrsa-funding-grants
+      - hrsa-hansens-disease
+      - hrsa-opa
+      - hrsa-vaccine-compensation
+    parent: 'hrsa-default-menu:'
+    link_enabled: false
+  node_revision_delete:
+    minimum_revisions_to_keep: 30
+    minimum_age_to_delete: 6
+    when_to_delete: 1
+name: FAQ
+type: hrsa_faq
+description: 'Frequently Asked Questions...and answers.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

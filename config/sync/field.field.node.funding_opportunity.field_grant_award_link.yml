@@ -1,0 +1,25 @@
+uuid: 263b7fb1-f6c5-48f3-8b58-bdd084ea8ba2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_grant_award_link
+    - node.type.funding_opportunity
+  module:
+    - link
+_core:
+  default_config_hash: ALpElg-ICJAiOTpu83BhN0pBRG98CC_yOw53ClCy1Xw
+id: node.funding_opportunity.field_grant_award_link
+field_name: field_grant_award_link
+entity_type: node
+bundle: funding_opportunity
+label: 'Grant Award Link'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

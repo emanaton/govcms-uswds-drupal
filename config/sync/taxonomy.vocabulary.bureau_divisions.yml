@@ -1,0 +1,9 @@
+uuid: 1e1a18d3-c810-4bbe-af08-edd5e71f9154
+langcode: en
+status: true
+dependencies: {  }
+name: 'Bureau Divisions'
+vid: bureau_divisions
+description: 'Used in Media Entities'
+weight: 0
+new_revision: false

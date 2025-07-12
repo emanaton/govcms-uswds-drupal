@@ -1,0 +1,11 @@
+uuid: 5e002763-28f3-4317-889f-54d4406a0041
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.uswds_card
+label: 'USWDS Card'
+description: ''
+targetEntityType: node
+cache: true

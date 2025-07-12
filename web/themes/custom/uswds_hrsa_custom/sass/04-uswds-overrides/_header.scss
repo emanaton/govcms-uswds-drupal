@@ -1,0 +1,19 @@
+// Example of header style overrides to change logo.
+
+// .usa-header {
+//   .usa-logo {
+//     // if using site_name
+//     .usa-logo__text {
+//       a {
+//         @include image-replace(139px, 45px);
+//         background-image: url('../images/HRSA-BPHC-logo.png');
+//         background-size: 139px 45px;
+//         @include at-media($theme-header-min-width) {
+//           background-size: 277px 80px;
+//           height: 80px;
+//           width: 277px;
+//         }
+//       }
+//     }
+//   }
+// }

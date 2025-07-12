@@ -1,0 +1,27 @@
+uuid: 7074bf90-af07-4112-a303-54f8d6dfa830
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usmap_default_hover_color
+    - node.type.usmap
+  module:
+    - color_field
+_core:
+  default_config_hash: DgK1vc9yYgDRUYDvrAsStMChijcEqVnym4k84OdsgPo
+id: node.usmap.field_usmap_default_hover_color
+field_name: field_usmap_default_hover_color
+entity_type: node
+bundle: usmap
+label: 'Default Hover Color'
+description: 'Set the hover color to use for all of the States or Territories as a hex value (e.g. "#FF11AA"); this value can overridden per state or territory.'
+required: true
+translatable: true
+default_value:
+  -
+    color: '#00FF00'
+    opacity: null
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type

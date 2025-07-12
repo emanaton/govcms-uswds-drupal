@@ -1,0 +1,20 @@
+uuid: 0313b037-25c3-49ed-8f78-09cd6e666273
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_author
+id: node.blog_author.uid
+field_name: uid
+entity_type: node
+bundle: blog_author
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

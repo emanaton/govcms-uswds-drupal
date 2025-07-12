@@ -1,0 +1,52 @@
+uuid: 19fce296-1822-4f1d-ae20-6b4f48f6fc69
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.hrsa_remote_videos.field_hrsa_media_file_size
+    - field.field.media.hrsa_remote_videos.field_hrsa_media_link_download
+    - field.field.media.hrsa_remote_videos.field_hrsa_summary
+    - field.field.media.hrsa_remote_videos.field_hrsa_video_caption
+    - field.field.media.hrsa_remote_videos.field_media_oembed_video
+    - media.type.hrsa_remote_videos
+id: media.hrsa_remote_videos.media_library
+targetEntityType: media
+bundle: hrsa_remote_videos
+mode: media_library
+content:
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_hrsa_media_file_size: true
+  field_hrsa_media_link_download: true
+  field_hrsa_summary: true
+  field_hrsa_video_caption: true
+  field_media_oembed_video: true
+  path: true
+  status: true
+  uid: true

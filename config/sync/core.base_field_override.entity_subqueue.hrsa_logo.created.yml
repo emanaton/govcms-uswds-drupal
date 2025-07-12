@@ -1,0 +1,18 @@
+uuid: 7e5c434b-c48f-48d2-bb31-33d14efc227d
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_logo
+id: entity_subqueue.hrsa_logo.created
+field_name: created
+entity_type: entity_subqueue
+bundle: hrsa_logo
+label: 'Authored on'
+description: 'The time that the subqueue was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

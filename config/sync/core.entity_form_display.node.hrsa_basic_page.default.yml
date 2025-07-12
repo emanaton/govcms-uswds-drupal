@@ -1,0 +1,318 @@
+uuid: 19738652-8ff1-4ec5-a120-4cae538eb758
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.hrsa_basic_page.body
+    - field.field.node.hrsa_basic_page.field_hrsa_date_last_reviewed
+    - field.field.node.hrsa_basic_page.field_hrsa_design_system
+    - field.field.node.hrsa_basic_page.field_hrsa_design_system_desc
+    - field.field.node.hrsa_basic_page.field_hrsa_featured_top_of_lists
+    - field.field.node.hrsa_basic_page.field_hrsa_formatting_attributes
+    - field.field.node.hrsa_basic_page.field_hrsa_meta_tags
+    - field.field.node.hrsa_basic_page.field_hrsa_promo_image
+    - field.field.node.hrsa_basic_page.field_hrsa_promoted_section_page
+    - field.field.node.hrsa_basic_page.field_hrsa_row_content
+    - field.field.node.hrsa_basic_page.field_hrsa_teaser_image
+    - field.field.node.hrsa_basic_page.field_hrsa_translated_nodes
+    - field.field.node.hrsa_basic_page.field_promoted_to_oat_home
+    - field.field.node.hrsa_basic_page.hrsa_promoted_section_prb
+    - image.style.thumbnail
+    - node.type.hrsa_basic_page
+    - workflows.workflow.editorial
+  module:
+    - content_moderation
+    - datetime
+    - field_group
+    - image
+    - imce
+    - media_library
+    - metatag
+    - paragraphs
+    - path
+    - text
+third_party_settings:
+  field_group:
+    group_card_row_graphic_text:
+      children:
+        - field_hrsa_row_content
+      label: 'Featured Card Row Graphic/Text'
+      region: content
+      parent_name: ''
+      weight: 11
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: 'Add a Media block with a graphic only, and then add a new Media block with text only or vice versa to get a row.'
+        required_fields: true
+    group_promotion_options:
+      children:
+        - promote
+        - hrsa_promoted_section_prb
+        - field_hrsa_promoted_section_page
+        - field_promoted_to_oat_home
+        - sticky
+        - field_hrsa_featured_top_of_lists
+      label: 'PROMOTION OPTIONS'
+      region: content
+      parent_name: ''
+      weight: 12
+      format_type: details_sidebar
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        open: false
+        description: ''
+        required_fields: true
+        weight: 0
+    group_hrsa_settings:
+      children:
+        - field_hrsa_formatting_attributes
+      label: 'HRSA Settings'
+      region: content
+      parent_name: ''
+      weight: 18
+      format_type: details_sidebar
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        open: false
+        description: ''
+        required_fields: true
+        weight: 0
+    group_design_system:
+      children:
+        - field_hrsa_design_system
+        - field_hrsa_design_system_desc
+      label: 'Design System'
+      region: content
+      parent_name: ''
+      weight: 15
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        description: ''
+        required_fields: true
+        label_as_html: false
+        open: false
+        weight: 0
+id: node.hrsa_basic_page.default
+targetEntityType: node
+bundle: hrsa_basic_page
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 7
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  created:
+    type: datetime_timestamp
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_date_last_reviewed:
+    type: datetime_default
+    weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_design_system:
+    type: options_select
+    weight: 16
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_design_system_desc:
+    type: text_textarea
+    weight: 17
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_hrsa_featured_top_of_lists:
+    type: boolean_checkbox
+    weight: 17
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_hrsa_formatting_attributes:
+    type: options_select
+    weight: 16
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_hrsa_meta_tags:
+    type: metatag_firehose
+    weight: 14
+    region: content
+    settings:
+      sidebar: true
+      use_details: true
+    third_party_settings: {  }
+  field_hrsa_promo_image:
+    type: media_library_widget
+    weight: 9
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_hrsa_promoted_section_page:
+    type: boolean_checkbox
+    weight: 13
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_hrsa_row_content:
+    type: paragraphs
+    weight: 12
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: closed
+      closed_mode: preview
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: '0'
+        collapse_edit_all: collapse_edit_all
+        convert: '0'
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_hrsa_teaser_image:
+    type: image_image
+    weight: 8
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings:
+      imce:
+        enabled: true
+  field_hrsa_translated_nodes:
+    type: paragraphs
+    weight: 18
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: '0'
+        collapse_edit_all: collapse_edit_all
+        convert: '0'
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_promoted_to_oat_home:
+    type: boolean_checkbox
+    weight: 14
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  hrsa_promoted_section_prb:
+    type: boolean_checkbox
+    weight: 12
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 11
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 11
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 14
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden: {  }

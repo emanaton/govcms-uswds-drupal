@@ -1,0 +1,22 @@
+uuid: eaee0ef8-88f5-4504-bbf3-bd6dce585c6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.hrsa_logo
+id: entity_subqueue.hrsa_logo.status
+field_name: status
+entity_type: entity_subqueue
+bundle: hrsa_logo
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

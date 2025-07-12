@@ -1,0 +1,18 @@
+uuid: 868513b1-405a-490a-ab96-9c91fcdcbc91
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.hrsa_featured_block
+id: block_content.hrsa_featured_block.info
+field_name: info
+entity_type: block_content
+bundle: hrsa_featured_block
+label: 'Block description'
+description: 'A brief description of your block.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,108 @@
+uuid: f22c7034-772e-41c0-b4dc-cdbc535482c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.uswds_collection
+    - field.field.node.hrsa_basic_page.body
+    - field.field.node.hrsa_basic_page.field_hrsa_date_last_reviewed
+    - field.field.node.hrsa_basic_page.field_hrsa_design_system
+    - field.field.node.hrsa_basic_page.field_hrsa_design_system_desc
+    - field.field.node.hrsa_basic_page.field_hrsa_featured_top_of_lists
+    - field.field.node.hrsa_basic_page.field_hrsa_formatting_attributes
+    - field.field.node.hrsa_basic_page.field_hrsa_meta_tags
+    - field.field.node.hrsa_basic_page.field_hrsa_promo_image
+    - field.field.node.hrsa_basic_page.field_hrsa_promoted_section_page
+    - field.field.node.hrsa_basic_page.field_hrsa_row_content
+    - field.field.node.hrsa_basic_page.field_hrsa_teaser_image
+    - field.field.node.hrsa_basic_page.field_hrsa_translated_nodes
+    - field.field.node.hrsa_basic_page.field_promoted_to_oat_home
+    - field.field.node.hrsa_basic_page.hrsa_promoted_section_prb
+    - node.type.hrsa_basic_page
+  module:
+    - datetime
+    - fences
+    - text
+    - user
+id: node.hrsa_basic_page.uswds_collection
+targetEntityType: node
+bundle: hrsa_basic_page
+mode: uswds_collection
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_hrsa_date_last_reviewed:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: hrsa_month_day_year
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 4
+    region: content
+  field_hrsa_design_system:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_hrsa_design_system_desc:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  addtoany: true
+  body: true
+  field_hrsa_featured_top_of_lists: true
+  field_hrsa_formatting_attributes: true
+  field_hrsa_meta_tags: true
+  field_hrsa_promo_image: true
+  field_hrsa_promoted_section_page: true
+  field_hrsa_row_content: true
+  field_hrsa_teaser_image: true
+  field_hrsa_translated_nodes: true
+  field_promoted_to_oat_home: true
+  footnotes_group: true
+  hrsa_promoted_section_prb: true
+  langcode: true
+  search_api_excerpt: true

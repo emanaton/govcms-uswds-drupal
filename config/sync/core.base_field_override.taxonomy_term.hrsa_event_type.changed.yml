@@ -1,0 +1,18 @@
+uuid: c58d8a09-9019-441f-a610-4ed1790caff4
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_event_type
+id: taxonomy_term.hrsa_event_type.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: hrsa_event_type
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

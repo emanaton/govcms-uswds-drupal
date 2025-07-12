@@ -1,0 +1,33 @@
+uuid: 65c5be4e-9efd-49f4-822c-1fdb6c832031
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.hrsa_file_path_segments
+  module:
+    - fences
+    - text
+id: taxonomy_term.hrsa_file_path_segments.default
+targetEntityType: taxonomy_term
+bundle: hrsa_file_path_segments
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

@@ -1,0 +1,14 @@
+uuid: a1239bbc-104a-45d9-afaf-189362e7f350
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.program_details
+id: node_type_program_details
+entity_type_id: node_type
+entity_id: program_details
+action: page_not_found
+allow_override: 0
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

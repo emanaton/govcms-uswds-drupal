@@ -1,0 +1,6 @@
+name: HRSA Profile
+type: profile
+description: 'Install with commonly used HRSA features pre-configured.'
+version: VERSION
+core_version_requirement: ^8 || ^9 || ^10
+langcode: en

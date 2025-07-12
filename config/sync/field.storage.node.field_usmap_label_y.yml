@@ -1,0 +1,22 @@
+uuid: 5ba55e5e-ea91-4b66-a2c2-02bb413b4b90
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: kAjqDI0Xin1pEtHqZSHDxdP9COt-ZGpuNvPcquS9-zM
+id: node.field_usmap_label_y
+field_name: field_usmap_label_y
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

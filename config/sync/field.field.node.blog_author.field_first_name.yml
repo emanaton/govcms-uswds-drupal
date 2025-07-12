@@ -1,0 +1,19 @@
+uuid: acc719e8-7f18-4b0b-8d04-a3ea2412639e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_first_name
+    - node.type.blog_author
+id: node.blog_author.field_first_name
+field_name: field_first_name
+entity_type: node
+bundle: blog_author
+label: 'First Name'
+description: 'The first name of the blog author.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

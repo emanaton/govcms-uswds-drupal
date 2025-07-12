@@ -1,0 +1,26 @@
+uuid: 35bba00c-8715-4307-a175-daeabb84b5eb
+langcode: en
+status: true
+dependencies:
+  module:
+    - token_filter
+name: 'Restricted Text'
+format: restricted_text
+weight: -9
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<h2 id> <h3 id> <h4 id> <h5 id> <h6 id> <p> <span> <a href hreflang> <em> <strong> <cite> <blockquote cite> <code> <ul type> <ol start type> <li> <dl> <dt> <dd> '
+      filter_html_help: true
+      filter_html_nofollow: false
+  token_filter:
+    id: token_filter
+    provider: token_filter
+    status: true
+    weight: 0
+    settings:
+      replace_empty: true

@@ -1,0 +1,14 @@
+uuid: f51ac48c-36f1-4173-b239-26878a17cc16
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.program
+id: taxonomy_vocabulary_program
+entity_type_id: taxonomy_vocabulary
+entity_id: program
+action: display_page
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

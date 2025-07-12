@@ -1,0 +1,144 @@
+.funding-opportunity__title {
+  &--teaser {
+    @include typeset-h3;
+    a {
+      text-decoration: none;
+    }
+  }
+}
+
+.funding-opportunity__header {
+  margin-bottom: 2rem;
+}
+
+.funding-opportunity__meta-value {
+  @include u-font-weight(bold);
+}
+
+.funding-opportunity__eligibility {
+  overflow: hidden;
+}
+
+.funding-opportunity__eligibility-label {
+  @include u-font-weight(bold);
+}
+
+.funding-opportunity__meta-status-icon {
+  display: inline-block;
+  vertical-align: middle;
+  &--open {
+    svg:last-child {
+      display: none;
+    }
+    color: color(success);
+  }
+  &--closed {
+    svg:first-child {
+      display: none;
+    }
+    color: color(error);
+  }
+}
+
+.funding-opportunity__buttons {
+  + .funding-opportunity__buttons {
+    margin-top: 0.5rem;
+  }
+  .resource-list--buttons {
+    & > .usa-tooltip {
+      @include u-width("full");
+    }
+  }
+}
+
+.funding-opportunity__alertbox {
+  @include u-padding(4);
+  margin-bottom: 2rem;
+}
+
+.funding-opportunity__listing-link {
+  @include u-margin-top(4);
+}
+
+.funding-opportunity__grant-toolbox {
+  @include u-margin-top(8);
+}
+
+.funding-opportunity__grant-toolbox > .layout-grid--3-col {
+  @include at-media("desktop") {
+    grid-gap: 32px;
+  }
+
+  @media screen and (min-width: 760px) {
+    grid-gap: 16px;
+  }
+}
+
+.funding-opportunity__grant-toolbox-column {
+  @extend .featured-content-box;
+  @include u-padding(2);
+}
+
+.funding-opportunity__grant-toolbox > .layout-grid--3-col > * {
+  @media screen and (min-width: 760px) {
+    padding-right: 0.8rem;
+    padding-left: 0.8rem;
+  }
+}
+
+.funding-opportunity__grant-toolbox-column ul {
+  list-style: none;
+  @include u-padding-left(0);
+  @include u-line-height("body", 2);
+}
+
+.funding-opportunity__grant-toolbox-column ul li {
+  margin-bottom: 0.8rem;
+}
+
+.usa-button.usa-button--fo {
+  margin: 0;
+  width: 100%;
+  @include at-media("tablet") {
+    padding: 0.25em 1em;
+    width: 100%;
+  }
+}
+
+.usa-button--green-cool {
+  background-color: color(green-cool-70v);
+
+  &:hover {
+    background-color: color(green-cool-60v);
+  }
+}
+
+.fo-eligibility-height-restrict {
+  max-height: 5rem;
+  .fo-eligibility-open & {
+    max-height: none;
+  }
+}
+
+.fo-eligibility-toggle {
+  &::before {
+    content: "[+] ";
+    display: inline-block;
+    margin-right: 0.25em;
+    text-decoration: none;
+  }
+  .fo-eligibility-toggle-less {
+    display: none;
+  }
+  .fo-eligibility-open & {
+    &::before {
+      content: "[-] ";
+    }
+    .fo-eligibility-toggle-less {
+      display: inline;
+    }
+    .fo-eligibility-toggle-more {
+      display: none;
+    }
+  }
+}

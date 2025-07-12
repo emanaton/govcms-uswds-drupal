@@ -1,0 +1,24 @@
+uuid: 898b9f5d-08af-4276-8baf-e625a74d5a04
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_short_desc
+    - filter.format.full_html
+    - node.type.program_details
+  module:
+    - text
+id: node.program_details.field_hrsa_short_desc
+field_name: field_hrsa_short_desc
+entity_type: node
+bundle: program_details
+label: 'HRSA Short Description'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

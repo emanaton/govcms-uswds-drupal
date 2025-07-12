@@ -1,0 +1,10 @@
+uuid: 495572c8-78b3-4350-b82c-322c25827411
+langcode: en
+status: true
+dependencies: {  }
+machine: stage
+description: null
+name: stage
+url: 'https://stg-hrsagov.cloud.hhs.gov'
+fg_color: '#ffffff'
+bg_color: '#05007d'

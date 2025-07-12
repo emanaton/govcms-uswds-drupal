@@ -1,0 +1,20 @@
+uuid: 3d97abc5-92ec-46fd-90b9-75fe4861e8b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_author
+  module:
+    - path
+id: node.blog_author.path
+field_name: path
+entity_type: node
+bundle: blog_author
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path
