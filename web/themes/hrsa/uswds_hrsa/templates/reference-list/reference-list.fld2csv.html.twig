@@ -1,0 +1,21 @@
+{% set separator = separator|default('<none>') %}
+{% set has_separator = separator != '<none>' %}
+{% set csvdel %}{% autoescape false %}{{- '<span class="delimiter">' ~ delimiter|default('; ') ~ '</span>' -}}{% endautoescape %}{% endset %}
+{%- for item in fld['#items'] -%}
+  {%- if loop.first -%}
+    {{- item.entity.name.value -}}
+  {%- elseif loop.last -%}
+    {%- if loop.index > 2 or not has_separator -%}
+      {{- csvdel -}}
+    {%- else -%}
+      {{- ' ' -}}
+    {%- endif -%}
+    {%- if has_separator -%}
+      {% autoescape false %}{{- '<span class="separator">' ~ separator ~ '</span> ' -}}{% endautoescape %}
+    {%- endif -%}
+    {{- item.entity.name.value -}}
+  {%- else -%}
+    {{- csvdel -}}
+    {{- item.entity.name.value -}}
+  {%- endif -%}
+{%- endfor -%}

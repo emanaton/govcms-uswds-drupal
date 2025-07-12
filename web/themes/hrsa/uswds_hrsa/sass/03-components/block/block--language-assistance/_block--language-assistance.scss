@@ -1,0 +1,40 @@
+// Language Assistance block in footer
+@use "sass:math";
+
+.block--language-assistance {
+  .block__title {
+    @include u-text('ink');
+    @include u-font('sans', 6);
+    font-weight: font-weight('bold');
+  }
+  .block__content {
+    > ul {
+      @include add-list-reset;
+      @include u-font('sans', 2);
+      display: flex;
+      flex-wrap: wrap;
+      > li {
+        @include u-margin(0);
+        @include u-padding-right(1);
+        @include u-padding-bottom(1);
+        display: inline-block;
+        width: percentage(math.div(1, 1));
+        @include at-media('mobile') {
+          width: percentage(math.div(1, 2));
+        }
+        @include at-media('mobile-lg') {
+          width: percentage(math.div(1, 3));
+        }
+        @include at-media('tablet') {
+          width: percentage(math.div(1, 4));
+        }
+        @include at-media('tablet-lg') {
+          width: percentage(math.div(1, 6));
+        }
+        @include at-media('desktop') {
+          width: percentage(math.div(1, 8));
+        }
+      }
+    }
+  }
+}

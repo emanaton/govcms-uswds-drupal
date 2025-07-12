@@ -1,0 +1,17 @@
+h1 {
+  @include u-text('primary');
+}
+
+h2 {
+  @include u-text('accent-cool-dark');
+}
+
+h3 {
+  @include u-text('secondary');
+}
+
+h4 {}
+
+h5 {}
+
+h6 {}

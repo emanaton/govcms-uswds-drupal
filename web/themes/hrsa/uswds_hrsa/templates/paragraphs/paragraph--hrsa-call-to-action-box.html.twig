@@ -1,0 +1,15 @@
+<div{{ attributes.addClass(classes).addClass('call-to-action-text-box') }}>
+  <div class="call-to-action-text-box__content">
+    {% if content.field_cta_title|field_value is not empty %}
+      <h2>{{ content.field_cta_title|field_value }}</h2>
+    {% endif %}
+    {% if content.field_call_to_action|field_value is not empty %}
+      <p class="subhead">{{ content.field_call_to_action|field_value }}</p>
+    {% endif %}
+    {% if content.field_cta_button_link|field_value is not empty %}
+      <div class="call-to-action-text-box__button">
+        <a href="{{ content.field_cta_button_link.0['#url'] }}" class="usa-button">{{ content.field_cta_button_link.0['#title'] }}</a>
+      </div>
+    {% endif %}
+  </div>
+</div>

@@ -1,0 +1,20 @@
+<ul class="usa-card-group">
+  {% for row in rows %}
+    {% set attributes = create_attribute() %}
+    {%
+      set classes = [
+        'usa-card',
+        options.column_mobile ? 'mobile:grid-col-' ~ options.column_mobile : '',
+        options.column_mobile_lg ? 'mobile-lg:grid-col-' ~ options.column_mobile_lg : '',
+        options.column_tablet ? 'tablet:grid-col-' ~ options.column_tablet : 'tablet:grid-col-4',
+        options.column_tablet_lg ? 'tablet-lg:grid-col-' ~ options.column_tablet_lg : '',
+        options.column_desktop ? 'desktop:grid-col-' ~ options.column_desktop : '',
+        options.column_desktop_lg ? 'desktop-lg:grid-col-' ~ options.column_desktop_lg : '',
+        options.column_widescreen ? 'widescreen:grid-col-' ~ options.column_widescreen : '',
+      ]
+    %}
+    <li {{ attributes.addClass(classes)}}>
+      {{- row -}}
+    </li>
+  {% endfor %}
+</ul>

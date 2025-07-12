@@ -1,0 +1,25 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_text
+    - paragraphs.paragraphs_type.hrsa_uswds_modal
+  module:
+    - allowed_formats
+    - text
+third_party_settings:
+  allowed_formats:
+    allowed_formats: {  }
+id: paragraph.hrsa_uswds_modal.field_hrsa_text
+field_name: field_hrsa_text
+entity_type: paragraph
+bundle: hrsa_uswds_modal
+label: Content
+description: 'Note if you can add specific "id" values in the <strong>Content</strong> to containers holding either a "heading" and "description" value in this content, and the corresponding aria labels for the modal popup will be generated for them. For example, if you had a modal with an ID of "my-popup", then add add something like <code>&lt;div ... id="my-popup-heading"&gt;Hello&lt;/div&gt;</code>, then that container will have a corresponding <code>aria-labelledby</code> tag generated for it; likewise, something like <code>&lt;div ... id="my-popup-description"&gt;Hello&lt;/div&gt;</code> will have an <code>aria-describedby</code> tag generated for it.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

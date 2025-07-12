@@ -1,0 +1,29 @@
+.block--site-specific-footer-menu {
+  .block__title {
+    @include typeset-h4;
+    @include u-margin-bottom(1);
+    @include u-text('accent-warm-light');
+  }
+  .block__content {
+    > ul {
+      @include add-list-reset;
+      &.is-two-columns {
+        @include at-media('desktop') {
+          columns: 2;
+          column-gap: units(4);
+        }
+      }
+      > li {
+        @include u-margin-bottom(1);
+        a {
+          @include u-text('white');
+          text-decoration: none;
+          &:hover, &:focus {
+            @include u-text('white');
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}

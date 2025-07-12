@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.callout_icons
+id: taxonomy_term.callout_icons
+target_entity_type_id: taxonomy_term
+target_bundle: callout_icons
+default_langcode: site_default
+language_alterable: false

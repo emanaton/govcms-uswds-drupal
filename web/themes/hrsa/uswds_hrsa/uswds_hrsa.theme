@@ -1,0 +1,48 @@
+<?php
+
+/**
+ * @file
+ * Importing theme functions.
+ */
+
+// Scan the preprocess sub folders and include all the files that end with *.inc
+foreach (glob(dirname(__FILE__) . '/preprocess/*') as $dirname) {
+  foreach (glob($dirname . '/*.inc') as $filename) {
+    include_once($filename);
+  }
+}
+
+/**
+ * Utility function to check if the current node has a formatting field value.
+ *
+ * If the `field_hrsa_formatting_attributes` field is present and populated,
+ * then the associated term object is returned, otherwise FALSE is returned.
+ *
+ * @return false | Drupal\taxonomy\Entity\Term
+ */
+function uswds_hrsa_has_hrsa_formatting_attributes() {
+  if (
+    (
+      ($node = \Drupal::routeMatch()->getParameter('node'))
+      && $node->hasField('field_hrsa_formatting_attributes')
+      && ($values = $node->get('field_hrsa_formatting_attributes')->getValue())
+      && !empty($values)
+      && ($term_obj = Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($values[0]['target_id']))
+    )
+    || (
+      ($view_id = \Drupal::routeMatch()->getParameter('view_id'))
+      && ($display_id = \Drupal::routeMatch()->getParameter('display_id'))
+      && ($view = \Drupal::entityTypeManager()->getStorage('view')->load($view_id)->getExecutable())
+      && $view->initDisplay()
+      && $view->setDisplay($display_id)
+      && !!($extenders = $view->getDisplay()->getExtenders())
+      && (array_key_exists('hrsa_display_extender', $extenders))
+      && !empty($extenders['hrsa_display_extender']->options['hrsa_settings']['hrsa_formatting_attributes'])
+      && ($tid = $extenders['hrsa_display_extender']->options['hrsa_settings']['hrsa_formatting_attributes'][0]['target_id'])
+      && ($term_obj = Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($tid))
+    )
+  ) {
+    return $term_obj;
+  }
+  return FALSE;
+}

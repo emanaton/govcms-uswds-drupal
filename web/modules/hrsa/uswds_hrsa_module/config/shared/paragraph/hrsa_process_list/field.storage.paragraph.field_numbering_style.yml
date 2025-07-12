@@ -1,0 +1,38 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_numbering_style
+field_name: field_numbering_style
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: decimal
+      label: 'Decimal (e.g. 1, 2, 3, 4, 5, etc.)'
+    -
+      value: upper-roman
+      label: 'Upper Roman (e.g. I, II, III, IV, V, etc.)'
+    -
+      value: lower-roman
+      label: 'Lower Roman (e.g. i, ii, iii, iv, v, etc.)'
+    -
+      value: upper-alpha
+      label: 'Upper Alpha (e.g. A, B, C, D, E, etc.)'
+    -
+      value: lower-alpha
+      label: 'Lower Alpha (e.g. a, b, c, d, e, etc.)'
+    -
+      value: none
+      label: None
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

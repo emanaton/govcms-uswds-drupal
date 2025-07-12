@@ -1,0 +1,17 @@
+{% apply spaceless %}
+{% if header is not empty %}
+  {% set header_attributes = create_attribute() %}
+
+  {% if classes %}
+    {% set header_attributes = header_attributes.addClass(classes) %}
+  {% endif %}
+
+  {% if element_default is empty %}
+    {% set element_default = 'div' %}
+  {% endif %}
+
+  <{{ header_element ?: element_default }} {{ header_attributes }}>
+    {{ header }}
+  </{{ header_element ?: element_default }}>
+{% endif %}
+{% endapply %}

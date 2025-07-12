@@ -1,0 +1,38 @@
+table.file-to-table {
+  td.table-group-header {
+    border-top-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    padding-left: 0;
+    position: relative;
+
+    h2 {
+      margin-bottom: 0;
+      margin-top: 2rem;
+    }
+
+    &.table-group-first-header {
+      h2 {
+        margin-top: 0;
+      }
+    }
+
+    .to-top {
+      display: inline-block;
+      position: absolute;
+      right: 1rem;
+      bottom: .5rem;
+    }
+  }
+}
+
+.alpha-jump-links {
+  span {
+    font-weight: bold;
+    padding-right: 4px;
+  }
+  a {
+    padding: 6px 0;
+    min-width: 1.75rem;
+  }
+}

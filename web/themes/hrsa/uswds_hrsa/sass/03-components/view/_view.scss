@@ -1,0 +1,44 @@
+.view {}
+
+.view__header {
+  @include u-margin-bottom(4);
+}
+
+.view__filters {
+  @include u-margin-bottom(4);
+}
+
+.view__more {
+  @include u-margin-top(4);
+}
+
+.view__row {
+  @include u-margin-bottom(0);
+  @include u-padding-bottom(4);
+}
+
+.view__footer {
+  @include u-margin-top(4);
+}
+
+.views-field {
+  @include u-margin-bottom(1);
+}
+
+.views-exposed-form {
+  .form-actions {
+    .button[id^='edit-reset--'] {
+      @include u-font('sans', 5);
+      @include u-text('normal');
+      @include u-text($theme-link-color);
+      background: none !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      margin: 0 !important;
+      text-decoration: underline;
+      &:hover, &:focus {
+        @include u-text($theme-link-hover-color);
+      }
+    }
+  }
+}

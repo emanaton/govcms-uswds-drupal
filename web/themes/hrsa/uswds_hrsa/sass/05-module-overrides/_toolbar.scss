@@ -1,0 +1,9 @@
+.toolbar {
+  .toolbar-bar {
+    // Undo margin added by USWDS caused by hidden H2s and H3s
+    .visually-hidden + .toolbar-tab,
+    .visually-hidden + .toolbar-menu-administration {
+      margin-top: initial;
+    }
+  }
+}

@@ -1,0 +1,21 @@
+ .accordion-expand-holder {
+   @include u-float('right');
+
+   .accordion-expand-all {
+     @include u-margin-top(2);
+     @include u-padding(0);
+
+     &::after {
+       content: "[+] ";
+       @include u-display('inline-block');
+       margin-left: 0.25em;
+       @include u-text('no-underline');
+     }
+   }
+
+   .accordion-expand-all.close {
+     &::after {
+       content: "[-] ";
+     }
+   }
+ }

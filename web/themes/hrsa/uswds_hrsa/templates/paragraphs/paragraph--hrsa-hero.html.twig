@@ -1,0 +1,66 @@
+{% set has_text = content.field_hrsa_callout_title|field_value is not empty or content.field_hrsa_callout_content|field_value is not empty %}
+{% set classes = [
+  'usa-hero',
+  hrsa_hero_wide ? 'usa-hero-wide',
+  hrsa_limit_lines ? 'limit-lines',
+  not has_text ? 'usa-hero-tall',
+] %}
+
+{% set content_attribute = create_attribute() %}
+{% set content_attribute = content_attribute.addClass('usa-hero__content') %}
+
+{% if not formatted %}
+	{% set content_attribute = content_attribute.addClass('subhead') %}
+{% endif %}
+
+{% if hrsa_limit_lines %}
+	{{ attach_library('uswds_hrsa/limit_lines') }}
+	{% set content_attribute = content_attribute.addClass('limit-lines') %}
+	{% set content_attribute = content_attribute.setAttribute('limit-lines', hrsa_limit_lines) %}
+
+	{% if not hrsa_limit_lines_label_exp %}
+		{% set content_attribute = content_attribute.addClass('limit-lines-after') %}
+	{% endif %}
+
+	{% set link_attribute = create_attribute() %}
+	{% set link_attribute = link_attribute.addClass('limit-lines-label') %}
+	{% set link_attribute = link_attribute.setAttribute('style', 'display: none;') %}
+	{% set hrsa_limit_lines_label = '<div' ~ link_attribute ~ '><a href="#"><span class="expand"><span class="prefix">[+]</span> ' ~ hrsa_limit_lines_label_exp ~ '</span><span class="contract"><span class="prefix">[-]</span> ' ~ hrsa_limit_lines_label_con ~ '</span></a></div>' %}
+{% endif %}
+
+
+{% if hrsa_background_clip %}
+	<div{{attributes.addClass(classes)}} style="background-image: none; backdrop-filter: opacity(1);">
+		<div class="usa-hero-background-clip" {% if content.field_hrsa_hero_background_image|field_value is not empty %} style="background-image: url({{ content.field_hrsa_hero_background_image|field_value }});" {% endif %}></div>
+{% else %}
+	<div{{attributes.addClass(classes)}} {% if content.field_hrsa_hero_background_image|field_value is not empty %} style="background-image: url({{ content.field_hrsa_hero_background_image|field_value }});" {% endif %}>
+{% endif %}
+		<div class="grid-container">
+			{% if has_text %}
+				<div class="usa-hero__callout{{ formatted ? ' hero-formatted-text' : '' }}">
+          <div class="usa-hero__callout_content">
+            <h1 class="usa-hero__heading">{{ content.field_hrsa_callout_title|field_value }}</h1>
+            <div{{content_attribute}}>{{ content.field_hrsa_callout_content|field_value }}</div>
+            {{ hrsa_limit_lines_label|raw }}
+            {% if content.field_hrsa_callout_button|field_value is not empty %}
+              <div class="usa-hero__button">
+                <a href="{{ content.field_hrsa_callout_button.0['#url'] }}" class="usa-button">{{ content.field_hrsa_callout_button.0['#title'] }}</a>
+              </div>
+            {% endif %}
+            {% if content.field_hrsa_callout_buttons|field_value is not empty %}
+              <div class="usa-hero__buttons">
+                {{ content.field_hrsa_callout_buttons|field_value }}
+              </div>
+            {% endif %}
+          </div>
+				</div>
+			{% endif %}
+      {% if content.field_highlighted_text|field_value is not empty %}
+        <div class="usa-hero__highlighted_wrapper {{ hrsa_hero_wide ? 'usa-hero-wide'}}">
+          <div class="grid-container">
+            <div class="usa-hero__highlighted_text">{{ content.field_highlighted_text|field_value }}</div>
+          </div>
+        </div>
+      {% endif %}
+		</div>
+	</div>

@@ -1,0 +1,106 @@
+<?php
+
+/**
+ * @file
+ * HRSA Search API Book module's updates.
+ */
+
+use Drupal\node\Entity\Node;
+
+
+/**
+ * Convert existing HRSA books to new style of book.
+ */
+function hrsa_search_api_book_update_8001() {
+  $book_manager = \Drupal::service('book.manager');
+  $menu_link_manager = \Drupal::service('plugin.manager.menu.link');
+  $menu_link_tree = \Drupal::service('menu.link_tree');
+
+  foreach ($book_manager->getAllBooks() as $bid => $book) {
+    $node = Node::load($bid);
+
+    // Check if the book has a search alias set, and if not, then add one.
+    hrsa_search_api_book_update_book_search_alias($node);
+
+    // Copy the old book menus to the new book menu
+    foreach ($menu_link_manager->loadLinksByRoute('entity.node.canonical', ['node' => $bid]) as $menu_link) {
+      $menu_name = $menu_link->getMenuName();
+      $menu_tree = $menu_link_tree->load($menu_name, new \Drupal\Core\Menu\MenuTreeParameters());
+      $is_flattened = hrsa_search_api_book_move_menu($menu_tree, 'books-menu');
+
+      if ($is_flattened) {
+        $options = $node->field_hrsa_menu_options->getValue();
+        $values = [];
+        foreach ($options as $option) {
+          $values[] = $option['value'];
+        }
+        if (!in_array('flatten_top', $values)) {
+          $options[] = ['value' => 'flatten_top'];
+        }
+        $node->field_hrsa_menu_options->setValue($options);
+        $node->save();
+      }
+
+      // only process one menu per book
+      break;
+    }
+  }
+}
+
+function hrsa_search_api_book_move_menu($source_menu_tree, $destination_menu, $parent = FALSE) {
+  // TODO: detect if all menues are children of topmost menu, or if they're on the same level as the topmost. Set flag if on same level (so property can be set on the book node), and set all menus to use parent/child relationship.
+  static $menu_link_storage = FALSE;
+  if (!$menu_link_storage) {
+    $menu_link_storage = \Drupal::entityTypeManager()->getStorage('menu_link_content');
+  }
+
+  $is_flattened = FALSE;
+
+  if (
+    empty($parent)
+    && count($source_menu_tree) > 1
+  ) {
+    $is_flattened = TRUE;
+    $source_menu_tree_keys = array_keys($source_menu_tree);
+    $source_menu_tree_top_key = array_shift($source_menu_tree_keys);
+    $source_menu_tree_top = array_shift($source_menu_tree);
+    $source_menu_tree_top->hasChildren = TRUE;
+    if (!property_exists($source_menu_tree_top, 'subtree')) {
+      $source_menu_tree_top->subtree = [];
+    }
+    $source_menu_tree_top->subtree = array_merge(
+      $source_menu_tree_top->subtree,
+      $source_menu_tree
+    );
+
+    hrsa_search_api_book_move_menu(
+      [$source_menu_tree_top_key => $source_menu_tree_top],
+      $destination_menu
+    );
+  }
+  else {
+    foreach ($source_menu_tree as $source_link) {
+      $url = $source_link->link->getUrlObject();
+      $menu_properties = [
+        'title' => $source_link->link->getTitle(),
+        'link' => $url->toUriString(), // $url->getInternalPath()
+        'menu_name' => $destination_menu,
+        'parent' => $parent,
+        'expanded' => $source_link->link->isExpanded(),
+        'weight' => $source_link->link->getWeight(),
+      ];
+      $new_menu = $menu_link_storage->create($menu_properties);
+      $new_menu->save();
+
+      if ($source_link->hasChildren) {
+        hrsa_search_api_book_move_menu(
+          $source_link->subtree,
+          $destination_menu,
+          $new_menu->getPluginId()
+        );
+      }
+    }
+  }
+
+  return $is_flattened;
+}

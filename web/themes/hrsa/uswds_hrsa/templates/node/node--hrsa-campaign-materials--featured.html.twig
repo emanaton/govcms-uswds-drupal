@@ -1,0 +1,42 @@
+{% set classes = [
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+  'campaign-materials-card-featured',
+] %}
+
+{% set attributes = attributes.addClass(classes) %}
+
+<article {{ attributes }}>
+  <div class="campaign-materials-card-featured__inner">
+    <div class="campaign-materials-card-featured__media">
+      {% if content.field_hrsa_featured_full_width|field_value is not empty %}
+        <div class="campaign-materials-card-featured__image">
+          {{ content.field_hrsa_featured_full_width|field_value }}
+          <div class="campaign-materials-card-featured__image-label">Feature Material</div>
+        </div>
+      {% endif %}
+    </div>
+    <div class="campaign-materials-card-featured__text">
+      {% if not node.isPublished() %}
+        <mark class="unpublished">{{ 'Unpublished'|trans }}</mark>
+      {% endif %}
+      {% if label|field_value is not empty %}
+        <div class="campaign-materials-card-featured__title">
+          {{ label|field_value }}
+        </div>
+      {% endif %}
+      {% if content.body|field_value is not empty %}
+        <div class="campaign-materials-card-featured__description">
+          {{ content.body|field_value }}
+        </div>
+      {% endif %}
+      <div class="campaign-materials-card-featured__footer">
+        <a href="{{ url }}" class="usa-button usa-button--accent-warm-light campaign-materials-card-featured__button">Review and Download</a>
+      </div>
+    </div>
+  </div>
+</article>

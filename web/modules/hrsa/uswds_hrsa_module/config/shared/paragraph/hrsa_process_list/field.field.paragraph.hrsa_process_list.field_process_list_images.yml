@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_process_list_images
+    - paragraphs.paragraphs_type.hrsa_process_list
+id: paragraph.hrsa_process_list.field_process_list_images
+field_name: field_process_list_images
+entity_type: paragraph
+bundle: hrsa_process_list
+label: 'Include Process List Images?'
+description: 'Select whether this process list will support having images next to the process list numbers.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

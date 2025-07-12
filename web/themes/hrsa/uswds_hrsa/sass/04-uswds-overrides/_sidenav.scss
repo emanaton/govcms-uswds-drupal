@@ -1,0 +1,64 @@
+// Sidenav styles specifically for BC
+
+.usa-sidenav {
+  border-bottom: none;
+
+  &>.usa-sidenav__item {
+    @include u-position('relative');
+    border-top: 1px solid color('base-darkest');
+  }
+
+  &>.usa-sidenav__item:first-child {
+    border-top: 0;
+  }
+
+  &>.usa-sidenav__item>a {
+    color: color('primary');
+    font-weight: font-weight('bold');
+
+    &.usa-current {
+      color: color('red-80v');
+    }
+
+    &.usa-current::after {
+      background-color: color('red-80v');
+      @include u-top(0);
+    }
+  }
+
+  .usa-sidenav__sublist {
+    @include u-position('relative');
+
+    li {
+      @include u-position('relative');
+      border: 0;
+    }
+  }
+
+  .usa-accordion__heading {
+    @include u-text('right');
+    @include u-position('absolute');
+    @include u-top(1);
+    @include u-right(0);
+    @include u-display('inline-block');
+    @include u-padding(0);
+    @include u-margin-top(0);
+
+    &:not(:first-child) {
+      @include u-margin-top(0);
+    }
+  }
+
+  .usa-accordion__button.usa-accordion__button {
+    @include u-padding(0);
+    background-color: transparent;
+    width: 25px;
+    height: 25px;
+    background-position: right center;
+  }
+
+  .usa-accordion__content {
+    @include u-padding(0);
+    overflow: visible;
+  }
+}

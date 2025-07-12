@@ -1,0 +1,30 @@
+.webform-submission-form {
+  section {
+    @include u-margin-bottom(6);
+  }
+  input + .description {
+    @include u-margin-top(0.5);
+  }
+  input.form-number,
+  input.form-url,
+  input.form-tel,
+  input.form-email {
+    @extend .usa-input;
+  }
+}
+
+.webform-element--title-inline {
+  > input {
+    @include u-margin-right(1);
+  }
+}
+
+.webform-element-description {
+  @include u-font('sans', 3);
+  @include u-text('italic');
+}
+
+.webform-section-title {
+  @include u-font('sans', 10);
+  color: color('ink');
+}

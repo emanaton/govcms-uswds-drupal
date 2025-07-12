@@ -1,0 +1,31 @@
+{% set classes = [
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+] %}
+
+{% if node.isSticky() %}
+  {% set sticky_tag %}
+    <span class="resource-teaser__sticky usa-tag">{{ 'Featured'|t }}</span>
+  {% endset %}
+{% endif %}
+
+{% set attributes = attributes.addClass(classes) %}
+
+<article{{ attributes.addClass('resource-teaser') }}>
+  {{ sticky_tag }}
+  <h2{{ title_attributes.addClass('resource-teaser__title') }}>
+    {% set title_url = node.field_hrsa_resource_link.0.url ? node.field_hrsa_resource_link.0.url : url %}
+    <a href="{{ title_url }}">{{ label|field_value }}</a>
+  </h2>
+  {% if content|render|striptags|trim != '' %}
+    <div{{ content_attributes.addClass('resource-teaser__content') }}>
+      {{ content|without('field_hrsa_resource_link') }}
+    </div>
+  {% endif %}
+  {{ title_prefix }}
+  {{ title_suffix }}
+</article>

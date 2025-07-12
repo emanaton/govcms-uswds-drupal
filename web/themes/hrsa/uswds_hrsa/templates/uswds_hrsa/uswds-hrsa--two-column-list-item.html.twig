@@ -1,0 +1,12 @@
+<div>
+  <h3 class="heading-underlined">
+    <a href="{{ url }}">{{ title }}</a>
+  </h3>
+  {% if description|field_value is not empty %}
+    <div class="views-field views-field-body">
+      <div class="field-content">
+        {{ description|field_value }}
+      </div>
+    </div>
+  {% endif %}
+</div>

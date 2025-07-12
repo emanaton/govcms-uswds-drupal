@@ -1,0 +1,8 @@
+{{ attach_library('uswds_hrsa/faqs') }}
+
+{% if title %}
+  <h2 class="margin-bottom-2">{{ title }}</h2>
+{% endif %}
+{% for row in rows %}
+  {{- row.content -}}
+{% endfor %}

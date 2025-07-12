@@ -1,0 +1,732 @@
+@mixin custom-breadcrumbs($font-size:$custom-font-size-x-small, $font-color: $custom-darkest-gray, $link-color: $custom-link-color, $link-hover: $custom-link-hover) {
+  .region.region-breadcrumb,
+  .usa-breadcrumb {
+    @include custom-san-font;
+    @include u-color($font-color);
+    font-size: $font-size;
+    a:not(.usa-button) {
+      @include custom-san-font;
+      @include u-color($link-color, !important);
+
+      &:hover {
+        @include u-color($link-hover, !important);
+      }
+    }
+    @include at-media($theme-breadcrumb-min-width) {
+      .usa-breadcrumb__list-item:not(:first-child):not(:last-child)::after {
+        bottom: 0.3rem;
+      }
+    }
+  }
+}
+
+@mixin custom-header-region() {
+  .region-header {
+    #logo {
+      .usa-logo__text {
+        @include u-margin-top(4);
+
+        @include at-media-max('desktop') {
+          @include u-margin-left(2);
+        }
+      }
+    }
+  }
+}
+
+@mixin custom-usa-banner($bg-color, $link-color) {
+ //USA banner
+ .usa-banner {
+   background: $bg-color;
+
+   .usa-banner__header-text,
+   .usa-banner__button {
+     @include u-font("body", 3);
+   }
+
+   .usa-banner__button {
+     @include u-color($link-color);
+   }
+
+   .usa-banner__header {
+     @include at-media("widescreen") {
+       background: linear-gradient(130deg, $bg-color 72%, #ffffff 28%);
+     }
+
+     @include at-media("desktop-lg") {
+       background: linear-gradient(130deg, $bg-color 79%, #ffffff 20%);
+     }
+
+     @include at-media("desktop") {
+       background: linear-gradient(130deg, $bg-color 72%, #ffffff 25%);
+     }
+
+     @include at-media-max("desktop") {
+       background-color: $bg-color;
+     }
+   }
+
+   .usa-banner__header-hhs {
+     @include u-width("auto");
+     height: 13px;
+   }
+ }
+}
+
+@mixin custom-secondary-menu($text-color: $custom-darkest-gray, $sec-text-color:'white', $display: 'none', $division-color: 'base-lighter') {
+  //Menu block inside the USA banner region
+  .usa-nav__header_nmmhh {
+    @include u-color($text-color);
+
+    @include at-media-max("desktop") {
+      @include u-display("none");
+    }
+
+    .usa-nav__secondary-links {
+      a {
+        @include u-color($text-color);
+        @include u-font("body", 3); //uswds font family
+        @include u-text("normal");
+      }
+    }
+
+    @include at-media("desktop") {
+      .usa-nav__secondary-links .usa-nav__secondary-item+.usa-nav__secondary-item::before {
+        @include u-color($text-color);
+      }
+    }
+  }
+
+  //Secondary menu
+  .region-secondary-menu {
+    .usa-nav__secondary-links {
+      a {
+        @include custom-san-font;
+        //Mobile
+        @include at-media-max($theme-header-min-width) {
+          @include u-color($sec-text-color, !important);
+          @include u-text("normal", !important);
+        }
+      }
+
+      //Vertical border divisions between menu items
+      .usa-nav__secondary-item+.usa-nav__secondary-item::before {
+        @include at-media($theme-header-min-width) {
+          @include u-color($division-color);
+        }
+      }
+
+      &:last-child {
+        @include at-media($theme-header-min-width) {
+          @include u-display($display);
+        }
+
+        @include at-media-max($theme-header-min-width) {
+          @include u-margin-top(0);
+        }
+      }
+    }
+  }
+}
+
+@mixin custom-search($bg-color: $consumer-light-blue, $bg-mobile-color: $consumer-dark-blue, $bg-image: '/themes/hrsa/uswds_hrsa/lib/uswds/img/usa-icons-bg/search--white.svg', $btn-hover: null, $input-color: $custom-darker-gray) {
+
+  //Search
+  .usa-search {
+    #search-form--submit {
+      @include u-bg($bg-color !important);
+
+      @include at-media-max($theme-header-min-width) {
+        @include u-bg($bg-mobile-color !important);
+        background-image: url($bg-image) !important;
+      }
+
+      &:hover {
+        @include u-bg($btn-hover !important);
+      }
+    }
+
+    .usa-input {
+      @include u-border($input-color, "1px");
+    }
+  }
+}
+
+@mixin custom-header-section($link-bg-image: '/themes/hrsa/uswds_hrsa/lib/uswds/img/usa-icons/expand_more.svg', $link-color: null, $header-border: 'base-lighter', $sec-menu-font-size:$custom-font-size-x-small, $font-weight: 600, $main-menu-font-size:$custom-font-size-small, $nav-bg: null, $main-menu-hover-color:'accent-cool-dark') {
+  //Header
+  .usa-header.usa-header--extended {
+    &+main {
+      @include at-media($theme-header-min-width) {
+        @include u-border-top(1px, solid, $header-border);
+      }
+    }
+
+    .usa-navbar {
+      @include at-media-max($theme-header-min-width) {
+        @include u-border-bottom(0);
+      }
+    }
+
+    //Secondary menu block
+    .usa-nav__secondary-links a {
+      @include custom-san-font;
+      @include u-color($link-color);
+      font-size: $sec-menu-font-size;
+      font-weight: $font-weight;
+    }
+
+    .usa-nav {
+      @include at-media($theme-header-min-width) {
+        @include u-border-top(0);
+      }
+
+      @include at-media-max($theme-header-min-width) {
+        @include u-bg($nav-bg, !important);
+      }
+    }
+
+    .usa-menu-btn {
+      @include u-bg($nav-bg, !important);
+    }
+
+    //Main menu
+    .usa-nav__primary {
+      button {
+        @include custom-san-font;
+        font-size: $main-menu-font-size;
+      }
+
+      .usa-nav .usa-accordion {
+        @include custom-san-font;
+      }
+
+      .usa-nav__primary-item {
+        @include custom-san-font;
+        font-size: $main-menu-font-size;
+
+        .usa-nav__link {
+          //desktop
+          @include at-media($theme-header-min-width) {
+            @include u-color($link-color);
+
+            &:hover,
+            &:focus {
+              @include u-text($main-menu-hover-color);
+
+              &::after {
+                @include u-bg($nav-bg, !important);
+                @include u-height("05", !important);
+              }
+            }
+
+            &.usa-current {
+              @include u-color($link-color);
+
+              &::after {
+                @include u-bg($nav-bg, !important);
+                @include u-height("05", !important);
+              }
+            }
+
+            &[aria-expanded="true"] {
+              @include u-bg($nav-bg, !important);
+              @include u-text("white");
+
+              &+.usa-nav__submenu {
+                @include u-bg($nav-bg, !important);
+              }
+            }
+
+            &[aria-expanded="false"] {
+              @include at-media($theme-header-min-width) {
+                background-image: url($link-bg-image), linear-gradient(transparent,transparent);
+              }
+            }
+          }
+
+          //mobile
+          @include at-media-max($theme-header-min-width) {
+            @include u-text("white", !important);
+
+            &:hover,
+            &:focus {
+              @include u-bg($nav-bg, !important);
+              @include u-text("white", !important);
+
+              &::after {
+                @include u-bg($nav-bg, !important);
+              }
+            }
+
+            &.usa-current {
+              @include u-text('normal');
+
+              &::after {
+                @include u-bg($nav-bg, !important);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@mixin custom-hero($font-size: $custom-font-size-large, $hero-bg-color: 'white', $bg-image:'/themes/hrsa/uswds_hrsa/images/mchb_hotline/hotline-logo-md.png', $text-color:$custom-darkest-gray, $callout-bg-color: $custom-off-white) {
+  //Hero
+  .usa-hero.usa-hero {
+    @include custom-san-font;
+    font-size: $font-size;
+    @include u-bg($hero-bg-color);
+
+    .usa-hero__callout {
+      @include u-color($text-color);
+      background-color: $callout-bg-color !important;
+      @include u-padding(4, !important);
+      box-shadow: 0px 4px 24px -1px rgba(0, 0, 0, 0.2);
+      @include hrsa-gradient-border(2px, linear-gradient(90.08deg, rgba(255, 255, 255, 0.95) 25.75%, rgba(255, 255, 255, 0.76) 103.46%), linear-gradient(109.49deg, white 10.95%, $custom-primary-beige 88.8%), 1rem);
+
+      .usa-hero__callout_content {
+        background-image: url($bg-image);
+        background-position: right 0 top 3rem;
+        background-repeat: no-repeat;
+        background-size: 180px;
+
+        @include at-media('widescreen') {
+          background-position: right top 3.5rem;
+        }
+
+        @include at-media('desktop-lg') {
+          background-size: initial;
+          background-position: right top 1rem;
+        }
+
+        @include at-media-max('mobile-lg') {
+          background-image: none;
+        }
+      }
+
+      .usa-hero__heading {
+        @include custom-h1;
+      }
+
+      .usa-hero__content {
+        .hotline-text-line {
+          width: 70%;
+          @include u-padding-right(4);
+
+          @include at-media-max('mobile-lg') {
+            width: 100% !important;
+          }
+
+          @include at-media-max('desktop') {
+            width: 60%;
+          }
+        }
+
+        .hotline-phone-no {
+          @include custom-h2;
+          @include u-text('uppercase');
+        }
+      }
+
+      .usa-hero__button {
+        font-size: $custom-font-header;
+        @include u-padding-y(1);
+
+        .usa-button {
+          font-size: $custom-font-size-large;
+          @include u-padding-y(1);
+        }
+      }
+    }
+
+    .usa-hero__highlighted_wrapper {
+      // @include u-margin-bottom(-5);
+      .usa-hero__highlighted_text {
+        @include custom-body-font($font-color: $text-color);
+
+        h2 {
+          @include custom-h2;
+        }
+      }
+    }
+  }
+}
+
+// //Keep the HRSA blue footer style
+@mixin default-hrsa-footer {
+ //Footer
+ .hrsa-footer {
+   .usa-button.usa-button {
+    @include u-color('white', !important);
+    @include u-bg("primary" !important);
+     font-family: Source Sans Pro Web, Helvetica Neue, Helvetica, Roboto, Arial, sans-serif !important;
+     font-size: 1.13rem !important;
+     line-height: 0.9 !important;
+
+     &:hover {
+       @include u-bg("primary-dark" !important);
+     }
+   }
+
+   &__top {
+    .menu .menu-item a {
+      @include u-font ('body', 5);
+    }
+    .hrsa-footer__top-callout-link>.usa-button {
+      &--accent-warm-light {
+        @include u-bg('accent-warm-lighter' !important);
+        @include u-text('primary', !important);
+
+        &:hover {
+          @include u-bg('accent-warm-light', !important);
+        }
+      }
+    }
+   }
+
+   .block--language-assistance .block__title {
+     @include u-text('ink', !important);
+   }
+ }
+}
+
+//Custom footer for customer pages
+@mixin custom-hrsa-footer($header-font: $custom-font-size-normal, $theme-color: $consumer-dark-blue, $preface-bg-color: $consumer-lighter-blue, $top-bg-color: $consumer-light-blue, $btn-hover: $consumer-link-hover, $link-color: $consumer-light-blue) {
+  .hrsa-footer {
+    h2 {
+      font-size: $header-font;
+      @include u-font-family("sans");
+      @include u-text("no-italic");
+    }
+
+    &__preface {
+      @include u-bg($preface-bg-color !important);
+    }
+
+    &__preface-callout {
+      .hrsa-footer__preface-callout-text {
+        @include u-color($link-color);
+      }
+
+      .hrsa-footer__preface-callout-link>.usa-button {
+        @include u-bg($top-bg-color !important);
+
+        &:hover {
+          @include u-bg($btn-hover !important);
+        }
+      }
+    }
+
+    &__top {
+      @include u-bg($top-bg-color);
+
+      .hrsa-footer__top-callout-link>.usa-button {
+        @include u-color($theme-color, !important);
+        &--accent-warm-light {
+          @include u-bg('accent-warm-lighter' !important);
+          @include u-text('primary', !important);
+
+          &:hover {
+            @include u-bg('accent-warm-light', !important);
+          }
+        }
+      }
+    }
+
+    &__bottom {
+      @include u-bg($preface-bg-color);
+
+      a {
+        @include u-color($theme-color, !important);
+      }
+    }
+
+    &__bottom-second {
+      @include u-border-top($theme-color);
+    }
+
+    .block--language-assistance .block__title {
+      @include u-color($theme-color, !important);
+    }
+
+    .block--footer .block__content>ul>li {
+      @include at-media("tablet") {
+        @include u-border-right($theme-color);
+      }
+    }
+  }
+}
+
+@mixin custom-paragraphs($font-color-card: $custom-darkest-gray) {
+  //HRSA paragraphs
+  .paragraph--type--featured-content-boxes {
+    >.paragraph__title {
+      @include custom-h2();
+    }
+  }
+
+  .paragraph--type--featured-content-box {
+    .paragraph__text-content {
+      ul:not(.usa-button-group) {
+        list-style-type: disc;
+      }
+    }
+  }
+
+  //HRSA Grid columns
+  .paragraph--type--uswds-hrsa-grid-columns {
+    @include u-margin-top(6);
+
+    .paragraph__title {
+      @include custom-h2();
+    }
+
+    //Target to uswds grid column for icons
+    &>.usa-card-group,
+    .tablet\:grid-col-12>.usa-card-group {
+      & > *[class*='tablet\:grid-col-2'],
+      & > *[class*='tablet\:grid-col-1'] {
+        &:has(.paragraph--type--featured-content-boxes.has-image) {
+          @include u-margin-bottom(2);
+        }
+        &:first-child {
+          .paragraph--type--featured-content-boxes.has-image {
+            @include u-margin-left(0);
+            @include at-media('tablet') {
+              @include u-margin-left(2);
+            }
+          }
+        }
+      }
+    }
+
+    //Accordion
+    .paragraph--type--hrsa-accordion {
+      h3.paragraph__title {
+        @include custom-h3();
+      }
+    }
+  }
+
+  .paragraph--type--hrsa-accordion {
+    @include u-margin-top(6);
+
+    .usa-accordion {
+      @include u-color($font-color-card);
+      @include custom-san-font;
+
+      &__button {
+        @include custom-san-font;
+        font-size: $custom-font-size-small;
+        @include u-color($custom-primary-blue);
+        @include u-bg('gray-5');
+        background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/hotline-minus-icon.png), linear-gradient(transparent, transparent);
+
+        &[aria-expanded="false"] {
+          background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/hotline-plus-icon.png), linear-gradient(transparent, transparent);
+        }
+      }
+    }
+  }
+
+  .paragraph--type--hrsa-body {
+    @include u-margin-top(6);
+
+    &+*:not(.paragraph--type--hrsa-body) {
+      @include u-margin-top(4);
+    }
+  }
+
+  //Cards
+  .usa-card {
+    @include custom-body-font($font-color: $font-color-card);
+
+    &__container {
+      @include custom-body-font($font-color: $font-color-card);
+    }
+  }
+}
+
+// ///////////////////
+// //Internal pages//
+// //////////////////
+@mixin custom-side-menu($text-color:$custom-darkest-gray, $border-color:$custom-primary-beige, $bg-color-nav:$custom-light-gray) {
+  //Side menu
+  .block--id-menu-blockmaternal-mental-health,
+  .block--id-menu-blockmaternal-mental-health-spanish {
+    .block__title {
+      @include custom-body-font($font-color: $text-color);
+      @include u-color($text-color, !important);
+      @include u-padding-x(2);
+
+      a {
+        @include u-color($text-color, !important);
+        @include u-text('no-underline');
+      }
+    }
+
+    .usa-sidenav.usa-sidenav {
+      @include u-color($text-color, !important);
+
+      .usa-sidenav__item a:not(.usa-button) {
+        &:hover {
+          @include u-bg('gray-10');
+        }
+      }
+
+      .usa-accordion__heading {
+        @include u-right(1);
+      }
+
+      &>.usa-sidenav__item {
+        border-top: 1px solid $border-color;
+
+        &>a:not(.usa-button) {
+          @include u-color($text-color, !important);
+          @include u-text('normal');
+
+          &.usa-current {
+            background-color: $bg-color-nav !important;
+            @include u-text('bold');
+
+            &:hover {
+              @include u-bg('gray-10' !important);
+            }
+
+            &::after {
+              background-color: $border-color;
+              width: 3px;
+              bottom: 0;
+            }
+
+            &+.usa-accordion__heading+.usa-accordion__content {
+              .usa-sidenav__sublist {
+                @include custom-body-font($font-color: $text-color);
+                @include u-color($text-color, !important);
+
+                .usa-sidenav__item {
+                  border-top: 1px solid white;
+
+                  &:first-child {
+                    border-top: 1px solid $border-color;
+                  }
+
+                  a:not(.usa-button) {
+                    background-color: $bg-color-nav;
+                    @include custom-body-font($font-color: $text-color);
+                    @include u-color($text-color, !important);
+
+                    &:hover {
+                      @include u-bg('gray-10');
+                    }
+
+                    &::after {
+                      @include at-media('tablet') {
+                        background-color: $border-color;
+                        @include u-left(0);
+                        @include u-bottom(0);
+                        width: 3px;
+                        top: 0.25rem;
+                        @include u-radius(0);
+                        content: "";
+                        @include u-display('block');
+                        @include u-position('absolute');
+                      }
+                    }
+
+                    &.usa-current {
+                      @include u-text('bold');
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          &+.usa-accordion__heading+.usa-accordion__content {
+            .usa-sidenav__sublist {
+
+              .usa-sidenav__item {
+                a:not(.usa-button) {
+                  @include custom-body-font($font-color: $text-color);
+                  @include u-color($text-color, !important);
+                }
+              }
+            }
+          }
+
+          &:first-child {
+            border-top: 1px solid $border-color;
+          }
+        }
+
+        .usa-accordion__button {
+          background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/minus-sidemenu-icon.png), linear-gradient(transparent, transparent);
+          width: 15px;
+          height: 15px;
+          background-size: 100%;
+
+          &[aria-expanded="false"] {
+            background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/plus-sidemenu-icon.png), linear-gradient(transparent, transparent);
+          }
+        }
+      }
+    }
+  }
+}
+
+@mixin custom-modal {
+  //Modal
+  .usa-modal-overlay:has(.usa-modal) {
+    background: #FDFAF4CC;
+  }
+
+  .usa-modal {
+
+    box-shadow: 0px 4px 4px 0px #00000040;
+    @include hrsa-gradient-border(2px, $custom-off-white, linear-gradient(160.2deg, $custom-primary-beige 13.24%, #847574 103.95%), 1rem);
+
+    .usa-modal {
+      &__heading {
+        @include custom-header;
+        @include u-margin-bottom(3);
+      }
+
+      &__main {
+        @include u-padding-x(6);
+        max-width: 60rem;
+        @include u-margin-top(-6);
+        @include u-padding-bottom(6);
+      }
+
+      &__close {
+        @include u-padding(2);
+
+        .usa-icon {
+          @include u-width(4);
+          @include u-height(4);
+          @include u-bg($custom-primary-blue);
+          border-radius: 50%;
+          @include u-display('inline-block');
+          padding: 0.2rem;
+
+          use {
+            @include u-color('white');
+          }
+        }
+      }
+
+      &__footer {
+        .usa-button-group {
+          @include u-flex('align-center');
+        }
+      }
+    }
+
+    .close-button-section {
+      z-index: 1;
+    }
+  }
+}

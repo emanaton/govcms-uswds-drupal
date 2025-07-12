@@ -1,0 +1,40 @@
+// Drupal search form.  i.e., /search
+.search-form {
+
+  .form-wrapper {
+    @extend .usa-search;
+    align-items: flex-end;
+    display: flex;
+    * {
+      @include u-margin-bottom(0);
+    }
+    > .button.form-submit {
+      @include add-background-svg('search');
+      width: units(8);
+      // the next two properties hide 'search' text in submit button
+      color: transparent;
+      font: 0/0 a;
+    }
+  }
+
+  .search-help-link {
+    @include u-font('sans', '2xs');
+  }
+
+  // Hide no results text
+  + .item-list {
+    display: none;
+  }
+
+  // Show no results text if form has been submitted
+  &[action*="keys"] {
+    + .item-list {
+      display: block;
+    }
+  }
+
+  .usa-accordion {
+    display: none;
+  }
+
+}

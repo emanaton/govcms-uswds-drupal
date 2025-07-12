@@ -1,0 +1,120 @@
+// WYSIWYG styles
+
+.wysiwyg-display-text {
+  @include u-color('accent-warm');
+  @include u-font('sans', 13);
+  font-weight: font-weight(bold);
+  @include at-media('desktop') {
+    @include u-font('sans', 15);
+  }
+  &.on-dark {
+    @include u-color('white');
+  }
+  .cke_panel_listItem & {
+    @include u-font('sans', 3);
+    color: color('ink') !important;
+  }
+}
+
+.wysiwyg-supporting-text {
+  @include u-color('primary-darker');
+  @include u-font('sans', 10);
+  font-weight: font-weight(bold);
+  @include at-media('desktop') {
+    @include u-font('sans', 12);
+  }
+  &.on-dark {
+    @include u-color('white');
+  }
+  .cke_panel_listItem & {
+    @include u-font('sans', 3);
+    color: color('ink') !important;
+  }
+}
+
+.wysiwyg-stats-text {
+  @include u-color('accent-warm');
+  @include u-font('sans', 10);
+  font-weight: font-weight(bold);
+  @include at-media('desktop') {
+    @include u-font('sans', 12);
+  }
+  &.on-dark {
+    @include u-color('white');
+  }
+  .cke_panel_listItem & {
+    @include u-font('sans', 3);
+    color: color('ink') !important;
+  }
+}
+
+.wysiwyg-call-to-action-text {
+  @include u-font('sans', 5);
+  a {
+    @include u-color('accent-warm');
+    &:hover, &:focus {
+      @include u-color('accent-warm-dark');
+    }
+  }
+}
+
+// Makes an element completely hidden, visually and to screen readers on mobile.
+.wysiwyg-mobile-hidden-all {
+  @include hidden-all-mobile;
+}
+
+// Makes an element completely hidden, visually and to screen readers on desktop.
+.wysiwyg-desktop-hidden-all {
+  @include hidden-all-desktop;
+}
+// Makes an element visually hidden, but accessible only on mobile.
+.wysiwyg-mobile-invisible-text {
+  @include hidden-mobile;
+}
+
+// Makes an element visually hidden, but accessible only on desktop.
+.wysiwyg-desktop-invisible-text {
+  @include hidden-desktop;
+}
+
+.cke_panel_block {
+  .cke_panel_list {
+    span {
+      &.wysiwyg-mobile-hidden-all,
+      &.wysiwyg-desktop-hidden-all {
+        display: block;
+      }
+      &.wysiwyg-mobile-invisible-text,
+      &.wysiwyg-desktop-invisible-text {
+        @include visually-hidden-off;
+      }
+    }
+  }
+}
+
+.uswds-public-icon {
+  @include add-background-svg("usa-icons/public");
+  background-size: 0.9rem;
+  background-position-y: 6px;
+  padding-left: 1.1rem;
+  @include u-margin-top(0);
+  @include u-line-height('body', 3)
+}
+
+.hrsa-open-icon,
+.hrsa-close-icon {
+  background-size: 1.1rem;
+  background-position: right top 5px;
+  padding-right: 1.3rem;
+  display: inline-block;
+  @include u-margin-top(0);
+  @include u-line-height('body', 3)
+}
+
+.hrsa-open-icon {
+  @include add-background-svg('check_circle_outline_green', '../../../hrsa/uswds_hrsa/images');
+}
+
+.hrsa-close-icon {
+  @include add-background-svg('highlight_off_red', '../../../hrsa/uswds_hrsa/images');
+}

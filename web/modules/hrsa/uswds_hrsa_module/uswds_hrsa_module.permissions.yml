@@ -1,0 +1,4 @@
+view hrsa taxonomy usage report:
+  title: 'View HRSA Taxonomy Usage Report'
+  description: 'View page providing the HRSA Taxonomy Usage Report.'
+  restrict access: true

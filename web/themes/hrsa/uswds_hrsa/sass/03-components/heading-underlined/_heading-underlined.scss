@@ -1,0 +1,15 @@
+.heading-underlined {
+  @include u-border-bottom(1px, 'base');
+  @include u-margin-y(2);
+  @include u-padding-y(2);
+  a {
+    text-decoration: none;
+  }
+  .cke_panel_listItem & {
+    @include u-border-bottom(0);
+    @include u-margin-y(0);
+    @include u-padding-y(0);
+    @include u-font('sans', 3);
+    color: color('ink');
+  }
+}

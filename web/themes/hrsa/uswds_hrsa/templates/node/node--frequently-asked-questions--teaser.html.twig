@@ -1,0 +1,11 @@
+{# used inside page display of frequently asked questions view #}
+<div class="usa-accordion" id="faq{{ node.id }}">
+  <h2 {{ attributes.addClass("usa-accordion__heading") }}>
+    <button class="usa-accordion__button" aria-expanded="false" aria-controls="a{{ node.id }}">
+      {{ label|field_value }}
+    </button>
+  </h2>
+  <div id="a{{ node.id }}" class="usa-accordion__content" hidden>
+    {{ content.body|field_value }}
+  </div>
+</div>

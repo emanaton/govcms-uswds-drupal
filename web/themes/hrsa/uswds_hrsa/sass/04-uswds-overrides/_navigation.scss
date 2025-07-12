@@ -1,0 +1,148 @@
+// Header navigation
+// ---------------------------------
+
+.usa-nav.usa-nav {
+  // mobile
+  @include at-media-max($theme-header-min-width) {
+    @include u-bg('primary');
+    z-index: 1000;
+  }
+}
+
+.usa-nav__close {
+  img {
+    width: 0.75rem;
+  }
+}
+
+// Primary navigation
+// ---------------------------------
+.usa-nav__primary {
+
+  // mobile
+  @include at-media-max($theme-header-min-width) {
+    @include u-margin-bottom(4, !important);
+    @include u-margin-top(0);
+  }
+
+  // main menu item
+  .usa-nav__primary-item {
+    .usa-nav__link {
+      // desktop
+      @include at-media($theme-header-min-width) {
+        @include u-text('secondary');
+        &:hover, &:focus {
+          @include u-text('accent-cool-dark');
+          position: relative;
+          &::after {
+            @include u-bg('base-lighter', !important);
+            border-radius: 0;
+            bottom: -1px !important;
+            content: '';
+            display: block;
+            height: 6px !important;
+            position: absolute;
+            left: 1rem;
+            right: 1rem;
+          }
+        }
+        &.usa-current {
+          @include u-text('secondary');
+          &::after {
+            @include u-bg('base-lighter', !important);
+            bottom: -1px !important;
+            height: 6px !important;
+          }
+        }
+        &[aria-expanded=true] {
+          @include u-bg('primary');
+          @include u-text('white');
+        }
+      }
+      // mobile
+      @include at-media-max($theme-header-min-width) {
+        color: $hrsa-mobile-menu-link-color !important;
+        &[aria-expanded=false] {
+          // add custom bg image
+          @include add-background-svg('plus-white', '../../../hrsa/uswds_hrsa/images');
+          background-size: 0.75rem;
+        }
+        &[aria-expanded=true] {
+          // add custom bg image
+          @include add-background-svg('minus-white', '../../../hrsa/uswds_hrsa/images');
+          background-size: 0.75rem;
+        }
+        &:hover, &:focus {
+          @include u-bg('primary');
+          color: $hrsa-mobile-menu-link-color !important;
+          text-decoration: underline;
+          &::after {
+            @include u-bg('base-lighter', !important);
+          }
+        }
+        &.usa-current {
+          font-weight: font-weight(normal);
+          &::after {
+            @include u-bg('base-lighter', !important);
+          }
+        }
+        &[aria-expanded=true],
+        &[aria-expanded=false] {
+          background-position: 98% center;
+        }
+      }
+    }
+  }
+
+}
+
+
+// Secondary navigation
+// ---------------------------------
+
+.usa-nav__secondary-links {
+  a {
+    @include u-text('secondary', 'bold');
+    &:hover, &:focus {
+      @include u-text('secondary');
+      text-decoration: underline;
+    }
+    &.usa-current {
+      &::after {
+        // hide underline
+        display: none;
+      }
+    }
+    // mobile
+    @include at-media-max($theme-header-min-width) {
+      @include u-padding-y(1);
+      color: $hrsa-mobile-menu-link-color !important;
+      display: block;
+      font-weight: font-weight('normal');
+    }
+  }
+}
+
+
+// Navigation dropdowns
+// ---------------------------------
+
+.usa-nav__submenu {
+  // desktop
+  @include at-media($theme-header-min-width) {
+    @include u-bg('primary', !important);
+  }
+  // mobile
+  @include at-media-max($theme-header-min-width) {
+    @include u-bg('white', !important);
+    @include u-margin-x(-2);
+    margin-bottom: -1px !important;
+    a {
+      @include u-text('accent-cool-dark', !important);
+      &:hover, &:focus {
+        background-color: transparent !important;
+        text-decoration: underline !important;
+      }
+    }
+  }
+}

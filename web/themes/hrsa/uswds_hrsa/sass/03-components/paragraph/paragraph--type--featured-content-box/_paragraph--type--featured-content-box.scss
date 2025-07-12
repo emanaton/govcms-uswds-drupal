@@ -1,0 +1,68 @@
+.paragraph--type--featured-content-box {
+  .paragraph__image-content {
+    line-height: 0;
+    width: 100%; // needed for IE11
+  }
+  .paragraph__document-content {
+    .field {
+      margin: 0;
+    }
+  }
+  .paragraph__text-content {
+    .graphic-image-bg {
+      @include at-media-max('tablet') {
+        @include u-margin-top(4);
+      }
+
+      @include u-position('relative');
+      @include u-display('inline-block');
+      @include u-maxw('full');
+      &::before {
+        @include u-position('absolute');
+        @include u-display('block');
+        content: "";
+        z-index: -1;
+        width: 106%;
+        height: 113%;
+        top: -2rem;
+        left: 0;
+        border-radius: 135.5px 0 118px 0;
+        background-color: $custom-light-pink;
+      }
+      .media--type-hrsa-images {
+        @include u-margin-left(4);
+      }
+    }
+    &>.align-left.media--type-hrsa-images:first-child,
+    &>.align-right.media--type-hrsa-images:first-child,
+    &>.align-center.media--type-hrsa-images:first-child {
+      @include at-media('tablet') {
+        @include u-margin-top(0);
+      }
+    }
+    .align-center.media--type-hrsa-images {
+      & + .hotline-heading {
+        @include u-margin-top(-2);
+      }
+    }
+  }
+  .has-bg-color & {
+    // if there's a bg color, add some padding around text content in internal box paragraphs
+    .paragraph__text-content {
+      .path-frontpage & {
+        @include u-padding-y(4);
+        @include u-padding-x(0);
+      }
+    }
+    .paragraph__image-content {
+      .path-frontpage & {
+        @include u-display('flex');
+        @include u-flex('justify-center');
+        @include u-padding-y(4);
+      }
+    }
+  }
+  .usa-button-group {
+    @include u-margin-top(2);
+  }
+}

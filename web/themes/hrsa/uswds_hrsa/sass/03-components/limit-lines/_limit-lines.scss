@@ -1,0 +1,43 @@
+.limit-lines.limit-lines-after + .limit-lines-label{
+  position: relative;
+  top: -1.4em;
+  text-align: right;
+}
+
+.limit-lines-label.limit-lines-label {
+  a {
+    @include u-text('no-underline', 'bold');
+
+    &:hover {
+      @include u-text('primary-dark', 'underline');
+    }
+
+    &:visited {
+      @include u-text('primary', 'no-underline');
+    }
+
+    outline: none;
+
+    .prefix {
+      @include u-text('normal');
+    }
+
+    .expand {
+      display: inline;
+    }
+
+    .contract {
+      display: none;
+    }
+  }
+
+  &.open {
+    .expand {
+      display: none;
+    }
+    .contract {
+      display: inline;
+    }
+  }
+}
+

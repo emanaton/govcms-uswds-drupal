@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.uswds_card
+label: 'USWDS Card'
+description: ''
+targetEntityType: node
+cache: true

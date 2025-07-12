@@ -1,0 +1,228 @@
+.resource-list {
+
+  &--teaser {
+    .resource-list--title {
+      @include typeset-h3;
+
+      a {
+        @include u-text('no-underline');
+      }
+
+      * + & {
+        @include u-margin-top(0);
+      }
+    }
+  }
+
+  .resource-list--header {
+    @include u-margin-bottom(2);
+
+    .resource-list--header--container {
+      .resource-list--meta:not(:first-child) {
+        @include u-margin-top(2);
+      }
+    }
+
+    .layout-grid--2-col,
+    .layout-grid--3-col {
+      @media screen and (max-width: 759px) {
+        grid-gap: units(2);
+      }
+
+      .layout-grid--button-col {
+        @include at-media('tablet') {
+          @include u-flex('align-end');
+          @include u-display('flex');
+          @include u-flex('column');
+        }
+      }
+
+    }
+  }
+
+  .layout-grid--2-col.resource-list--meta {
+    @include u-display('inline-flex');
+    grid-gap: units(1);
+    span:first-child {
+      flex-basis: min-content;
+    }
+    span:not(:first-child) {
+      flex-basis: content;
+    }
+  }
+
+
+
+  .resource-list--meta--value {
+    @include u-font-weight(bold);
+    ul {
+      padding-left: 0;
+      @include u-display('inline'); // Ensure ul appears on the same line
+      li {
+        @include u-display('inline'); // Ensure li elements appear on the same line
+        &:not(:last-child) .field{
+          margin:0;
+        }
+      }
+    }
+
+    .delimiter {
+      @include u-font-weight(normal);
+    }
+
+    .separator {
+      @include u-font-weight(normal);
+      @include u-text('italic');
+      font-size: 85%;
+    }
+  }
+
+
+  .resource-list--description {
+    overflow: hidden;
+  }
+
+  .resource-list--description--label {
+    @include u-font-weight(bold);
+  }
+
+  .resource-list--buttons {
+    @include u-width('full');
+
+    &>.usa-tooltip {
+      @include u-width('full');
+    }
+
+    &+.resource-list--buttons {
+      @include u-margin-top(1);
+    }
+
+    @media screen and (max-width: 759px) {
+      @include u-margin-top(2);
+      @include u-maxw('full');
+    }
+
+    .usa-button {
+      @include u-margin(0);
+      @include u-width('full');
+
+      @include at-media('tablet') {
+        padding: 0.25em 1em;
+        @include u-width('full');
+      }
+    }
+  }
+
+  .resource-list--alertbox {
+    @include u-padding(4);
+    @include u-margin-bottom(4);
+  }
+
+  .resource-list--listing-link {
+    @include u-margin-top(4);
+  }
+
+  .resource-list--description--height-restrict {
+    max-height: 5rem;
+  }
+
+  &.resource-list--description--open {
+    .resource-list--description--height-restrict {
+      max-height: none;
+    }
+
+    .resource-list--description--toggle {
+      &::before {
+        content: "[-] ";
+      }
+
+      .toggle-less {
+        @include u-display('inline');
+      }
+
+      .toggle-more {
+        @include u-display('none');
+      }
+    }
+  }
+
+  .resource-list--description--toggle {
+    &::before {
+      content: "[+] ";
+      @include u-display('inline-block');
+      margin-right: 0.25em;
+      @include u-text('no-underline');
+    }
+
+    .toggle-less {
+      @include u-display('none');
+    }
+  }
+
+  .reference-list--header--full {
+    @include u-margin-bottom(2);
+  }
+
+  .reference-list--inline-wrapper > div {
+    display: inline-block;
+    margin-bottom: 0;
+
+    &:not(:first-child) {
+      margin-left: 1em;
+    }
+    &.field--label-inline .field__label {
+      margin-right: 0.25rem;
+    }
+  }
+}
+
+.resource-list--row {
+  @include u-border-top(1px, 'base');
+  @include u-margin-bottom(4);
+  @include u-padding-top(4);
+  @include u-position('relative');
+}
+
+.resource-list-ltags, .resource-list-rtags {
+  @include u-display('flex');
+  @include u-position('absolute');
+  @include u-right(0);
+  @include u-top(0);
+
+  * {
+    @include u-margin(0);
+
+    +* {
+      @include u-margin-left(2);
+    }
+  }
+
+  .usa-tag {
+    text-transform: capitalize;
+  }
+
+}
+.resource-list-ltags {
+  @include u-left(0);
+
+  .resource-list--tag--primary {
+    @include u-padding-x(4);
+    background-color: color($theme-color-accent-cool-dark);
+  }
+
+  .resource-list--tag--secondary {
+    @include u-padding-x(4);
+    background-color: color($theme-color-secondary-dark);
+  }
+}
+.resource-list-rtags {
+  @include u-right(0);
+
+  .resource-list--tag--primary {
+    background-color: color($theme-color-primary);
+  }
+
+  .resource-list--tag--secondary {
+    background-color: color($theme-color-accent-warm-darker);
+  }
+}

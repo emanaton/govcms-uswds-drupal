@@ -1,0 +1,104 @@
+//This is on MCHB hotline homepage
+.nmmhh-page {
+  .hotline-social-wrapper {
+    margin-bottom: 10rem;
+    @include u-margin-top(8);
+    background-color: $custom-light-gray;
+    @include u-padding(4);
+
+    .grid-container {
+      @include u-position('relative');
+
+      h3 {
+        @include at-media-max('tablet') {
+          @include u-width('full');
+        }
+
+        width: 50%;
+      }
+
+      .hotline__social {
+        svg.ext {
+          @include u-display('none');
+        }
+
+        .hotline__social-instagram,
+        .hotline__social-facebook,
+        .hotline__social-twitter,
+        .hotline__social-email {
+          @include u-display('inline-block');
+          height: 40px;
+          overflow: hidden;
+          width: 40px;
+          margin-right: 0.75rem;
+          background-position: 50% 50%;
+          background-repeat: no-repeat;
+          opacity: 0.9;
+
+          &::before {
+            content: '';
+            @include u-display('block');
+            height: 150%;
+            @include u-width(0);
+          }
+        }
+
+        &-instagram {
+          background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/Instagram.svg);
+        }
+
+        &-facebook {
+          background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/Facebook.svg);
+        }
+
+        &-twitter {
+          background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/TwitterX.svg);
+        }
+
+        &-email {
+          background-image: url(/themes/hrsa/uswds_hrsa/images/mchb_hotline/CircledEnvelope.svg);
+        }
+      }
+
+      .quotation-block {
+        @include u-position('absolute');
+        @include u-padding(3);
+        @include custom-body-font($font-color: $custom-darkest-gray);
+        width: 50%;
+        z-index: 1;
+
+        @include at-media('desktop') {
+          right: 2.5rem;
+        }
+
+        right: 1rem;
+        top: -4rem;
+        @include u-display('inline-block');
+        @include u-maxw('full');
+        @include u-bg('white');
+        border: 10px solid $custom-light-pink;
+
+        &::before {
+          @include u-display('block');
+          @include u-position('absolute');
+          content: "";
+          width: 70px;
+          height: 65px;
+          background-image: url('/themes/hrsa/uswds_hrsa/images/mchb_hotline/left-quote-icon.png');
+          background-repeat: no-repeat;
+          background-size: 60px;
+          top: 0;
+          left: -2.5rem;
+          z-index: 2;
+        }
+
+        @include at-media-max('tablet') {
+          @include u-width('full');
+          @include u-position('relative');
+          right: -1rem;
+          top: 1rem;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+//Consumer Page -- Brown Theme
+.consumer-page-brown {
+  //Headings
+  @include custom-headings($maxw: 'full', $text-style: 'center');
+
+  h1 {
+    @include custom-h1($custom-serif-font, $font-h1-consumer, 'italic', 'bold', $consumer-brown-primary);
+  }
+
+  h2 {
+    @include custom-h2($font-h2-consumer, 'italic', 'bold', $consumer-brown-primary);
+    font-family: $custom-serif-font;
+  }
+
+  h3 {
+    @include custom-h3($font-color: $consumer-brown-secondary);
+  }
+
+  .hrsa-quote-text {
+    @include custom-quote-text();
+    @include u-margin-top(1);
+  }
+
+  //Buttons
+  @include custom-buttons($bg-color: $consumer-brown-secondary, $link-color: $consumer-brown-link-color, $link-hover: $consumer-brown-link-hover, $trans-button-color: $consumer-brown-secondary, $trans-button-color-hover: $consumer-brown-button-hover, $button-hover: $consumer-brown-button-hover, $button-active: $consumer-brown-button-active);
+
+  .usa-button:not(.usa-modal__close):not(.hrsa-nmmhh--button):not([class*="hrsa-sticky-menu--buttons-"]):not(#search-form--submit) {
+    &.usa-button--unstyled {
+
+      &:hover,
+      &:active {
+        background-color: transparent;
+      }
+    }
+  }
+
+  //Links
+  @include custom-links($consumer-brown-link-color, $consumer-brown-link-hover);
+
+  .hrsa-footer__bottom a:not(.usa-button) {
+    @include u-font-family('sans');
+  }
+
+  //Tables
+  @include custom-tables($bg-color: $consumer-brown-primary, $text-color: 'white');
+
+  //Breadcrumbs
+  @include custom-breadcrumbs($font-size: $custom-font-size-small, $link-color: $consumer-brown-primary, $link-hover: $consumer-breadcrumbs-hover);
+
+  //Last reviewed date
+  @include custom-form($label-color: $consumer-brown-primary);
+}

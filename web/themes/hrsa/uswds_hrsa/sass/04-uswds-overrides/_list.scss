@@ -1,0 +1,16 @@
+ul, ol {
+  ul, ol {
+    @include u-margin-top(0.5);
+  }
+}
+
+//removing top margin from empty paragraph tags in the list items.
+ol * + p, 
+ul * + p {
+  &:empty { 
+    margin-top: 0;
+  }
+  &:-moz-only-whitespace { //target an empty tag contains whitespace in Firefox only, but no other browsers currently supports this yet.
+    margin-top: 0; 
+  }
+}

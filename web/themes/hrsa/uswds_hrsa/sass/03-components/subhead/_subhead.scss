@@ -1,0 +1,4 @@
+.subhead {
+  @include u-font('sans', 8);
+  @include u-text('italic', 'bold');
+}

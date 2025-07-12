@@ -1,0 +1,88 @@
+{% set modal_id %}{{ content.field_element_id|field_value }}{% endset %}
+{#{{ dump(content.field_modal_links|field_value) }}#}
+{#{{ dump(elements['#hrsa_modal']) }}#}
+
+{# In most cases, the button/link and the modal should be displayed at once,
+ # but sometimes it's necessary to dispaly them separately. By setting the
+ # #hrsa_modal property to either 'modal' or 'button', the calling system can
+ # control which part is returned from this twig at a time.
+ #}
+{% if elements['#hrsa_modal'] != "modal" %}
+  {% set button_attribute = create_attribute() %}
+  {% set button_attribute = button_attribute.setAttribute('href', "#" ~ modal_id) %}
+  {% set button_attribute = button_attribute.setAttribute('aria-controls', "" ~ modal_id) %}
+  {% set button_attribute = button_attribute.setAttribute('data-open-modal', '') %}
+  {% set button_attribute = button_attribute.addClass('usa-button') %}
+  {% if content.field_hrsa_link_style|field_value.0['#markup'] == "Link" %}
+    {% set button_attribute = button_attribute.addClass('usa-button--unstyled') %}
+  {% endif %}
+  {% if url_trigger_key is defined %}
+    {% set button_attribute = button_attribute.setAttribute('url-trigger-key', url_trigger_key) %}
+  {% endif %}
+  {% if url_trigger_value is defined %}
+    {% set button_attribute = button_attribute.setAttribute('url-trigger-value', url_trigger_value) %}
+  {% endif %}
+  <a{{ button_attribute }}>{{ field_modal_link_text|raw }}</a>
+{% endif %}
+
+{% if elements['#hrsa_modal'] != "button" %}
+  {% set modal_attribute = create_attribute() %}
+  {% set modal_attribute = modal_attribute.addClass('usa-modal') %}
+  {% set modal_attribute = modal_attribute.setAttribute('id', "" ~ modal_id) %}
+  {% set hrsa_text %}{{ content.field_hrsa_text|render }}{% endset %}
+
+  {% if modal_id ~ "-heading" in hrsa_text %}
+    {% set modal_attribute = modal_attribute.setAttribute('aria-labelledby', modal_id ~ "-heading") %}
+  {% endif %}
+  {% if modal_id ~ "-description" in hrsa_text %}
+    {% set modal_attribute = modal_attribute.setAttribute('aria-describedby', modal_id ~ "-description") %}
+  {% endif %}
+
+  {% if content.field_modal_large_layout|field_value.0['#markup'] == "On" %}
+    {% set modal_attribute = modal_attribute.addClass('usa-modal--lg') %}
+  {% endif %}
+
+  {% if content.field_hrsa_link_style|field_value.0['#markup'] == "Alert (Red)" %}
+    {% set modal_attribute = modal_attribute.addClass('usa-modal--alert-red') %}
+  {% endif %}
+
+  {% if content.field_modal_force_interaction|field_value.0['#markup'] == "On" %}
+    {% set modal_attribute = modal_attribute.setAttribute('data-force-action', '') %}
+  {% endif %}
+
+  {# The content of the modal div is moved after page load, but this can cause
+   # odd formatting artifacts during load. Enclosing the modal in a
+   # "display: none" element fixes that issue.
+   #}
+  <span style="display: none;">
+    <div{{ modal_attribute }}>
+      <div class="usa-modal__content">
+
+        <div class="usa-modal__main">
+          {{ hrsa_text }}
+
+          {% if content.field_modal_links|field_value is not empty %}
+            <div class="usa-modal__footer">
+              <ul class="usa-button-group">
+                {% for item in content.field_modal_links|field_value %}
+                  {{ item }}
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+
+        </div>
+
+        {% if content.field_modal_close_button|field_value.0['#markup'] == "On" %}
+          <div class="close-button-section">
+            <button type="button" class="usa-button usa-modal__close" aria-label="Close this window" data-close-modal>
+              <svg class="usa-icon" aria-hidden="true" focusable="false" role="img">
+                <use xlink:href="/themes/hrsa/uswds_hrsa/lib/uswds/img/sprite.svg#close"></use>
+              </svg>
+            </button>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </span>
+{% endif %}

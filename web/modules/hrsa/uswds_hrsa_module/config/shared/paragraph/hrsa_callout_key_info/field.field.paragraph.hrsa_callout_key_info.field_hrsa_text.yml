@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_text
+    - paragraphs.paragraphs_type.hrsa_callout_key_info
+  module:
+    - allowed_formats
+    - text
+id: paragraph.hrsa_callout_key_info.field_hrsa_text
+field_name: field_hrsa_text
+entity_type: paragraph
+bundle: hrsa_callout_key_info
+label: Description
+description: 'Description text below the title.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

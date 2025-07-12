@@ -1,0 +1,21 @@
+{%
+  set classes = [
+    'block',
+    'block--provider-' ~ configuration.provider|clean_class,
+    'block--id-' ~ plugin_id|clean_class,
+  ]
+%}
+<div{{ attributes.addClass(classes) }}>
+  {{ title_prefix }}
+  {% if label %}
+    <h2{{ title_attributes.addClass('block__title') }}>{{ label }}</h2>
+  {% endif %}
+  {{ title_suffix }}
+  <div class="block__content">
+    {% block content %}
+      <nav aria-label="Side navigation">
+        {{ content }}
+      </nav>
+    {% endblock %}
+  </div>
+</div>

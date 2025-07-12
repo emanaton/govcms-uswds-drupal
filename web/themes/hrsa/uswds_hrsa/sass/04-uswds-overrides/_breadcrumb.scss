@@ -1,0 +1,49 @@
+.usa-breadcrumb {
+  @include u-margin-bottom(2, !important);
+
+  &__link {
+    @include u-text("underline");
+  }
+
+  &__list-item {
+    &:not(:first-child) {
+      @include at-media($theme-breadcrumb-min-width) {
+        @include u-position("relative");
+        @include u-display("inline-block");
+        // Commenting out these two lines because we decided to keep the other
+        // nice updates from the originating PR, but didn't like the truncation
+        // of the breadcrumbs. Keeping them on hand for easy retrieval just
+        // in case this turns out to be a mistake.
+        //max-width: 20ch !important;
+        //overflow: hidden;
+        // white-space: nowrap;
+        // text-overflow: ellipsis;
+        white-space: normal; //Keep breadcrumb text wrap for desktop
+        @include u-left(0);
+        @include u-padding-right(2);
+
+        &:not(:last-child)::after {
+          @include u-position("absolute");
+          @include u-bottom(1);
+          @include u-right("neg-05");
+        }
+      }
+    }
+
+    &:not(:last-child)::after {
+      @include at-media($theme-breadcrumb-min-width) {
+        content: "»";
+        @include u-bottom(0);
+        mask: none;
+        background-color: transparent;
+      }
+    }
+  }
+
+  &__list {
+    @include u-padding-y(0);
+    @include u-display("flex");
+    @include u-flex("wrap");
+    @include u-flex("align-center");
+  }
+}

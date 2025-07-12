@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'HRSA Formatting Attributes'
+vid: hrsa_formatting_attributes
+description: 'This taxonomy is used to add classes to a page layout.'
+weight: 0

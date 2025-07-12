@@ -1,0 +1,35 @@
+{% set wrapper_attributes = create_attribute() %}
+{% set wrapper_attributes = wrapper_attributes.addClass('usa-process-list__item') %}
+{% set accordion_title_element = content.field_title_element|field_value.0['#markup'] %}
+
+{% set item_attribute = create_attribute() %}
+{% set aria_attribute = create_attribute() %}
+{% set header_attribute = create_attribute() %}
+
+{% if paragraph.id.0.value %}
+  {% set _id = 'paragraph-accordion-content' ~ paragraph.id.0.value %}
+  {% set item_attribute = item_attribute.setAttribute('id', _id) %}
+  {% set aria_attribute = aria_attribute.setAttribute('aria-controls', _id) %}
+{% endif %}
+
+{% set header_attribute = header_attribute.addClass('usa-accordion__heading') %}
+
+{% if accordion_title_classes %}
+  {% set header_attribute = header_attribute.addClass(accordion_title_classes) %}
+{% endif %}
+
+{% if accordion_id %}
+  {% set header_attribute = header_attribute.setAttribute('id', accordion_id) %}
+{% endif %}
+
+{% if wrapper_attributes is defined %}<div {{ wrapper_attributes }}>{% endif %}
+  {% if uses_images and content.field_media_image is defined %}<div class="item-image">{{ content.field_media_image }}</div>{% endif %}
+  <{{ accordion_title_element ?: 'h2' }} {{ header_attribute }}>
+  <button class="usa-accordion__button" aria-expanded="false" {{ aria_attribute }}>
+    {{ content.field_hrsa_title|field_value }}
+  </button>
+</{{ accordion_title_element ?: 'h2' }}>
+<div {{ item_attribute }} class="usa-accordion__content" hidden>
+  {{ content.field_hrsa_text|field_value }}
+</div>
+{% if wrapper_attributes is defined %}</div>{% endif %}

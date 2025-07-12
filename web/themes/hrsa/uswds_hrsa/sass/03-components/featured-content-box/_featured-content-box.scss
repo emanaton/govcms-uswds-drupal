@@ -1,0 +1,12 @@
+.featured-content-box {
+  @include u-bg('primary-lighter');
+  @include u-padding-y(4);
+}
+
+.featured-content-box--yellow {
+  @include u-bg('accent-warm-lighter');
+}
+
+.featured-content-box--gray {
+  @include u-bg('base-lighter');
+}

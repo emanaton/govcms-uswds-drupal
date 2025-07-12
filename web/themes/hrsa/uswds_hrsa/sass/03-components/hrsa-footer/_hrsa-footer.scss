@@ -1,0 +1,184 @@
+// main HRSA footer
+@use "sass:math";
+
+.hrsa-footer {}
+
+.hrsa__return-to-top {
+  @include u-padding-y(2);
+}
+
+// optional callout area, above main footer area
+.hrsa-footer__preface {
+  @include u-bg('primary-lighter');
+  @include u-padding-y(2);
+}
+
+.hrsa-footer__preface-callout {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  @include at-media('tablet') {
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+.hrsa-footer__preface-callout-text {
+  @include u-font('sans', 8);
+  @include u-padding-bottom(2);
+  @include u-text('primary', 'bold');
+  @include at-media('tablet') {
+    @include u-padding-bottom(0);
+    @include u-padding-right(2);
+  }
+}
+
+.hrsa-footer__preface-callout-link {}
+
+// main footer area
+.hrsa-footer__top {
+  @include u-bg('primary');
+  @include u-padding-y(6);
+}
+
+.hrsa-footer__top-inner {
+  @include at-media('tablet-lg') {
+    display: flex;
+  }
+}
+
+.hrsa-footer__top-first {
+  @include u-margin-bottom(8);
+  @include at-media('tablet-lg') {
+    @include u-border-right(1px, 'white');
+    @include u-margin-bottom(0);
+    @include u-padding-right(7);
+    @include u-padding-y(2);
+    flex-shrink: 0;
+    width: percentage(math.div(4, 10));
+  }
+}
+
+.hrsa-footer__top-second {
+  @include u-margin-bottom(8);
+  @include at-media('tablet-lg') {
+    @include u-margin-bottom(0);
+    @include u-padding-left(7);
+    @include u-padding-y(2);
+    flex-grow: 1;
+    width: 100%;
+    &.has-no-left-sibling {
+      @include u-padding-left(0);
+    }
+  }
+}
+
+.hrsa-footer__top-third {
+  @include at-media('tablet-lg') {
+    @include u-padding-y(2);
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    text-align: right;
+    width: percentage(math.div(2, 10));
+  }
+}
+
+// footer top callout box
+.hrsa-footer__top-callout {}
+
+.hrsa-footer__top-callout-text {
+  @include u-font('sans', 8);
+  @include u-margin-bottom(3);
+  @include u-measure(1);
+  @include u-text('white', 'bold');
+}
+
+.hrsa-footer__top-callout-link {}
+
+// Footer HRSA logo
+.hrsa-footer__logo {
+  a {
+    @include add-background-svg('hrsa-logo-white', '../../../hrsa/uswds_hrsa/images');
+    @include image-replace(140px, 45px);
+    @include u-margin-bottom(3);
+    background-repeat: no-repeat;
+    background-size: 140px 45px;
+    display: block;
+  }
+}
+
+// Footer social links
+.hrsa-footer__social {
+  @include u-margin-bottom(2);
+  @include u-margin-right(-1.5);
+  display: flex;
+  > a {
+    @include image-replace(26px, 26px);
+    @include u-margin-right(1.5);
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    display: block;
+    opacity: 0.9;
+    &:hover, &:focus {
+      opacity: 1;
+    }
+  }
+}
+
+.hrsa-footer__social-facebook {
+  @include add-background-svg('icon-facebook', '../../../hrsa/uswds_hrsa/images');
+}
+
+.hrsa-footer__social-twitter {
+  @include add-background-svg('icon-twitter', '../../../hrsa/uswds_hrsa/images');
+}
+
+.hrsa-footer__social-youtube {
+  @include add-background-svg('icon-youtube', '../../../hrsa/uswds_hrsa/images');
+}
+
+.hrsa-footer__social-linkedin {
+  @include add-background-svg('icon-linkedin', '../../../hrsa/uswds_hrsa/images');
+}
+
+.hrsa-footer__social-instagram {
+  @include add-background-svg('icon-instagram', '../../../hrsa/uswds_hrsa/images');
+}
+
+// Footer contact link
+.hrsa-footer__contact {
+  @include u-font('sans', 7);
+  @include u-margin-bottom(2);
+  @include u-text('white');
+  a {
+    @include u-text('white');
+    text-decoration: none;
+    &:hover, &:focus {
+      text-decoration: underline;
+    }
+  }
+}
+
+// footer bottom
+.hrsa-footer__bottom {
+  @include u-bg('primary-lighter');
+  @include u-padding-y(3);
+  a {
+    text-decoration: none;
+    &:hover, &:focus {
+      text-decoration: underline;
+    }
+  }
+}
+
+
+.hrsa-footer__bottom-first {}
+
+.hrsa-footer__bottom-second:not(:empty) {
+  @include u-border-top(1px, 'ink');
+  @include u-margin-top(3);
+  @include u-padding-top(3);
+}

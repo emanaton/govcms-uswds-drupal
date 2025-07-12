@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_modal_close_button
+    - paragraphs.paragraphs_type.hrsa_uswds_modal
+id: paragraph.hrsa_uswds_modal.field_modal_close_button
+field_name: field_modal_close_button
+entity_type: paragraph
+bundle: hrsa_uswds_modal
+label: 'Close Button'
+description: 'Include the modal close X in the top right corner.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

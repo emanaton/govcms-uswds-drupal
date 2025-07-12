@@ -1,0 +1,22 @@
+// styling for landing page display, i.e. /about/advisory-council
+.view--advisory-council-meetings.view--display-page_2 {
+  h2 {
+    @include u-margin-top(6);
+  }
+  .view__content {
+    // date field
+    .views-field-field-meeting-start-date-time-1,
+    .views-field-field-meeting-end-date-time {
+      display: inline-block;
+    }
+  }
+
+  .view__footer {
+    .view__header {
+      @include u-margin-bottom(1);
+    }
+    .field--name-body {
+      @include u-margin-top(4);
+    }
+  }
+}

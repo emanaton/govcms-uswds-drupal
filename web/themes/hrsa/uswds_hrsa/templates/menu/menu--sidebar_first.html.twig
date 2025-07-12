@@ -1,0 +1,52 @@
+{#
+/**
+ * @file
+ * Override of system/menu.html.twig for a sidebar menu.
+ */
+#}
+{{ attach_library('uswds_hrsa/side_nav') }}
+
+{% import _self as menus %}
+
+{#
+  We call a macro which calls itself to render the full tree.
+  @see http://twig.sensiolabs.org/doc/tags/macro.html
+#}
+{{ menus.menu_links(items, 0, is_collapsable_menu) }}
+
+{% macro menu_links(items, menu_level, is_collapsable_menu) %}
+  {% import _self as menus %}
+  {% if items %}
+    {% set ul_attribute = create_attribute() %}
+    {% if is_collapsable_menu %}
+      {% set ul_attribute = ul_attribute.addClass(['usa-accordion', 'usa-accordion--multiselectable']) %}
+      {% set ul_attribute = ul_attribute.setAttribute('aria-multiselectable', 'true') %}
+    {% endif %}
+    {% if menu_level == 0 %}
+      {% set ul_attribute = ul_attribute.addClass('usa-sidenav') %}
+      {% set ul_attribute = ul_attribute.setAttribute('role', 'tree') %}
+    {% else %}
+      {% set ul_attribute = ul_attribute.addClass(['usa-sidenav__sublist', 'sidenav-menu_level-' ~ menu_level ]) %}
+      {% set ul_attribute = ul_attribute.setAttribute('role', 'group') %}
+    {% endif %}
+    <ul {{ ul_attribute }}>
+      {% for item in items %}
+        <li class="usa-sidenav__item" role="none">
+          <a href="{{ item.url }}" class="sidenav-link {% if item.in_active_trail %}usa-current{% endif %}" role="treeitem">
+            <span>{{ item.title }}</span>
+          </a>
+          {% if item.below and (is_collapsable_menu or item.in_active_trail) %}
+            {% if is_collapsable_menu %}
+              <div class="usa-accordion__heading">
+                <button type="button" class="usa-accordion__button">
+                  <span class="usa-sr-only">Expandable sidenav button</span>
+                </button>
+              </div>
+            {% endif %}
+            {{ menus.menu_links(item.below, menu_level + 1, is_collapsable_menu) }}
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endmacro %}

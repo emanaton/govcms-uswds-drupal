@@ -1,0 +1,108 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_row_content
+    - node.type.hrsa_main_landing_page
+    - paragraphs.paragraphs_type.block_reference
+    - paragraphs.paragraphs_type.hrsa_accordion
+    - paragraphs.paragraphs_type.hrsa_body
+    - paragraphs.paragraphs_type.hrsa_call_to_action
+    - paragraphs.paragraphs_type.hrsa_featured_content_boxes
+    - paragraphs.paragraphs_type.hrsa_hero
+    - paragraphs.paragraphs_type.hrsa_media_grid
+    - paragraphs.paragraphs_type.hrsa_views_reference
+    - paragraphs.paragraphs_type.react_app
+    - paragraphs.paragraphs_type.uswds_hrsa_grid_columns
+  module:
+    - entity_reference_revisions
+id: node.hrsa_main_landing_page.field_hrsa_row_content
+field_name: field_hrsa_row_content
+entity_type: node
+bundle: hrsa_main_landing_page
+label: 'HRSA Row Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hrsa_accordion: hrsa_accordion
+      hrsa_body: hrsa_body
+      hrsa_call_to_action: hrsa_call_to_action
+      hrsa_featured_content_boxes: hrsa_featured_content_boxes
+      block_reference: block_reference
+      hrsa_hero: hrsa_hero
+      hrsa_views_reference: hrsa_views_reference
+      hrsa_media_grid: hrsa_media_grid
+      uswds_hrsa_grid_columns: uswds_hrsa_grid_columns
+      react_app: react_app
+    negate: 0
+    target_bundles_drag_drop:
+      block_reference:
+        weight: 17
+        enabled: true
+      hrsa_accordion:
+        weight: 11
+        enabled: true
+      hrsa_accordion_item:
+        weight: 12
+        enabled: false
+      hrsa_body:
+        weight: 13
+        enabled: true
+      hrsa_call_to_action:
+        weight: 14
+        enabled: true
+      hrsa_callout_buttons:
+        weight: 19
+        enabled: false
+      hrsa_featured_content_box:
+        weight: 15
+        enabled: false
+      hrsa_featured_content_boxes:
+        weight: 16
+        enabled: true
+      hrsa_hero:
+        weight: 17
+        enabled: true
+      hrsa_link:
+        weight: 31
+        enabled: false
+      hrsa_media_block:
+        weight: 18
+        enabled: false
+      hrsa_media_grid:
+        weight: 19
+        enabled: true
+      hrsa_quotation:
+        weight: 34
+        enabled: false
+      hrsa_uswds_alert:
+        weight: 21
+        enabled: false
+      hrsa_uswds_modal:
+        weight: 36
+        enabled: false
+      hrsa_uswds_modals:
+        weight: 37
+        enabled: false
+      hrsa_views_reference:
+        weight: 18
+        enabled: true
+      react_app:
+        weight: 39
+        enabled: true
+      uswds_hrsa_card:
+        weight: 28
+        enabled: false
+      uswds_hrsa_grid_column:
+        weight: 29
+        enabled: false
+      uswds_hrsa_grid_columns:
+        weight: 30
+        enabled: true
+field_type: entity_reference_revisions

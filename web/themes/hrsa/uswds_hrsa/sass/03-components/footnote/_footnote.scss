@@ -1,0 +1,28 @@
+.itemnote {
+  @include u-font($theme-body-font-family, $theme-type-scale-3xs);
+  @include u-margin-top(1);
+  & * {
+  @include u-font($theme-body-font-family, $theme-type-scale-3xs);
+  }
+  sup,
+  sub {
+    font-size: 75%;
+  }
+}
+
+#footnotes_all_block:empty {
+  display: none;
+}
+
+.footnote {
+  @include u-font($theme-body-font-family, $theme-type-scale-3xs);
+  @include u-margin-top(1);
+}
+
+.footnote-link {
+  @include u-text('no-underline');
+
+  sup {
+    @include u-text('underline');
+  }
+}

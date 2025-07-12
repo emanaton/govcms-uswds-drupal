@@ -1,0 +1,46 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.react_app.field_react_container_properties
+    - field.field.paragraph.react_app.field_react_payload
+    - field.field.paragraph.react_app.field_show_inline
+    - paragraphs.paragraphs_type.react_app
+  module:
+    - link
+id: paragraph.react_app.default
+targetEntityType: paragraph
+bundle: react_app
+mode: default
+content:
+  field_react_container_properties:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_react_payload:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_show_inline:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  search_api_excerpt: true

@@ -1,0 +1,27 @@
+uswds_hrsa_module.taxonomy_usage:
+  path: '/admin/config/search/taxonomy_usage'
+  defaults:
+    _title: 'HRSA Taxonomy Usage Report'
+    _form: 'Drupal\uswds_hrsa_module\Form\TaxonomyUsageForm'
+  requirements:
+    _permission: 'view hrsa taxonomy usage report'
+uswds_hrsa_module.hrsa_settings:
+  path: '/admin/config/system/hrsa_settings'
+  defaults:
+    _title: 'HRSA Settings'
+    _form: 'Drupal\uswds_hrsa_module\Form\HrsaSettings'
+  requirements:
+    _permission: 'administer site configuration'
+entity.uswds_hrsa_module.delete_duplicate_alias:
+  path: '/admin/delete_duplicates'
+  defaults:
+    _controller: '\Drupal\uswds_hrsa_module\Controller\DeleteDuplicateAlias::delete'
+    _title: 'Community announcements'
+  requirements:
+    _permission: 'administer url aliases'
+uswds_hrsa_module.download.file:
+  path: '/download/file/{fid}'
+  defaults:
+    _controller: '\Drupal\uswds_hrsa_module\Controller\FileDownload::download'
+  requirements:
+    _permission: 'access content'

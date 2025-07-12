@@ -1,0 +1,8 @@
+{% include '@uswds_hrsa/templates/hrsa/hrsa-accordion.html.twig' with {
+  accordion_multiselectable: content.field_multiselectable|field_value.0['#markup'] == "Enabled",
+  accordion_paragraphs: content.field_hrsa_paragraphs,
+  accordion_title: content.field_hrsa_title|field_value,
+  accordion_title_element: content.field_title_element|field_value,
+  accordion_text: content.field_hrsa_text|field_value,
+  accordion_title_id: field_hrsa_accordion_id|field_value,
+} %}

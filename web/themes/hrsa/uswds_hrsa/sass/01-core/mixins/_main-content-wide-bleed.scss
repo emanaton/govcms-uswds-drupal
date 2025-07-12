@@ -1,0 +1,19 @@
+// Replacing this file with _hrsa-main-content-wide-bleed.scss.
+// All instances should be updated to hrsa-main-content-wide-bleed().
+// Should the file be deleted after we update the grid container to 1400px for all sites?
+
+// Pulls an element's margins outside of .grid-container
+@mixin main-content-wide-bleed() {
+  .main-content--no-sidebars .grid-container & {
+    margin-left: -#{units(2)};
+    margin-right: -#{units(2)};
+    @include at-media('desktop') {
+      margin-left: calc( (100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2 );
+      margin-right: calc( (100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2 );
+    }
+    @include breakpoint(1800px) {
+      margin-left: -40%;
+      margin-right: -40%;
+    }
+  }
+}

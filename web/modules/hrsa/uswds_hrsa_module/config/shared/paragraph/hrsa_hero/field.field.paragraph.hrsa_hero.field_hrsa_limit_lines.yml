@@ -1,0 +1,24 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_limit_lines
+    - paragraphs.paragraphs_type.hrsa_hero
+id: paragraph.hrsa_hero.field_hrsa_limit_lines
+field_name: field_hrsa_limit_lines
+entity_type: paragraph
+bundle: hrsa_hero
+label: 'Limit Lines'
+description: 'Set the number of lines to display before adding a "show more" link. Set to zero to not apply a line limit.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  min: 0
+  max: 1000
+  prefix: ''
+  suffix: ''
+field_type: integer

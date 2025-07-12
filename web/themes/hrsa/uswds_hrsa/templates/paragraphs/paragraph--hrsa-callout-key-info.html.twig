@@ -1,0 +1,21 @@
+{% set section_divider_on = content.section_divider.0['#markup'] == "On" %}
+
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    section_divider_on ? 'section-divider',
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    content.field_icon.entity.field_icon|field_value is not empty ? content.field_icon.entity.field_icon|field_value|render|clean_class,
+    'callout-key-info'
+  ]
+%}
+
+{% block paragraph %}
+	<div{{attributes.addClass(classes)}}>
+    <img class="callout-key-info__icon" src="{{ icon_url }}" alt="{{ icon_alt_text }}" />
+		{% if content.field_hrsa_text|render|striptags|trim is not empty %}
+			<div class="callout-key-info__text">{{ content.field_hrsa_text }}</div>
+		{% endif %}
+	</div>
+{% endblock paragraph %}

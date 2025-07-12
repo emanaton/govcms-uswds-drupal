@@ -1,0 +1,30 @@
+{% set attribute = create_attribute() %}
+{% set parent = paragraph._referringItem.parent.parent.entity %}
+
+{% if content.field_hrsa_link|field_value.0['#url_title'] is empty %}
+  {% set tag_type = 'buton' %}
+  {% set attribute = attribute.setAttribute('type', 'button') %}
+
+  {% if in_modal %}
+    {% set attribute = attribute.setAttribute('data-close-modal', '') %}
+  {% endif %}
+
+{% else %}
+  {% set tag_type = 'a' %}
+  {% set attribute = attribute.setAttribute('href', content.field_hrsa_link|field_value.0['#url_title']) %}
+{% endif %}
+
+{% set attribute = attribute.addClass('usa-button') %}
+{% if content.field_hrsa_link_style|field_value.0['#machine'] == "link" %}
+  {% set attribute = attribute.addClass('usa-button--unstyled') %}
+  {% set attribute = attribute.addClass('padding-105') %}
+  {% set attribute = attribute.addClass('text-center') %}
+{% endif %}
+
+{% if content.field_hrsa_link_style|field_value.0['#machine'] == "big_button" %}
+  {% set attribute = attribute.addClass('usa-button--big') %}
+{% endif %}
+
+<li class="usa-button-group__item">
+  <{{ tag_type }}{{ attribute }}>{{ content.field_hrsa_link|field_value.0['#title'] }}</{{ tag_type }}>
+</li>

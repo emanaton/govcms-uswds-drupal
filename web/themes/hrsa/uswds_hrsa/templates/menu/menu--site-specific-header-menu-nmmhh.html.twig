@@ -1,0 +1,26 @@
+{#
+/**
+ * @file
+ * Override of system/menu.html.twig for the secondary menu.
+ */
+#}
+{% if items %}
+<ul class="usa-nav__secondary-links">
+{% for item in items %}
+  {% set classes = [] %}
+  {% if item.in_active_trail %}
+    {% set classes = classes|merge(["usa-current"]) %}
+  {% endif %}
+  {% if item.url.options.attributes.class is iterable %}
+    {% set classes = classes|merge(item.url.options.attributes.class) %}
+  {% else %}
+    {% set classes = classes|merge([item.url.options.attributes.class]) %}
+  {% endif %}
+  <li class="usa-nav__secondary-item">
+    <a href="{{ item.url }}"{{ item.attributes.addClass(classes) }}>
+      {{ item.title }}
+    </a>
+  </li>
+{% endfor %}
+</ul>
+{% endif %}

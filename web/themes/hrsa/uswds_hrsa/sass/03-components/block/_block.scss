@@ -1,0 +1,9 @@
+.block {}
+
+.block__title {
+  @include u-margin-bottom(2);
+}
+
+.block__content {
+  @include u-margin-top(0);
+}

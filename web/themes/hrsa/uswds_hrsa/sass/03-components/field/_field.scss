@@ -1,0 +1,55 @@
+.field {
+  @include u-margin-bottom(4);
+}
+
+.field__label {
+  @include u-margin-bottom(0.5);
+  @include u-text('primary', 'bold');
+}
+
+h2.field__label {
+  @include u-text('accent-cool-dark');
+}
+
+.field__items {
+  .field__item {
+    @include u-margin-bottom(0.5);
+    &:last-child {
+      @include u-margin-bottom(0);
+    }
+  }
+}
+
+.field--label-inline {
+  .field__label {
+    @include u-margin-right(1);
+    display: inline-block;
+
+    + .field__item {
+      display: inline;
+    }
+
+    + .field__items {
+      display: inline;
+
+      .field__item {
+        display: inline;
+      }
+    }
+  }
+}
+
+// To target the body field which is a direct child of the node content.
+.node__content > .field--type-text-with-summary.margin-bottom-0 {
+  @include u-margin-bottom(0);
+
+  .field__item {
+    &>*:last-child {
+      @include u-margin-bottom(4);
+    }
+
+    @include at-media-max('tablet') {
+      @include u-margin-y(2);
+    }
+  }
+}

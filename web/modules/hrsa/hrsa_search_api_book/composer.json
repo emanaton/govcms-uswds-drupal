@@ -1,0 +1,11 @@
+{
+    "name" : "hrsa/hrsa_search_api_book",
+    "description" : "Plugin that ads books to search api",
+    "type" : "drupal-custom-module",
+    "license" : "GPL-2.0+",
+    "version": "2.0",
+    "require": {
+        "drupal/core": "^9.0 || ^10.0"
+    },
+    "minimum-stability": "dev"
+}

@@ -1,0 +1,56 @@
+//NMMHH page's header and footer
+body[class*="nmmhh-page"] {
+  @include custom-body($font-color: $hotline-darkest-gray);
+  @include custom-body-bg-image();
+  @include default-hrsa-footer();
+  @include custom-header-region();
+  @include custom-usa-banner($custom-light-beige, $custom-link-color);
+  @include custom-secondary-menu($division-color: $hotline-darkest-gray);
+  @include custom-search($btn-hover: $hotline-darkest-gray, $input-color: $custom-darker-gray);
+  .usa-search {
+    #search-form--submit {
+      background-color: $custom-dark-beige !important;
+
+      @include at-media-max($theme-header-min-width) {
+        background-color: $custom-dark-beige !important;
+      }
+    }
+  }
+  @include custom-header-section($link-color: $custom-link-color, $nav-bg: $custom-primary-blue);
+  .usa-header.usa-header--extended+main {
+    border-top: 1px solid $custom-primary-beige !important;
+  }
+
+  .region-header {
+    #logo {
+      .usa-logo__text {
+        @include at-media-max('desktop') {
+          @include u-margin-top(0);
+        }
+      }
+    }
+  }
+}
+
+.nmmhh-page {
+  @include custom-hero($text-color: $hotline-darkest-gray);
+  .usa-hero .usa-hero__buttons {
+    @include at-media('widescreen') {
+      margin-top: 6rem;
+    }
+    @include at-media('desktop-lg') {
+      margin-top: 3rem;
+    }
+  }
+  @include custom-paragraphs($font-color-card: $hotline-darkest-gray);
+  .paragraph--type--hrsa-quotation {
+    &.hrsa-quotation-wrapper {
+      @include custom-body-font($font-color: $hotline-darkest-gray);
+    }
+  }
+  .hotline-social-wrapper.hotline-social-wrapper .grid-container .quotation-block {
+    @include custom-body-font($font-color: $hotline-darkest-gray);
+  }
+  @include custom-side-menu($text-color: $hotline-darkest-gray);
+  @include custom-modal();
+}

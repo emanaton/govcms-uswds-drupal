@@ -1,0 +1,28 @@
+{%
+  set classes = [
+    'field',
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  ]
+%}
+
+{% set margin_top = content.field_margin_top.0['#markup'] %}
+{% if (margin_top == "On") %}
+	{% set margin_top_class = 'margin-top-0' %}
+	{% set classes = classes|merge([margin_top_class]) %}
+{% endif %}
+
+{% block paragraph %}
+	<div{{attributes.addClass(classes)}}>
+		{% block content %}
+			{% if content.field_text|field_value is not empty %}
+				{{ content.field_text|field_value }}
+			{% endif %}
+      {# field_hrsa_body is being used on OD in the hrsa_body paragraph #}
+      {% if content.field_hrsa_body|field_value is not empty %}
+        {{ content.field_hrsa_body|field_value }}
+      {% endif %}
+		{% endblock %}
+	</div>
+{% endblock paragraph %}

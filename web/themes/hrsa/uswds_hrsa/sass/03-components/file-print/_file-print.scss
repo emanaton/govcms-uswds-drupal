@@ -1,0 +1,15 @@
+.field--name-field-hrsa-book-printable-pdf {
+  .file {
+    &:before {
+      @include add-background-svg('print', '../../../hrsa/uswds_hrsa/images');
+      background-size: contain;
+      content: '';
+      display: inline-block;
+      height: 1.5em;
+      width: 1.5em;
+      vertical-align: middle;
+    }
+  }
+}
+
+

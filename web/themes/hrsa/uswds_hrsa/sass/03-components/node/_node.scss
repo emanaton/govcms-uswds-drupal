@@ -1,0 +1,9 @@
+.node {}
+
+.node--display-mode-full {
+  > .usa-section:last-child {
+    // remove padding on last usa-section on full node pages since
+    // main-cotent already has bottom padding
+    @include u-padding-bottom(0);
+  }
+}

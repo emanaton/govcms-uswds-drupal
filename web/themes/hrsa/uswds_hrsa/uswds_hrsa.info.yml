@@ -1,0 +1,36 @@
+name: 'USWDS HRSA'
+description: 'USWDS HRSA theme.'
+type: theme
+base theme: uswds
+core_version_requirement: ^8.9 || ^9 || ^10
+version: '3.85'
+
+logo: 'images/hrsa-logo.png'
+
+libraries:
+  - uswds_hrsa/hrsa_init
+  - uswds_hrsa/global_css
+  - uswds_hrsa/global_js
+  - uswds_hrsa/mchb_crisis_block
+
+libraries-override:
+  uswds/uswds: uswds_hrsa/uswds
+
+ckeditor5-stylesheets:
+  - css/styles.css
+
+regions:
+  header_top: 'HRSA Co-branding Header'
+  header: 'Site Branding Header'
+  primary_menu: 'Primary Menu'
+  secondary_menu: 'Secondary Menu'
+  sidebar_first: 'First sidebar'
+  sidebar_second: 'Second sidebar'
+  breadcrumb: 'Breadcrumb'
+  highlighted: 'Highlighted'
+  help: 'Help'
+  hero: 'Hero'
+  content: 'Content'
+  footer: 'Footer'
+  disabled: 'Disabled'
+  hidden: 'Hidden Region for Referenced Blocks'

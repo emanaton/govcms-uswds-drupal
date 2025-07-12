@@ -1,0 +1,6 @@
+.usa-section--dark {
+  @include u-bg('primary');
+  h2, h3 {
+    @include u-text('accent-warm-light');
+  }
+}

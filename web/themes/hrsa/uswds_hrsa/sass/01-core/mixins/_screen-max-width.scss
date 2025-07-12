@@ -1,0 +1,6 @@
+@mixin screen-max-width($maxw) {
+  max-width: $maxw;
+  @include u-margin-x(auto);
+  @include add-responsive-site-margins;
+  @include this-border-box-sizing;
+}

@@ -1,0 +1,5 @@
+//Fix ChatBot window overlapping with search on laptop screens
+df-messenger {
+  @include u-position('relative');
+  z-index: 999;
+}

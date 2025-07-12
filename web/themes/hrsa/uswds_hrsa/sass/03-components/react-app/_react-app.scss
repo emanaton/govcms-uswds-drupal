@@ -1,0 +1,4 @@
+.react-app.react-app-wide {
+  @include u-bg('white');
+  @include main-content-wide-bleed();
+}

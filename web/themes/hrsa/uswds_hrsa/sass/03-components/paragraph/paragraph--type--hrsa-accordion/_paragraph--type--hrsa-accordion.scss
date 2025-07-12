@@ -1,0 +1,13 @@
+.paragraph--type--hrsa-accordion {
+  @include u-margin-y(4);
+  > .paragraph__title {
+    margin-top: 1.5em;
+  }
+  > div.paragraph__title {
+    @include h4;
+    margin-top: 1.5em;
+  }
+  > .usa-accordion {
+    @include u-margin-top(2);
+  }
+}

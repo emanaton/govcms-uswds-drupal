@@ -1,0 +1,117 @@
+.paragraph--type--hrsa-process-list {
+  max-width: 750px;
+
+  .process-list-style-upper-roman {
+    .usa-process-list__item::before {
+      content: counter(usa-numbered-list, upper-roman);
+    }
+  }
+
+  .process-list-style-lower-roman {
+    .usa-process-list__item::before {
+      content: counter(usa-numbered-list, lower-roman);
+    }
+  }
+
+  .process-list-style-upper-alpha {
+    .usa-process-list__item::before {
+      content: counter(usa-numbered-list, upper-alpha);
+    }
+  }
+
+  .process-list-style-lower-alpha {
+    .usa-process-list__item::before {
+      content: counter(usa-numbered-list, lower-alpha);
+    }
+  }
+
+  .process-list-style-none {
+    .usa-process-list__item::before {
+      content: counter(usa-numbered-list, none);
+    }
+  }
+
+  .usa-process-list {
+    &>.usa-process-list__item {
+      @include u-border-left('gold-30v');
+      padding-bottom: 4rem;
+
+      &::before {
+        @include u-color('primary');
+        @include u-border('primary');
+        @include u-width(6);
+        @include u-height(6);
+        left: -0.3rem;
+      }
+
+      &:last-child {
+        border-left-color: transparent;
+      }
+    }
+
+    &.process-list-images-on {
+      &>.usa-process-list__item {
+        @include u-position('relative');
+        margin-left: 6rem;
+
+        &::before {
+          left: -1.8rem;
+          @include u-margin-top(-1);
+        }
+
+        .item-image {
+          @include u-position('absolute');
+          @include u-top(-2);
+          left: -7rem;
+          @include u-maxw(8);
+        }
+      }
+    }
+  }
+
+  .accordion-expand-holder {
+    @include u-margin-top(-2);
+    @include u-position('relative');
+    z-index: 1;
+
+    .accordion-expand-all {
+      @include u-margin-top(0);
+      @include u-padding-top(2);
+    }
+  }
+
+  .usa-accordion {
+    &__heading {
+      @include u-margin-top(0,  !important);
+      @include h3;
+    }
+
+    &__button {
+      @include u-padding(0);
+      background-color: transparent;
+      background-image: none;
+
+      &::after {
+        @include u-position('absolute');
+        content: "";
+        background-image: url(../../../hrsa/uswds_hrsa/images/expand_less_blue.svg), linear-gradient(transparent, transparent);
+        background-size: 1.8rem;
+        background-repeat: no-repeat;
+        width: 1.8rem;
+        height: 1.8rem;
+      }
+
+      &[aria-expanded="false"] {
+        &::after {
+          background-image: url(../../../hrsa/uswds_hrsa/images/expand_more_blue.svg), linear-gradient(transparent, transparent);
+        }
+      }
+    }
+
+    &__content {
+      @include u-padding(0);
+      @include u-padding-left(3);
+      @include u-padding-top(3);
+    }
+  }
+}

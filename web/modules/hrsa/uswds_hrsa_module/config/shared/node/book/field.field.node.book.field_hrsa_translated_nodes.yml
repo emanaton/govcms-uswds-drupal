@@ -1,0 +1,72 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hrsa_translated_nodes
+    - node.type.book
+    - paragraphs.paragraphs_type.hrsa_translated_node
+  module:
+    - entity_reference_revisions
+id: node.book.field_hrsa_translated_nodes
+field_name: field_hrsa_translated_nodes
+entity_type: node
+bundle: book
+label: 'HRSA Translated Nodes'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hrsa_translated_node: hrsa_translated_node
+    negate: 0
+    target_bundles_drag_drop:
+      hrsa_accordion:
+        weight: 16
+        enabled: false
+      hrsa_accordion_item:
+        weight: 17
+        enabled: false
+      hrsa_body:
+        weight: 18
+        enabled: false
+      hrsa_call_to_action:
+        weight: 19
+        enabled: false
+      hrsa_featured_content_box:
+        weight: 20
+        enabled: false
+      hrsa_featured_content_boxes:
+        weight: 21
+        enabled: false
+      hrsa_hero:
+        weight: 22
+        enabled: false
+      hrsa_media_block:
+        weight: 23
+        enabled: false
+      hrsa_media_grid:
+        weight: 24
+        enabled: false
+      hrsa_translated_node:
+        weight: 25
+        enabled: true
+      hrsa_uswds_alert:
+        weight: 26
+        enabled: false
+      hrsa_views_reference:
+        weight: 27
+        enabled: false
+      uswds_hrsa_card:
+        weight: 28
+        enabled: false
+      uswds_hrsa_grid_column:
+        weight: 29
+        enabled: false
+      uswds_hrsa_grid_columns:
+        weight: 30
+        enabled: false
+field_type: entity_reference_revisions

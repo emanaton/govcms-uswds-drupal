@@ -1,0 +1,18 @@
+{# used inside page display of frequently asked questions view #}
+{% set tag = false %}
+{% if new %}
+  {% set tag = 'New'|t %}
+{% elseif updated %}
+  {% set tag = 'Updated'|t %}
+{% endif %}
+<div class="usa-accordion" id="faq{{ node.id }}">
+  <h3 {{ attributes.addClass("usa-accordion__heading") }}>
+    <button class="usa-accordion__button" aria-expanded="false" aria-controls="a{{ node.id }}">
+      {% if tag %}<span class="usa-tag">{{ tag }}</span> {% endif %}{{ content.field_hrsa_faq_question|field_value }}
+    </button>
+    {{ edit_link }}
+  </h3>
+  <div id="a{{ node.id }}" class="usa-accordion__content" hidden>
+    {{ content.body|field_value }}
+  </div>
+</div>

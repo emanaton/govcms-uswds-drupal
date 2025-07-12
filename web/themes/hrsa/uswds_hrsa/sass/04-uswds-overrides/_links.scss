@@ -1,0 +1,37 @@
+//Link style on a dark background
+a.usa-link--on-dark-background {
+  @include u-text("white");
+
+  &:hover,
+  &:active,
+  &:visited {
+    @include u-text("white");
+  }
+
+  &.usa-link--alt {
+    @include u-text("accent-warm-light");
+
+    .separated-last-word {
+      @include u-text("accent-warm-light");
+    }
+
+    &:hover,
+    &:active,
+    &:visited {
+      @include u-text("accent-warm-light");
+    }
+  }
+}
+
+//Paragraph on USWDS dark background or primary background should be white.
+.usa-dark-background,
+[class~="bg-primary"] {
+  p {
+    @include u-text("white");
+  }
+}
+
+//Override USWDS link on dark background
+.usa-dark-background {
+  @extend .usa-link--on-dark-background;
+}

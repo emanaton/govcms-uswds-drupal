@@ -1,0 +1,10 @@
+.search-results {
+  @include u-margin(0);
+  @include u-padding(0);
+  > li {
+    @include u-margin-bottom(5);
+  }
+  .search-result__snippet-info {
+    @include u-margin-top(1);
+  }
+}

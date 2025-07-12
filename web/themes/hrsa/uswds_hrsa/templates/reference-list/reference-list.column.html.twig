@@ -1,0 +1,7 @@
+{% if column_count > 0 %}
+  <div class="resource-list--header">
+    <div class="layout-grid--{{ column_count }}-col{% if button_col %} layout-grid--button-col{% endif %}">
+      {{ columns }}
+    </div>
+  </div>
+{% endif %}

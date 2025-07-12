@@ -1,0 +1,125 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_hero.field_background_clip
+    - field.field.paragraph.hrsa_hero.field_highlighted_text
+    - field.field.paragraph.hrsa_hero.field_hrsa_callout_button
+    - field.field.paragraph.hrsa_hero.field_hrsa_callout_buttons
+    - field.field.paragraph.hrsa_hero.field_hrsa_callout_content
+    - field.field.paragraph.hrsa_hero.field_hrsa_callout_text
+    - field.field.paragraph.hrsa_hero.field_hrsa_callout_title
+    - field.field.paragraph.hrsa_hero.field_hrsa_hero_background_image
+    - field.field.paragraph.hrsa_hero.field_hrsa_hero_callout_link
+    - field.field.paragraph.hrsa_hero.field_hrsa_limit_lines
+    - field.field.paragraph.hrsa_hero.field_hrsa_limit_lines_label_con
+    - field.field.paragraph.hrsa_hero.field_hrsa_limit_lines_label_exp
+    - field.field.paragraph.hrsa_hero.field_hrsa_wide_hero
+    - paragraphs.paragraphs_type.hrsa_hero
+  module:
+    - entity_reference_revisions
+    - fences
+    - image
+    - link
+    - text
+id: paragraph.hrsa_hero.default
+targetEntityType: paragraph
+bundle: hrsa_hero
+mode: default
+content:
+  field_background_clip:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_highlighted_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_hrsa_callout_button:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_hrsa_callout_buttons:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_hrsa_callout_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: none
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: none
+        fences_field_item_classes: ''
+        fences_label_tag: none
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_hrsa_callout_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_hrsa_hero_background_image:
+    type: image_url
+    label: hidden
+    settings:
+      image_style: hero_2000x400
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_hrsa_wide_hero:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+hidden:
+  field_hrsa_callout_text: true
+  field_hrsa_hero_callout_link: true
+  field_hrsa_limit_lines: true
+  field_hrsa_limit_lines_label_con: true
+  field_hrsa_limit_lines_label_exp: true
+  search_api_excerpt: true

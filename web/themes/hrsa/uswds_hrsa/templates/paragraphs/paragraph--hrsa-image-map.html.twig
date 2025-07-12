@@ -1,0 +1,32 @@
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    'hrsa-image-map-wrapper'
+  ]
+%}
+
+{% block paragraph %}
+  <div{{ attributes.addClass(classes) }} map_id="{{ map_id }}">
+    {% block content %}
+      <div class="image_map_prefix">{{ content.field_hrsa_image_map_prefix }}</div>
+      <section class="hrsa-graphic__wrapper" id="js-wrapper">
+        {{ svg|raw }}
+      </section>
+      <div id="js-content-map">{# popup content #}</div>
+      <div class="harsa-content-list__item-content margin-bottom-4">
+        {# gets elements from Image map #}
+        <div class="usa-accordion-hrsa">
+          {% for map in map_elements %}
+            <h2 class="usa-accordion__heading">
+             <button type="button" class="usa-accordion__button" aria-expanded="false" aria-controls="{{ map.id|raw }}">{{ map.title }}<span class="toggle-icon">+</span></button>
+            </h2>
+            <div id="{{ map.id|raw }}" class="usa-accordion__content" aria-hidden="true">{{ map.popup|raw }}</div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="image_map_suffix">{{ content.field_hrsa_image_map_suffix }}</div>
+    {% endblock %}
+  </div>
+{% endblock paragraph %}

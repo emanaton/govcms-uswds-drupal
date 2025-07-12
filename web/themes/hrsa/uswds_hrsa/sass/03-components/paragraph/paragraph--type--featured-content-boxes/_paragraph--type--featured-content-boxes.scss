@@ -1,0 +1,111 @@
+.paragraph--type--featured-content-boxes {
+  @include hrsa-highlight-content();
+
+  > .paragraph__title {
+    @include u-padding-bottom(2);
+    + * {
+      margin-top: 0;
+    }
+  }
+  &.boxes-2x1 .grid-row div:first-child {
+    flex-grow: 2;
+  }
+
+  &.boxes-1x2 .grid-row div:last-child {
+    flex-grow: 2;
+  }
+
+  &.boxes-3x1 .grid-row div:first-child {
+    flex-grow: 3;
+  }
+
+  &.boxes-1x3 .grid-row div:last-child {
+    flex-grow: 3;
+  }
+  &.has-bg-color {
+    .featured-content-box__grid-container {
+      .path-frontpage & {
+        @extend .grid-container;
+      }
+    }
+    // if there's a bg color, add some padding around title
+    >.paragraph__title {
+      @include u-padding-x(4);
+      @include u-padding-top(2);
+    }
+    .paragraph--type--featured-content-box {
+      // if there's a bg color, add some padding around text content in internal box paragraphs
+      .paragraph__text-content {
+        @include u-padding(4);
+      }
+    }
+    .grid-row {
+      // if there's a bg color and two internal box paragraphs, remove the extra padding b/t them when boxes are side-by-side
+      *:first-child:not(:last-child) {
+        @include at-media('tablet') {
+          .paragraph--type--featured-content-box {
+            .paragraph__text-content {
+              @include u-padding-right(0);
+            }
+          }
+        }
+      }
+      *:last-child:not(:first-child) {
+        @include at-media('tablet') {
+          .paragraph--type--featured-content-box {
+            .paragraph__text-content {
+              @include u-padding-left(0);
+            }
+          }
+        }
+      }
+    }
+    .path-frontpage .main-content--no-sidebars .grid-container & {
+      margin-left: -#{units(2)};
+      margin-right: -#{units(2)};
+      @include at-media('desktop') {
+        margin-left: calc( (100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2 );
+        margin-right: calc( (100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2 );
+      }
+      @include breakpoint(1800px) {
+        margin-left: -40%;
+        margin-right: -40%;
+      }
+    }
+  }
+  // if one of the items is an image, verically center any text content
+  &.has-image {
+    .paragraph--type--featured-content-box {
+      @include at-media('tablet') {
+        align-items: center;
+        display: flex;
+        height: 100%;
+      }
+      .paragraph__text-content {}
+    }
+  }
+  // if there's a bg color and a overall title, remove some padding between title and boxes that contain text
+  &.has-bg-color.has-title {
+    .paragraph--type--featured-content-box {
+      .paragraph__text-content {
+        @include u-padding-top(0);
+      }
+    }
+  }
+  // add some top margin to text or featured box paragraphs that follow this paragraph
+  + .paragraph--type--uswds-text,
+  + .paragraph--type--featured-content-boxes,
+  + .paragraph--type--hrsa-body {
+    @include u-margin-top(4);
+  }
+}
+
+.path-frontpage {
+  .main-content--no-sidebars .grid-container {
+    .paragraph--type--featured-content-boxes {
+      &.has-bg-color {
+        @include hrsa-main-content-wide-bleed();
+      }
+    }
+  }
+}

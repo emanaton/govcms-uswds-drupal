@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background_clip
+    - paragraphs.paragraphs_type.hrsa_hero
+id: paragraph.hrsa_hero.field_background_clip
+field_name: field_background_clip
+entity_type: paragraph
+bundle: hrsa_hero
+label: 'Apply a background-clip'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

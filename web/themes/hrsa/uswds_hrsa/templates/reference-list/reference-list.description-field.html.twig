@@ -1,0 +1,10 @@
+{% if fld|field_value %}
+  {% set item_attribute = create_attribute() %}
+  {% set item_attribute = item_attribute.addClass(cls) %}
+  <div{{ item_attribute.addClass('resource-list--description') }}>
+    {% if lbl is not null and lbl is not empty %}
+      <span class="resource-list--description--label">{{ lbl|t }}</span>
+    {% endif %}
+    {{ fld|field_value }}
+  </div>
+{% endif %}

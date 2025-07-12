@@ -1,0 +1,77 @@
+.paragraph--type--hrsa-views-reference {
+  @include u-padding-bottom(8);
+  @include u-padding-top(4);
+
+  .views-element-container {
+
+    //apply the margin to all the columns under views reference paragarph
+    .view__content .grid-row {
+      &>div[class^='tablet\:grid-col'] {
+        @include u-margin-bottom(5);
+
+        &:last-child {
+          margin-bottom: 0;
+
+          @include at-media('tablet') {
+            margin-bottom: initial;
+          }
+        }
+      }
+
+      &>.tablet\:grid-col-6 {
+        @include at-media('tablet') {
+          &:nth-child(-n + 2) {
+            @include u-margin-bottom(5);
+          }
+
+          &:nth-last-child(-n + 2) {
+            margin-bottom: 0;
+          }
+        }
+      }
+
+      &>.tablet\:grid-col-4 {
+        @include at-media('tablet') {
+          &:nth-child(-n + 3) {
+            @include u-margin-bottom(5);
+          }
+
+          &:nth-last-child(-n + 3) {
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+.main-content--no-sidebars>.grid-container {
+  .paragraph--type--hrsa-views-reference {
+    @extend .usa-section;
+  }
+}
+
+main:not(.main-content--no-sidebars)>.grid-container .grid-row>.tablet\:grid-col-9 {
+  .paragraph--type--hrsa-views-reference {
+    .grid-container {
+      padding-left: 0px;
+      padding-right: 0px;
+    }
+  }
+}
+
+.paragraph--type--hrsa-views-reference--hrsa-explore {
+  @include u-bg('blue-warm-5v');
+
+  .usa-card__media {
+    @include u-bg('accent-warm-lighter');
+  }
+}
+
+.paragraph--type--hrsa-views-reference--hrsa-custom-promoted-blocks {
+  @include hrsa-highlight-content();
+
+  .usa-card__media {
+    @include u-bg('accent-warm-lighter');
+  }
+}

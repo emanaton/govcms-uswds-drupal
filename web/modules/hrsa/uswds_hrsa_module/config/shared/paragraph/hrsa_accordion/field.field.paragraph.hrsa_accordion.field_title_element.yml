@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title_element
+    - paragraphs.paragraphs_type.hrsa_accordion
+  module:
+    - options
+id: paragraph.hrsa_accordion.field_title_element
+field_name: field_title_element
+entity_type: paragraph
+bundle: hrsa_accordion
+label: 'Title Element'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: div
+default_value_callback: ''
+settings: {  }
+field_type: list_string

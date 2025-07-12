@@ -1,0 +1,44 @@
+uuid: 69f057f6-993a-4302-ae4b-96360b2177da
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.hrsa_icon
+    - field.field.media.image.field_media_image
+    - image.style.icon_image
+    - media.type.image
+  module:
+    - fences
+    - image
+_core:
+  default_config_hash: l2wWSNlG58fdGf5ObBwddZxCh5Sk0oFTwH7CLWeG-9M
+id: media.image.hrsa_icon
+targetEntityType: media
+bundle: image
+mode: hrsa_icon
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: icon_image
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+hidden:
+  created: true
+  langcode: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

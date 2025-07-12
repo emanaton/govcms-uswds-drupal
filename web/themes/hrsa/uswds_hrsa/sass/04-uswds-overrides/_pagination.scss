@@ -1,0 +1,10 @@
+.usa-pagination .usa-current {
+  @include u-bg('primary');
+  &:hover, &:focus {
+    @include u-bg('primary');
+  }
+}
+
+.usa-pagination__list {
+  align-items: normal;
+}

@@ -1,0 +1,23 @@
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    'usa-section',
+    'usa-section--dark',
+    'usa-graphic-list'
+  ]
+%}
+<div{{ attributes.addClass(classes) }}>
+  {% for row in content.field_hrsa_media_blocks|field_value|batch(2) %}
+    <div class="paragraph__row">
+      <div class="grid-container">
+        <div class="grid-row grid-gap">
+          {% for entry in row %}
+            {{ entry }}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>

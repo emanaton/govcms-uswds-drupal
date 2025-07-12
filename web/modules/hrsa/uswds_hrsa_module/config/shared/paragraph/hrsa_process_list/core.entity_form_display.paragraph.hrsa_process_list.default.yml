@@ -1,0 +1,82 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_process_list.field_hrsa_paragraphs
+    - field.field.paragraph.hrsa_process_list.field_hrsa_text
+    - field.field.paragraph.hrsa_process_list.field_hrsa_title
+    - field.field.paragraph.hrsa_process_list.field_multiselectable
+    - field.field.paragraph.hrsa_process_list.field_numbering_style
+    - field.field.paragraph.hrsa_process_list.field_process_list_images
+    - field.field.paragraph.hrsa_process_list.field_title_element
+    - paragraphs.paragraphs_type.hrsa_process_list
+  module:
+    - paragraphs
+    - text
+id: paragraph.hrsa_process_list.default
+targetEntityType: paragraph
+bundle: hrsa_process_list
+mode: default
+content:
+  field_hrsa_paragraphs:
+    type: entity_reference_paragraphs
+    weight: 6
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: closed
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: hrsa_accordion_item
+    third_party_settings: {  }
+  field_hrsa_text:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_hrsa_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_multiselectable:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_numbering_style:
+    type: options_select
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_process_list_images:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_title_element:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

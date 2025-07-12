@@ -1,0 +1,23 @@
+{% set tags_wrapper_attribute = create_attribute() %}
+{% if 'left' == tagside %}
+  {% set tags_wrapper_attribute = tags_wrapper_attribute.addClass('resource-list-ltags') %}
+{% else %}
+  {% set tags_wrapper_attribute = tags_wrapper_attribute.addClass('resource-list-rtags') %}
+{% endif %}
+{##
+ # The tags variable, if provided, is an array of associative arrays, each with
+ # a required "label" key and an optional "cls" key. These tags are added to the
+ # top-right corner of the row listing.
+#}
+{% if tags and tags|length > 0 %}
+  <div{{ tags_wrapper_attribute }}>
+    {% for key, tag in tags %}
+      {% set item_attribute = create_attribute() %}
+      {% set item_attribute = item_attribute.addClass('usa-tag') %}
+      {% if tag.cls %}
+        {% set item_attribute = item_attribute.addClass(tag.cls) %}
+      {% endif %}
+      <span {{ item_attribute }}>{{ tag.lbl|t }}</span>
+    {% endfor %}
+  </div>
+{% endif %}

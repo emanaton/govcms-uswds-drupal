@@ -1,0 +1,23 @@
+{% set columns = "" %}
+{% set column_count = 0 %}
+{% for i in 1..20 %}
+  {% if _context['c' ~ i] is defined and _context['c' ~ i]|trim is not empty%}
+    {% if 'reference-list--header--full' in _context['c' ~ i] %}
+      {% include '@uswds_hrsa/templates/reference-list/reference-list.column.html.twig' %}
+      {% set columns = "" %}
+      {% set column_count = 0 %}
+      {{ _context['c' ~ i] }}
+    {% else %}
+      {% set column_count = column_count + 1 %}
+      {% set item_attribute = create_attribute() %}
+      {% set item_attribute = item_attribute.addClass('resource-list--header--container') %}
+      {% if 'resource-list--buttons' in _context['c' ~ i] %}
+        {% set item_attribute = item_attribute.addClass('layout-grid--button-col') %}
+      {% endif %}
+      {% set columns %}
+        {{ columns }}<div{{ item_attribute }}>{{ _context['c' ~ i] }}</div>
+      {% endset %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+{% include '@uswds_hrsa/templates/reference-list/reference-list.column.html.twig' %}

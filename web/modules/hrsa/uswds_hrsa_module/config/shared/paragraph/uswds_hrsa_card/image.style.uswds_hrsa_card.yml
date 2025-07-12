@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies: {  }
+name: uswds_hrsa_card
+label: 'USWDS HRSA Card (960×562)'
+effects:
+  60064ef6-56de-45e7-b19b-b85f2515095e:
+    uuid: 60064ef6-56de-45e7-b19b-b85f2515095e
+    id: image_scale
+    weight: 1
+    data:
+      width: 960
+      height: 562
+      upscale: false

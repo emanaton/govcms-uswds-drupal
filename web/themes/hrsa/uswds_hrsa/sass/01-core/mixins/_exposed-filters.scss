@@ -1,0 +1,77 @@
+@mixin exposed-filter($hide-labels: true) {
+  .view__filters {
+    @include u-bg('primary-lighter');
+    padding: units(1.5) units(3) units(4);
+
+    form {
+      max-width: 100%;
+    }
+
+    @if $hide-labels {
+      label {
+        @include visually-hidden;
+      }
+    }
+
+    h2 {
+      @include typeset-h3;
+      @include u-color(secondary);
+    }
+
+    h2 {
+      margin-top: units(3);
+      width: 100%;
+    }
+
+    .form--inline {
+      display: flex;
+      width: 100%;
+      align-items: flex-end;
+      flex-wrap: wrap;
+
+      @include at-media(tablet) {
+        display: flex;
+
+        .form-item {
+          flex: 1;
+          margin-left: units(2);
+          margin-top: units(2);
+
+          &:first-of-type {
+            margin-left: 0;
+          }
+        }
+      }
+
+      .form-actions {
+        margin-left: units(2);
+        margin-top: units(2);
+        text-align: right;
+
+        @include at-media-max(tablet) {
+          margin-left: 0;
+          display: inline-block;
+          width: 100%;
+          text-align: left;
+        }
+      }
+
+      .button {
+        height: 2.5rem;
+        margin: 0;
+        padding: 0.75rem 1.25rem;
+        width: fit-content;
+
+        &[data-drupal-selector="edit-reset"] {
+          @include button-unstyled();
+          margin-left: 1em;
+        }
+      }
+
+      .usa-label {
+        @include u-text('normal');
+        @include u-font('body', 'xs');
+      }
+    }
+  }
+}

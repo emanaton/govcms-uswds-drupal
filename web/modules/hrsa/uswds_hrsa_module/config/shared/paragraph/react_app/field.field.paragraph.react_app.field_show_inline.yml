@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_show_inline
+    - paragraphs.paragraphs_type.react_app
+id: paragraph.react_app.field_show_inline
+field_name: field_show_inline
+entity_type: paragraph
+bundle: react_app
+label: 'Show Inline'
+description: "If unchecked, then the react app container will fill the line it's on, breaking off content before and after."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

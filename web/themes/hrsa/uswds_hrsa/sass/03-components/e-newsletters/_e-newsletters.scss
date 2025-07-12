@@ -1,0 +1,58 @@
+.govdelivery-form {
+  @include u-bg('blue-warm-5');
+  @include u-margin-bottom(5);
+  @include u-padding(4);
+
+  .field {
+    @include u-margin-bottom(0);
+  }
+
+  fieldset {
+    @include u-border(0);
+    @include u-padding(0);
+
+    .email-form {
+      @include u-flex('align-end');
+
+      input[type=email] {
+        @include u-font('body', '2xs');
+        @include u-width('full');
+        @include u-border(1px, 'base');
+        @include u-radius('md');
+        background-image: none;
+        @include u-color('gray-warm-60');
+        @include u-height(4);
+        @include u-padding(1);
+      }
+
+      .usa-button {
+        padding-top: 3px;
+        padding-bottom: 3px;
+        @include u-padding-x(2);
+        @include u-minh(4);
+        @include u-line-height('body', 4);
+        @include u-width('full');
+
+        @include at-media-max('desktop-lg') {
+          @include u-margin-top(2);
+        }
+      }
+
+      .usa-label {
+        @include u-font('body', '3xs');
+        @include u-text('normal');
+        @include u-margin-top(2);
+      }
+    }
+  }
+
+  &__header {
+    @include u-font('body', 'md');
+    @include u-text('bold', 'primary');
+    @include u-margin-top(2);
+  }
+}
+
+.paragraph--type--uswds-hrsa-grid-columns>.usa-card-group .usa-card:has(.paragraph.paragraph--type--hrsa-email-signup-form) {
+  @include u-margin-bottom(0);
+}

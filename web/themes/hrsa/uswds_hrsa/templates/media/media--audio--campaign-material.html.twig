@@ -1,0 +1,32 @@
+{#
+/**
+ * @file
+ * Theme override to display a media item.
+ *
+ * Available variables:
+ * - name: Name of the media.
+ * - content: Media content.
+ *
+ * @see template_preprocess_media()
+ *
+ * @ingroup themeable
+ */
+#}
+{%
+  set classes = [
+    'media',
+    'media--type-' ~ media.bundle()|clean_class,
+    not media.isPublished() ? 'media--unpublished',
+    view_mode ? 'media--view-mode-' ~ view_mode|clean_class,
+  ]
+%}
+<article{{ attributes.addClass(classes) }}>
+  {{ title_suffix.contextual_links }}
+  {% if content.field_media_file|field_value is not empty %}
+    <div><a href="{{ content.field_media_file|field_value }}">{{ name }}</a> ({{ content.field_hrsa_media_mime_type|field_value}}, {{ content.field_hrsa_media_file_size|field_value.0['#markup']|format_bytes }})</div>
+  {% endif %}
+  {% if content.field_hrsa_media_transcript|field_value is not empty %}
+    <div><a href="{{ content.field_hrsa_media_transcript|field_value }}">{{ name }} - Transcript</a></div>
+  {% endif %}
+</article>
+

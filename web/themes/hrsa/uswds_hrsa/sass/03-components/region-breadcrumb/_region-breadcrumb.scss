@@ -1,0 +1,31 @@
+.region-breadcrumb {
+  @include at-media("tablet") {
+    @include u-display("flex");
+    @include u-flex("justify");
+  }
+
+  &:has(.block--id-hrsa-translated-nodes:first-child) {
+    @include at-media("tablet") {
+      @include u-flex("justify-end");
+    }
+    .block--id-hrsa-translated-nodes {
+      @include u-margin-bottom(2);
+    }
+  }
+
+  .block--id-hrsa-translated-nodes {
+    @include u-text("right");
+
+    @include at-media-max("tablet") {
+      @include u-margin(0);
+      @include u-top("neg-1");
+    }
+
+    .hrsa-trans-button {
+      @include u-padding-y("05");
+      @include u-font-size("body", "2xs");
+      @include u-margin-right(0);
+      @include u-width("auto");
+    }
+  }
+}

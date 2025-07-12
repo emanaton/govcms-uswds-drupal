@@ -1,0 +1,42 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.book.field_book_custom_toc
+    - field.field.node.book.field_book_custom_toc_content
+    - field.field.node.book.field_hrsa_book_printable_pdf
+    - field.field.node.book.field_hrsa_date_last_reviewed
+    - field.field.node.book.field_hrsa_hero
+    - field.field.node.book.field_hrsa_menu_options
+    - field.field.node.book.field_hrsa_meta_description
+    - field.field.node.book.field_hrsa_row_content
+    - field.field.node.book.field_hrsa_translated_nodes
+    - node.type.book
+  module:
+    - paragraphs
+    - user
+id: node.book.teaser
+targetEntityType: node
+bundle: book
+mode: teaser
+content:
+  field_hrsa_row_content:
+    type: paragraph_summary
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  content_moderation_control: true
+  field_book_custom_toc: true
+  field_book_custom_toc_content: true
+  field_hrsa_book_printable_pdf: true
+  field_hrsa_date_last_reviewed: true
+  field_hrsa_hero: true
+  field_hrsa_menu_options: true
+  field_hrsa_meta_description: true
+  field_hrsa_translated_nodes: true
+  links: true
+  search_api_excerpt: true

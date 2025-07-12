@@ -1,0 +1,8 @@
+//overriding uswds background color for a tag
+.usa-tag {
+  background-color: color('accent-cool');
+
+  &--secondary {
+    @include u-bg('secondary-dark');
+  }
+}

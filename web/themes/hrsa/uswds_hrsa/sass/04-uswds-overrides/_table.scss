@@ -1,0 +1,66 @@
+table,
+.usa-table {
+  thead {
+    th {
+      @include u-bg('base-lighter');
+      @include u-border('base-light');
+      @include u-text('primary');
+    }
+  }
+
+  td,
+  th {
+    @include u-border('base-light');
+    vertical-align: top;
+  }
+
+  tfoot {
+
+    td,
+    th {
+      font-weight: font-weight('bold');
+    }
+  }
+
+  tbody {
+    th {
+      @include u-text('base-darkest');
+      background-color: white;
+      font-weight: font-weight('bold');
+    }
+  }
+
+  &.is-data-aligned-right {
+    tbody {
+      td {
+        @include u-font-family(mono);
+        text-align: right;
+      }
+    }
+  }
+
+  &.banded,
+  &.usa-table--striped {
+    tbody tr:nth-child(even) {
+
+      td,
+      th {
+        @include u-bg('primary-lighter');
+      }
+    }
+
+    tbody tr:nth-child(odd) {
+
+      td,
+      th {
+        @include u-bg('white');
+      }
+    }
+  }
+}
+
+.usa-table-container--scrollable.usa-table-container--scrollable {
+  td {
+    white-space: normal;
+  }
+}

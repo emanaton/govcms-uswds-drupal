@@ -1,0 +1,15 @@
+uuid: 559587c6-100c-4117-a7a1-7c68c364038f
+langcode: en
+status: true
+dependencies: {  }
+name: icon_image
+label: 'Icon image (100w)'
+effects:
+  78882ad7-becc-4cc3-9ab9-2d0bc11a3b55:
+    uuid: 78882ad7-becc-4cc3-9ab9-2d0bc11a3b55
+    id: image_scale
+    weight: 1
+    data:
+      width: 100
+      height: null
+      upscale: false

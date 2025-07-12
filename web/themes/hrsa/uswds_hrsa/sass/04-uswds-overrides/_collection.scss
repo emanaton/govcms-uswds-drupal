@@ -1,0 +1,36 @@
+.usa-collection {
+  .usa-collection__item {
+    @include u-border-top(0);
+
+    &:first-child {
+      @include u-padding-top(0);
+      @include u-margin-top(0);
+    }
+  }
+  .usa-collection__meta-item {
+    @include u-font("body", "2xs");
+    @include u-display("inline-block");
+    @include u-margin-top(0);
+
+    &.usa-tag {
+      text-transform: capitalize;
+    }
+
+    .field {
+      @include u-margin-bottom(0);
+    }
+  }
+  .usa-collection__heading {
+    @include h4;
+    @include u-margin-bottom(1);
+    a {
+      @include u-text('no-underline');
+      &:hover {
+        @include u-text('underline');
+      }
+    }
+  }
+  .usa-collection__description {
+    @include u-margin-top(0);
+  }
+}

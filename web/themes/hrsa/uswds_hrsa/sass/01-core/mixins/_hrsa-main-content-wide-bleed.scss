@@ -1,0 +1,33 @@
+// pulls an element's margins outside of .grid-container
+// default screen width is 1024px. If passing 1400px, the style will be updated.
+@mixin hrsa-main-content-wide-bleed($max-screen: $max-width-1024) {
+  //The direct children of this mixin should be extended "grid-container" class.
+  //See the hero section on WWW.
+  @if $max-screen==1400px {
+    @include u-position("relative");
+    width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    @include u-padding-left(0);
+    @include u-padding-right(0);
+
+  }
+  @else {
+    .main-content--no-sidebars .grid-container & {
+      margin-left: -#{units(2)};
+      margin-right: -#{units(2)};
+
+      @include at-media("desktop") {
+        margin-left: calc((100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2);
+        margin-right: calc((100vw - (#{units($theme-grid-container-max-width)} - #{units(6)})) / -2);
+      }
+
+      @include breakpoint(1800px) {
+        margin-left: -40%;
+        margin-right: -40%;
+      }
+    }
+  }
+}

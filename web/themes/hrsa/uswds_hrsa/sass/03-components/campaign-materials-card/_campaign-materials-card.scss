@@ -1,0 +1,63 @@
+.campaign-materials-card {
+  @include u-padding-x(3);
+  @include u-padding-y(2);
+  box-shadow: 0 2px 11px 0 rgba(0,0,0,0.29);
+  display: block;
+  text-decoration: none;
+  transition: 0.2s linear box-shadow;
+  &:hover, &:focus {
+    box-shadow: 0 2px 11px 0 rgba(0,0,0,0.59);
+  }
+}
+
+.campaign-materials-card__inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.campaign-materials-card__meta {
+  @include u-color('accent-warm');
+  @include u-font('sans', 2);
+  @include u-margin-bottom(1);
+  @include u-text('bold');
+  text-transform: uppercase;
+}
+
+.campaign-materials-card__image {
+  @include u-margin-bottom(2);
+  flex-shrink: 0; // needed for IE11
+  line-height: 0;
+}
+
+.campaign-materials-card__title {
+  @include u-color('secondary-dark');
+  @include u-font('sans', 8);
+  @include u-line-height('sans', 3);
+  @include u-margin-bottom(1);
+  @include u-text('bold');
+  .campaign-materials-card:hover &,
+  .campaign-materials-card:focus & {
+    text-decoration: underline;
+  }
+
+}
+
+.campaign-materials-card__description {
+  @include u-color('ink');
+  @include u-font('sans', 5);
+}
+
+.campaign-materials-card__footer {
+  @include u-padding-top(2);
+  margin-top: auto;
+  .campaign-materials-card__button {
+    @include u-font('sans', 4);
+    padding: units('105') units(2);
+    width: 100% !important;
+    .campaign-materials-card:hover &,
+    .campaign-materials-card:focus & {
+      @include u-bg('accent-warm-dark');
+    }
+  }
+}

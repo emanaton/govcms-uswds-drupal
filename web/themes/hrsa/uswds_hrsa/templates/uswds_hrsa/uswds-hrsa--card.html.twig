@@ -1,0 +1,19 @@
+<div class="usa-card__container">
+	<div class="usa-card__header">
+		<h3 class="usa-card__heading">
+			<a href="{{ url }}">{{ title }}</a>
+		</h3>
+	</div>
+	{% if image|field_value is not empty %}
+		<div class="usa-card__media">
+			<div class="usa-card__img">
+				<a href="{{ url }}">{{ image|field_value }}</a>
+			</div>
+		</div>
+	{% endif %}
+	{% if description|field_value is not empty %}
+		<div class="usa-card__body">
+			{{ description|field_value }}
+		</div>
+	{% endif %}
+</div>

@@ -1,0 +1,12 @@
+{
+  "name" : "hrsa/uswds_hrsa_module",
+  "description" : "Support module for the USWDS HRSA shared theme.",
+  "type" : "drupal-custom-module",
+  "license" : "GPL-2.0+",
+  "version": "2.75",
+  "require": {
+    "drupal/core": "^9.0 || ^10.0",
+    "drupal/views_data_export" : "^1"
+  },
+  "minimum-stability": "stable"
+}

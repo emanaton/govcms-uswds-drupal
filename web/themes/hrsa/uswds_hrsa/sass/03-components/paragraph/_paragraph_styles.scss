@@ -1,0 +1,92 @@
+.paragraph-style-- {
+  &style-- {
+    &promoted-block {
+      @include hrsa-highlight-content();
+
+      .usa-card__media {
+        @include u-bg("accent-warm-lighter");
+      }
+    }
+  }
+
+  &size-- {
+    &full-width {
+      @include hrsa-main-content-wide-bleed($max-width-1400);
+    }
+
+    &fluid-width {
+      position: relative;
+      width: initial;
+      left: initial;
+      right: initial;
+      padding-left: initial;
+      padding-right: initial;
+      margin: 0;
+    }
+  }
+
+  &container-- {
+    &x-padding-small {
+      .grid-container {
+        @include u-padding-x(2);
+      }
+    }
+    &x-padding-none {
+      .grid-container {
+        @include u-padding-x(0);
+      }
+    }
+    &y-padding-none {
+      @include u-padding-y(0, !important);
+    }
+    &list-condensed {
+      .usa-collection--condensed {
+        .usa-collection__item {
+          @include u-margin-bottom(3);
+          @include u-padding-bottom(0);
+        }
+      }
+    }
+  }
+
+  &background-- {
+    &hero {
+      background-position: center;
+      background-size: cover;
+    }
+
+    &yellow {
+      @include u-bg("accent-warm-lighter");
+    }
+
+    &blue {
+      @include u-bg("blue-warm-5v");
+    }
+
+    &blue-gradient {
+      background: $blue-gradient-bg;
+    }
+
+    &yellow-gradient {
+      background: $yellow-gradient-bg;
+    }
+
+    &dark-yellow-gradient {
+      background: $drak-yellow-gradient-bg;
+    }
+
+    &green-yellow-gradient {
+      background: $green-yellow-gradient-bg;
+    }
+
+    &gray {
+      @include u-bg("base-lighter");
+    }
+    &blue-wave-image {
+      background-image: url(/themes/hrsa/uswds_hrsa/images/background-images/blue-wave-background-4000x2500-60q.jpg);
+      background-position: center center;
+      background-size: cover;
+      background-repeat: repeat-y;
+    }
+  }
+}

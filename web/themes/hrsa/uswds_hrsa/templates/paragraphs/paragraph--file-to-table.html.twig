@@ -1,0 +1,71 @@
+{% set header_markup %}
+  <thead>
+  <tr>
+    {% for header in json_headers %}
+      <th>{{ header }}</th>
+    {% endfor %}
+  </tr>
+  </thead>
+{% endset %}
+
+{% if json_data %}
+  {% if alpha_jumplinks %}
+    <div class="alpha-jump-links" id="table-top"><span>Jump to: </span>
+      {% for jumplink_target in jumplink_targets %}
+        <a href="#{{ jumplink_target }}" class="usa-button">{{ jumplink_target == "num" ? "#" : jumplink_target }}</a>
+      {% endfor %}
+    </div>
+  {% endif %}
+  <table class="file-to-table">
+    {% if alpha_group_headers %}
+      {#  This empty thead is inserted to prevent some browsers from elevating the first <thead> output to the top (above the group header)  #}
+      <thead></thead>
+    {% else %}
+      {{ header_markup }}
+      <tbody>
+    {% endif %}
+    {% for i,items in json_data %}
+      {% set jump_attribute = create_attribute() %}
+
+      {% if items._group_header is defined %}
+        {% if alpha_group_headers %}
+          {% if i > 0 %}</tbody>{% endif %}
+          <tbody>
+            <tr>
+              {% set item_attribute = create_attribute() %}
+              {% set item_attribute = item_attribute.addClass('table-group-header') %}
+              {% set item_attribute = item_attribute.setAttribute('colspan', table_column_count) %}
+              {% if not i %}
+                {% set item_attribute = item_attribute.addClass('table-group-first-header') %}
+              {% endif %}
+              <td{{ item_attribute }}">
+                {% set item_attribute = create_attribute() %}
+                {% if alpha_jumplinks %}
+                  {% set item_attribute = item_attribute.setAttribute('id', items._group_header) %}
+                {% endif %}
+                <h2{{ item_attribute }}>{{ items._group_header == "num" ? "#" : items._group_header }}</h2>
+                <a class="to-top" href="#table-top">Return to top</a>
+              </td>
+            </tr>
+          </tbody>
+
+          {{ header_markup }}
+
+          <tbody>
+        {% elseif alpha_jumplinks %}
+          {% set jump_attribute = jump_attribute.setAttribute('id', items._group_header) %}
+        {% endif %}
+
+        {% set items = items | filter((v, k) => k != '_group_header') %}
+
+      {% endif %}
+        <tr>
+        {% for j,item in items %}
+          <td{{ jump_attribute }}>{{ item }}</td>
+          {% set jump_attribute = create_attribute() %}
+        {% endfor %}
+        </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+{% endif %}

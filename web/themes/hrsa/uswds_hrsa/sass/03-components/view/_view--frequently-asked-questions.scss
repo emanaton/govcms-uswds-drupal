@@ -1,0 +1,22 @@
+.view--frequently-asked-questions {
+  .view__filters {
+    .form-item select {
+      min-width: 200px;
+    }
+    .views-exposed-form {
+      max-width: 100%;
+      .form--inline {
+        .form-item {
+          @include u-margin-right(1);
+          display: inline-block;
+        }
+        .form-actions {
+          display: inline-block;
+        }
+      }
+    }
+  }
+  .view__more {
+    text-align: right;
+  }
+}

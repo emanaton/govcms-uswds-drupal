@@ -1,0 +1,29 @@
+@use "sass:math";
+
+.call-to-action {
+  @include u-bg('accent-warm-lighter');
+  @include main-content-wide-bleed();
+}
+
+.call-to-action__content {
+  @include at-media('tablet-lg') {
+    align-items: center;
+    display: flex;
+  }
+}
+
+.call-to-action__text {
+  @include at-media('tablet-lg') {
+    flex-basis: percentage(math.div(1, 2));
+    flex-grow: 1;
+  }
+}
+
+.call-to-action__image {
+  display: none;
+  line-height: 0;
+  @include at-media('tablet-lg') {
+    display: block;
+    flex-basis: percentage(math.div(1, 2));
+  }
+}

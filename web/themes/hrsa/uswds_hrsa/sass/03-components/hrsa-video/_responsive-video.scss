@@ -1,0 +1,20 @@
+.video-embed-responsive-video {
+  @include u-position('relative');
+
+  &::after {
+    content: "";
+    @include u-display('block');
+    padding-bottom: 56.25%;
+  }
+
+  iframe {
+    @include u-position('absolute');
+    @include u-top(0);
+    @include u-right (0);
+    @include u-bottom(0);
+    @include u-left(0);
+    @include u-width('full');
+    @include u-height('full');
+    @include u-margin(0);
+  }
+}

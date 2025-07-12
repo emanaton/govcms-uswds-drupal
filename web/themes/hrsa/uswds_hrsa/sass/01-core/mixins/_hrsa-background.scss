@@ -1,0 +1,63 @@
+@mixin hrsa-circle-bg($bg-color, $size) {
+  z-index: 0;
+  @include u-position('relative');
+
+  &::before {
+    @include u-position('absolute');
+    content: '';
+    width: $size;
+    height: $size;
+    -moz-border-radius: 50%;
+    -webkit-border-radius: 50%;
+    border-radius: 50%;
+    background-color: $bg-color;
+    opacity: 0.4;
+    left: 28px;
+    @include u-top('105');
+    z-index: -1;
+  }
+}
+
+@mixin hrsa-blur-bg($size) {
+  filter: blur($size);
+  -o-filter: blur($size);
+  -ms-filter: blur($size);
+  -moz-filter: blur($size);
+  -webkit-filter: blur($size);
+}
+
+@mixin hrsa-highlight-content() {
+  &--yellow {
+    @include u-bg('accent-warm-lighter');
+  }
+
+  &--blue {
+    @include u-bg('blue-warm-5v');
+  }
+
+  &--blue-gradient {
+    background: $blue-gradient-bg;
+  }
+
+  &--yellow-gradient {
+    background: $yellow-gradient-bg;
+  }
+
+  &--dark-yellow-gradient {
+    background: $drak-yellow-gradient-bg;
+  }
+
+  &--green-yellow-gradient {
+    background: $green-yellow-gradient-bg;
+  }
+
+  &--gray {
+    @include u-bg('base-lighter');
+  }
+  &--blue-wave-image {
+    background-image: url(/themes/hrsa/uswds_hrsa/images/background-images/blue-wave-background-4000x2500-60q.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat: repeat-y;
+  }
+}

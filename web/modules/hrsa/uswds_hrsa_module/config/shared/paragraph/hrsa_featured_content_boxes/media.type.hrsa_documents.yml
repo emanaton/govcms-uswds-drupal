@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies: {  }
+id: hrsa_documents
+label: Documents
+description: 'This replaces File Entity functionality moving forward.'
+source: file
+queue_thumbnail_downloads: false
+new_revision: true
+source_configuration:
+  source_field: field_media_file
+field_map:
+  mimetype: field_mime_type
+  filesize: field_file_size

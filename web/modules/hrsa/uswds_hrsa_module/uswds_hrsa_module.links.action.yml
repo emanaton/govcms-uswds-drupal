@@ -1,0 +1,5 @@
+entity.path_alias.delete_duplicates:
+  route_name: entity.uswds_hrsa_module.delete_duplicate_alias
+  title: 'Delete duplicate aliases'
+  appears_on:
+    - entity.path_alias.collection

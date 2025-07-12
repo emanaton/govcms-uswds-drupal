@@ -1,0 +1,18 @@
+.main-content {
+  @include u-padding-top(4, !important);
+  &:focus {
+    outline: none;
+  }
+  .page-node-type-home-page & {
+    @include u-padding-top(0, !important); // override padding from usa-section on homepage
+  }
+
+  // No sidebar layout
+  &.main-content--no-sidebars .grid-container {
+    // Display a wide background color pushing past the borders of the page,
+    // as opposed to having the background color to be constrained by content width.
+    .hrsa-display-widescreen {
+      @include hrsa-main-content-wide-bleed($max-width-1400);
+    }
+  }
+}

@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_uswds_modals.field_hrsa_uswds_modals
+    - paragraphs.paragraphs_type.hrsa_uswds_modals
+  module:
+    - entity_reference_revisions
+    - fences
+id: paragraph.hrsa_uswds_modals.default
+targetEntityType: paragraph
+bundle: hrsa_uswds_modals
+mode: default
+content:
+  field_hrsa_uswds_modals:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: none
+        fences_field_classes: ''
+        fences_field_item_tag: none
+        fences_field_item_classes: ''
+        fences_label_tag: none
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

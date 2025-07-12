@@ -1,0 +1,7 @@
+{% set item_attribute = create_attribute() %}
+{% if target %}
+  {% set item_attribute = item_attribute.setAttribute('target', target) %}
+{% endif %}
+<h2{{ attr.addClass('resource-list--title') }}>
+  <a href="{{ uri }}"{{ item_attribute }}>{{ lbl|field_value }}</a>
+</h2>

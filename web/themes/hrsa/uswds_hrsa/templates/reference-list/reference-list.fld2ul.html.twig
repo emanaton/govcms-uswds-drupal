@@ -1,0 +1,7 @@
+{% set ul_attribute = create_attribute() %}
+  {% set ul_attribute = ul_attribute.addClass('resource-list-ul') %}
+<ul{{ ul_attribute }}>
+  {% for item in fld %}
+    <li>{{ item }}</li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,7 @@
+{% set item_attribute = create_attribute(react_container_props) %}
+{% set wrapper_attribute = create_attribute() %}
+{% set wrapper_attribute = wrapper_attribute.addClass(react_wrapper_classes) %}
+<div{{ wrapper_attribute }}>
+  <div{{ item_attribute }}></div>
+  <script src="{{ content.field_react_payload.0['#url'] }}"></script>
+</div>

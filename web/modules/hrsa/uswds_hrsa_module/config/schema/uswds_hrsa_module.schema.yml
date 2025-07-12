@@ -1,0 +1,7 @@
+field.field_settings.uswds_hrsa_paragrahh_style:
+  type: mapping
+  label: "Paragraph Style settings"
+  mapping:
+    available_styles:
+      type: string
+      label: "Available Styles"

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_url_trigger
+    - paragraphs.paragraphs_type.hrsa_uswds_modal
+id: paragraph.hrsa_uswds_modal.field_url_trigger
+field_name: field_url_trigger
+entity_type: paragraph
+bundle: hrsa_uswds_modal
+label: 'URL Trigger'
+description: 'Optionally enter a URL argument that can be passed in to cause this modal to open on page load. The text here can be a single value (e.g. <code>modal</code>), which will cause this item to auto-open if a matching key with any value is passed (e.g. <code>https://mchb.hrsa.gov/foo?modal=true</code> or <code>https://mchb.hrsa.gov/foo?modal=fubar</code>), or the text here can be a key and value pair separated by a pipe (e.g. <code>modal|alpha</code>), which will cause this item to auto-open if a matching key with any value is passed (e.g. in this case it would open for <code>https://mchb.hrsa.gov/foo?modal=alpha</code> but not <code>https://mchb.hrsa.gov/foo?modal=bravo</code>).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,62 @@
+{#
+/**
+ * @file
+ * Override of uswds' system/menu--sidebar_first.html.twig for a sidebar menu.
+ * The book menu requires special handling due to our desire to make all books
+ * content-editor managable (i.e. not requiring developer intervanetion to create
+ * a book).
+ */
+#}
+{% import _self as menus %}
+
+{#
+  We call a macro which calls itself to render the full tree.
+  @see http://twig.sensiolabs.org/doc/tags/macro.html
+#}
+{{ menus.menu_links(items, 0, flatten_top) }}
+
+{% macro menu_links(items, menu_level, flatten_top) %}
+  {% import _self as menus %}
+
+  {% if items %}
+    {% if menu_level == 0 %}
+      <ul class="usa-sidenav">
+    {% elseif menu_level > 1 or not flatten_top %}
+      {#
+        Don't add a UL at level 1; this causes the 0 and 1 levels to be at the
+        same ul/li level, which is what we want from the book menu, UNLESS the
+        flatten_top option is not true, in which case just show all the children
+        as expected.
+      #}
+      <ul class="usa-sidenav__sublist">
+    {% endif %}
+
+    {% for item in items %}
+      {#
+        The menu level has to be either greater than zero (in which case it's a
+        child menu) or part of the active trail (which means this menu belongs
+        to this book). The "books-menu" contains the menus for all the books,
+        but we only want the menu for the currently loaded book to be displayed
+        here. By not allowing 0 level menu items to be rendered here, the top
+        level menus of other books are not displayed, and this macro doesn't
+        recurse into itself to render those menu's children.
+      #}
+      {% if menu_level > 0 or item.in_active_trail %}
+
+        <li class="usa-sidenav__item">
+          <a href="{{ item.url }}"{% if item.in_active_trail and ( ( not flatten_top ) or menu_level > 0 ) %} class="usa-current"{% endif %}>
+            <span>{{ item.title }}</span>
+          </a>
+
+          {% if item.in_active_trail and item.below %}
+            {{ menus.menu_links(item.below, menu_level + 1, flatten_top) }}
+          {% endif %}
+
+        </li>
+      {% endif %}
+    {% endfor %}
+    {% if menu_level != 1 %}
+      </ul>
+    {% endif %}
+  {% endif %}
+{% endmacro %}

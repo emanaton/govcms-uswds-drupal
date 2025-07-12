@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_text
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.hrsa_process_list
+  module:
+    - text
+id: paragraph.hrsa_process_list.field_hrsa_text
+field_name: field_hrsa_text
+entity_type: paragraph
+bundle: hrsa_process_list
+label: Description
+description: 'Description text below the title and above the accordion items'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

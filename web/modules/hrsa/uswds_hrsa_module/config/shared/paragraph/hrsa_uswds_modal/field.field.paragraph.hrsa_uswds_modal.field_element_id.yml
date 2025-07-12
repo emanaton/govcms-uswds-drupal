@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_element_id
+    - paragraphs.paragraphs_type.hrsa_uswds_modal
+id: paragraph.hrsa_uswds_modal.field_element_id
+field_name: field_element_id
+entity_type: paragraph
+bundle: hrsa_uswds_modal
+label: ID
+description: 'This ID must contain no spaces, but can consist up upper and lower case letters, numbers, underscores, and dashes. This value will also be used as the target for the link to open this modal.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

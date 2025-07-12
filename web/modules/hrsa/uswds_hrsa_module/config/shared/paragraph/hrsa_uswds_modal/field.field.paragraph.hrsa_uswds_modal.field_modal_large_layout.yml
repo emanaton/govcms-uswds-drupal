@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_modal_large_layout
+    - paragraphs.paragraphs_type.hrsa_uswds_modal
+id: paragraph.hrsa_uswds_modal.field_modal_large_layout
+field_name: field_modal_large_layout
+entity_type: paragraph
+bundle: hrsa_uswds_modal
+label: 'Large Layout'
+description: 'Use a large/wide layout for the modal.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

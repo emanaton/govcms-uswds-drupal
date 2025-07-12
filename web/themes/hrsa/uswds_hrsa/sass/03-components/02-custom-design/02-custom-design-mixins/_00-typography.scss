@@ -1,0 +1,67 @@
+@mixin custom-san-font($font-fam: $custom-san-font) {
+  font-family: $font-fam;
+}
+
+@mixin custom-body-font($font-size: $custom-font-size-normal, $font-weight:'normal', $font-color: $custom-darkest-gray) {
+  @include custom-san-font;
+  font-size: $font-size;
+   @include u-text($font-weight);
+  @include u-color($font-color, !important);
+}
+
+@mixin custom-header($font-fam: null, $font-size: $custom-font-header, $font-style: 'italic', $font-weight: 'bold', $font-color: $custom-primary-blue) {
+  font-family: $font-fam;
+  font-size: $font-size;
+  @include u-text($font-style, $font-weight);
+  @include u-line-height('heading', 3);
+  @include u-color($font-color);
+}
+
+@mixin custom-h1($font-fam: null, $font-size: $custom-font-h1, $font-style: 'italic', $font-weight: 'bold', $font-color: $custom-primary-blue) {
+  font-family: $font-fam;
+  font-size: $font-size;
+  @include u-text($font-style, $font-weight);
+  @include u-line-height('heading', 3);
+  @include u-color($font-color, !important);
+}
+
+@mixin custom-h2($font-size: $custom-font-h2, $font-style: 'no-italic', $font-weight: 'bold', $font-color: $custom-primary-blue) {
+  @include custom-san-font;
+  font-size: $font-size;
+  @include u-text($font-style, $font-weight);
+  @include u-color($font-color, !important);
+}
+
+@mixin custom-h3($font-size: $custom-font-size-x-large, $font-style: 'no-italic', $font-weight: 'bold', $font-color: $custom-primary-blue) {
+  @include custom-san-font;
+  font-size: $font-size;
+   @include u-text($font-style, $font-weight);
+  @include u-color($font-color, !important);
+}
+
+@mixin custom-h4($font-color: $custom-darkest-gray) {
+  @include custom-san-font;
+  @include u-color($font-color, !important);
+}
+
+@mixin custom-emphasized-text($font-size: $custom-font-size-x-large, $font-style: 'no-italic', $font-weight:'bold', $font-color: $custom-darkest-gray) {
+  @include custom-san-font;
+  font-size: $font-size;
+   @include u-text($font-style, $font-weight);
+  @include u-color($font-color);
+}
+
+@mixin custom-quote-text($font-fam: $ComingSoon, $font-size: $custom-font-size-x-large, $font-style: 'no-italic', $font-weight: 'normal', $font-color: $custom-darkest-gray) {
+  font-family:$font-fam;
+  font-size: $font-size;
+   @include u-text($font-style, $font-weight);
+  @include u-color($font-color);
+}
+
+@mixin custom-intro-text($font-size: $custom-font-size-large, $font-weight: 'bold') {
+  .usa-intro {
+    @include u-text($font-weight, !important);
+    @include custom-san-font;
+    font-size: $font-size;
+  }
+}

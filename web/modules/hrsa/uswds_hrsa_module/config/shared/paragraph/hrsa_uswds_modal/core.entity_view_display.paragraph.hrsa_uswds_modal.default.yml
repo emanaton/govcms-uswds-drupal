@@ -1,0 +1,120 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.hrsa_uswds_modal.field_element_id
+    - field.field.paragraph.hrsa_uswds_modal.field_hrsa_link_style
+    - field.field.paragraph.hrsa_uswds_modal.field_hrsa_text
+    - field.field.paragraph.hrsa_uswds_modal.field_modal_close_button
+    - field.field.paragraph.hrsa_uswds_modal.field_modal_force_interaction
+    - field.field.paragraph.hrsa_uswds_modal.field_modal_large_layout
+    - field.field.paragraph.hrsa_uswds_modal.field_modal_link_text
+    - field.field.paragraph.hrsa_uswds_modal.field_modal_links
+    - field.field.paragraph.hrsa_uswds_modal.field_url_trigger
+    - paragraphs.paragraphs_type.hrsa_uswds_modal
+  module:
+    - entity_reference_revisions
+    - fences
+    - options
+    - text
+id: paragraph.hrsa_uswds_modal.default
+targetEntityType: paragraph
+bundle: hrsa_uswds_modal
+mode: default
+content:
+  field_element_id:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: none
+        fences_field_classes: ''
+        fences_field_item_tag: none
+        fences_field_item_classes: ''
+        fences_label_tag: none
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_hrsa_link_style:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_hrsa_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_modal_close_button:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_modal_force_interaction:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_modal_large_layout:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_modal_link_text:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: none
+        fences_field_classes: ''
+        fences_field_item_tag: none
+        fences_field_item_classes: ''
+        fences_label_tag: none
+        fences_label_classes: ''
+    weight: 2
+    region: content
+  field_modal_links:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_url_trigger:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  search_api_excerpt:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+hidden: {  }

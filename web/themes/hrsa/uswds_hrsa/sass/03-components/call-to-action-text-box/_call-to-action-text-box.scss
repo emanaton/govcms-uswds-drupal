@@ -1,0 +1,9 @@
+.call-to-action-text-box {}
+
+.call-to-action-text-box__content {
+  @include u-padding-y(4);
+}
+
+.call-to-action-text-box__button {
+  @include u-margin-top(4);
+}

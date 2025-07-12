@@ -1,0 +1,36 @@
+{{ attach_library('uswds_hrsa/accordion') }}
+
+{% set header_attribute = create_attribute() %}
+
+{% if classes %}
+  {% set attributes = attributes.addClass(classes) %}
+{% endif %}
+
+{% set header_attribute = header_attribute.addClass('paragraph__title') %}
+
+{% if accordion_title_id %}
+  {% set header_attribute = header_attribute.setAttribute('id', accordion_title_id) %}
+{% endif %}
+
+{% if accordion_title_classes %}
+  {% set header_attribute = header_attribute.addClass(accordion_title_classes) %}
+{% endif %}
+
+<div {{ attributes }}>
+  {% if accordion_title %}
+  <{{ accordion_title_element ?: 'div' }} {{ header_attribute }}>
+  {{ accordion_title }}
+</{{ accordion_title_element ?: 'div' }}>
+{% endif %}
+  {{ accordion_text }}
+  {% if accordion_multiselectable %}
+<div class="accordion-expand-holder">
+  <button class="usa-button usa-button--unstyled accordion-expand-all" aria-label="Expand {{ accordion_title }} Accordions" accordion-title="{{ accordion_title }}">Expand all</button>
+</div>
+<div class="usa-accordion usa-accordion--multiselectable" aria-multiselectable="true">
+  {% else %}
+  <div class="usa-accordion">
+    {% endif %}
+    {{ accordion_paragraphs }}
+  </div>
+</div>

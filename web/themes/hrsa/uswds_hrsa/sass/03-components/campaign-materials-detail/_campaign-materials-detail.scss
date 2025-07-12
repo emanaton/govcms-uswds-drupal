@@ -1,0 +1,20 @@
+.campaign-materials-detail {}
+
+.campaign-materials-detail__meta {
+  @include u-color('accent-warm');
+  @include u-font('sans', 5);
+  @include u-margin-bottom(3);
+  @include u-text('bold');
+  text-transform: uppercase;
+}
+
+.campaign-materials-detail__image {
+  @include u-margin-bottom(3);
+  line-height: 0;
+}
+
+.campaign-materials-detail__description {
+  @include u-color('ink');
+  @include u-font('sans', 6);
+  @include u-margin-bottom(5);
+}

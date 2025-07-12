@@ -1,0 +1,22 @@
+{% set classes = [
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+] %}
+
+{% set attributes = attributes.addClass(classes) %}
+
+<article{{ attributes.addClass('teaser') }}>
+    <div{{ content_attributes.addClass('teaser__content') }}>
+      {{ content.field_hrsa_teaser_image|field_value }}
+      <h3{{ title_attributes.addClass('teaser__title') }}>
+        <a href="{{ url }}">{{ label|field_value }}</a>
+      </h3>
+      {{ content|without('field_hrsa_teaser_image') }}
+    </div>
+  {{ title_prefix }}
+  {{ title_suffix }}
+</article>

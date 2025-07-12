@@ -1,0 +1,60 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_featured_content_box
+    - paragraphs.paragraphs_type.hrsa_featured_content_box
+    - paragraphs.paragraphs_type.hrsa_featured_content_boxes
+  module:
+    - entity_reference_revisions
+id: paragraph.hrsa_featured_content_boxes.field_hrsa_featured_content_box
+field_name: field_hrsa_featured_content_box
+entity_type: paragraph
+bundle: hrsa_featured_content_boxes
+label: 'HRSA Featured Content Box'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hrsa_featured_content_box: hrsa_featured_content_box
+    negate: 0
+    target_bundles_drag_drop:
+      hrsa_call_to_action:
+        weight: 12
+        enabled: false
+      hrsa_featured_content_box:
+        weight: 13
+        enabled: true
+      hrsa_featured_content_boxes:
+        weight: 14
+        enabled: false
+      uswds_accordion:
+        weight: 15
+        enabled: false
+      uswds_accordion_item:
+        weight: 16
+        enabled: false
+      uswds_column:
+        weight: 17
+        enabled: false
+      uswds_graphic_list:
+        weight: 18
+        enabled: false
+      uswds_grid:
+        weight: 19
+        enabled: false
+      uswds_hero:
+        weight: 20
+        enabled: false
+      uswds_media_block:
+        weight: 21
+        enabled: false
+      uswds_text:
+        weight: 22
+        enabled: false
+field_type: entity_reference_revisions

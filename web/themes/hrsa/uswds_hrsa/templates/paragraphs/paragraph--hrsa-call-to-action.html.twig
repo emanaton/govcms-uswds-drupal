@@ -1,0 +1,16 @@
+<div{{ attributes.addClass(classes).addClass('call-to-action') }}>
+  <div class="grid-container">
+    <div class="call-to-action__content">
+      {% if content.field_cta_text|field_value is not empty %}
+        <div class="call-to-action__text">
+          {{ content.field_cta_text|field_value }}
+        </div>
+      {% endif %}
+      {% if content.field_cta_image|field_value is not empty %}
+        <div class="call-to-action__image">
+          {{ content.field_cta_image|field_value }}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>

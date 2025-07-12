@@ -1,0 +1,52 @@
+.hrsa-book-nav {
+  @include u-margin-bottom(4);
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+  }
+  .menu {
+    @include at-media(tablet) {
+      columns: 2;
+    }
+    .menu-item {
+      @include u-border-top(1px, 'base');
+      display: block;
+      width: 100%;
+      a {
+        display: inline-block;
+        padding: 1em 0;
+        width: 100%;
+      }
+    }
+  }
+  .hrsa-book-nav__internal {
+    display: flex;
+    justify-content: space-between;
+  }
+  .hrsa-book-nav__internal_item {
+    display: flex;
+    align-items: center;
+    &.hrsa-book-nav__next {
+      &:after {
+        content: '';
+        display: inline-block;
+        height: 0;
+        margin-left: 0.5rem;
+        border: 0.5rem solid transparent;
+        border-left-color: color($theme-link-color);
+      }
+    }
+    &.hrsa-book-nav__prev {
+      &:before {
+        content: '';
+        display: inline-block;
+        height: 0;
+        margin-right: 0.5rem;
+        border: 0.5rem solid transparent;
+        border-right-color: color($theme-link-color);
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+.teaser {}
+
+.teaser__title {
+  a {
+    text-decoration: none;
+    &:visited {
+      color: color($theme-link-color);
+    }
+    &:hover, &:focus {
+      color: color($theme-link-hover-color);
+    }
+  }
+  * + & {
+    @include u-margin-top(1);
+  }
+}
+
+.teaser__content {
+  > * {
+    &:last-child {
+      @include u-margin-bottom(0);
+    }
+  }
+}

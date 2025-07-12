@@ -1,0 +1,31 @@
+// Footer menu block in footer
+
+.block--footer {
+  .block__content {
+    > ul {
+      @include add-list-reset;
+      @include clearfix;
+      @include u-font('sans', 2);
+      @include u-margin-bottom(-1);
+      list-style-type: none;
+      > li {
+        @include u-margin-bottom(2);
+        @include at-media('tablet') {
+          @include u-margin-right(1);
+          @include u-margin-bottom(1);
+          @include u-padding-right(1);
+          border-right: 1px solid color($theme-link-color);
+          @include u-display('inline-block');
+          &:last-child {
+            @include u-margin-right(0);
+            @include u-padding-right(0);
+            border-right: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+

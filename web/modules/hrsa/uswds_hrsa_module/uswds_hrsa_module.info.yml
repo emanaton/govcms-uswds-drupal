@@ -1,0 +1,8 @@
+name: USWDS HRSA Module
+description: Support module for the USWDS HRSA shared theme.
+type: module
+package: HRSA
+version: '2.75'
+core_version_requirement: ^9 || ^10
+dependencies:
+  - token:token

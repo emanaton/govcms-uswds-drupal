@@ -1,0 +1,6 @@
+.usa-accordion__button {
+  @include u-text('primary');
+  &:hover, &:focus {
+    @include u-text('primary-dark');
+  }
+}

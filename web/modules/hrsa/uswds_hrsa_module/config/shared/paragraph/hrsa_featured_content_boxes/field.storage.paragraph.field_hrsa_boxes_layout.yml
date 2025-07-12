@@ -1,0 +1,35 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_hrsa_boxes_layout
+field_name: field_hrsa_boxes_layout
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: boxes-1x1
+      label: '50% x 50% (½ x ½)'
+    -
+      value: boxes-2x1
+      label: '66% x 33% (⅔ x ⅓)'
+    -
+      value: boxes-1x2
+      label: '33% x 66% (⅓ x ⅔)'
+    -
+      value: boxes-3x1
+      label: '75% x 25% (¾ x ¼)'
+    -
+      value: boxes-1x3
+      label: '25% x 75% (¼ x ¾)'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

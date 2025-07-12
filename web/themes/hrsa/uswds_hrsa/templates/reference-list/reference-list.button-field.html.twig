@@ -1,0 +1,27 @@
+{% if fld is not empty %}
+
+  {% if button_href is empty%}
+    {% set button_href = hrsa_resolve_url(fld) %}
+  {% endif %}
+
+  {% if button_href %}
+    {% set item_attribute = create_attribute() %}
+    {% set item_attribute = item_attribute.addClass(cls) %}
+    {% set item_attribute = item_attribute.addClass('usa-button') %}
+    {% set item_attribute = item_attribute.setAttribute('href', button_href) %}
+    {% if disabled is not null and disabled and button_href %}
+      {% set item_attribute = item_attribute.setAttribute('disabled', 'disabled') %}
+    {% endif %}
+    {% if urltooltip is not null and urltooltip and button_href %}
+      {% set tip = button_href | preg_replace('#^(https?:\/\/)?(www\d?\.)?([^\/\?]+)(.*)#', '$3') %}
+      {% if tip is not null and tip is not empty %}
+        {% set item_attribute = item_attribute.addClass('usa-tooltip') %}
+        {% set item_attribute = item_attribute.setAttribute('data-position', 'top') %}
+        {% set item_attribute = item_attribute.setAttribute('title', tip) %}
+      {% endif %}
+    {% endif %}
+    <div class="resource-list--buttons">
+      <a{{ item_attribute.addClass('usa-button') }}>{{ lbl|t }}</a>
+    </div>
+  {% endif %}
+{% endif %}
