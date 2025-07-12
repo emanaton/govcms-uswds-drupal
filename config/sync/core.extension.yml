@@ -31,7 +31,6 @@ module:
   config_pages: 0
   config_split: 0
   config_translation: 0
-  config_update: 0
   content_moderation: 0
   contextual: 0
   csv_importer: 0
@@ -130,7 +129,6 @@ module:
   rabbit_hole: 0
   redirect: 0
   redirect_404: 0
-  registration_role: 0
   rest: 0
   rh_node: 0
   rh_taxonomy: 0

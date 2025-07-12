@@ -21,7 +21,6 @@ cloneable_entities:
   - field_storage_config
   - file
   - filter_format
-  - google_tag_container
   - image_style
   - imce_profile
   - jsonapi_resource_config

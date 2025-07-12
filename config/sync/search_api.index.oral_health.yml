@@ -3,21 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_address
-    - field.storage.node.field_coordinate
-    - field.storage.node.field_oh_bhcmisid
-    - field.storage.node.field_oh_center_name
-    - field.storage.node.field_oh_dental_ftes
-    - field.storage.node.field_oh_dental_services_clinic
-    - field.storage.node.field_oh_dental_services_virtual
-    - field.storage.node.field_oh_grant_number
-    - field.storage.node.field_oh_pd_email
-    - field.storage.node.field_oh_pd_phone
-    - field.storage.node.field_oh_project_director
-    - field.storage.node.field_oh_site_type
     - search_api.server.search_api_database
   module:
-    - search_api_location
     - node
     - search_api
 id: oral_health
@@ -25,102 +12,6 @@ name: 'Oral Health'
 description: ''
 read_only: false
 field_settings:
-  field_address:
-    label: Address
-    datasource_id: 'entity:node'
-    property_path: field_address
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_address
-  field_coordinate:
-    label: Coordinate
-    datasource_id: 'entity:node'
-    property_path: field_coordinate
-    type: location
-    dependencies:
-      config:
-        - field.storage.node.field_coordinate
-  field_oh_bhcmisid:
-    label: BHCMISID
-    datasource_id: 'entity:node'
-    property_path: field_oh_bhcmisid
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_oh_bhcmisid
-  field_oh_center_name:
-    label: 'Center Name'
-    datasource_id: 'entity:node'
-    property_path: field_oh_center_name
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_oh_center_name
-  field_oh_dental_ftes:
-    label: 'Dental FTEs'
-    datasource_id: 'entity:node'
-    property_path: field_oh_dental_ftes
-    type: decimal
-    dependencies:
-      config:
-        - field.storage.node.field_oh_dental_ftes
-  field_oh_dental_services_clinic:
-    label: 'Total Dental Services-Clinic'
-    datasource_id: 'entity:node'
-    property_path: field_oh_dental_services_clinic
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_oh_dental_services_clinic
-  field_oh_dental_services_virtual:
-    label: 'Total Dental Services-Virtual'
-    datasource_id: 'entity:node'
-    property_path: field_oh_dental_services_virtual
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_oh_dental_services_virtual
-  field_oh_grant_number:
-    label: 'Grant Number'
-    datasource_id: 'entity:node'
-    property_path: field_oh_grant_number
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_oh_grant_number
-  field_oh_pd_email:
-    label: 'Project Director Email'
-    datasource_id: 'entity:node'
-    property_path: field_oh_pd_email
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_oh_pd_email
-  field_oh_pd_phone:
-    label: 'Project Director Phone'
-    datasource_id: 'entity:node'
-    property_path: field_oh_pd_phone
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_oh_pd_phone
-  field_oh_project_director:
-    label: 'Project Director'
-    datasource_id: 'entity:node'
-    property_path: field_oh_project_director
-    type: string
-    dependencies:
-      config:
-        - field.storage.node.field_oh_project_director
-  field_oh_site_type:
-    label: 'Site Type'
-    datasource_id: 'entity:node'
-    property_path: field_oh_site_type
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_oh_site_type
   title:
     label: Title
     datasource_id: 'entity:node'

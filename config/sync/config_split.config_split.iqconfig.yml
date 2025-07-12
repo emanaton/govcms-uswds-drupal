@@ -14,7 +14,6 @@ module:
   devel: 0
   field_ui: 0
   help: 0
-  registration_role: 0
   twig_vardumper: 0
   views_ui: 0
   saml_sp_drupal_login: 0

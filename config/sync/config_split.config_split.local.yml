@@ -11,12 +11,10 @@ no_patching: false
 storage: folder
 folder: ../config/local
 module:
-  config_update: 0
   devel: 0
   devel_entity_updates: 0
   field_ui: 0
   help: 0
-  registration_role: 0
   twig_vardumper: 0
   views_ui: 0
   features: 0

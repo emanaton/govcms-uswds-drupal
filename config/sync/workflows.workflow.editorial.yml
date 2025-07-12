@@ -5,7 +5,6 @@ dependencies:
   config:
     - node.type.blog
     - node.type.book
-    - node.type.funding_opportunity
     - node.type.hrsa_basic_page
     - node.type.hrsa_event
     - node.type.hrsa_faq
@@ -73,7 +72,6 @@ type_settings:
     node:
       - blog
       - book
-      - funding_opportunity
       - hrsa_basic_page
       - hrsa_event
       - hrsa_faq

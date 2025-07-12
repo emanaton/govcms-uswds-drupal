@@ -7,7 +7,6 @@ dependencies:
     - node.type.blog
     - node.type.blog_author
     - node.type.book
-    - node.type.funding_opportunity
     - node.type.hrsa_basic_page
     - node.type.hrsa_event
     - node.type.hrsa_faq
@@ -15,8 +14,6 @@ dependencies:
     - node.type.hrsa_main_landing_page
     - node.type.hrsa_press_release
     - node.type.hrsa_program_areas
-    - node.type.opa_audit
-    - node.type.opa_audit_datum
     - node.type.program_details
     - paragraphs.paragraphs_type.hrsa_translated_node
   module:
@@ -49,11 +46,8 @@ settings:
       book: book
       hrsa_event: hrsa_event
       hrsa_faq: hrsa_faq
-      funding_opportunity: funding_opportunity
       hrsa_home_page: hrsa_home_page
       hrsa_main_landing_page: hrsa_main_landing_page
-      opa_audit: opa_audit
-      opa_audit_datum: opa_audit_datum
       hrsa_press_release: hrsa_press_release
       hrsa_program_areas: hrsa_program_areas
       program_details: program_details
