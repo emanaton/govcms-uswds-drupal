@@ -5,6 +5,7 @@ dependencies: {  }
 machine: red
 description: null
 name: prod
+weight: null
 url: 'https://prod-hrsagov.cloud.hhs.gov'
 fg_color: '#ffffff'
 bg_color: '#7d0000'

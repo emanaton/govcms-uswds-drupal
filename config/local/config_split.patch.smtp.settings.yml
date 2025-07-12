@@ -1,4 +1,0 @@
-adding:
-  smtp_on: false
-removing:
-  smtp_on: true

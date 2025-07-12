@@ -5,6 +5,7 @@ dependencies: {  }
 machine: dev
 description: null
 name: dev
+weight: null
 url: 'https://dev-hrsagov.cloud.hhs.gov'
 fg_color: '#fafafa'
 bg_color: '#055500'

@@ -16,9 +16,6 @@ module:
   help: 0
   twig_vardumper: 0
   views_ui: 0
-  saml_sp_drupal_login: 0
-  saml_sp: 0
-  stage_file_proxy: 0
 theme: {  }
 complete_list: {  }
 partial_list:

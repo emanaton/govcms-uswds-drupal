@@ -5,6 +5,7 @@ dependencies: {  }
 machine: local
 description: null
 name: local
+weight: null
 url: 'http://www9.localhost'
 fg_color: '#ffffff'
 bg_color: '#45ba97'

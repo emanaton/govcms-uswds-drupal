@@ -5,6 +5,7 @@ dependencies: {  }
 machine: stage
 description: null
 name: stage
+weight: null
 url: 'https://stg-hrsagov.cloud.hhs.gov'
 fg_color: '#ffffff'
 bg_color: '#05007d'
