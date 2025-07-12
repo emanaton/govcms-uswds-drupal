@@ -13,7 +13,7 @@ dependencies:
     - node.type.hrsa_home_page
     - node.type.hrsa_main_landing_page
     - node.type.hrsa_press_release
-    - node.type.hrsa_program_areas
+    - node.type.program_areas
     - node.type.program_details
     - paragraphs.paragraphs_type.hrsa_translated_node
   module:
@@ -49,7 +49,7 @@ settings:
       hrsa_home_page: hrsa_home_page
       hrsa_main_landing_page: hrsa_main_landing_page
       hrsa_press_release: hrsa_press_release
-      hrsa_program_areas: hrsa_program_areas
+      program_areas: program_areas
       program_details: program_details
     sort:
       field: _none

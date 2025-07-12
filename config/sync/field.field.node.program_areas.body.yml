@@ -5,13 +5,13 @@ dependencies:
   config:
     - field.storage.node.body
     - filter.format.full_html
-    - node.type.hrsa_program_areas
+    - node.type.program_areas
   module:
     - text
-id: node.hrsa_program_areas.body
+id: node.program_areas.body
 field_name: body
 entity_type: node
-bundle: hrsa_program_areas
+bundle: program_areas
 label: 'Program Description'
 description: ''
 required: false

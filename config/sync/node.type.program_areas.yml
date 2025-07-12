@@ -16,7 +16,7 @@ third_party_settings:
     minimum_age_to_delete: 6
     when_to_delete: 1
 name: 'Program Areas'
-type: hrsa_program_areas
+type: program_areas
 description: 'Program Areas that appear on the homepage and sortable by content editors via Entity Queue'
 help: null
 new_revision: true

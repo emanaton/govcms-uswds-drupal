@@ -3,17 +3,17 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.hrsa_program_areas.body
-    - field.field.node.hrsa_program_areas.hrsa_alt_content_link
-    - node.type.hrsa_program_areas
+    - field.field.node.program_areas.body
+    - field.field.node.program_areas.hrsa_alt_content_link
+    - node.type.program_areas
   module:
     - fences
     - link
     - text
     - user
-id: node.hrsa_program_areas.default
+id: node.program_areas.default
 targetEntityType: node
-bundle: hrsa_program_areas
+bundle: program_areas
 mode: default
 content:
   body:

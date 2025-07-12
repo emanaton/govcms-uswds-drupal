@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
-id: node.hrsa_program_areas.created
+    - node.type.program_areas
+id: node.program_areas.created
 field_name: created
 entity_type: node
-bundle: hrsa_program_areas
+bundle: program_areas
 label: 'Authored on'
 description: 'The date and time that the content was created.'
 required: false

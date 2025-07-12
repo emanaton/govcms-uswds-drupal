@@ -1,14 +1,14 @@
-uuid: 6ab04ce9-0e27-4c50-8a48-c6f99078f03c
+uuid: fe3b3b7c-c919-4148-bdf3-04a716cb7349
 langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
-id: node.hrsa_program_areas.promote
-field_name: promote
+    - node.type.program_areas
+id: node.program_areas.sticky
+field_name: sticky
 entity_type: node
-bundle: hrsa_program_areas
-label: 'Promoted to front page'
+bundle: program_areas
+label: 'Sticky at top of lists'
 description: ''
 required: false
 translatable: true

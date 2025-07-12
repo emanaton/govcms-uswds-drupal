@@ -3,10 +3,10 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
-id: node_type_hrsa_program_areas
+    - node.type.program_areas
+id: node_type_program_areas
 entity_type_id: node_type
-entity_id: hrsa_program_areas
+entity_id: program_areas
 action: page_not_found
 allow_override: 1
 redirect: ''

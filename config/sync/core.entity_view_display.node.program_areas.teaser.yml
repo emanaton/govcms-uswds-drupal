@@ -4,17 +4,17 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
-    - field.field.node.hrsa_program_areas.body
-    - field.field.node.hrsa_program_areas.hrsa_alt_content_link
-    - node.type.hrsa_program_areas
+    - field.field.node.program_areas.body
+    - field.field.node.program_areas.hrsa_alt_content_link
+    - node.type.program_areas
   module:
     - fences
     - link
     - text
     - user
-id: node.hrsa_program_areas.teaser
+id: node.program_areas.teaser
 targetEntityType: node
-bundle: hrsa_program_areas
+bundle: program_areas
 mode: teaser
 content:
   body:

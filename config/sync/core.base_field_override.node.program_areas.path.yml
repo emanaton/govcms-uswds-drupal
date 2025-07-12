@@ -3,13 +3,13 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
+    - node.type.program_areas
   module:
     - path
-id: node.hrsa_program_areas.path
+id: node.program_areas.path
 field_name: path
 entity_type: node
-bundle: hrsa_program_areas
+bundle: program_areas
 label: 'URL alias'
 description: ''
 required: false

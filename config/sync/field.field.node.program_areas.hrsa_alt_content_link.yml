@@ -4,13 +4,13 @@ status: true
 dependencies:
   config:
     - field.storage.node.hrsa_alt_content_link
-    - node.type.hrsa_program_areas
+    - node.type.program_areas
   module:
     - link
-id: node.hrsa_program_areas.hrsa_alt_content_link
+id: node.program_areas.hrsa_alt_content_link
 field_name: hrsa_alt_content_link
 entity_type: node
-bundle: hrsa_program_areas
+bundle: program_areas
 label: 'Content Link'
 description: 'Where should the title of this content link to?'
 required: true

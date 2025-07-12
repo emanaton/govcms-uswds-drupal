@@ -3,13 +3,13 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
+    - node.type.program_areas
   module:
     - metatag
-id: node.hrsa_program_areas.metatag
+id: node.program_areas.metatag
 field_name: metatag
 entity_type: node
-bundle: hrsa_program_areas
+bundle: program_areas
 label: 'Metatags (Hidden field for JSON support)'
 description: 'The computed meta tags for the entity.'
 required: false

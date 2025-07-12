@@ -13,7 +13,7 @@ entity_settings:
   handler: 'default:node'
   handler_settings:
     target_bundles:
-      hrsa_program_areas: hrsa_program_areas
+      program_areas: program_areas
     sort:
       field: title
       direction: ASC

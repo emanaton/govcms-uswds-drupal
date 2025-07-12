@@ -43,7 +43,7 @@ settings:
     hrsa_explore_blocks: hrsa_explore_blocks
     hrsa_funding_opportunity: hrsa_funding_opportunity
     hrsa_press_releases: hrsa_press_releases
-    hrsa_program_areas: hrsa_program_areas
+    program_areas: program_areas
     hrsa_promoted_blocks: hrsa_promoted_blocks
     block_content: 0
     blog_rss_feed: 0

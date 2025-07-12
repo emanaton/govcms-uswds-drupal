@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
+    - node.type.program_areas
   module:
     - content_translation
 third_party_settings:
@@ -11,8 +11,8 @@ third_party_settings:
     enabled: true
     bundle_settings:
       untranslatable_fields_hide: '1'
-id: node.hrsa_program_areas
+id: node.program_areas
 target_entity_type_id: node
-target_bundle: hrsa_program_areas
+target_bundle: program_areas
 default_langcode: site_default
 language_alterable: false

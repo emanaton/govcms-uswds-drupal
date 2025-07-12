@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.hrsa_program_areas
-id: node.hrsa_program_areas.changed
+    - node.type.program_areas
+id: node.program_areas.changed
 field_name: changed
 entity_type: node
-bundle: hrsa_program_areas
+bundle: program_areas
 label: Changed
 description: 'The time that the node was last edited.'
 required: false
