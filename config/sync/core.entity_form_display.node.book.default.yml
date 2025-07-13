@@ -103,6 +103,29 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_book_printable_pdf:
+    type: file_generic
+    weight: 14
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings:
+      imce:
+        enabled: false
+  field_date_last_reviewed:
+    type: datetime_default
+    weight: 11
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_design_system_desc:
+    type: text_textarea
+    weight: 15
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
   field_hero:
     type: paragraphs
     weight: 13
@@ -123,41 +146,6 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_book_printable_pdf:
-    type: file_generic
-    weight: 14
-    region: content
-    settings:
-      progress_indicator: throbber
-    third_party_settings:
-      imce:
-        enabled: false
-  field_date_last_reviewed:
-    type: datetime_default
-    weight: 11
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_uswds_extend_design_system:
-    type: options_select
-    weight: 14
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_design_system_desc:
-    type: text_textarea
-    weight: 15
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_menu_options:
-    type: options_buttons
-    weight: 15
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_hrsa_meta_tags:
     type: metatag_firehose
     weight: 12
@@ -165,6 +153,12 @@ content:
     settings:
       sidebar: true
       use_details: true
+    third_party_settings: {  }
+  field_menu_options:
+    type: options_buttons
+    weight: 15
+    region: content
+    settings: {  }
     third_party_settings: {  }
   field_row_content:
     type: paragraphs
@@ -205,6 +199,12 @@ content:
         collapse_edit_all: collapse_edit_all
         convert: '0'
         duplicate: duplicate
+    third_party_settings: {  }
+  field_uswds_extend_design_system:
+    type: options_select
+    weight: 14
+    region: content
+    settings: {  }
     third_party_settings: {  }
   langcode:
     type: language_select

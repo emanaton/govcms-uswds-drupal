@@ -16,6 +16,18 @@ targetEntityType: paragraph
 bundle: reference_view
 mode: default
 content:
+  field_paragraph_style:
+    type: uswds_extra_paragraph_style_radio_widget
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_title_element:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_uswds_extend_title:
     type: string_textfield
     weight: 0
@@ -27,18 +39,6 @@ content:
   field_uswds_extend_views_block:
     type: viewsreference_select
     weight: 2
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_paragraph_style:
-    type: uswds_extra_paragraph_style_radio_widget
-    weight: 3
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_title_element:
-    type: options_select
-    weight: 1
     region: content
     settings: {  }
     third_party_settings: {  }

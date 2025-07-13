@@ -102,24 +102,6 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  uswds_extend_pr_date:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: uswds_extend_month_day_year
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: none
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 1
-    region: content
   pr_email:
     type: email_mailto
     label: inline
@@ -174,19 +156,37 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
+  uswds_extend_pr_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: uswds_extend_month_day_year
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
 hidden:
   addtoany: true
   content_moderation_control: true
+  display_header_fields: true
   field_date_last_reviewed: true
   field_hrsa_meta_tags: true
   field_translated_nodes: true
   footnotes_group: true
-  display_header_fields: true
-  pr_administration: true
   hrsa_pr_keywords: true
-  pr_resource_link: true
   hrsa_pr_rss_feed: true
-  uswds_extend_supporting_content: true
   langcode: true
   links: true
+  pr_administration: true
+  pr_resource_link: true
   search_api_excerpt: true
+  uswds_extend_supporting_content: true

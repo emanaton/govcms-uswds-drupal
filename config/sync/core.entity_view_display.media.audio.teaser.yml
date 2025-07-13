@@ -19,6 +19,17 @@ targetEntityType: media
 bundle: audio
 mode: teaser
 content:
+  field_media_file:
+    type: file_audio
+    label: visually_hidden
+    settings:
+      controls: true
+      autoplay: false
+      loop: false
+      multiple_file_display_type: tags
+    third_party_settings: {  }
+    weight: 0
+    region: content
   field_media_file_size:
     type: number_integer
     label: hidden
@@ -35,17 +46,6 @@ content:
       use_description_as_link_text: true
     third_party_settings: {  }
     weight: 2
-    region: content
-  field_media_file:
-    type: file_audio
-    label: visually_hidden
-    settings:
-      controls: true
-      autoplay: false
-      loop: false
-      multiple_file_display_type: tags
-    third_party_settings: {  }
-    weight: 0
     region: content
 hidden:
   created: true

@@ -40,25 +40,6 @@ content:
         fences_label_classes: ''
     weight: 6
     region: content
-  field_hide_image:
-    type: boolean
-    label: hidden
-    settings:
-      format: default
-      format_custom_false: ''
-      format_custom_true: ''
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 7
-    region: content
   field_feature_content_title:
     type: text_default
     label: hidden
@@ -146,6 +127,25 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 3
+    region: content
+  field_hide_image:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 7
     region: content
   field_row_content:
     type: entity_reference_revisions_entity_view

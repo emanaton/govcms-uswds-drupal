@@ -36,6 +36,14 @@ content:
     settings:
       display_label: true
     third_party_settings: {  }
+  field_callout_button:
+    type: link_default
+    weight: 5
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
   field_callout_buttons:
     type: entity_reference_paragraphs
     weight: 6
@@ -47,6 +55,22 @@ content:
       add_mode: dropdown
       form_display_mode: default
       default_paragraph_type: callout_buttons
+    third_party_settings: {  }
+  field_callout_content:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_callout_title:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   field_hero_background_image:
     type: image_image
@@ -64,30 +88,6 @@ content:
     region: content
     settings:
       rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_callout_button:
-    type: link_default
-    weight: 5
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings: {  }
-  field_callout_content:
-    type: text_textarea
-    weight: 4
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_callout_title:
-    type: string_textfield
-    weight: 3
-    region: content
-    settings:
-      size: 60
       placeholder: ''
     third_party_settings: {  }
   field_limit_lines:

@@ -129,12 +129,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_uswds_extend_design_system:
-    type: options_select
-    weight: 16
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_design_system_desc:
     type: text_textarea
     weight: 17
@@ -158,6 +152,13 @@ content:
       sidebar: true
       use_details: true
     third_party_settings: {  }
+  field_hrsa_promoted_section_page:
+    type: boolean_checkbox
+    weight: 13
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   field_promo_image:
     type: media_library_widget
     weight: 9
@@ -165,9 +166,9 @@ content:
     settings:
       media_types: {  }
     third_party_settings: {  }
-  field_hrsa_promoted_section_page:
+  field_promoted_to_oat_home:
     type: boolean_checkbox
-    weight: 13
+    weight: 14
     region: content
     settings:
       display_label: true
@@ -192,23 +193,6 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_uswds_extend_teaser_image:
-    type: image_image
-    weight: 8
-    region: content
-    settings:
-      progress_indicator: throbber
-      preview_image_style: thumbnail
-    third_party_settings:
-      imce:
-        enabled: true
-  field_promoted_to_oat_home:
-    type: boolean_checkbox
-    weight: 14
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_translated_nodes:
     type: paragraphs
     weight: 18
@@ -229,6 +213,22 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
+  field_uswds_extend_design_system:
+    type: options_select
+    weight: 16
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_uswds_extend_teaser_image:
+    type: image_image
+    weight: 8
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings:
+      imce:
+        enabled: true
   field_uswds_extra_format_attr:
     type: options_select
     weight: 16

@@ -26,6 +26,24 @@ targetEntityType: media
 bundle: hrsa_documents
 mode: teaser
 content:
+  field_date_last_reviewed:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 5
+    region: content
   field_file_size:
     type: string
     label: hidden
@@ -78,24 +96,6 @@ content:
         fences_label_classes: ''
     weight: 6
     region: content
-  field_date_last_reviewed:
-    type: datetime_default
-    label: above
-    settings:
-      timezone_override: ''
-      format_type: medium
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 5
-    region: content
   field_hrsa_owner:
     type: entity_reference_label
     label: above
@@ -131,22 +131,6 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  field_uswds_extend_summary:
-    type: text_default
-    label: above
-    settings: {  }
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 3
-    region: content
   field_media_file:
     type: file_default
     label: visually_hidden
@@ -180,6 +164,22 @@ content:
         fences_label_tag: none
         fences_label_classes: ''
     weight: 1
+    region: content
+  field_uswds_extend_summary:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
     region: content
 hidden:
   created: true

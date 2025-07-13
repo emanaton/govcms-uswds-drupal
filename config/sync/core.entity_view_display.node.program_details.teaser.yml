@@ -34,16 +34,16 @@ content:
     region: content
 hidden:
   addtoany: true
-  field_bureau: true
   field_authored: true
+  field_bureau: true
   field_hrsa_meta_tags: true
-  field_uswds_extend_read_article: true
-  field_short_desc: true
-  field_short_description: true
-  field_sponsored: true
   field_last_updated: true
   field_program_type: true
   field_resource_type: true
+  field_short_desc: true
+  field_short_description: true
+  field_sponsored: true
+  field_uswds_extend_read_article: true
   footnotes_group: true
   langcode: true
   search_api_excerpt: true

@@ -44,9 +44,9 @@ content:
 hidden:
   created: true
   field_button_links: true
-  field_hide_image: true
   field_feature_content_title: true
   field_featured_media_image: true
   field_featured_media_video: true
+  field_hide_image: true
   field_row_content: true
   status: true

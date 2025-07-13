@@ -24,6 +24,13 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_margin_top:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   field_row_content:
     type: paragraphs
     weight: 4
@@ -52,20 +59,6 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_wide_hero:
-    type: boolean_checkbox
-    weight: 1
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  field_margin_top:
-    type: boolean_checkbox
-    weight: 2
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_uswds_extra_format_attr:
     type: options_select
     weight: 0
@@ -91,6 +84,13 @@ content:
         collapse_edit_all: collapse_edit_all
         convert: '0'
         duplicate: duplicate
+    third_party_settings: {  }
+  field_wide_hero:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   translation:
     weight: 7

@@ -28,6 +28,22 @@ content:
     third_party_settings: {  }
     weight: -20
     region: content
+  field_design_system_desc:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
   field_uswds_extend_design_system:
     type: entity_reference_label
     label: hidden
@@ -45,22 +61,6 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_design_system_desc:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 2
-    region: content
   links:
     settings: {  }
     third_party_settings: {  }
@@ -68,11 +68,11 @@ content:
     region: content
 hidden:
   addtoany: true
-  field_hero: true
   field_book_printable_pdf: true
   field_date_last_reviewed: true
-  field_menu_options: true
+  field_hero: true
   field_hrsa_meta_tags: true
+  field_menu_options: true
   field_row_content: true
   field_translated_nodes: true
   footnotes_group: true

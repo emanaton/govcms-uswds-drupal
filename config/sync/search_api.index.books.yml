@@ -55,6 +55,17 @@ field_settings:
         - field.storage.paragraph.field_featured_content_text
       module:
         - paragraphs
+  field_text:
+    label: 'Row Content » Paragraph » Text'
+    datasource_id: 'entity:node'
+    property_path: 'field_row_content:entity:field_text'
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_row_content
+        - field.storage.paragraph.field_text
+      module:
+        - paragraphs
   field_uswds_extend_text:
     label: 'Row Content » Paragraph » Text'
     datasource_id: 'entity:node'
@@ -88,17 +99,6 @@ field_settings:
         - field.storage.node.field_row_content
         - field.storage.paragraph.field_uswds_extend_paragraphs
         - field.storage.paragraph.field_uswds_extend_title
-      module:
-        - paragraphs
-  field_text:
-    label: 'Row Content » Paragraph » Text'
-    datasource_id: 'entity:node'
-    property_path: 'field_row_content:entity:field_text'
-    type: text
-    dependencies:
-      config:
-        - field.storage.node.field_row_content
-        - field.storage.paragraph.field_text
       module:
         - paragraphs
 datasource_settings:
@@ -137,10 +137,10 @@ processor_settings:
       - aggregated_field
       - field_feature_content_title
       - field_featured_content_text_1
+      - field_text
       - field_uswds_extend_text
       - field_uswds_extend_text_2
       - field_uswds_extend_title
-      - field_text
     title: true
     alt: true
     tags:
@@ -158,10 +158,10 @@ processor_settings:
       - aggregated_field
       - field_feature_content_title
       - field_featured_content_text_1
+      - field_text
       - field_uswds_extend_text
       - field_uswds_extend_text_2
       - field_uswds_extend_title
-      - field_text
   language_with_fallback: {  }
   rendered_item: {  }
   reverse_entity_references: {  }
@@ -174,10 +174,10 @@ processor_settings:
       - aggregated_field
       - field_feature_content_title
       - field_featured_content_text_1
+      - field_text
       - field_uswds_extend_text
       - field_uswds_extend_text_2
       - field_uswds_extend_title
-      - field_text
     exceptions:
       mexican: mexic
       texan: texa
@@ -190,10 +190,10 @@ processor_settings:
       - aggregated_field
       - field_feature_content_title
       - field_featured_content_text_1
+      - field_text
       - field_uswds_extend_text
       - field_uswds_extend_text_2
       - field_uswds_extend_title
-      - field_text
     spaces: ''
     ignored: ._-
     overlap_cjk: 1
@@ -207,10 +207,10 @@ processor_settings:
       - aggregated_field
       - field_feature_content_title
       - field_featured_content_text_1
+      - field_text
       - field_uswds_extend_text
       - field_uswds_extend_text_2
       - field_uswds_extend_title
-      - field_text
 tracker_settings:
   default:
     indexing_order: fifo

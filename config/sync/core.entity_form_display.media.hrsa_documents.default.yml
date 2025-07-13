@@ -30,6 +30,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_date_last_reviewed:
+    type: datetime_default
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_hrsa_508_compliant:
     type: options_select
     weight: 7
@@ -42,12 +48,6 @@ content:
     region: content
     settings:
       display_label: true
-    third_party_settings: {  }
-  field_date_last_reviewed:
-    type: datetime_default
-    weight: 8
-    region: content
-    settings: {  }
     third_party_settings: {  }
   field_hrsa_file_directory:
     type: options_select
@@ -71,14 +71,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_uswds_extend_summary:
-    type: text_textarea
-    weight: 4
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings: {  }
   field_media_file:
     type: file_generic
     weight: 1
@@ -88,6 +80,14 @@ content:
     third_party_settings:
       imce:
         enabled: true
+  field_uswds_extend_summary:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
   langcode:
     type: language_select
     weight: 2

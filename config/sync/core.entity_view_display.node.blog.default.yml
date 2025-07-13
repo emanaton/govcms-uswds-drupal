@@ -126,9 +126,9 @@ content:
     region: content
 hidden:
   field_bureau: true
-  field_uswds_extend_design_system: true
   field_design_system_desc: true
   field_translated_nodes: true
+  field_uswds_extend_design_system: true
   footnotes_group: true
   langcode: true
   search_api_excerpt: true

@@ -23,6 +23,12 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_title_element:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_uswds_extend_text:
     type: text_textarea
     weight: 3
@@ -38,12 +44,6 @@ content:
     settings:
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  field_title_element:
-    type: options_select
-    weight: 2
-    region: content
-    settings: {  }
     third_party_settings: {  }
   translation:
     weight: 10

@@ -14,14 +14,6 @@ targetEntityType: paragraph
 bundle: callout_buttons
 mode: default
 content:
-  field_uswds_extend_button:
-    type: link_default
-    weight: 1
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
-    third_party_settings: {  }
   field_icon_background_image:
     type: svg_image_field_widget
     weight: 0
@@ -30,6 +22,14 @@ content:
       progress_indicator: throbber
       preview_image_max_width: 35
       preview_image_max_height: null
+    third_party_settings: {  }
+  field_uswds_extend_button:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
     third_party_settings: {  }
   translation:
     weight: 10

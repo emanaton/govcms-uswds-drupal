@@ -105,6 +105,13 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  display_header_fields:
+    type: boolean_checkbox
+    weight: 11
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   field_date_last_reviewed:
     type: datetime_default
     weight: 16
@@ -214,49 +221,6 @@ content:
               propagate: '0'
               apply_to_parent: '0'
               recurse: '0'
-  display_header_fields:
-    type: boolean_checkbox
-    weight: 11
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  pr_administration:
-    type: options_select
-    weight: 9
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  pr_bureau_office:
-    type: string_textarea
-    weight: 21
-    region: content
-    settings:
-      rows: 2
-      placeholder: ''
-    third_party_settings: {  }
-  pr_contact:
-    type: string_textfield
-    weight: 25
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  uswds_extend_pr_date:
-    type: datetime_default
-    weight: 12
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  pr_email:
-    type: email_default
-    weight: 28
-    region: content
-    settings:
-      placeholder: ''
-      size: 60
-    third_party_settings: {  }
   hrsa_pr_keywords:
     type: string_textarea
     weight: 14
@@ -283,6 +247,62 @@ content:
             effect: show
             effect_options: {  }
             selector: ''
+  hrsa_pr_rss_feed:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  pr_administration:
+    type: options_select
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  pr_bureau_office:
+    type: string_textarea
+    weight: 21
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  pr_contact:
+    type: string_textfield
+    weight: 25
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  pr_email:
+    type: email_default
+    weight: 28
+    region: content
+    settings:
+      placeholder: ''
+      size: 60
+    third_party_settings: {  }
   pr_news_room:
     type: link_default
     weight: 23
@@ -324,40 +344,6 @@ content:
             effect: show
             effect_options: {  }
             selector: ''
-  hrsa_pr_rss_feed:
-    type: boolean_checkbox
-    weight: 15
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  uswds_extend_supporting_content:
-    type: text_textarea
-    weight: 11
-    region: content
-    settings:
-      rows: 1
-      placeholder: ''
-    third_party_settings: {  }
-  langcode:
-    type: language_select
-    weight: 2
-    region: content
-    settings:
-      include_locked: true
-    third_party_settings: {  }
-  moderation_state:
-    type: moderation_state_default
-    weight: 7
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  path:
-    type: path
-    weight: 5
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   promote:
     type: boolean_checkbox
     weight: 3
@@ -411,5 +397,19 @@ content:
     weight: 6
     region: content
     settings: {  }
+    third_party_settings: {  }
+  uswds_extend_pr_date:
+    type: datetime_default
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  uswds_extend_supporting_content:
+    type: text_textarea
+    weight: 11
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
     third_party_settings: {  }
 hidden: {  }

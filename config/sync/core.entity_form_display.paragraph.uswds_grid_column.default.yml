@@ -42,14 +42,6 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_uswds_extend_title:
-    type: string_textfield
-    weight: 0
-    region: content
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
   field_style_settings:
     type: options_buttons
     weight: 3
@@ -61,6 +53,14 @@ content:
     weight: 2
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_uswds_extend_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
     third_party_settings: {  }
   translation:
     weight: 10

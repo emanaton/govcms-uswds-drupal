@@ -39,6 +39,24 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
+  field_date_last_reviewed:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: America/New_York
+      format_type: hrsa_month_year
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 5
+    region: content
   field_faq_question:
     type: basic_string
     label: hidden
@@ -71,24 +89,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 4
-    region: content
-  field_date_last_reviewed:
-    type: datetime_default
-    label: inline
-    settings:
-      timezone_override: America/New_York
-      format_type: hrsa_month_year
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: none
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 5
     region: content
   links:
     settings: {  }

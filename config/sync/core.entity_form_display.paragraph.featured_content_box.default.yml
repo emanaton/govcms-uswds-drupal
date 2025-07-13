@@ -98,6 +98,6 @@ content:
     third_party_settings: {  }
 hidden:
   created: true
-  field_hide_image: true
   field_featured_media_doc: true
+  field_hide_image: true
   status: true

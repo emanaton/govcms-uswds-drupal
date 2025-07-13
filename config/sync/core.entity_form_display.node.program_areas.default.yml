@@ -16,6 +16,14 @@ targetEntityType: node
 bundle: program_areas
 mode: default
 content:
+  alt_content_link:
+    type: link_default
+    weight: 122
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
   body:
     type: text_textarea_with_summary
     weight: 121
@@ -31,14 +39,6 @@ content:
     weight: 10
     region: content
     settings: {  }
-    third_party_settings: {  }
-  alt_content_link:
-    type: link_default
-    weight: 122
-    region: content
-    settings:
-      placeholder_url: ''
-      placeholder_title: ''
     third_party_settings: {  }
   langcode:
     type: language_select

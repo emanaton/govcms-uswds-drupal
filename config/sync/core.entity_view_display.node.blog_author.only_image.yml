@@ -50,8 +50,8 @@ hidden:
   body: true
   field_bureau: true
   field_credentials: true
-  field_first_name: true
   field_date_last_reviewed: true
+  field_first_name: true
   field_is_former_employee: true
   field_job_title: true
   field_last_name: true

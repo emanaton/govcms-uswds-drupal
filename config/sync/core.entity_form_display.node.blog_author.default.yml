@@ -127,6 +127,12 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_date_last_reviewed:
+    type: datetime_default
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_first_name:
     type: string_textfield
     weight: 12
@@ -134,12 +140,6 @@ content:
     settings:
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  field_date_last_reviewed:
-    type: datetime_default
-    weight: 3
-    region: content
-    settings: {  }
     third_party_settings: {  }
   field_is_former_employee:
     type: boolean_checkbox

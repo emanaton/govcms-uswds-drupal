@@ -35,6 +35,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_date_last_reviewed:
+    type: datetime_default
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_faq_question:
     type: string_textarea
     weight: 9
@@ -52,12 +58,6 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  field_date_last_reviewed:
-    type: datetime_default
-    weight: 12
-    region: content
-    settings: {  }
     third_party_settings: {  }
   langcode:
     type: language_select

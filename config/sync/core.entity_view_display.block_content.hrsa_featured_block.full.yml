@@ -57,8 +57,8 @@ content:
     weight: 2
     region: content
 hidden:
-  field_uswds_extend_teaser_image: true
   field_title_element: true
+  field_uswds_extend_teaser_image: true
   home_page_promotion: true
   langcode: true
   search_api_excerpt: true

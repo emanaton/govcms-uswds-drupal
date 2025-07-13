@@ -43,9 +43,9 @@ hidden:
   created: true
   field_media_file_size: true
   field_media_link_download: true
+  field_media_oembed_video: true
   field_uswds_extend_summary: true
   field_uswds_extend_video_caption: true
-  field_media_oembed_video: true
   langcode: true
   name: true
   search_api_excerpt: true

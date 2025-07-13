@@ -34,6 +34,11 @@ targetEntityType: node
 bundle: press_release
 mode: teaser
 content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
   pr_administration:
     type: list_default
     label: hidden
@@ -49,24 +54,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 1
-    region: content
-  uswds_extend_pr_date:
-    type: datetime_default
-    label: hidden
-    settings:
-      timezone_override: ''
-      format_type: uswds_extend_month_day_year
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: none
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 3
     region: content
   pr_resource_link:
     type: link
@@ -89,6 +76,24 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
+  uswds_extend_pr_date:
+    type: datetime_default
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: uswds_extend_month_day_year
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
   uswds_extend_supporting_content:
     type: text_default
     label: hidden
@@ -105,27 +110,22 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  links:
-    settings: {  }
-    third_party_settings: {  }
-    weight: 0
-    region: content
 hidden:
   addtoany: true
   body: true
   content_moderation_control: true
+  display_header_fields: true
   field_date_last_reviewed: true
   field_hrsa_meta_tags: true
   field_row_content: true
   field_translated_nodes: true
   footnotes_group: true
-  display_header_fields: true
+  hrsa_pr_keywords: true
+  hrsa_pr_rss_feed: true
+  langcode: true
   pr_bureau_office: true
   pr_contact: true
   pr_email: true
-  hrsa_pr_keywords: true
   pr_news_room: true
   pr_phone: true
-  hrsa_pr_rss_feed: true
-  langcode: true
   search_api_excerpt: true

@@ -33,6 +33,15 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_media_file:
+    type: file_generic
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings:
+      imce:
+        enabled: true
   field_media_transcript:
     type: file_generic
     weight: 4
@@ -50,15 +59,6 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_media_file:
-    type: file_generic
-    weight: 1
-    region: content
-    settings:
-      progress_indicator: throbber
-    third_party_settings:
-      imce:
-        enabled: true
   langcode:
     type: language_select
     weight: 2

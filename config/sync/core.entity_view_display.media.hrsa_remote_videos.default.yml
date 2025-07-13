@@ -58,6 +58,26 @@ content:
         fences_label_classes: ''
     weight: 7
     region: content
+  field_media_oembed_video:
+    type: oembed
+    label: visually_hidden
+    settings:
+      max_width: 0
+      max_height: 0
+      loading:
+        attribute: eager
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
   field_uswds_extend_summary:
     type: text_default
     label: above
@@ -89,26 +109,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 2
-    region: content
-  field_media_oembed_video:
-    type: oembed
-    label: visually_hidden
-    settings:
-      max_width: 0
-      max_height: 0
-      loading:
-        attribute: eager
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 0
     region: content
   name:
     type: string

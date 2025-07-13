@@ -47,13 +47,6 @@ content:
       placeholder: ''
       show_summary: false
     third_party_settings: {  }
-  field_uswds_extend_teaser_image:
-    type: media_library_widget
-    weight: 3
-    region: content
-    settings:
-      media_types: {  }
-    third_party_settings: {  }
   field_teaser_title_and_link:
     type: link_default
     weight: 2
@@ -67,6 +60,13 @@ content:
     weight: 1
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_uswds_extend_teaser_image:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings:
+      media_types: {  }
     third_party_settings: {  }
   home_page_promotion:
     type: options_buttons

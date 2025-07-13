@@ -53,22 +53,6 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-  field_hrsa_announcement:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 3
-    region: content
   field_date_last_reviewed:
     type: datetime_default
     label: inline
@@ -86,6 +70,22 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 6
+    region: content
+  field_hrsa_announcement:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
     region: content
   field_hrsa_highlight:
     type: list_default
@@ -144,13 +144,13 @@ content:
     region: content
 hidden:
   addtoany: true
-  field_uswds_extend_design_system: true
   field_design_system_desc: true
   field_hrsa_featured_top_of_lists: true
-  field_promo_image: true
   field_hrsa_promoted_section_page: true
+  field_promo_image: true
   field_promoted_to_oat_home: true
   field_translated_nodes: true
+  field_uswds_extend_design_system: true
   field_uswds_extra_format_attr: true
   footnotes_group: true
   hrsa_promoted_section_prb: true
