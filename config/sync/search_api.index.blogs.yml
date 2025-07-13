@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - field.storage.node.field_authors_4
     - field.storage.node.field_bureau
-    - field.storage.node.field_hrsa_date_last_reviewed
+    - field.storage.node.field_date_last_reviewed
     - field.storage.node.field_topics_4
     - search_api.server.search_api_database
   module:
@@ -68,14 +68,14 @@ field_settings:
     dependencies:
       config:
         - field.storage.node.field_bureau
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     label: 'Date Last Reviewed'
     datasource_id: 'entity:node'
-    property_path: field_hrsa_date_last_reviewed
+    property_path: field_date_last_reviewed
     type: date
     dependencies:
       config:
-        - field.storage.node.field_hrsa_date_last_reviewed
+        - field.storage.node.field_date_last_reviewed
   field_topics_4:
     label: Topics
     datasource_id: 'entity:node'

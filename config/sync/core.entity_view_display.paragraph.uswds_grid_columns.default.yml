@@ -4,10 +4,10 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.uswds_grid_columns.field_uswds_extra_format_attr
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_highlight_content
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_row_content
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_title
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_wide_hero
+    - field.field.paragraph.uswds_grid_columns.field_highlight_content
+    - field.field.paragraph.uswds_grid_columns.field_row_content
+    - field.field.paragraph.uswds_grid_columns.field_uswds_extend_title
+    - field.field.paragraph.uswds_grid_columns.field_wide_hero
     - field.field.paragraph.uswds_grid_columns.field_margin_top
     - field.field.paragraph.uswds_grid_columns.field_uswds_grid_column
     - paragraphs.paragraphs_type.uswds_grid_columns
@@ -20,7 +20,7 @@ targetEntityType: paragraph
 bundle: uswds_grid_columns
 mode: default
 content:
-  field_hrsa_highlight_content:
+  field_highlight_content:
     type: list_default
     label: hidden
     settings: {  }
@@ -36,7 +36,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_row_content:
+  field_row_content:
     type: entity_reference_revisions_entity_view
     label: hidden
     settings:
@@ -54,7 +54,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string
     label: hidden
     settings:
@@ -71,7 +71,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_wide_hero:
+  field_wide_hero:
     type: boolean
     label: hidden
     settings:

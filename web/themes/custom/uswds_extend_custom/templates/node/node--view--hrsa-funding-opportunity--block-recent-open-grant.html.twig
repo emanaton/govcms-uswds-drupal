@@ -1,0 +1,20 @@
+{% set classes = [
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+  'funding-opportunity',
+  'funding-opportunity--block-recent-open-grant'
+] %}
+
+{% set attributes = attributes.addClass(classes) %}
+
+<article{{attributes}}>
+	{% include '@uswds_extend/templates/uswds_extend/uswds-extend--collection.html.twig' with {
+    header_level: 'h3',
+    tag: content.field_fo_bureau|field_value,
+    date: 'Application Deadline: ' ~ content.field_supplementaldeadline.0['#markup'],
+  } %}
+</article>

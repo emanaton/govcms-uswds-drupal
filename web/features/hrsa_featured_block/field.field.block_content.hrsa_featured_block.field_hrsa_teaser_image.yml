@@ -3,10 +3,10 @@ status: true
 dependencies:
   config:
     - block_content.type.hrsa_featured_block
-    - field.storage.block_content.field_hrsa_teaser_image
-    - media.type.hrsa_images
-id: block_content.hrsa_featured_block.field_hrsa_teaser_image
-field_name: field_hrsa_teaser_image
+    - field.storage.block_content.field_uswds_extend_teaser_image
+    - media.type.uswds_extend_images
+id: block_content.hrsa_featured_block.field_uswds_extend_teaser_image
+field_name: field_uswds_extend_teaser_image
 entity_type: block_content
 bundle: hrsa_featured_block
 label: Image
@@ -19,7 +19,7 @@ settings:
   handler: 'default:media'
   handler_settings:
     target_bundles:
-      hrsa_images: hrsa_images
+      uswds_extend_images: uswds_extend_images
     sort:
       field: changed
       direction: ASC

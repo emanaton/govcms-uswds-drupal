@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.field.node.faq.body
     - field.field.node.faq.field_hrsa_categories
-    - field.field.node.faq.field_hrsa_date_last_reviewed
+    - field.field.node.faq.field_date_last_reviewed
     - field.field.node.faq.field_faq_question
     - node.type.faq
     - workflows.workflow.editorial
@@ -53,7 +53,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     weight: 12
     region: content

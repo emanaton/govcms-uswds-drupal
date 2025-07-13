@@ -4,12 +4,12 @@ status: true
 dependencies:
   config:
     - field.field.node.program_details.field_bureau
-    - field.field.node.program_details.field_hrsa_authored
+    - field.field.node.program_details.field_authored
     - field.field.node.program_details.field_hrsa_meta_tags
-    - field.field.node.program_details.field_hrsa_read_article
-    - field.field.node.program_details.field_hrsa_short_desc
-    - field.field.node.program_details.field_hrsa_short_description
-    - field.field.node.program_details.field_hrsa_sponsored
+    - field.field.node.program_details.field_uswds_extend_read_article
+    - field.field.node.program_details.field_short_desc
+    - field.field.node.program_details.field_short_description
+    - field.field.node.program_details.field_sponsored
     - field.field.node.program_details.field_last_updated
     - field.field.node.program_details.field_program_type
     - field.field.node.program_details.field_resource_type
@@ -64,7 +64,7 @@ content:
         fences_label_classes: ''
     weight: 21
     region: content
-  field_hrsa_read_article:
+  field_uswds_extend_read_article:
     type: link
     label: above
     settings:
@@ -85,7 +85,7 @@ content:
         fences_label_classes: ''
     weight: 7
     region: content
-  field_hrsa_short_desc:
+  field_short_desc:
     type: text_default
     label: above
     settings: {  }
@@ -101,7 +101,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_sponsored:
+  field_sponsored:
     type: boolean
     label: above
     settings:
@@ -179,8 +179,8 @@ content:
     region: content
 hidden:
   addtoany: true
-  field_hrsa_authored: true
-  field_hrsa_short_description: true
+  field_authored: true
+  field_short_description: true
   footnotes_group: true
   langcode: true
   search_api_excerpt: true

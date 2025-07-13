@@ -4,8 +4,8 @@ dependencies:
   config:
     - block_content.type.hrsa_featured_block
     - field.field.block_content.hrsa_featured_block.body
-    - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_image
-    - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_title_and_link
+    - field.field.block_content.hrsa_featured_block.field_uswds_extend_teaser_image
+    - field.field.block_content.hrsa_featured_block.field_teaser_title_and_link
     - field.field.block_content.hrsa_featured_block.field_title_element
     - field.field.block_content.hrsa_featured_block.home_page_promotion
   module:
@@ -26,7 +26,7 @@ content:
     third_party_settings: {  }
     weight: 2
     region: content
-  field_hrsa_teaser_image:
+  field_uswds_extend_teaser_image:
     type: media_thumbnail
     label: hidden
     settings:
@@ -46,7 +46,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_teaser_title_and_link:
+  field_teaser_title_and_link:
     type: link
     label: hidden
     settings:

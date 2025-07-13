@@ -1,0 +1,58 @@
+uuid: 4f307d15-bd42-4ba3-9e99-2262aa9d89ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.card
+    - field.field.media.uswds_extend_images.field_hrsa_file_directory
+    - field.field.media.uswds_extend_images.field_hrsa_image_caption
+    - field.field.media.uswds_extend_images.field_media_file_size
+    - field.field.media.uswds_extend_images.field_media_image_height
+    - field.field.media.uswds_extend_images.field_media_image_width
+    - field.field.media.uswds_extend_images.field_media_mime_type
+    - field.field.media.uswds_extend_images.field_uswds_extend_summary
+    - field.field.media.uswds_extend_images.field_media_image
+    - image.style.uswds_card
+    - media.type.uswds_extend_images
+  module:
+    - fences
+    - image
+id: media.uswds_extend_images.card
+targetEntityType: media
+bundle: uswds_extend_images
+mode: card
+content:
+  field_media_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: uswds_card
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: none
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: none
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_hrsa_file_directory: true
+  field_hrsa_image_caption: true
+  field_media_file_size: true
+  field_media_image_height: true
+  field_media_image_width: true
+  field_media_mime_type: true
+  field_uswds_extend_summary: true
+  langcode: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

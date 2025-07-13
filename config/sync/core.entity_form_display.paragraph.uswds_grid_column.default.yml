@@ -4,8 +4,8 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.uswds_grid_column.field_desktop_width
-    - field.field.paragraph.uswds_grid_column.field_hrsa_row_content
-    - field.field.paragraph.uswds_grid_column.field_hrsa_title
+    - field.field.paragraph.uswds_grid_column.field_row_content
+    - field.field.paragraph.uswds_grid_column.field_uswds_extend_title
     - field.field.paragraph.uswds_grid_column.field_style_settings
     - field.field.paragraph.uswds_grid_column.field_tablet_width
     - paragraphs.paragraphs_type.uswds_grid_column
@@ -22,7 +22,7 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_row_content:
+  field_row_content:
     type: paragraphs
     weight: 4
     region: content
@@ -42,7 +42,7 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string_textfield
     weight: 0
     region: content

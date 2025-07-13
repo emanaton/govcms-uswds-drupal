@@ -1,0 +1,27 @@
+{% set tablet_width = paragraph.field_tablet_width.value|render|striptags|trim %}
+{% set desktop_width = paragraph.field_desktop_width.value|render|striptags|trim %}
+
+{%
+  set card_classes = [
+    'usa-card',
+    tablet_width ? 'tablet:grid-col-' ~ tablet_width : 'tablet:grid-col-12',
+    desktop_width ? 'desktop:grid-col-' ~ desktop_width : 'desktop:grid-col-12' ,
+  ]
+%}
+
+{% block paragraph %}
+  {% for item in content.field_row_content|field_value %}
+    {% if "uswds_card" == item["#paragraph"].bundle() %}
+      {% set card_type = item["#paragraph"].field_uswds_card_types.value|render|striptags|trim %}
+      {% if card_type %}
+        {% set card_classes = card_classes|merge([card_type]) %}
+      {% endif %}
+    {% endif %}
+    <li {{ attributes.addClass(card_classes) }}>
+      {% if content.field_uswds_extend_title|field_value is not empty %}
+        <h2 class="grid-columns__title">{{ content.field_uswds_extend_title|field_value }}</h2>
+      {% endif %}
+      {{ item }}
+    </li>
+  {% endfor %}
+{% endblock paragraph %}

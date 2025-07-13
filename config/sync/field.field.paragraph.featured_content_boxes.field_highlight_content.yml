@@ -1,0 +1,21 @@
+uuid: b053f663-cd00-4701-9ac2-f38e19e74512
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_highlight_content
+    - paragraphs.paragraphs_type.featured_content_boxes
+  module:
+    - options
+id: paragraph.featured_content_boxes.field_highlight_content
+field_name: field_highlight_content
+entity_type: paragraph
+bundle: featured_content_boxes
+label: 'Highlight Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

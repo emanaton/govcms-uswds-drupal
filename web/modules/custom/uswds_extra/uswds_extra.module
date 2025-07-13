@@ -1478,17 +1478,17 @@ function uswds_extra_populate_callout_icons_taxonomy() {
   $terms = [
     'Quote' => [
       'name' => 'Quote',
-      'icon' => 'themes/hrsa/uswds_hrsa/images/callout-icons/quote-left-icon.svg',
+      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/quote-left-icon.svg',
       'alt' => 'Quotation marks',
     ],
     'Treatment' => [
       'name' => 'Treatment',
-      'icon' => 'themes/hrsa/uswds_hrsa/images/callout-icons/treatment-icon.svg',
+      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/treatment-icon.svg',
       'alt' => 'Medical clipboard outline',
     ],
     'Lightbulb' => [
       'name' => 'Lightbulb',
-      'icon' => 'themes/hrsa/uswds_hrsa/images/callout-icons/icon-lightbulb.svg',
+      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/icon-lightbulb.svg',
       'alt' => 'Lightbulb outline',
     ],
   ];

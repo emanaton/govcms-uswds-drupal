@@ -1,0 +1,6 @@
+{% include '@uswds_extend/templates/uswds-extend/accordion-item.html.twig' with {
+  accordion_title_element: content.field_title_element|field_value.0['#markup'],
+  accordion_title: content.field_uswds_extend_title|field_value,
+  accordion_text: content.field_uswds_extend_text|field_value,
+  paragraph_id: paragraph.id.0.value,
+} %}

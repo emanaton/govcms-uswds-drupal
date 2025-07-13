@@ -3,11 +3,11 @@ status: true
 dependencies:
   config:
     - block_content.type.hrsa_featured_block
-    - field.storage.block_content.field_hrsa_teaser_title_and_link
+    - field.storage.block_content.field_teaser_title_and_link
   module:
     - link
-id: block_content.hrsa_featured_block.field_hrsa_teaser_title_and_link
-field_name: field_hrsa_teaser_title_and_link
+id: block_content.hrsa_featured_block.field_teaser_title_and_link
+field_name: field_teaser_title_and_link
 entity_type: block_content
 bundle: hrsa_featured_block
 label: 'Title and Link'

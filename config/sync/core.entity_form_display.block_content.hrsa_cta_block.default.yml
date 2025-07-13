@@ -5,7 +5,7 @@ dependencies:
   config:
     - block_content.type.hrsa_cta_block
     - field.field.block_content.hrsa_cta_block.body
-    - field.field.block_content.hrsa_cta_block.field_hrsa_teaser_title_and_link
+    - field.field.block_content.hrsa_cta_block.field_teaser_title_and_link
   module:
     - link
     - text
@@ -24,7 +24,7 @@ content:
       placeholder: ''
       show_summary: false
     third_party_settings: {  }
-  field_hrsa_teaser_title_and_link:
+  field_teaser_title_and_link:
     type: link_default
     weight: 27
     region: content

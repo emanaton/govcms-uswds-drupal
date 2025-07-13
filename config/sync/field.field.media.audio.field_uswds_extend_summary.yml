@@ -1,0 +1,22 @@
+uuid: 919c75d8-3b94-4180-9690-17c65710a481
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_uswds_extend_summary
+    - media.type.audio
+  module:
+    - text
+id: media.audio.field_uswds_extend_summary
+field_name: field_uswds_extend_summary
+entity_type: media
+bundle: audio
+label: Summary
+description: 'Full meta description about this file.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

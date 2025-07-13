@@ -19,7 +19,7 @@ selection_criteria:
     bundles:
       audio: audio
       hrsa_documents: hrsa_documents
-      hrsa_images: hrsa_images
+      uswds_extend_images: uswds_extend_images
       hrsa_remote_videos: hrsa_remote_videos
 selection_logic: and
 weight: -5

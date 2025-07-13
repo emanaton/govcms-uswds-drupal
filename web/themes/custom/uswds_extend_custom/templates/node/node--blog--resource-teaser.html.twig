@@ -1,0 +1,36 @@
+{% set classes = [
+  'node',
+  'node--type-' ~ node.bundle|clean_class,
+  node.isPromoted() ? 'node--promoted',
+  node.isSticky() ? 'node--sticky',
+  not node.isPublished() ? 'node--unpublished',
+  view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+] %}
+
+{% if node.isSticky() %}
+  {% set sticky_tag %}
+    <span class="resource-teaser__sticky usa-tag">{{ 'Featured'|t }}</span>
+  {% endset %}
+{% endif %}
+
+{% set attributes = attributes.addClass(classes) %}
+
+<article{{ attributes.addClass('resource-teaser', 'clearfix') }}>
+  {{ sticky_tag }}
+  {% if content.field_authors_4|field_value %}
+  <div class="resource-teaser__media">{{ content.field_authors_4|field_value.0 }}</div>
+  {% endif %}
+  <h2{{ title_attributes.addClass('resource-teaser__title') }}>
+    <a href="{{ url }}">{{ label|field_value }}</a>
+  </h2>
+  {% if content|render|striptags|trim != '' %}
+    <div{{ content_attributes.addClass('resource-teaser__content') }}>
+      <div class="resource-teaser__meta">
+        {{ author_names }}<span class="separator">|</span><span>{{ node.createdtime|format_date('uswds_extend_month_day_year') }}</span>
+      </div>
+      {{ content|without('field_authors_4') }}
+    </div>
+  {% endif %}
+  {{ title_prefix }}
+  {{ title_suffix }}
+</article>

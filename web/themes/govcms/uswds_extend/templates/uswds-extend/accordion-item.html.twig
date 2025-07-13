@@ -1,0 +1,28 @@
+{% set item_attribute = create_attribute() %}
+{% set aria_attribute = create_attribute() %}
+{% set header_attribute = create_attribute() %}
+
+{% if paragraph_id %}
+  {% set _id = 'paragraph-accordion-content' ~ paragraph_id %}
+  {% set item_attribute = item_attribute.setAttribute('id', _id) %}
+  {% set aria_attribute = aria_attribute.setAttribute('aria-controls', _id) %}
+{% endif %}
+
+{% set header_attribute = header_attribute.addClass('usa-accordion__heading') %}
+
+{% if accordion_title_classes %}
+  {% set header_attribute = header_attribute.addClass(accordion_title_classes) %}
+{% endif %}
+
+{% if accordion_id %}
+  {% set header_attribute = header_attribute.setAttribute('id', accordion_id) %}
+{% endif %}
+
+<{{ accordion_title_element ?: 'h2' }} {{ header_attribute }}>
+<button class="usa-accordion__button" aria-expanded="false" {{ aria_attribute }}>
+  {{ accordion_title }}
+</button>
+</{{ accordion_title_element ?: 'h2' }}>
+<div {{ item_attribute }} class="usa-accordion__content" hidden>
+  {{ accordion_text }}
+</div>

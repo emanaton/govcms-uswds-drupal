@@ -1,0 +1,106 @@
+// Custom fonts
+@font-face {
+  font-family: 'Raleway';
+  src: url('/themes/govcms/uswds_extend/fonts/raleway/Raleway-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('/themes/govcms/uswds_extend/fonts/raleway/Raleway-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('/themes/govcms/uswds_extend/fonts/raleway/Raleway-Italic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('/themes/govcms/uswds_extend/fonts/raleway/Raleway-BoldItalic.ttf') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/themes/govcms/uswds_extend/fonts/sourceserifpro/SourceSerifPro-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/themes/govcms/uswds_extend/fonts/sourceserifpro/SourceSerifPro-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/themes/govcms/uswds_extend/fonts/sourceserifpro/SourceSerifPro-SemiBold.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/themes/govcms/uswds_extend/fonts/sourceserifpro/SourceSerifPro-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/themes/govcms/uswds_extend/fonts/sourceserifpro/Raleway-Italic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/themes/govcms/uswds_extend/fonts/sourceserifpro/SourceSerifPro-BoldItalic.ttf') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Coming Soon';
+  src: url('/themes/govcms/uswds_extend/fonts/ComingSoon/ComingSoon-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+$raleway: 'Raleway';
+$source-serif-pro: 'Source Serif Pro';
+$ComingSoon: 'Coming Soon';
+
+$custom-font-size-scale: 0.12;
+
+$custom-base-font-size: 100%;
+
+$custom-font-size-normal: 1.12rem; //18px
+
+$custom-font-size-small: $custom-font-size-normal - $custom-font-size-scale; //16px
+$custom-font-size-x-small: $custom-font-size-small - $custom-font-size-scale; //14px
+$custom-font-size-xx-small: $custom-font-size-x-small - $custom-font-size-scale; //12px
+$custom-font-size-xxx-small: $custom-font-size-xx-small - $custom-font-size-scale; //10px
+
+$custom-font-size-large: $custom-font-size-normal + $custom-font-size-scale; // 20px
+$custom-font-size-x-large: $custom-font-size-large + ($custom-font-size-scale); //22px
+$custom-font-size-xx-large: $custom-font-size-x-large + ($custom-font-size-scale); //23px
+$custom-font-size-xxx-large: $custom-font-size-xx-large + ($custom-font-size-scale); //25.6px
+
+$custom-font-h1: 2.5rem; //40px
+$custom-font-h2: 2rem; //32px
+$custom-font-header: 1.8rem; //28px
+
+//Default variables
+//Fonts
+$custom-serif-font: $source-serif-pro;
+$custom-san-font: $raleway;

@@ -182,7 +182,7 @@ function hrsa_search_api_book_block_access(Block $block, $operation, AccountInte
       || (
         // Hide this block if this node is in a book and this is the topmost
         // page of that book.
-        'hrsa_page_title' == $block->id()
+        'uswds_extend_page_title' == $block->id()
         && $is_topmost_book_page
       )
     )

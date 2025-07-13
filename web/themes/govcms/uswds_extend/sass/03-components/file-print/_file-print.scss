@@ -1,0 +1,15 @@
+.field--name-field-uswds-extend-book-printable-pdf {
+  .file {
+    &:before {
+      @include add-background-svg('print', '../../../govcms/uswds_extend/images');
+      background-size: contain;
+      content: '';
+      display: inline-block;
+      height: 1.5em;
+      width: 1.5em;
+      vertical-align: middle;
+    }
+  }
+}
+
+

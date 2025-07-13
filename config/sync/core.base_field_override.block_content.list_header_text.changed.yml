@@ -1,0 +1,18 @@
+uuid: 12b5a3fc-c775-43d5-be00-f826769b6441
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.list_header_text
+id: block_content.list_header_text.changed
+field_name: changed
+entity_type: block_content
+bundle: list_header_text
+label: Changed
+description: 'The time that the content block was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -5,7 +5,7 @@ dependencies:
   config:
     - block_content.type.hrsa_widget
     - field.storage.block_content.field_widget_image
-    - media.type.hrsa_images
+    - media.type.uswds_extend_images
   module:
     - entityconnect
 third_party_settings:
@@ -32,7 +32,7 @@ settings:
   handler: 'default:media'
   handler_settings:
     target_bundles:
-      hrsa_images: hrsa_images
+      uswds_extend_images: uswds_extend_images
     sort:
       field: _none
       direction: ASC

@@ -7,9 +7,9 @@ dependencies:
     - field.field.node.blog.body
     - field.field.node.blog.field_authors_4
     - field.field.node.blog.field_bureau
-    - field.field.node.blog.field_hrsa_date_last_reviewed
-    - field.field.node.blog.field_hrsa_design_system
-    - field.field.node.blog.field_hrsa_design_system_desc
+    - field.field.node.blog.field_date_last_reviewed
+    - field.field.node.blog.field_uswds_extend_design_system
+    - field.field.node.blog.field_design_system_desc
     - field.field.node.blog.field_hrsa_meta_tags
     - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
@@ -29,7 +29,7 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     label: above
     settings:
@@ -47,7 +47,7 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  field_hrsa_design_system:
+  field_uswds_extend_design_system:
     type: entity_reference_label
     label: hidden
     settings:
@@ -64,7 +64,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_design_system_desc:
+  field_design_system_desc:
     type: text_default
     label: hidden
     settings: {  }

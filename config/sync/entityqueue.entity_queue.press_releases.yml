@@ -15,7 +15,7 @@ entity_settings:
     target_bundles:
       press_release: press_release
     sort:
-      field: hrsa_pr_date
+      field: uswds_extend_pr_date
       direction: DESC
     auto_create: false
     auto_create_bundle: ''

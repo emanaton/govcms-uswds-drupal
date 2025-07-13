@@ -1,0 +1,42 @@
+uuid: caafef47-e71a-422b-a3eb-f02eabc91ca3
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: uswds_extend_page_title
+theme: uswds_extend_custom
+region: content
+weight: -17
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "<front>\r\n/blog/author*\r\n/blog/author/*\r\n/rural-health\r\n/design\r\n/optn-modernization/thankyou\r\n/services\r\n/nuestros-servicios\r\n"
+  formatting_attribute:
+    id: formatting_attribute
+    formatting_attributes:
+      'Consumer Page': 0
+      'Consumer Page Brown': 0
+      'Consumer Page Green': 0
+    negate: 0
+  optional_display:
+    id: optional_display
+    optional_display: 1
+    optional_display_default_hide: 0
+    optional_display_id: uswds_extend_page_title
+    optional_display_show_theme: 1
+    optional_display_override_title: 'Page Title'
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

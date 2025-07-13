@@ -9,9 +9,9 @@ dependencies:
     - system
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: sidemenudesignfoundation
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: sidebar_first
 weight: -8
 provider: null

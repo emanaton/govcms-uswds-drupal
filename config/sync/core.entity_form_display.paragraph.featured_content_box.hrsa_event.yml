@@ -5,13 +5,13 @@ dependencies:
   config:
     - core.entity_form_mode.paragraph.hrsa_event
     - field.field.paragraph.featured_content_box.field_hide_image
-    - field.field.paragraph.featured_content_box.field_hrsa_feature_content_title
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_content_text
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_media_doc
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_media_image
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_media_video
+    - field.field.paragraph.featured_content_box.field_feature_content_title
+    - field.field.paragraph.featured_content_box.field_featured_content_text
+    - field.field.paragraph.featured_content_box.field_featured_media_doc
+    - field.field.paragraph.featured_content_box.field_featured_media_image
+    - field.field.paragraph.featured_content_box.field_featured_media_video
     - field.field.paragraph.featured_content_box.field_button_links
-    - field.field.paragraph.featured_content_box.field_hrsa_row_content
+    - field.field.paragraph.featured_content_box.field_row_content
     - paragraphs.paragraphs_type.featured_content_box
   module:
     - media_library
@@ -21,7 +21,7 @@ targetEntityType: paragraph
 bundle: featured_content_box
 mode: hrsa_event
 content:
-  field_hrsa_featured_content_text:
+  field_featured_content_text:
     type: text_textarea
     weight: 0
     region: content
@@ -29,7 +29,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_featured_media_doc:
+  field_featured_media_doc:
     type: media_library_widget
     weight: 1
     region: content
@@ -45,8 +45,8 @@ hidden:
   created: true
   field_button_links: true
   field_hide_image: true
-  field_hrsa_feature_content_title: true
-  field_hrsa_featured_media_image: true
-  field_hrsa_featured_media_video: true
-  field_hrsa_row_content: true
+  field_feature_content_title: true
+  field_featured_media_image: true
+  field_featured_media_video: true
+  field_row_content: true
   status: true

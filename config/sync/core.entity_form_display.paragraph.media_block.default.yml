@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.media_block.field_hrsa_media
+    - field.field.paragraph.media_block.field_uswds_extend_media
     - paragraphs.paragraphs_type.media_block
   module:
     - media_library
@@ -12,13 +12,13 @@ targetEntityType: paragraph
 bundle: media_block
 mode: default
 content:
-  field_hrsa_media:
+  field_uswds_extend_media:
     type: media_library_widget
     weight: 0
     region: content
     settings:
       media_types:
-        - hrsa_images
+        - uswds_extend_images
         - hrsa_remote_videos
     third_party_settings: {  }
   translation:

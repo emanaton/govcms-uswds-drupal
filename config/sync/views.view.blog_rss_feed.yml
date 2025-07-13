@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.storage.node.body
     - field.storage.node.field_authors_4
-    - field.storage.node.field_hrsa_date_last_reviewed
+    - field.storage.node.field_date_last_reviewed
     - node.type.blog
   module:
     - datetime
@@ -272,10 +272,10 @@ display:
           text: view
           output_url_as_text: true
           absolute: false
-        field_hrsa_date_last_reviewed:
-          id: field_hrsa_date_last_reviewed
-          table: node__field_hrsa_date_last_reviewed
-          field: field_hrsa_date_last_reviewed
+        field_date_last_reviewed:
+          id: field_date_last_reviewed
+          table: node__field_date_last_reviewed
+          field: field_date_last_reviewed
           relationship: none
           group_type: group
           admin_label: ''
@@ -546,7 +546,7 @@ display:
       tags:
         - 'config:field.storage.node.body'
         - 'config:field.storage.node.field_authors_4'
-        - 'config:field.storage.node.field_hrsa_date_last_reviewed'
+        - 'config:field.storage.node.field_date_last_reviewed'
   feed_1:
     id: feed_1
     display_title: Feed
@@ -565,7 +565,7 @@ display:
           link_field: view_node
           description_field: body
           creator_field: field_authors_4
-          date_field: field_hrsa_date_last_reviewed
+          date_field: field_date_last_reviewed
           guid_field_options:
             guid_field: uuid
             guid_field_is_permalink: false
@@ -582,4 +582,4 @@ display:
       tags:
         - 'config:field.storage.node.body'
         - 'config:field.storage.node.field_authors_4'
-        - 'config:field.storage.node.field_hrsa_date_last_reviewed'
+        - 'config:field.storage.node.field_date_last_reviewed'

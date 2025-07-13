@@ -1,0 +1,91 @@
+global_css:
+  version: 1.0.0
+  css:
+    theme:
+      css/styles.css: {}
+
+global_js:
+  version: 1.0.0
+  js:
+    js/responsive-table.js: {}
+    js/accordion-table.js: {}
+    js/external-link.js: {}
+    js/sticky-menu.js: {}
+    js/footnotes-link.js: {}
+    js/modal-auto-open.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+
+uswds_extend_init:
+  header: true
+  version: 1.0.0
+  js:
+    js/uswds-extend-init.js: {}
+
+uswds:
+  version: 1.0.0
+  js:
+    lib/uswds/js/uswds.min.js: {}
+  dependencies:
+    - uswds_extend/uswds_extend_init
+
+faqs:
+  js:
+    js/faq.js: {}
+  dependencies:
+    - uswds_extend/global_js
+    - uswds_extend/uswds
+
+collapse_list:
+  js:
+    js/collapse-list.js: {}
+  dependencies:
+    - uswds_extend/global_js
+    - uswds_extend/uswds
+
+accordion:
+  js:
+    js/accordion-jumplink.js: {}
+    js/accordion-expand-all.js: {}
+  dependencies:
+    - uswds_extend/global_js
+    - uswds_extend/uswds
+    - core/once
+
+image_map:
+  js:
+    js/image-map.js: {}
+  dependencies:
+    - uswds_extend/global_js
+    - uswds_extend/uswds
+    - core/once
+    - core/drupal.dialog
+
+side_nav:
+  js:
+    js/sidebar_nav.js: {}
+  dependencies:
+    - uswds_extend/global_js
+    - uswds_extend/uswds
+
+resource_list_display_more:
+  js:
+    js/resource-list-display-more.js: {}
+
+resource_list_submit_on_sort:
+  js:
+    js/auto-submit-resource-form-on-sort-change.js: {}
+
+limit_lines:
+  js:
+    js/limit-lines.js: {}
+
+mchb_crisis_block:
+  js:
+    js/mchb-crisis-block.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+

@@ -9,9 +9,9 @@ dependencies:
     - core.entity_view_mode.node.uswds_collection
     - entityqueue.entity_queue.press_releases
     - field.storage.node.body
-    - field.storage.node.hrsa_pr_date
+    - field.storage.node.uswds_extend_pr_date
     - field.storage.node.hrsa_pr_keywords
-    - field.storage.node.hrsa_pr_resource_link
+    - field.storage.node.pr_resource_link
     - node.type.press_release
   module:
     - datetime
@@ -36,10 +36,10 @@ display:
     display_options:
       title: 'Press Releases'
       fields:
-        hrsa_pr_resource_link:
-          id: hrsa_pr_resource_link
-          table: node__hrsa_pr_resource_link
-          field: hrsa_pr_resource_link
+        pr_resource_link:
+          id: pr_resource_link
+          table: node__pr_resource_link
+          field: pr_resource_link
           relationship: none
           group_type: group
           admin_label: ''
@@ -103,10 +103,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        hrsa_pr_date:
-          id: hrsa_pr_date
-          table: node__hrsa_pr_date
-          field: hrsa_pr_date
+        uswds_extend_pr_date:
+          id: uswds_extend_pr_date
+          table: node__uswds_extend_pr_date
+          field: uswds_extend_pr_date
           relationship: none
           group_type: group
           admin_label: ''
@@ -340,10 +340,10 @@ display:
           field: area
           plugin_id: text
       sorts:
-        hrsa_pr_date_value:
-          id: hrsa_pr_date_value
-          table: node__hrsa_pr_date
-          field: hrsa_pr_date_value
+        uswds_extend_pr_date_value:
+          id: uswds_extend_pr_date_value
+          table: node__uswds_extend_pr_date
+          field: uswds_extend_pr_date_value
           relationship: none
           group_type: group
           admin_label: ''
@@ -355,10 +355,10 @@ display:
           exposed: false
           granularity: day
       arguments:
-        hrsa_pr_date_value_year:
-          id: hrsa_pr_date_value_year
-          table: node__hrsa_pr_date
-          field: hrsa_pr_date_value_year
+        uswds_extend_pr_date_value_year:
+          id: uswds_extend_pr_date_value_year
+          table: node__uswds_extend_pr_date
+          field: uswds_extend_pr_date_value_year
           relationship: none
           group_type: group
           admin_label: ''
@@ -503,21 +503,21 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.hrsa_pr_date'
+        - 'config:field.storage.node.uswds_extend_pr_date'
         - 'config:field.storage.node.hrsa_pr_keywords'
-        - 'config:field.storage.node.hrsa_pr_resource_link'
-  hrsa_news_announcements_block_uswds_collection:
-    id: hrsa_news_announcements_block_uswds_collection
+        - 'config:field.storage.node.pr_resource_link'
+  news_announcements_block_uswds_collection:
+    id: news_announcements_block_uswds_collection
     display_title: 'News and Announcements Block - USWDS Collection'
     display_plugin: block
     position: 1
     display_options:
       title: News
       fields:
-        hrsa_pr_date:
-          id: hrsa_pr_date
-          table: node__hrsa_pr_date
-          field: hrsa_pr_date
+        uswds_extend_pr_date:
+          id: uswds_extend_pr_date
+          table: node__uswds_extend_pr_date
+          field: uswds_extend_pr_date
           relationship: none
           group_type: group
           admin_label: ''
@@ -578,10 +578,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        hrsa_pr_resource_link:
-          id: hrsa_pr_resource_link
-          table: node__hrsa_pr_resource_link
-          field: hrsa_pr_resource_link
+        pr_resource_link:
+          id: pr_resource_link
+          table: node__pr_resource_link
+          field: pr_resource_link
           relationship: none
           group_type: group
           admin_label: ''
@@ -830,8 +830,8 @@ display:
         - user.permissions
       tags:
         - 'config:entityqueue.entity_queue.press_releases'
-        - 'config:field.storage.node.hrsa_pr_date'
-        - 'config:field.storage.node.hrsa_pr_resource_link'
+        - 'config:field.storage.node.uswds_extend_pr_date'
+        - 'config:field.storage.node.pr_resource_link'
         - entity_field_info
         - views_data
   hrsa_pr_block:
@@ -842,10 +842,10 @@ display:
     display_options:
       title: News
       fields:
-        hrsa_pr_date:
-          id: hrsa_pr_date
-          table: node__hrsa_pr_date
-          field: hrsa_pr_date
+        uswds_extend_pr_date:
+          id: uswds_extend_pr_date
+          table: node__uswds_extend_pr_date
+          field: uswds_extend_pr_date
           relationship: none
           group_type: group
           admin_label: ''
@@ -906,10 +906,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        hrsa_pr_resource_link:
-          id: hrsa_pr_resource_link
-          table: node__hrsa_pr_resource_link
-          field: hrsa_pr_resource_link
+        pr_resource_link:
+          id: pr_resource_link
+          table: node__pr_resource_link
+          field: pr_resource_link
           relationship: none
           group_type: group
           admin_label: ''
@@ -1135,12 +1135,12 @@ display:
         - user.permissions
       tags:
         - 'config:entityqueue.entity_queue.press_releases'
-        - 'config:field.storage.node.hrsa_pr_date'
-        - 'config:field.storage.node.hrsa_pr_resource_link'
+        - 'config:field.storage.node.uswds_extend_pr_date'
+        - 'config:field.storage.node.pr_resource_link'
         - entity_field_info
         - views_data
-  hrsa_pr_page:
-    id: hrsa_pr_page
+  pr_page:
+    id: pr_page
     display_title: 'All Page'
     display_plugin: page
     position: 2
@@ -1595,10 +1595,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        hrsa_pr_date:
-          id: hrsa_pr_date
-          table: node__hrsa_pr_date
-          field: hrsa_pr_date
+        uswds_extend_pr_date:
+          id: uswds_extend_pr_date
+          table: node__uswds_extend_pr_date
+          field: uswds_extend_pr_date
           relationship: none
           group_type: group
           admin_label: ''
@@ -1831,4 +1831,4 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
-        - 'config:field.storage.node.hrsa_pr_date'
+        - 'config:field.storage.node.uswds_extend_pr_date'

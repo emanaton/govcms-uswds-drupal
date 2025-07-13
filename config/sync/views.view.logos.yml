@@ -7,7 +7,7 @@ dependencies:
     - entityqueue.entity_queue.hrsa_logo
     - field.storage.node.body
   content:
-    - 'block_content:hrsa_list_header_text:302ebc0c-e138-4f8a-8a53-643064f8922e'
+    - 'block_content:list_header_text:302ebc0c-e138-4f8a-8a53-643064f8922e'
   module:
     - better_exposed_filters
     - entityqueue

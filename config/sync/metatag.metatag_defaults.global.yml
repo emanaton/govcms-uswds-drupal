@@ -7,4 +7,4 @@ label: Global
 tags:
   title: '[current-page:title] | [site:name]'
   canonical_url: '[current-page:url]'
-  image_src: /themes/hrsa/uswds_hrsa/images/hrsa-logo.png
+  image_src: /themes/govcms/uswds_extend/images/hrsa-logo.png

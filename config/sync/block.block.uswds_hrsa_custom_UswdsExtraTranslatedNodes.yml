@@ -5,9 +5,9 @@ dependencies:
   module:
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
-id: uswds_hrsa_custom_UswdsExtraTranslatedNodes
-theme: uswds_hrsa_custom
+    - uswds_extend_custom
+id: uswds_extend_custom_UswdsExtraTranslatedNodes
+theme: uswds_extend_custom
 region: breadcrumb
 weight: 0
 provider: null
@@ -22,7 +22,7 @@ visibility:
     id: optional_display
     optional_display: 1
     optional_display_default_hide: 0
-    optional_display_id: uswds_hrsa_custom_UswdsExtraTranslatedNodes
+    optional_display_id: uswds_extend_custom_UswdsExtraTranslatedNodes
     optional_display_show_theme: 0
     optional_display_override_title: ''
     negate: false

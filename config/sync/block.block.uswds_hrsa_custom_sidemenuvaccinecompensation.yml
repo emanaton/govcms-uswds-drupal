@@ -9,9 +9,9 @@ dependencies:
     - system
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
-id: uswds_hrsa_custom_sidemenuvaccinecompensation
-theme: uswds_hrsa_custom
+    - uswds_extend_custom
+id: uswds_extend_custom_sidemenuvaccinecompensation
+theme: uswds_extend_custom
 region: sidebar_first
 weight: -7
 provider: null
@@ -46,7 +46,7 @@ visibility:
     id: optional_display
     optional_display: 0
     optional_display_default_hide: 0
-    optional_display_id: uswds_hrsa_custom_sidemenuvaccinecompensation
+    optional_display_id: uswds_extend_custom_sidemenuvaccinecompensation
     optional_display_show_theme: 0
     optional_display_override_title: ''
     negate: false

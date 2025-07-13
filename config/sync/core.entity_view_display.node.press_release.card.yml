@@ -5,22 +5,22 @@ dependencies:
   config:
     - core.entity_view_mode.node.card
     - field.field.node.press_release.body
-    - field.field.node.press_release.field_hrsa_date_last_reviewed
+    - field.field.node.press_release.field_date_last_reviewed
     - field.field.node.press_release.field_hrsa_meta_tags
-    - field.field.node.press_release.field_hrsa_row_content
+    - field.field.node.press_release.field_row_content
     - field.field.node.press_release.field_translated_nodes
-    - field.field.node.press_release.hrsa_display_header_fields
-    - field.field.node.press_release.hrsa_pr_administration
-    - field.field.node.press_release.hrsa_pr_bureau_office
-    - field.field.node.press_release.hrsa_pr_contact
-    - field.field.node.press_release.hrsa_pr_date
-    - field.field.node.press_release.hrsa_pr_email
+    - field.field.node.press_release.display_header_fields
+    - field.field.node.press_release.pr_administration
+    - field.field.node.press_release.pr_bureau_office
+    - field.field.node.press_release.pr_contact
+    - field.field.node.press_release.uswds_extend_pr_date
+    - field.field.node.press_release.pr_email
     - field.field.node.press_release.hrsa_pr_keywords
-    - field.field.node.press_release.hrsa_pr_news_room
-    - field.field.node.press_release.hrsa_pr_phone
-    - field.field.node.press_release.hrsa_pr_resource_link
+    - field.field.node.press_release.pr_news_room
+    - field.field.node.press_release.pr_phone
+    - field.field.node.press_release.pr_resource_link
     - field.field.node.press_release.hrsa_pr_rss_feed
-    - field.field.node.press_release.hrsa_supporting_content
+    - field.field.node.press_release.uswds_extend_supporting_content
     - node.type.press_release
   module:
     - datetime
@@ -34,7 +34,7 @@ targetEntityType: node
 bundle: press_release
 mode: card
 content:
-  hrsa_pr_administration:
+  pr_administration:
     type: list_default
     label: visually_hidden
     settings: {  }
@@ -50,12 +50,12 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  hrsa_pr_date:
+  uswds_extend_pr_date:
     type: datetime_default
     label: hidden
     settings:
       timezone_override: ''
-      format_type: hrsa_month_day_year
+      format_type: uswds_extend_month_day_year
     third_party_settings:
       fences:
         fences_field_tag: div
@@ -68,7 +68,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  hrsa_pr_resource_link:
+  pr_resource_link:
     type: link
     label: hidden
     settings:
@@ -89,7 +89,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  hrsa_supporting_content:
+  uswds_extend_supporting_content:
     type: text_default
     label: hidden
     settings: {  }
@@ -114,18 +114,18 @@ hidden:
   addtoany: true
   body: true
   content_moderation_control: true
-  field_hrsa_date_last_reviewed: true
+  field_date_last_reviewed: true
   field_hrsa_meta_tags: true
-  field_hrsa_row_content: true
+  field_row_content: true
   field_translated_nodes: true
   footnotes_group: true
-  hrsa_display_header_fields: true
-  hrsa_pr_bureau_office: true
-  hrsa_pr_contact: true
-  hrsa_pr_email: true
+  display_header_fields: true
+  pr_bureau_office: true
+  pr_contact: true
+  pr_email: true
   hrsa_pr_keywords: true
-  hrsa_pr_news_room: true
-  hrsa_pr_phone: true
+  pr_news_room: true
+  pr_phone: true
   hrsa_pr_rss_feed: true
   langcode: true
   search_api_excerpt: true

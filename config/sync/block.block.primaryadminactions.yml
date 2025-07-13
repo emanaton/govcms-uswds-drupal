@@ -5,9 +5,9 @@ dependencies:
   module:
     - uswds_extra
   theme:
-    - uswds_hrsa
+    - uswds_extend
 id: primaryadminactions
-theme: uswds_hrsa
+theme: uswds_extend
 region: content
 weight: -2
 provider: null

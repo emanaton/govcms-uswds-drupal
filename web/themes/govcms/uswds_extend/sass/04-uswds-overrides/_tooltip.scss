@@ -1,0 +1,55 @@
+.usa-tooltip {
+  display: block;
+
+  .usa-tooltip__body {
+    &[aria-hidden="true"] {
+      visibility: hidden;
+    }
+  }
+
+  .usa-tooltip__body,
+  .usa-tooltip__body--top {
+    background-color: color('primary');
+    @include u-color('white');
+    @include u-padding-x(2);
+    @include u-padding-y("05");
+
+    &:after {
+      border-top: $triangle-size solid color('primary');
+    }
+  }
+
+  .tooltip {
+    .usa-icon {
+      top: 3px;
+      @include u-color('primary');
+    }
+  }
+}
+
+// Bureau/Office label on Grant Funding.
+.usa-label {
+  &.uswds-extend-label {
+    @include u-display('inline-block');
+
+    &+.usa-tooltip {
+      @include u-display('inline-block');
+
+      .usa-tooltip__body--wrap,
+      .usa-tooltip__body {
+        @include at-media('tablet') {
+          min-width: 25vw;
+        }
+
+        @include at-media('mobile') {
+          min-width: 50vw;
+        }
+      }
+
+      .usa-tooltip__body {
+        white-space: pre-wrap;
+        text-align: center;
+      }
+    }
+  }
+}

@@ -9,9 +9,9 @@ dependencies:
     - system
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: side_menu_funding_grants
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: sidebar_first
 weight: -17
 provider: null

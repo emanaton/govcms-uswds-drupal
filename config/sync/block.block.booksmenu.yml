@@ -9,9 +9,9 @@ dependencies:
     - node
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: booksmenu
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: sidebar_first
 weight: -19
 provider: null

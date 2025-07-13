@@ -5,8 +5,8 @@ dependencies:
   config:
     - block_content.type.hrsa_featured_block
     - field.field.block_content.hrsa_featured_block.body
-    - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_image
-    - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_title_and_link
+    - field.field.block_content.hrsa_featured_block.field_uswds_extend_teaser_image
+    - field.field.block_content.hrsa_featured_block.field_teaser_title_and_link
     - field.field.block_content.hrsa_featured_block.field_title_element
     - field.field.block_content.hrsa_featured_block.home_page_promotion
   module:
@@ -47,14 +47,14 @@ content:
       placeholder: ''
       show_summary: false
     third_party_settings: {  }
-  field_hrsa_teaser_image:
+  field_uswds_extend_teaser_image:
     type: media_library_widget
     weight: 3
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
-  field_hrsa_teaser_title_and_link:
+  field_teaser_title_and_link:
     type: link_default
     weight: 2
     region: content

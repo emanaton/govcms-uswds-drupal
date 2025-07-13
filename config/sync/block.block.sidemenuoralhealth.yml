@@ -8,9 +8,9 @@ dependencies:
     - menu_block
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: sidemenuoralhealth
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: sidebar_first
 weight: -5
 provider: null

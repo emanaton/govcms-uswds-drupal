@@ -4,16 +4,16 @@ status: true
 dependencies:
   config:
     - field.field.node.basic_page.body
-    - field.field.node.basic_page.field_hrsa_date_last_reviewed
-    - field.field.node.basic_page.field_hrsa_design_system
-    - field.field.node.basic_page.field_hrsa_design_system_desc
+    - field.field.node.basic_page.field_date_last_reviewed
+    - field.field.node.basic_page.field_uswds_extend_design_system
+    - field.field.node.basic_page.field_design_system_desc
     - field.field.node.basic_page.field_hrsa_featured_top_of_lists
     - field.field.node.basic_page.field_uswds_extra_format_attr
     - field.field.node.basic_page.field_hrsa_meta_tags
-    - field.field.node.basic_page.field_hrsa_promo_image
+    - field.field.node.basic_page.field_promo_image
     - field.field.node.basic_page.field_hrsa_promoted_section_page
-    - field.field.node.basic_page.field_hrsa_row_content
-    - field.field.node.basic_page.field_hrsa_teaser_image
+    - field.field.node.basic_page.field_row_content
+    - field.field.node.basic_page.field_uswds_extend_teaser_image
     - field.field.node.basic_page.field_translated_nodes
     - field.field.node.basic_page.field_promoted_to_oat_home
     - field.field.node.basic_page.hrsa_promoted_section_prb
@@ -35,7 +35,7 @@ third_party_settings:
   field_group:
     group_card_row_graphic_text:
       children:
-        - field_hrsa_row_content
+        - field_row_content
       label: 'Featured Card Row Graphic/Text'
       region: content
       parent_name: ''
@@ -86,8 +86,8 @@ third_party_settings:
         weight: 0
     group_design_system:
       children:
-        - field_hrsa_design_system
-        - field_hrsa_design_system_desc
+        - field_uswds_extend_design_system
+        - field_design_system_desc
       label: 'Design System'
       region: content
       parent_name: ''
@@ -123,19 +123,19 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     weight: 13
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_design_system:
+  field_uswds_extend_design_system:
     type: options_select
     weight: 16
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_design_system_desc:
+  field_design_system_desc:
     type: text_textarea
     weight: 17
     region: content
@@ -158,7 +158,7 @@ content:
       sidebar: true
       use_details: true
     third_party_settings: {  }
-  field_hrsa_promo_image:
+  field_promo_image:
     type: media_library_widget
     weight: 9
     region: content
@@ -172,7 +172,7 @@ content:
     settings:
       display_label: true
     third_party_settings: {  }
-  field_hrsa_row_content:
+  field_row_content:
     type: paragraphs
     weight: 12
     region: content
@@ -192,7 +192,7 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_hrsa_teaser_image:
+  field_uswds_extend_teaser_image:
     type: image_image
     weight: 8
     region: content

@@ -4,8 +4,8 @@ dependencies:
   module:
     - block_content
     - link
-id: block_content.field_hrsa_teaser_title_and_link
-field_name: field_hrsa_teaser_title_and_link
+id: block_content.field_teaser_title_and_link
+field_name: field_teaser_title_and_link
 entity_type: block_content
 type: link
 settings: {  }

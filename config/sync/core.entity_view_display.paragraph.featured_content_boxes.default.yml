@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.featured_content_boxes.field_hrsa_boxes_layout
-    - field.field.paragraph.featured_content_boxes.field_hrsa_boxes_layout_3
+    - field.field.paragraph.featured_content_boxes.field_boxes_layout
+    - field.field.paragraph.featured_content_boxes.field_boxes_layout_3
     - field.field.paragraph.featured_content_boxes.field_featured_content_box
-    - field.field.paragraph.featured_content_boxes.field_hrsa_grid_title
-    - field.field.paragraph.featured_content_boxes.field_hrsa_highlight_content
+    - field.field.paragraph.featured_content_boxes.field_grid_title
+    - field.field.paragraph.featured_content_boxes.field_highlight_content
     - paragraphs.paragraphs_type.featured_content_boxes
   module:
     - entity_reference_revisions
@@ -37,7 +37,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_boxes_layout_3:
+  field_boxes_layout_3:
     type: list_default
     label: above
     settings: {  }
@@ -53,7 +53,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_grid_title:
+  field_grid_title:
     type: text_default
     label: hidden
     settings: {  }
@@ -69,7 +69,7 @@ content:
         fences_label_classes: ''
     weight: 0
     region: content
-  field_hrsa_highlight_content:
+  field_highlight_content:
     type: list_key
     label: hidden
     settings: {  }
@@ -86,5 +86,5 @@ content:
     weight: 2
     region: content
 hidden:
-  field_hrsa_boxes_layout: true
+  field_boxes_layout: true
   search_api_excerpt: true

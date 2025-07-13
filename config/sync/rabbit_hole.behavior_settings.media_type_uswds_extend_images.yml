@@ -1,0 +1,14 @@
+uuid: 83066c34-dabe-41d4-af9a-821bf40b95ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.uswds_extend_images
+id: media_type_uswds_extend_images
+entity_type_id: media_type
+entity_id: uswds_extend_images
+action: page_not_found
+allow_override: 1
+redirect: ''
+redirect_code: 301
+redirect_fallback_action: access_denied

@@ -1,0 +1,35 @@
+uuid: c31a7e62-36de-4220-b63d-6340b78a655d
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: uswds_extend_content
+theme: uswds_extend_custom
+region: content
+weight: -14
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '/rural-health*'
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: uswds_extend_content
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

@@ -5,17 +5,17 @@ dependencies:
   config:
     - field.field.paragraph.hero.field_background_clip
     - field.field.paragraph.hero.field_highlighted_text
-    - field.field.paragraph.hero.field_hrsa_callout_button
+    - field.field.paragraph.hero.field_callout_button
     - field.field.paragraph.hero.field_callout_buttons
-    - field.field.paragraph.hero.field_hrsa_callout_content
+    - field.field.paragraph.hero.field_callout_content
     - field.field.paragraph.hero.field_hrsa_callout_text
-    - field.field.paragraph.hero.field_hrsa_callout_title
+    - field.field.paragraph.hero.field_callout_title
     - field.field.paragraph.hero.field_hero_background_image
     - field.field.paragraph.hero.field_hero_callout_link
-    - field.field.paragraph.hero.field_hrsa_limit_lines
-    - field.field.paragraph.hero.field_hrsa_limit_lines_label_con
-    - field.field.paragraph.hero.field_hrsa_limit_lines_label_exp
-    - field.field.paragraph.hero.field_hrsa_wide_hero
+    - field.field.paragraph.hero.field_limit_lines
+    - field.field.paragraph.hero.field_limit_lines_label_con
+    - field.field.paragraph.hero.field_limit_lines_label_exp
+    - field.field.paragraph.hero.field_wide_hero
     - paragraphs.paragraphs_type.hero
   module:
     - entity_reference_revisions
@@ -98,7 +98,7 @@ content:
         fences_label_classes: ''
     weight: 6
     region: content
-  field_hrsa_callout_button:
+  field_callout_button:
     type: link
     label: hidden
     settings:
@@ -119,7 +119,7 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  field_hrsa_callout_content:
+  field_callout_content:
     type: text_default
     label: hidden
     settings: {  }
@@ -135,7 +135,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  field_hrsa_callout_title:
+  field_callout_title:
     type: string
     label: hidden
     settings:
@@ -152,7 +152,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_wide_hero:
+  field_wide_hero:
     type: boolean
     label: hidden
     settings:
@@ -174,7 +174,7 @@ content:
 hidden:
   field_hero_callout_link: true
   field_hrsa_callout_text: true
-  field_hrsa_limit_lines: true
-  field_hrsa_limit_lines_label_con: true
-  field_hrsa_limit_lines_label_exp: true
+  field_limit_lines: true
+  field_limit_lines_label_con: true
+  field_limit_lines_label_exp: true
   search_api_excerpt: true

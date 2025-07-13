@@ -1,7 +1,0 @@
-{% if content.field_hrsa_button|field_value is not empty %}
-  <div class="hrsa-nmmhh--button-wrapper">
-    <a href="{{ content.field_hrsa_button.0['#url'] }}" class="usa-button hrsa-nmmhh--button" {% if content.field_icon_background_image|field_value is not empty %} style="background-image: url({{ content.field_icon_background_image|field_value }});" {% endif %}>
-      {{ content.field_hrsa_button.0['#title'] }}
-    </a>
-  </div>
-{% endif %}

@@ -1,0 +1,76 @@
+.paragraph--type--reference-view--promoted-blocks.reference-view--promoted-blocks--light-blue {
+  @include u-bg('blue-warm-5v');
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @include u-text('accent-cool-dark');
+  }
+}
+.main-content--no-sidebars>.grid-container {
+  .paragraph--type--reference-view {
+    &.paragraph--type--reference-view--explore {
+      &.reference-view--explore_blocks--uswds-card-three-cols {
+        @include u-bg('transparent');
+        @include u-margin-left(0);
+        @include u-margin-right(0);
+
+        .grid-container {
+          @include u-padding-left(1);
+          @include u-padding-right(1);
+        }
+      }
+    }
+    &.paragraph--type--reference-view--promoted-blocks {
+      .usa-card-group {
+        >.tablet\:grid-col-4 {
+          @include at-media('tablet') {
+            &:nth-child(-n + 3) {
+              @include u-margin-bottom(4);
+            }
+
+            &:nth-last-child(-n + 3) {
+              @include u-margin-bottom(0);
+            }
+          }
+        }
+      }
+    }
+  }
+  .paragraph--type--uswds_grid_columns {
+    .paragraph--type--reference-view {
+      &.paragraph--type--reference-view--explore {
+        &.reference-view--explore_blocks--uswds-card-three-cols {
+          @include u-padding(0);
+          .usa-card-group {
+            >.tablet\:grid-col-6 {
+              @include at-media('tablet') {
+                &:nth-child(-n + 2) {
+                  @include u-margin-bottom(4);
+                }
+                &:nth-last-child(-n + 2) {
+                  @include u-margin-bottom(0);
+                }
+              }
+            }
+          }
+        }
+      }
+      &.paragraph--type--reference-view--press-releases,
+      &.paragraph--type--reference-view--design-system-latest-updates,
+      &.reference-view--promoted-blocks--blocks_uswds_card {
+        @include u-margin(0);
+        @include u-padding(0);
+
+        &>.grid-container {
+          @include u-padding-x(1);
+          @include u-padding-y(0);
+          .view__row {
+            @include u-margin-bottom(3);
+          }
+        }
+      }
+    }
+  }
+}

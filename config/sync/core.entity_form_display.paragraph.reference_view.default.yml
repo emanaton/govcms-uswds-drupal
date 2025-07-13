@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.reference_view.field_hrsa_title
-    - field.field.paragraph.reference_view.field_hrsa_views_block
+    - field.field.paragraph.reference_view.field_uswds_extend_title
+    - field.field.paragraph.reference_view.field_uswds_extend_views_block
     - field.field.paragraph.reference_view.field_paragraph_style
     - field.field.paragraph.reference_view.field_title_element
     - paragraphs.paragraphs_type.reference_view
@@ -16,7 +16,7 @@ targetEntityType: paragraph
 bundle: reference_view
 mode: default
 content:
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string_textfield
     weight: 0
     region: content
@@ -24,7 +24,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_views_block:
+  field_uswds_extend_views_block:
     type: viewsreference_select
     weight: 2
     region: content

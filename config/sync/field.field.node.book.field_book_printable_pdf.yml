@@ -1,0 +1,52 @@
+uuid: 34b0ca6a-57b6-4b4c-9bb7-723f7adbc68e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_book_printable_pdf
+    - node.type.book
+  module:
+    - content_translation
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: '[date:custom:Y]-[date:custom:m]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    redirect: false
+    retroactive_update: false
+    active_updating: false
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
+id: node.book.field_book_printable_pdf
+field_name: field_book_printable_pdf
+entity_type: node
+bundle: book
+label: 'Book Printable PDF'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'txt pdf'
+  max_filesize: ''
+  description_field: false
+field_type: file

@@ -1,0 +1,19 @@
+uuid: a83c1f47-28e9-42f8-88d9-f073c738f4a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_media_mime_type
+    - media.type.audio
+id: media.audio.field_media_mime_type
+field_name: field_media_mime_type
+entity_type: media
+bundle: audio
+label: 'Mime Type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

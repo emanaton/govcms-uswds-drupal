@@ -1,0 +1,81 @@
+{% set media_bg_color = content.media_background_color|render|striptags|trim %}
+{% set button_link = content.field_uswds_card_button|render|striptags|trim %}
+{% set card_bg_color = content.field_highlight_content|render|striptags|trim %}
+{% set card_heading = content.field_title_element|render|striptags|trim %}
+{% set card_heading_attribute = create_attribute() %}
+
+{% if card_heading == '' or card_heading == 'DIV' %}
+	{% set card_heading_attribute = card_heading_attribute.addClass('paragraph__title usa-card__heading') %}
+{% else %}
+	{% set card_heading_attribute = card_heading_attribute.addClass('usa-card__heading') %}
+{% endif %}
+
+{%
+  set classes = [
+    'paragraph',
+    'usa-card__container',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    content.field_highlight_content|field_value is not empty ? 'has-bg-color',
+    content.field_highlight_content|field_value is not empty ? 'paragraph--type--uswds-card--' ~ content.field_highlight_content|field_value|render|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  ]
+%}
+{% block paragraph %}
+	{# Custom for yellow-gradient bg color of the card with media and header first #}
+	{% if content.field_highlight_content|field_value is not empty and card_bg_color == 'yellow-gradient' %}
+		<div class="usa-card__gradient-border">
+		{% endif %}
+		<div {{attributes.addClass(classes)}}>
+			{% if content.field_uswds_extend_title|field_value is not empty %}
+				<div class="usa-card__header {% if media_bg_color == 'On' %}bg-white{% endif %}">
+					{% if card_heading is empty %}
+						<h2{{card_heading_attribute}}>
+						{% elseif card_heading == 'DIV' %}
+							<div{{card_heading_attribute}}>
+							{% else %}
+								<{{card_heading}}{{card_heading_attribute}}>
+								{% endif %}
+								{% if content.field_uswds_card_link.0['#url'] is not null and button_link == 'Off' %}
+									<a href="{{ content.field_uswds_card_link.0['#url'] }}">
+									{% endif %}
+									{{ content.field_uswds_extend_title|field_value }}
+									{% if content.field_uswds_card_link.0['#url'] is not null and button_link == 'Off' %}
+									</a>
+								{% endif %}
+								{% if card_heading is empty %}
+								</h2>
+						{% elseif card_heading == 'DIV' %}
+							</div>
+					{% else %}
+						</{{card_heading}}>
+					{% endif %}
+				</div>
+			{% endif %}
+			{% if content.field_uswds_extend_media|field_value is not empty %}
+				<div class="usa-card__media">
+					<div class="usa-card__img">
+						{% if content.field_uswds_card_link.0['#url'] %}
+							<a href="{{ content.field_uswds_card_link.0['#url'] }}">
+							{% endif %}
+							{{ content.field_uswds_extend_media|field_value }}
+							{% if content.field_uswds_card_link.0['#url'] %}
+							</a>
+						{% endif %}
+					</div>
+				</div>
+			{% endif %}
+			{% if field_uswds_extend_text is not empty %}
+				<div class="usa-card__body {% if media_bg_color == 'On' %}bg-white{% endif %}">
+					{{ field_uswds_extend_text|raw }}
+				</div>
+			{% endif %}
+			{% if content.field_uswds_card_link.0['#url'] is not null and button_link == 'On'%}
+				<div class="usa-card__footer {% if media_bg_color == 'On' %}bg-white{% endif %}">
+					<a href="{{ content.field_uswds_card_link.0['#url'] }}" class="usa-button">{{ content.field_uswds_card_link.0['#title'] }}</a>
+				</div>
+			{% endif %}
+		</div>
+		{% if content.field_highlight_content|field_value is not empty and card_bg_color == 'yellow-gradient' %}
+		</div>
+	{% endif %}
+{% endblock paragraph %}

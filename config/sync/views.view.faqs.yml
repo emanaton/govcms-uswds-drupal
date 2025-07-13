@@ -437,10 +437,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -450,11 +450,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -685,10 +685,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -703,11 +703,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -883,10 +883,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -899,11 +899,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -1079,10 +1079,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -1095,11 +1095,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -1299,10 +1299,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -1314,11 +1314,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -1562,10 +1562,10 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -1585,11 +1585,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -1766,10 +1766,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -1787,11 +1787,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -1967,10 +1967,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -1996,11 +1996,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -2176,10 +2176,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -2200,11 +2200,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -2380,10 +2380,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -2399,11 +2399,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories
@@ -2623,10 +2623,10 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-        field_hrsa_categories_target_id:
-          id: field_hrsa_categories_target_id
+        field_categories_target_id:
+          id: field_categories_target_id
           table: node__field_hrsa_categories
-          field: field_hrsa_categories_target_id
+          field: field_categories_target_id
           relationship: none
           group_type: group
           admin_label: ''
@@ -2641,11 +2641,11 @@ display:
           group: 1
           exposed: true
           expose:
-            operator_id: field_hrsa_categories_target_id_op
+            operator_id: field_categories_target_id_op
             label: Categories
             description: ''
             use_operator: false
-            operator: field_hrsa_categories_target_id_op
+            operator: field_categories_target_id_op
             operator_limit_selection: false
             operator_list: {  }
             identifier: categories

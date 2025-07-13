@@ -6,7 +6,7 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - entityqueue.entity_queue.homepage_program_areas
     - field.storage.node.body
-    - field.storage.node.hrsa_alt_content_link
+    - field.storage.node.alt_content_link
     - node.type.program_areas
   module:
     - entityqueue
@@ -30,10 +30,10 @@ display:
     display_options:
       title: 'Program Areas'
       fields:
-        hrsa_alt_content_link:
-          id: hrsa_alt_content_link
-          table: node__hrsa_alt_content_link
-          field: hrsa_alt_content_link
+        alt_content_link:
+          id: alt_content_link
+          table: node__alt_content_link
+          field: alt_content_link
           relationship: none
           group_type: group
           admin_label: ''
@@ -113,7 +113,7 @@ display:
             alter_text: false
             text: ''
             make_link: true
-            path: '{{ hrsa_alt_content_link }} '
+            path: '{{ alt_content_link }} '
             absolute: false
             external: false
             replace_spaces: false
@@ -378,7 +378,7 @@ display:
       tags:
         - 'config:entityqueue.entity_queue.homepage_program_areas'
         - 'config:field.storage.node.body'
-        - 'config:field.storage.node.hrsa_alt_content_link'
+        - 'config:field.storage.node.alt_content_link'
         - entity_field_info
         - views_data
   program_areas_block:
@@ -430,6 +430,6 @@ display:
       tags:
         - 'config:entityqueue.entity_queue.homepage_program_areas'
         - 'config:field.storage.node.body'
-        - 'config:field.storage.node.hrsa_alt_content_link'
+        - 'config:field.storage.node.alt_content_link'
         - entity_field_info
         - views_data

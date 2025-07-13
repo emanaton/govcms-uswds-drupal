@@ -28,7 +28,7 @@ This module has been updated to make it possible for content editors to create b
       1. Click Add Field
       1. Refer to the Field Ids to Add Section for the fields to be added
       1. Choose the "List (text)" field type
-      1. Enter "Menu Options" for the name (machine name must be "field_hrsa_menu_options")
+      1. Enter "Menu Options" for the name (machine name must be "field_menu_options")
       1. Click Save
       1. In Value List enter `flatten_top|Set top level menu (the link to the book's front page) on the same level as its immediate children.`
       1. Set Allowed number of values to unlimited
@@ -71,9 +71,9 @@ n/a
 n/a
 
 ## Field Ids to Add:
-   1. field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_feature_content_title
-   2. field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_featured_content_text
-   3. field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_text
-   4. field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_title
-   5. field_hrsa_row_content:entity:field_hrsa_text
-   6. field_hrsa_row_content:entity:field_text
+   1. field_row_content:entity:field_featured_content_box:entity:field_feature_content_title
+   2. field_row_content:entity:field_featured_content_box:entity:field_featured_content_text
+   3. field_row_content:entity:field_uswds_extend_paragraphs:entity:field_uswds_extend_text
+   4. field_row_content:entity:field_uswds_extend_paragraphs:entity:field_uswds_extend_title
+   5. field_row_content:entity:field_uswds_extend_text
+   6. field_row_content:entity:field_text

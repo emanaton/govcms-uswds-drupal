@@ -1,0 +1,39 @@
+{% set has_image = false %}
+{% for item in content.field_featured_content_box|field_value %}
+  {% if item['#paragraph'].field_featured_media_image.0 is not empty %}
+    {% set has_image = true %}
+  {% endif %}
+{% endfor %}
+
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    'paragraph--type--featured-content-boxes',
+    content.field_highlight_content|field_value is not empty ? 'has-bg-color',
+    content.field_highlight_content|field_value is not empty ? 'paragraph--type--featured-content-boxes--' ~ content.field_highlight_content|field_value|render|clean_class,
+    content.field_highlight_content|field_value|render|clean_class,
+    content.field_grid_title|field_value is not empty ? 'has-title',
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    has_image ? 'has-image',
+    boxes_layout_class ? boxes_layout_class,
+  ]
+%}
+
+<div{{ attributes.addClass(classes) }}>
+  {% if content.field_grid_title|field_value is not empty %}
+  {% include '@uswds_extend/templates/uswds-extend/header.html.twig' with {
+    header: content.field_grid_title|field_value,
+    header_element: content.field_title_element|field_value.0['#markup'],
+    element_default: 'h2',
+    classes: 'paragraph__title'
+  } only %}
+  {% endif %}
+  <div class="featured-content-box__grid-container">
+    <div class="grid-row grid-gap">
+      {% for item in content.field_featured_content_box|field_value %}
+        <div class="tablet:grid-col">{{ item }}</div>
+      {% endfor %}
+    </div>
+  </div>
+</div>

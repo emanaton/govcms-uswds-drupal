@@ -1,0 +1,41 @@
+uuid: 98e92678-a00b-4330-9b9a-a8fccbc1056e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_uswds_extend_media
+    - media.type.uswds_extend_images
+    - media.type.hrsa_remote_videos
+    - paragraphs.paragraphs_type.media_block
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: paragraph.media_block.field_uswds_extend_media
+field_name: field_uswds_extend_media
+entity_type: paragraph
+bundle: media_block
+label: Media
+description: 'Choose a previously created piece of media (image or video)'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      uswds_extend_images: uswds_extend_images
+      hrsa_remote_videos: hrsa_remote_videos
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: uswds_extend_images
+field_type: entity_reference

@@ -6,8 +6,8 @@ dependencies:
     - block_content.type.hrsa_featured_block
     - core.entity_view_mode.block_content.full
     - field.field.block_content.hrsa_featured_block.body
-    - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_image
-    - field.field.block_content.hrsa_featured_block.field_hrsa_teaser_title_and_link
+    - field.field.block_content.hrsa_featured_block.field_uswds_extend_teaser_image
+    - field.field.block_content.hrsa_featured_block.field_teaser_title_and_link
     - field.field.block_content.hrsa_featured_block.field_title_element
     - field.field.block_content.hrsa_featured_block.home_page_promotion
   module:
@@ -35,7 +35,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_teaser_title_and_link:
+  field_teaser_title_and_link:
     type: link
     label: hidden
     settings:
@@ -57,7 +57,7 @@ content:
     weight: 2
     region: content
 hidden:
-  field_hrsa_teaser_image: true
+  field_uswds_extend_teaser_image: true
   field_title_element: true
   home_page_promotion: true
   langcode: true

@@ -1,0 +1,74 @@
+uuid: fec0fe23-aaa8-40e2-af4d-492a517d905d
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.full
+    - field.field.media.uswds_extend_images.field_hrsa_file_directory
+    - field.field.media.uswds_extend_images.field_hrsa_image_caption
+    - field.field.media.uswds_extend_images.field_media_file_size
+    - field.field.media.uswds_extend_images.field_media_image_height
+    - field.field.media.uswds_extend_images.field_media_image_width
+    - field.field.media.uswds_extend_images.field_media_mime_type
+    - field.field.media.uswds_extend_images.field_uswds_extend_summary
+    - field.field.media.uswds_extend_images.field_media_image
+    - image.style.hrsa_full_content_width
+    - media.type.uswds_extend_images
+  module:
+    - fences
+    - image
+    - text
+id: media.uswds_extend_images.full
+targetEntityType: media
+bundle: uswds_extend_images
+mode: full
+content:
+  field_uswds_extend_summary:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: hrsa_full_content_width
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_hrsa_file_directory: true
+  field_hrsa_image_caption: true
+  field_media_file_size: true
+  field_media_image_height: true
+  field_media_image_width: true
+  field_media_mime_type: true
+  langcode: true
+  name: true
+  search_api_excerpt: true
+  thumbnail: true
+  uid: true

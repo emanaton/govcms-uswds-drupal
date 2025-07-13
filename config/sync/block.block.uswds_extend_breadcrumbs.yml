@@ -1,0 +1,31 @@
+uuid: cdcdd529-954c-420c-9436-e727f4f4ea1a
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: uswds_extend_breadcrumbs
+theme: uswds_extend_custom
+region: breadcrumb
+weight: -20
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: uswds_extend_breadcrumbs
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

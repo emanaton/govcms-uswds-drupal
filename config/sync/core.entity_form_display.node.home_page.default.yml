@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.home_page.field_hrsa_design_system
-    - field.field.node.home_page.field_hrsa_design_system_desc
+    - field.field.node.home_page.field_uswds_extend_design_system
+    - field.field.node.home_page.field_design_system_desc
     - field.field.node.home_page.field_hero
     - field.field.node.home_page.field_hrsa_meta_tags
-    - field.field.node.home_page.field_hrsa_promoted_blocks
+    - field.field.node.home_page.field_promoted_blocks
     - field.field.node.home_page.field_translated_nodes
     - node.type.home_page
     - workflows.workflow.editorial
@@ -61,8 +61,8 @@ third_party_settings:
         required_fields: true
     group_design_system:
       children:
-        - field_hrsa_design_system
-        - field_hrsa_design_system_desc
+        - field_uswds_extend_design_system
+        - field_design_system_desc
       label: 'Design System'
       region: content
       parent_name: ''
@@ -107,13 +107,13 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_hrsa_design_system:
+  field_uswds_extend_design_system:
     type: options_select
     weight: 14
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_design_system_desc:
+  field_design_system_desc:
     type: text_textarea
     weight: 15
     region: content
@@ -129,7 +129,7 @@ content:
       sidebar: true
       use_details: true
     third_party_settings: {  }
-  field_hrsa_promoted_blocks:
+  field_promoted_blocks:
     type: paragraphs
     weight: 9
     region: content

@@ -5,9 +5,9 @@ dependencies:
   module:
     - uswds_extra
   theme:
-    - uswds_hrsa
+    - uswds_extend
 id: tabs
-theme: uswds_hrsa
+theme: uswds_extend
 region: content
 weight: 0
 provider: null

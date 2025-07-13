@@ -5,12 +5,12 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.program_details.field_bureau
-    - field.field.node.program_details.field_hrsa_authored
+    - field.field.node.program_details.field_authored
     - field.field.node.program_details.field_hrsa_meta_tags
-    - field.field.node.program_details.field_hrsa_read_article
-    - field.field.node.program_details.field_hrsa_short_desc
-    - field.field.node.program_details.field_hrsa_short_description
-    - field.field.node.program_details.field_hrsa_sponsored
+    - field.field.node.program_details.field_uswds_extend_read_article
+    - field.field.node.program_details.field_short_desc
+    - field.field.node.program_details.field_short_description
+    - field.field.node.program_details.field_sponsored
     - field.field.node.program_details.field_last_updated
     - field.field.node.program_details.field_program_type
     - field.field.node.program_details.field_resource_type
@@ -35,12 +35,12 @@ content:
 hidden:
   addtoany: true
   field_bureau: true
-  field_hrsa_authored: true
+  field_authored: true
   field_hrsa_meta_tags: true
-  field_hrsa_read_article: true
-  field_hrsa_short_desc: true
-  field_hrsa_short_description: true
-  field_hrsa_sponsored: true
+  field_uswds_extend_read_article: true
+  field_short_desc: true
+  field_short_description: true
+  field_sponsored: true
   field_last_updated: true
   field_program_type: true
   field_resource_type: true

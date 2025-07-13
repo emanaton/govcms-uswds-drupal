@@ -1,0 +1,52 @@
+//Consumer Page -- Green Theme
+.consumer-page-green {
+  //Headings
+  @include custom-headings($maxw: 'full', $text-style: 'center');
+
+  h1 {
+    @include custom-h1($custom-serif-font, $font-h1-consumer, 'italic', 'bold', $consumer-green-primary);
+  }
+
+  h2 {
+    @include custom-h2($font-h2-consumer, 'italic', 'bold', $consumer-green-primary);
+    font-family: $custom-serif-font;
+  }
+
+  h3 {
+    @include custom-h3($font-color: $consumer-green-primary);
+  }
+
+  .quote-text {
+    @include custom-quote-text();
+    @include u-margin-top(1);
+  }
+
+  //Buttons
+  @include custom-buttons($bg-color: $consumer-green-secondary, $link-color: $consumer-green-link-color, $link-hover: $consumer-green-link-hover, $trans-button-color: $consumer-green-secondary, $trans-button-color-hover: $consumer-green-button-hover, $button-hover: $consumer-green-button-hover, $button-active: $consumer-green-button-active);
+
+  .usa-button:not(.usa-modal__close):not(.nmmhh--button):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
+    &.usa-button--unstyled {
+
+      &:hover,
+      &:active {
+        background-color: transparent;
+      }
+    }
+  }
+
+  //Links
+  @include custom-links($consumer-green-link-color, $consumer-green-link-hover);
+
+  .uswds-extend__bottom a:not(.usa-button) {
+    @include u-font-family('sans');
+  }
+
+  //Tables
+  @include custom-tables($bg-color: $consumer-green-primary, $text-color: 'white');
+
+  //Breadcrumbs
+  @include custom-breadcrumbs($font-size: $custom-font-size-small, $link-color: $consumer-green-link-color, $link-hover: $consumer-green-link-hover);
+
+  //Last reviewed date
+  @include custom-form($label-color: $consumer-green-primary);
+}

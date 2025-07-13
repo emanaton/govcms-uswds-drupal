@@ -1,0 +1,27 @@
+{% set item_attribute = create_attribute() %}
+{% set item_attribute = item_attribute.addClass(cls) %}
+{% set fldval %}
+  {% if fld is array %}
+    {% if fld2csv %}
+      {% include '@uswds_extend/templates/reference-list/reference-list.fld2csv.html.twig' %}
+    {% elseif fld2ul %}
+      {% set item_attribute = item_attribute.addClass('layout-grid--2-col') %}
+      {% include '@uswds_extend/templates/reference-list/reference-list.fld2ul.html.twig' %}
+    {% else %}
+      {{ fld|field_value }}
+    {% endif %}
+  {% else %}
+    {{ fld }}
+  {% endif %}
+{% endset %}
+{% if fldval|trim is not empty %}
+  {% if fullWidth %}<div class="reference-list--header--full">{% endif %}
+  <div{{ item_attribute.addClass('resource-list--meta') }}>
+  {% if lbl is not empty %}
+    <span class="resource-list--meta--label">{{ lbl|t }}{% if lbl_suffix %}{{ lbl_suffix }}{% endif %}</span>
+  {% endif %}
+    <span class="resource-list--meta--value">{% autoescape false %}{{ fldval|trim }}{% endautoescape %}</span>
+    {% if suffix %}{{ suffix }}{% endif %}
+  </div>
+  {% if fullWidth %}</div>{% endif %}
+{% endif %}

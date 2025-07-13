@@ -4,8 +4,8 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.accordion_item.field_accordion_id
-    - field.field.paragraph.accordion_item.field_hrsa_text
-    - field.field.paragraph.accordion_item.field_hrsa_title
+    - field.field.paragraph.accordion_item.field_uswds_extend_text
+    - field.field.paragraph.accordion_item.field_uswds_extend_title
     - field.field.paragraph.accordion_item.field_title_element
     - paragraphs.paragraphs_type.accordion_item
   module:
@@ -34,7 +34,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  field_hrsa_text:
+  field_uswds_extend_text:
     type: text_default
     label: hidden
     settings: {  }
@@ -50,7 +50,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string
     label: inline
     settings:

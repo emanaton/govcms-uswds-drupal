@@ -6,7 +6,7 @@ dependencies:
     - field.field.paragraph.email_signup_form.field_email_field_label
     - field.field.paragraph.email_signup_form.field_email_list
     - field.field.paragraph.email_signup_form.field_header_override
-    - field.field.paragraph.email_signup_form.field_hrsa_row_content
+    - field.field.paragraph.email_signup_form.field_row_content
     - field.field.paragraph.email_signup_form.field_submit_button_label
     - paragraphs.paragraphs_type.email_signup_form
   module:
@@ -68,7 +68,7 @@ content:
         fences_label_classes: ''
     weight: 10
     region: content
-  field_hrsa_row_content:
+  field_row_content:
     type: entity_reference_revisions_entity_view
     label: hidden
     settings:

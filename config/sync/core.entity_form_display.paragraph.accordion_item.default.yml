@@ -4,8 +4,8 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.accordion_item.field_accordion_id
-    - field.field.paragraph.accordion_item.field_hrsa_text
-    - field.field.paragraph.accordion_item.field_hrsa_title
+    - field.field.paragraph.accordion_item.field_uswds_extend_text
+    - field.field.paragraph.accordion_item.field_uswds_extend_title
     - field.field.paragraph.accordion_item.field_title_element
     - paragraphs.paragraphs_type.accordion_item
   module:
@@ -23,7 +23,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_text:
+  field_uswds_extend_text:
     type: text_textarea
     weight: 3
     region: content
@@ -31,7 +31,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string_textfield
     weight: 0
     region: content

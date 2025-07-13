@@ -1,0 +1,54 @@
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--featured-content-box',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+  ]
+%}
+
+{% set mobile_class = content.field_hide_image.0['#markup'] %}
+{% if (mobile_class == "On") %}
+  {% set mobile_class = 'wysiwyg-mobile-invisible-text' %}
+{% endif %}
+
+
+<div{{attributes.addClass(classes)}}>
+  {% if content.field_featured_media_video|field_value is not empty %}
+    <div class="paragraph__video-content">
+      {{ content.field_featured_media_video|field_value }}
+    </div>
+  {% elseif content.field_featured_media_image|field_value is not empty %}
+    <div class="paragraph__image-content {{mobile_class}}">
+      {{ content.field_featured_media_image|field_value }}
+    </div>
+  {% elseif content.field_row_content|field_value is not empty %}
+    {{ content.field_row_content|field_value }}
+  {% else %}
+    <div class="paragraph__text-content">
+      {% if content.field_feature_content_title|field_value is not empty %}
+        {% include '@uswds_extend/templates/uswds-extend/header.html.twig' with {
+          header: content.field_feature_content_title|field_value,
+          header_element: content.field_title_element|field_value.0['#markup'],
+          element_default: 'h2'
+        } only %}
+      {% endif %}
+      {{ content.field_featured_content_text|field_value }}
+      {% if content.field_featured_media_doc|field_value is not empty %}
+        <div class="paragraph__document-content">
+          {{ content.field_featured_media_doc|field_value }}
+        </div>
+      {% endif %}
+
+      {% if content.field_button_links|field_value is not empty %}
+        <ul class="usa-button-group">
+          {% for item in content.field_button_links|field_value %}
+            {{ item }}
+          {% endfor %}
+        </ul>
+      {% endif %}
+
+    </div>
+  {% endif %}
+
+</div>

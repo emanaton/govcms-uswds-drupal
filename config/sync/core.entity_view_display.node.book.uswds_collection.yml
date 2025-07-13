@@ -4,14 +4,14 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.uswds_collection
-    - field.field.node.book.field_hrsa_book_printable_pdf
-    - field.field.node.book.field_hrsa_date_last_reviewed
-    - field.field.node.book.field_hrsa_design_system
-    - field.field.node.book.field_hrsa_design_system_desc
+    - field.field.node.book.field_book_printable_pdf
+    - field.field.node.book.field_date_last_reviewed
+    - field.field.node.book.field_uswds_extend_design_system
+    - field.field.node.book.field_design_system_desc
     - field.field.node.book.field_hero
-    - field.field.node.book.field_hrsa_menu_options
+    - field.field.node.book.field_menu_options
     - field.field.node.book.field_hrsa_meta_tags
-    - field.field.node.book.field_hrsa_row_content
+    - field.field.node.book.field_row_content
     - field.field.node.book.field_translated_nodes
     - node.type.book
   module:
@@ -28,7 +28,7 @@ content:
     third_party_settings: {  }
     weight: -20
     region: content
-  field_hrsa_design_system:
+  field_uswds_extend_design_system:
     type: entity_reference_label
     label: hidden
     settings:
@@ -45,7 +45,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_design_system_desc:
+  field_design_system_desc:
     type: text_default
     label: hidden
     settings: {  }
@@ -69,11 +69,11 @@ content:
 hidden:
   addtoany: true
   field_hero: true
-  field_hrsa_book_printable_pdf: true
-  field_hrsa_date_last_reviewed: true
-  field_hrsa_menu_options: true
+  field_book_printable_pdf: true
+  field_date_last_reviewed: true
+  field_menu_options: true
   field_hrsa_meta_tags: true
-  field_hrsa_row_content: true
+  field_row_content: true
   field_translated_nodes: true
   footnotes_group: true
   langcode: true

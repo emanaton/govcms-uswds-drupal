@@ -4,13 +4,13 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.featured_content_box.field_hide_image
-    - field.field.paragraph.featured_content_box.field_hrsa_feature_content_title
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_content_text
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_media_doc
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_media_image
-    - field.field.paragraph.featured_content_box.field_hrsa_featured_media_video
+    - field.field.paragraph.featured_content_box.field_feature_content_title
+    - field.field.paragraph.featured_content_box.field_featured_content_text
+    - field.field.paragraph.featured_content_box.field_featured_media_doc
+    - field.field.paragraph.featured_content_box.field_featured_media_image
+    - field.field.paragraph.featured_content_box.field_featured_media_video
     - field.field.paragraph.featured_content_box.field_button_links
-    - field.field.paragraph.featured_content_box.field_hrsa_row_content
+    - field.field.paragraph.featured_content_box.field_row_content
     - paragraphs.paragraphs_type.featured_content_box
   module:
     - entity_reference_revisions
@@ -59,7 +59,7 @@ content:
         fences_label_classes: ''
     weight: 7
     region: content
-  field_hrsa_feature_content_title:
+  field_feature_content_title:
     type: text_default
     label: hidden
     settings: {  }
@@ -75,7 +75,7 @@ content:
         fences_label_classes: ''
     weight: 0
     region: content
-  field_hrsa_featured_content_text:
+  field_featured_content_text:
     type: text_default
     label: hidden
     settings: {  }
@@ -91,7 +91,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_featured_media_doc:
+  field_featured_media_doc:
     type: entity_reference_entity_view
     label: hidden
     settings:
@@ -109,7 +109,7 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  field_hrsa_featured_media_image:
+  field_featured_media_image:
     type: media_thumbnail
     label: hidden
     settings:
@@ -129,7 +129,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  field_hrsa_featured_media_video:
+  field_featured_media_video:
     type: entity_reference_entity_view
     label: hidden
     settings:
@@ -147,7 +147,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_row_content:
+  field_row_content:
     type: entity_reference_revisions_entity_view
     label: hidden
     settings:

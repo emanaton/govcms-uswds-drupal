@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - core.entity_form_mode.paragraph.hrsa_event
-    - field.field.paragraph.featured_content_boxes.field_hrsa_boxes_layout
-    - field.field.paragraph.featured_content_boxes.field_hrsa_boxes_layout_3
+    - field.field.paragraph.featured_content_boxes.field_boxes_layout
+    - field.field.paragraph.featured_content_boxes.field_boxes_layout_3
     - field.field.paragraph.featured_content_boxes.field_featured_content_box
-    - field.field.paragraph.featured_content_boxes.field_hrsa_grid_title
-    - field.field.paragraph.featured_content_boxes.field_hrsa_highlight_content
+    - field.field.paragraph.featured_content_boxes.field_grid_title
+    - field.field.paragraph.featured_content_boxes.field_highlight_content
     - paragraphs.paragraphs_type.featured_content_boxes
   module:
     - paragraphs
@@ -37,7 +37,7 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_hrsa_highlight_content:
+  field_highlight_content:
     type: options_select
     weight: 0
     region: content
@@ -50,7 +50,7 @@ content:
     third_party_settings: {  }
 hidden:
   created: true
-  field_hrsa_boxes_layout: true
-  field_hrsa_boxes_layout_3: true
-  field_hrsa_grid_title: true
+  field_boxes_layout: true
+  field_boxes_layout_3: true
+  field_grid_title: true
   status: true

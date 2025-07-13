@@ -11,5 +11,5 @@ new_revision: true
 source_configuration:
   source_field: field_media_file
 field_map:
-  mimetype: field_hrsa_media_mime_type
-  filesize: field_hrsa_media_file_size
+  mimetype: field_media_mime_type
+  filesize: field_media_file_size

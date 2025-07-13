@@ -1,0 +1,24 @@
+uuid: 97502e08-d484-4992-aef4-51b397fe829d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date_last_reviewed
+    - node.type.blog
+  module:
+    - datetime
+id: node.blog.field_date_last_reviewed
+field_name: field_date_last_reviewed
+entity_type: node
+bundle: blog
+label: 'Date Last Reviewed'
+description: 'The date this page was last reviewed.'
+required: true
+translatable: true
+default_value:
+  -
+    default_date_type: now
+    default_date: now
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,23 @@
+uuid: 5fbf4211-3fed-4caa-bdc5-04abaf9445d8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_media_image_height
+    - media.type.uswds_extend_images
+id: media.uswds_extend_images.field_media_image_height
+field_name: field_media_image_height
+entity_type: media
+bundle: uswds_extend_images
+label: Height
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: px
+field_type: integer

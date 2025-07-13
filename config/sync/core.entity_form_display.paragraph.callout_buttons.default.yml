@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.callout_buttons.field_hrsa_button
+    - field.field.paragraph.callout_buttons.field_uswds_extend_button
     - field.field.paragraph.callout_buttons.field_icon_background_image
     - paragraphs.paragraphs_type.callout_buttons
   module:
@@ -14,7 +14,7 @@ targetEntityType: paragraph
 bundle: callout_buttons
 mode: default
 content:
-  field_hrsa_button:
+  field_uswds_extend_button:
     type: link_default
     weight: 1
     region: content

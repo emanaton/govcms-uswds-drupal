@@ -166,7 +166,7 @@ settings:
           element: '<div class="grid-col-9">'
         -
           label: 'Horizontal Rule'
-          element: '<div class="hrsa-hr">'
+          element: '<div class="uswds-extend-hr">'
         -
           label: 'Unstyled List Format'
           element: '<ul class="usa-list--unstyled">'
@@ -220,10 +220,10 @@ settings:
           element: '<p class="uswds-public-icon">'
         -
           label: 'Open Icon'
-          element: '<p class="hrsa-open-icon">'
+          element: '<p class="uswds-extend-open-icon">'
         -
           label: 'Close Icon'
-          element: '<p class="hrsa-close-icon">'
+          element: '<p class="uswds-extend-close-icon">'
         -
           label: 'Lead Paragraph'
           element: '<p class="usa-intro">'
@@ -232,7 +232,7 @@ settings:
           element: '<p class="emphasized-text">'
         -
           label: 'Quote Text'
-          element: '<p class="hrsa-quote-text">'
+          element: '<p class="quote-text">'
     linkit_extension:
       linkit_enabled: true
       linkit_profile: default

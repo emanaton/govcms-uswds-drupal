@@ -4,16 +4,16 @@ status: true
 dependencies:
   config:
     - field.field.node.basic_page.body
-    - field.field.node.basic_page.field_hrsa_date_last_reviewed
-    - field.field.node.basic_page.field_hrsa_design_system
-    - field.field.node.basic_page.field_hrsa_design_system_desc
+    - field.field.node.basic_page.field_date_last_reviewed
+    - field.field.node.basic_page.field_uswds_extend_design_system
+    - field.field.node.basic_page.field_design_system_desc
     - field.field.node.basic_page.field_hrsa_featured_top_of_lists
     - field.field.node.basic_page.field_uswds_extra_format_attr
     - field.field.node.basic_page.field_hrsa_meta_tags
-    - field.field.node.basic_page.field_hrsa_promo_image
+    - field.field.node.basic_page.field_promo_image
     - field.field.node.basic_page.field_hrsa_promoted_section_page
-    - field.field.node.basic_page.field_hrsa_row_content
-    - field.field.node.basic_page.field_hrsa_teaser_image
+    - field.field.node.basic_page.field_row_content
+    - field.field.node.basic_page.field_uswds_extend_teaser_image
     - field.field.node.basic_page.field_translated_nodes
     - field.field.node.basic_page.field_promoted_to_oat_home
     - field.field.node.basic_page.hrsa_promoted_section_prb
@@ -51,7 +51,7 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     label: inline
     settings:
@@ -85,7 +85,7 @@ content:
         fences_label_classes: ''
     weight: 5
     region: content
-  field_hrsa_row_content:
+  field_row_content:
     type: entity_reference_revisions_entity_view
     label: hidden
     settings:
@@ -110,12 +110,12 @@ content:
     region: content
 hidden:
   addtoany: true
-  field_hrsa_design_system: true
-  field_hrsa_design_system_desc: true
+  field_uswds_extend_design_system: true
+  field_design_system_desc: true
   field_hrsa_featured_top_of_lists: true
-  field_hrsa_promo_image: true
+  field_promo_image: true
   field_hrsa_promoted_section_page: true
-  field_hrsa_teaser_image: true
+  field_uswds_extend_teaser_image: true
   field_promoted_to_oat_home: true
   field_translated_nodes: true
   field_uswds_extra_format_attr: true

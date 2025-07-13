@@ -6,11 +6,11 @@ dependencies:
     - system
     - uswds_extra
   theme:
-    - uswds_hrsa
+    - uswds_extend
 _core:
   default_config_hash: uKS5iTvZuqDdPJTiiv8j56FEH0esniMQrvPiPA7WQUE
 id: exposedformhrsa_funding_opportunitiesblock_1
-theme: uswds_hrsa
+theme: uswds_extend
 region: content
 weight: -3
 provider: null

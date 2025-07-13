@@ -4,12 +4,12 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.media.media_library
-    - field.field.media.audio.field_hrsa_date_last_reviewed
+    - field.field.media.audio.field_date_last_reviewed
     - field.field.media.audio.field_hrsa_file_directory
-    - field.field.media.audio.field_hrsa_media_file_size
-    - field.field.media.audio.field_hrsa_media_mime_type
-    - field.field.media.audio.field_hrsa_media_transcript
-    - field.field.media.audio.field_hrsa_summary
+    - field.field.media.audio.field_media_file_size
+    - field.field.media.audio.field_media_mime_type
+    - field.field.media.audio.field_media_transcript
+    - field.field.media.audio.field_uswds_extend_summary
     - field.field.media.audio.field_media_file
     - image.style.medium
     - media.type.audio
@@ -43,12 +43,12 @@ content:
     region: content
 hidden:
   created: true
-  field_hrsa_date_last_reviewed: true
+  field_date_last_reviewed: true
   field_hrsa_file_directory: true
-  field_hrsa_media_file_size: true
-  field_hrsa_media_mime_type: true
-  field_hrsa_media_transcript: true
-  field_hrsa_summary: true
+  field_media_file_size: true
+  field_media_mime_type: true
+  field_media_transcript: true
+  field_uswds_extend_summary: true
   field_media_file: true
   langcode: true
   name: true

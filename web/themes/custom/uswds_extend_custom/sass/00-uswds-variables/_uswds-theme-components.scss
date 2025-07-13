@@ -1,0 +1,22 @@
+// Add additional USWDS components variable overrides specific to this site here.
+// See themes/govcms/uswds_extend/sass/00-uswds-overrides/_uswds-theme-components.scss
+// for examples.
+
+// Hero
+$theme-hero-image: "../../../govcms/uswds_extend/lib/uswds/img/hero.png";
+
+// Set up max-width regions tokens for 1400px widescreen layout. The following
+// tokens should be commented out if switch back the screen width to 1024 px.
+
+// Banner
+$theme-banner-max-width: "widescreen";
+// Footer
+$theme-footer-max-width: "widescreen";
+// Header
+$theme-header-max-width: "widescreen";
+// Identifier
+$theme-identifier-max-width: "widescreen";
+// Site Alert
+$theme-site-alert-max-width: "widescreen";
+// Card
+$theme-card-gap: 4;

@@ -1,0 +1,18 @@
+uuid: c6d738a5-01c9-451d-a248-ed76af585584
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.uswds_extend_images
+id: media.uswds_extend_images.changed
+field_name: changed
+entity_type: media
+bundle: uswds_extend_images
+label: Changed
+description: 'The time the media item was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

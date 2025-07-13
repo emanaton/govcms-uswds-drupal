@@ -6,7 +6,7 @@ dependencies:
     - field.field.paragraph.email_signup_form.field_email_field_label
     - field.field.paragraph.email_signup_form.field_email_list
     - field.field.paragraph.email_signup_form.field_header_override
-    - field.field.paragraph.email_signup_form.field_hrsa_row_content
+    - field.field.paragraph.email_signup_form.field_row_content
     - field.field.paragraph.email_signup_form.field_submit_button_label
     - paragraphs.paragraphs_type.email_signup_form
   module:
@@ -38,7 +38,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_row_content:
+  field_row_content:
     type: paragraphs
     weight: 4
     region: content

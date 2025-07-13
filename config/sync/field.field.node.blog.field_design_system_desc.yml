@@ -1,0 +1,22 @@
+uuid: dd1848d0-7690-4295-8951-27a1c2525675
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_design_system_desc
+    - node.type.blog
+  module:
+    - text
+id: node.blog.field_design_system_desc
+field_name: field_design_system_desc
+entity_type: node
+bundle: blog
+label: Description
+description: 'This text will appear on the entity queue this content is added to.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

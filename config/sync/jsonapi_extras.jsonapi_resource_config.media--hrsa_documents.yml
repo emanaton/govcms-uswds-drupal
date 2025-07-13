@@ -141,10 +141,10 @@ resourceFields:
     publicName: field_hrsa_archived
     enhancer:
       id: ''
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     disabled: false
-    fieldName: field_hrsa_date_last_reviewed
-    publicName: field_hrsa_date_last_reviewed
+    fieldName: field_date_last_reviewed
+    publicName: field_date_last_reviewed
     enhancer:
       id: ''
   field_hrsa_file_directory:
@@ -165,10 +165,10 @@ resourceFields:
     publicName: field_hrsa_report_year
     enhancer:
       id: ''
-  field_hrsa_summary:
+  field_uswds_extend_summary:
     disabled: false
-    fieldName: field_hrsa_summary
-    publicName: field_hrsa_summary
+    fieldName: field_uswds_extend_summary
+    publicName: field_uswds_extend_summary
     enhancer:
       id: ''
   field_media_file:

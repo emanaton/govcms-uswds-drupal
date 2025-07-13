@@ -1,0 +1,35 @@
+name: 'USWDS Extend'
+description: 'USWDS theme extensions.'
+type: theme
+base theme: uswds
+core_version_requirement: ^8.9 || ^9 || ^10
+version: '3.85'
+
+logo: 'images/GovCMS.png'
+
+libraries:
+  - uswds_extend/uswds_extend_init
+  - uswds_extend/global_css
+  - uswds_extend/global_js
+
+libraries-override:
+  uswds/uswds: uswds_extend/uswds
+
+ckeditor5-stylesheets:
+  - css/styles.css
+
+regions:
+  header_top: 'Co-branding Header'
+  header: 'Site Branding Header'
+  primary_menu: 'Primary Menu'
+  secondary_menu: 'Secondary Menu'
+  sidebar_first: 'First sidebar'
+  sidebar_second: 'Second sidebar'
+  breadcrumb: 'Breadcrumb'
+  highlighted: 'Highlighted'
+  help: 'Help'
+  hero: 'Hero'
+  content: 'Content'
+  footer: 'Footer'
+  disabled: 'Disabled'
+  hidden: 'Hidden Region for Referenced Blocks'

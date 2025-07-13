@@ -15,7 +15,7 @@
         },
         {
             "type": "vcs",
-            "url": "git@github.com:IQ-Solutions/uswds-hrsa.git"
+            "url": "git@github.com:IQ-Solutions/uswds-extend.git"
         },
         {
             "type": "vcs",
@@ -147,7 +147,7 @@
         "drupal/yearonly": "^9.1",
         "drush/drush": "^12.4.1",
         "hrsa/hrsa_search_api_book": "^2.0",
-        "hrsa/uswds_hrsa": "dev-hrsa-stage",
+        "hrsa/uswds_extend": "dev-hrsa-stage",
         "mglaman/composer-drupal-lenient": "^1.0",
         "oomphinc/composer-installers-extender": "^2.0",
         "vlucas/phpdotenv": "^5.3",

@@ -11119,16 +11119,16 @@
             "time": "2023-09-25T19:31:28+00:00"
         },
         {
-            "name": "hrsa/uswds_hrsa",
+            "name": "hrsa/uswds_extend",
             "version": "dev-hrsa-stage",
             "source": {
                 "type": "git",
-                "url": "git@github.com:IQ-Solutions/uswds-hrsa.git",
+                "url": "git@github.com:IQ-Solutions/uswds-extend.git",
                 "reference": "c59b86908e94d176bf66291ce56e6d7ce6cbb879"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/IQ-Solutions/uswds-hrsa/zipball/c59b86908e94d176bf66291ce56e6d7ce6cbb879",
+                "url": "https://api.github.com/repos/IQ-Solutions/uswds-extend/zipball/c59b86908e94d176bf66291ce56e6d7ce6cbb879",
                 "reference": "c59b86908e94d176bf66291ce56e6d7ce6cbb879",
                 "shasum": ""
             },
@@ -11141,8 +11141,8 @@
             ],
             "description": "HRSA Theme",
             "support": {
-                "source": "https://github.com/IQ-Solutions/uswds-hrsa/tree/hrsa-stage",
-                "issues": "https://github.com/IQ-Solutions/uswds-hrsa/issues"
+                "source": "https://github.com/IQ-Solutions/uswds-extend/tree/hrsa-stage",
+                "issues": "https://github.com/IQ-Solutions/uswds-extend/issues"
             },
             "time": "2025-07-09T17:46:15+00:00"
         },
@@ -16160,7 +16160,7 @@
         "drupal/ultimate_cron": 10,
         "drupal/viewsreference": 10,
         "drupal/webform_validation": 15,
-        "hrsa/uswds_hrsa": 20
+        "hrsa/uswds_extend": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,

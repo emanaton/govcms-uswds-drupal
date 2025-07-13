@@ -1,0 +1,12 @@
+<div class="usa-media-block tablet:grid-col">
+  {% if content.field_media_image|field_value is not empty %}
+    <div class="usa-media-block__img">
+      {{ content.field_media_image|field_value }}
+    </div>
+  {% endif %}
+  {% if content.field_uswds_extend_summary|field_value is not empty %}
+    <div class="usa-media-block__body">
+      {{ content.field_uswds_extend_summary|field_value}}
+    </div>
+  {% endif %}
+</div>

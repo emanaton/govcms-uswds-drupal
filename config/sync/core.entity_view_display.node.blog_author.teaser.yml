@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.blog_author.field_bureau
     - field.field.node.blog_author.field_credentials
     - field.field.node.blog_author.field_first_name
-    - field.field.node.blog_author.field_hrsa_date_last_reviewed
+    - field.field.node.blog_author.field_date_last_reviewed
     - field.field.node.blog_author.field_is_former_employee
     - field.field.node.blog_author.field_job_title
     - field.field.node.blog_author.field_last_name
@@ -55,7 +55,7 @@ hidden:
   field_bureau: true
   field_credentials: true
   field_first_name: true
-  field_hrsa_date_last_reviewed: true
+  field_date_last_reviewed: true
   field_is_former_employee: true
   field_last_name: true
   field_middle_name: true

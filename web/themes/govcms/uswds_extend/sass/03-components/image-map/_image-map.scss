@@ -1,0 +1,148 @@
+//Map SVG
+.uswds-extend-graphic {
+  @include u-bg('blue-60');
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: block;
+  *margin-top:10px;
+
+  &__wrapper {
+    height: auto;
+    position: relative;
+    width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+
+    @include at-media('tablet') {
+      max-width: 100%;
+      position: relative;
+      width: 100%;
+      left: initial;
+      right: initial;
+      margin-left: initial;
+      margin-right: initial;
+    }
+  }
+
+  #Icons {
+    @include hidden-all-mobile;
+    g {
+      cursor: pointer;
+    }
+  }
+}
+
+//Popup
+.ui-dialog.ui-dialog {
+  @include at-media('widescreen') {
+    width: 45% !important;
+    left: 27.5% !important;
+  }
+
+  @include at-media('desktop-lg') {
+    width: 65% !important;
+    left: 17.5% !important;
+  }
+
+  @include at-media('tablet') {
+    width: 80% !important;
+    left: 10% !important;
+  }
+
+  background-color: #FFB60A;
+  padding: 1rem 1rem 0 1rem;
+  border: 2px solid #1b3665;
+
+  .ui-dialog-titlebar {
+    background-color: #FFB60A;
+    border: none;
+    color: #1b3665;
+    @include u-font($theme-font-role-body, $theme-type-scale-lg);
+    padding: 1rem 1rem 0 1rem;
+  }
+
+  .ui-dialog-content {
+    @include u-font($theme-font-role-body, $theme-body-font-size);
+    line-height: 1.5;
+    @include u-margin-bottom(2);
+    @include u-padding(2);
+  }
+
+  .ui-dialog-titlebar-close {
+    right: 0.5em;
+    width: 30px;
+    height: 30px;
+  }
+  .ui-button .ui-icon {
+    @include add-background-svg("usa-icons/close");
+    background-size: 100% 100%;
+    height: 2rem;
+    width: 2rem;
+    background-position: 0;
+    margin-top: -16px;
+    margin-left: -16px;
+  }
+}
+
+//Accordion style
+.image-map-wrapper {
+  @media all and (max-width: 39.99em) {
+    display: flex;
+    flex-direction: column;
+
+    .image_map_prefix {
+      order: 2;
+      margin-top: -6rem;
+      z-index: 1;
+      @include u-bg($theme-body-background-color);
+      @include u-padding(2);
+    }
+
+    .harsa-content-list__item-content {
+      order: 3;
+    }
+    .image_map_suffix {
+      order: 4;
+    }
+  }
+
+  .text-red {
+    @include u-text($theme-color-accent-cool-dark);
+  }
+
+  .usa-accordion-{
+    @include at-media('tablet') {
+      display: none;
+    }
+
+    .usa-accordion__content {
+      display: none;
+    }
+
+    .usa-accordion__button {
+      background-image: none;
+      position: relative;
+      @include u-color('blue-cool-60v');
+      @include u-font($theme-font-role-body, $theme-type-scale-lg);
+
+      &[aria-expanded="false"],
+      &[aria-expanded="true"] {
+        background-image: none;
+      }
+
+      &:focus {
+        @include u-color('blue-cool-60v');
+      }
+
+      .toggle-icon {
+        position: absolute;
+        right: 30px;
+        top: 11px;
+        @include u-font($theme-font-role-body, $theme-type-scale-xl);
+      }
+    }
+  }
+}

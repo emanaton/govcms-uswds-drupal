@@ -9,7 +9,7 @@ dependencies:
     - media.type.archive
     - media.type.audio
     - media.type.hrsa_documents
-    - media.type.hrsa_images
+    - media.type.uswds_extend_images
     - media.type.hrsa_remote_videos
     - node.type.blog
     - node.type.blog_author
@@ -155,8 +155,8 @@ permissions:
   - 'create hrsa_cta_block block content'
   - 'create hrsa_documents media'
   - 'create hrsa_featured_block block content'
-  - 'create hrsa_images media'
-  - 'create hrsa_list_header_text block content'
+  - 'create uswds_extend_images media'
+  - 'create list_header_text block content'
   - 'create hrsa_remote_videos media'
   - 'create logo content'
   - 'create main_landing_page content'
@@ -188,8 +188,8 @@ permissions:
   - 'delete any hrsa_basic_block block content'
   - 'delete any hrsa_documents media'
   - 'delete any hrsa_featured_block block content'
-  - 'delete any hrsa_images media'
-  - 'delete any hrsa_list_header_text block content'
+  - 'delete any uswds_extend_images media'
+  - 'delete any list_header_text block content'
   - 'delete any hrsa_remote_videos media'
   - 'delete any logo content'
   - 'delete any main_landing_page content'
@@ -215,7 +215,7 @@ permissions:
   - 'delete own faq content'
   - 'delete own files'
   - 'delete own hrsa_documents media'
-  - 'delete own hrsa_images media'
+  - 'delete own uswds_extend_images media'
   - 'delete own hrsa_remote_videos media'
   - 'delete own logo content'
   - 'delete own main_landing_page content'
@@ -243,7 +243,7 @@ permissions:
   - 'edit any faq content'
   - 'edit any home_page content'
   - 'edit any hrsa_documents media'
-  - 'edit any hrsa_images media'
+  - 'edit any uswds_extend_images media'
   - 'edit any hrsa_remote_videos media'
   - 'edit any logo content'
   - 'edit any main_landing_page content'
@@ -259,7 +259,7 @@ permissions:
   - 'edit own faq content'
   - 'edit own home_page content'
   - 'edit own hrsa_documents media'
-  - 'edit own hrsa_images media'
+  - 'edit own uswds_extend_images media'
   - 'edit own hrsa_remote_videos media'
   - 'edit own logo content'
   - 'edit own main_landing_page content'
@@ -316,7 +316,7 @@ permissions:
   - 'translate editable entities'
   - 'update any hrsa_basic_block block content'
   - 'update any hrsa_featured_block block content'
-  - 'update any hrsa_list_header_text block content'
+  - 'update any list_header_text block content'
   - 'update any hrsa_structural_block block content'
   - 'update any media'
   - 'update cicp_faqs entityqueue'

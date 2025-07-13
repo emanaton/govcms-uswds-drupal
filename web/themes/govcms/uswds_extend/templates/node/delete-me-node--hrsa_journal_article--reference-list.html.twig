@@ -1,0 +1,49 @@
+{% if node.field_uswds_extend_read_article.0.url and not node.field_row_content|field_value %}
+  {% set header_uri = node.field_uswds_extend_read_article.0.url %}
+{% else %}
+  {% set header_uri = url %}
+{% endif %}
+
+{% set head %}
+  {% include '@uswds_extend/templates/reference-list/reference-list.header.html.twig' with {
+    attr: title_attributes,
+    lbl: label,
+    uri: header_uri,
+  } %}
+{% endset %}
+
+{% set rtags = [] %}
+
+{% if 1 == node.field_sponsored.value %}
+  {% set rtags = rtags|merge([{
+      cls: [ 'resource-list--tag--secondary' ],
+      lbl: 'Funded',
+  }]) %}
+{% endif %}
+
+{% if 1 == node.field_authored.value %}
+  {% set rtags = rtags|merge([{
+      cls: [ 'resource-list--tag--primary' ],
+      lbl: 'Authored',
+  }]) %}
+{% endif %}
+
+{% set desc %}
+  <div>
+    {{ content.field_short_description }}
+    {% if content.field_authors %}
+      <div class="reference-list--highlight">{{ content.field_authors }}</div>
+    {% endif %}
+    {% if content.field_journal_title or content.field_publication_year %}
+      <div class="reference-list--inline-wrapper">
+        {% if content.field_journal_title %}{{ content.field_journal_title }}{% endif %}
+        {% if content.field_publication_year %}{{ content.field_publication_year }}{% endif %}
+      </div>
+    {% endif %}
+  </div>
+{% endset %}
+
+{% include '@uswds_extend/templates/reference-list/reference-list.content.html.twig' with {
+  isFeatured: node.isSticky(),
+  edit_button: true,
+} %}

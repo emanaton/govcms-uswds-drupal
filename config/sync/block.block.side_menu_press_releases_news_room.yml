@@ -9,9 +9,9 @@ dependencies:
     - node
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: side_menu_press_releases_news_room
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: disabled
 weight: -12
 provider: null

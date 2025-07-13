@@ -3,10 +3,10 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.media.hrsa_remote_videos.field_hrsa_media_file_size
-    - field.field.media.hrsa_remote_videos.field_hrsa_media_link_download
-    - field.field.media.hrsa_remote_videos.field_hrsa_summary
-    - field.field.media.hrsa_remote_videos.field_hrsa_video_caption
+    - field.field.media.hrsa_remote_videos.field_media_file_size
+    - field.field.media.hrsa_remote_videos.field_media_link_download
+    - field.field.media.hrsa_remote_videos.field_uswds_extend_summary
+    - field.field.media.hrsa_remote_videos.field_uswds_extend_video_caption
     - field.field.media.hrsa_remote_videos.field_media_oembed_video
     - media.type.hrsa_remote_videos
   module:
@@ -18,7 +18,7 @@ targetEntityType: media
 bundle: hrsa_remote_videos
 mode: default
 content:
-  field_hrsa_media_link_download:
+  field_media_link_download:
     type: link_default
     weight: 2
     region: content
@@ -26,7 +26,7 @@ content:
       placeholder_url: ''
       placeholder_title: ''
     third_party_settings: {  }
-  field_hrsa_summary:
+  field_uswds_extend_summary:
     type: text_textarea
     weight: 4
     region: content
@@ -34,7 +34,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_video_caption:
+  field_uswds_extend_video_caption:
     type: string_textarea
     weight: 3
     region: content
@@ -84,6 +84,6 @@ content:
     third_party_settings: {  }
 hidden:
   created: true
-  field_hrsa_media_file_size: true
+  field_media_file_size: true
   path: true
   uid: true

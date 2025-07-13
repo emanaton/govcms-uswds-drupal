@@ -1,0 +1,153 @@
+@mixin custom-headings($maxw: 'mobile', $text-style: 'left') {
+  //Headings
+  h1 {
+    @include custom-h1($custom-serif-font);
+  }
+
+  h2 {
+    @include custom-h2();
+  }
+
+  h3 {
+    @include custom-h3();
+  }
+
+  h4 {
+    @include custom-h4();
+  }
+
+  .quote-text {
+    @include custom-quote-text();
+    @include u-margin-top(1);
+  }
+
+  .hotline-heading {
+    @include custom-header($custom-serif-font);
+    @include u-display('block');
+    @include u-margin-x('auto');
+    @include u-maxw($maxw);
+    @include u-text($text-style);
+  }
+
+  .hotline-heading-large {
+    @include custom-header($custom-serif-font);
+    font-size: 1.9rem;
+  }
+
+  .emphasized-text {
+    @include custom-emphasized-text();
+  }
+
+  @include custom-intro-text();
+}
+
+@mixin custom-buttons($bg-color: null, $link-color: null, $link-hover: null, $link-active: 'primary-darker', $trans-button-color: null, $trans-button-color-hover: null, $button-hover: null, $button-active: null ) {
+  //Buttons
+  .usa-button:not(.usa-modal__close):not(.nmmhh--button):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
+    @include custom-san-font;
+    @include u-bg($bg-color);
+    @include u-line-height("heading", 3);
+
+    &:hover,
+    &.usa-button--hover {
+      @include set-text-and-bg($button-hover, $context: $button-context);
+    }
+
+    &:active,
+    &.usa-button--active {
+      @include set-text-and-bg($button-active, $context: $button-context);
+    }
+
+    &.uswds-extra-trans-button {
+      @include u-bg($trans-button-color);
+
+      &:hover {
+        @include u-bg($trans-button-color-hover);
+      }
+    }
+
+    &.usa-button {
+      &--unstyled {
+        background-color: transparent;
+        @include u-padding(0);
+        @include u-color($link-color);
+
+        &:hover {
+          @include u-color($link-hover);
+        }
+
+        &[data-open-modal] {
+          @include u-display("inline");
+        }
+      }
+      &--big {
+        font-size: $custom-font-header;
+        @include u-padding-y(1);
+      }
+    }
+  }
+}
+
+@mixin custom-links($link-color, $link-hover) {
+  //Links
+  #main-content,
+  .usa-modal,
+  .uswds-extend__return-to-top,
+  .uswds-extend__bottom,
+  .uswds-extend__top-callout-link {
+    a:not(.usa-button):not(.usa-pagination__button) {
+      @include custom-san-font;
+      @include u-color($link-color);
+
+      &:hover {
+        @include u-color($link-hover);
+      }
+      &:visited {
+        @include u-color($custom-link-visited);
+      }
+    }
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    a:not(.usa-button) {
+      color: inherit !important;
+      font-family: inherit !important;
+      text-decoration: none !important;
+    }
+    a:hover {
+      text-decoration: underline !important;
+    }
+  }
+}
+
+@mixin custom-tables($bg-color: $custom-yellow, $text-color: $custom-primary-blue, $border-color: $custom-gray-warm, $font-color: $custom-darkest-gray) {
+  //Tables
+  table,
+  .usa-table {
+    @include custom-body-font($font-color);
+
+    caption {
+      @include custom-h3;
+    }
+
+    thead th {
+      background-color: $bg-color;
+      @include u-color($text-color);
+    }
+
+    td,
+    th {
+      border: 1px solid $border-color;
+    }
+  }
+}
+
+@mixin custom-form($label-color: $custom-primary-blue) {
+  .field--name-field-date-last-reviewed>.field__label {
+    @include u-color($label-color);
+  }
+}

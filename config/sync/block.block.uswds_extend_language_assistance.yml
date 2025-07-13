@@ -1,0 +1,42 @@
+uuid: 19976c1c-8d23-455f-a732-49263948c044
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.language-assistance
+  module:
+    - menu_block
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: uswds_extend_language_assistance
+theme: uswds_extend_custom
+region: footer
+weight: -8
+provider: null
+plugin: 'menu_block:language-assistance'
+settings:
+  id: 'menu_block:language-assistance'
+  label: 'Language Assistance'
+  label_display: visible
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 2
+  expand_all_items: false
+  parent: 'language-assistance:'
+  suggestion: language_assistance
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: uswds_extend_language_assistance
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

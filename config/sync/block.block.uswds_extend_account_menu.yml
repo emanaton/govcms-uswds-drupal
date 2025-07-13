@@ -1,0 +1,36 @@
+uuid: 4e5623b1-dee4-4cae-b6ca-c34a2fe10591
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.account
+  module:
+    - system
+    - uswds_extra
+  theme:
+    - uswds_extend
+id: uswds_extend_account_menu
+theme: uswds_extend
+region: disabled
+weight: -8
+provider: null
+plugin: 'system_menu_block:account'
+settings:
+  id: 'system_menu_block:account'
+  label: 'User account menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: uswds_extend_account_menu
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

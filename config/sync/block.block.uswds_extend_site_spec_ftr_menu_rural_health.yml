@@ -1,0 +1,47 @@
+uuid: ffa247af-1b87-446c-ac28-1cafba653701
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.site-specific-footer-rh-menu
+  module:
+    - menu_block
+    - system
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: uswds_extend_site_spec_ftr_menu_rural_health
+theme: uswds_extend_custom
+region: footer
+weight: -9
+provider: null
+plugin: 'menu_block:site-specific-footer-rh-menu'
+settings:
+  id: 'menu_block:site-specific-footer-rh-menu'
+  label: 'Quick Links'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'site-specific-footer-rh-menu:'
+  suggestion: site_specific_footer_rh_menu
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/rural-health*'
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: uswds_extend_site_spec_ftr_menu_rural_health
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

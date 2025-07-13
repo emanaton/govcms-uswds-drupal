@@ -7,9 +7,9 @@ dependencies:
     - field.field.node.blog.body
     - field.field.node.blog.field_authors_4
     - field.field.node.blog.field_bureau
-    - field.field.node.blog.field_hrsa_date_last_reviewed
-    - field.field.node.blog.field_hrsa_design_system
-    - field.field.node.blog.field_hrsa_design_system_desc
+    - field.field.node.blog.field_date_last_reviewed
+    - field.field.node.blog.field_uswds_extend_design_system
+    - field.field.node.blog.field_design_system_desc
     - field.field.node.blog.field_hrsa_meta_tags
     - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
@@ -66,9 +66,9 @@ hidden:
   addtoany: true
   field_authors_4: true
   field_bureau: true
-  field_hrsa_date_last_reviewed: true
-  field_hrsa_design_system: true
-  field_hrsa_design_system_desc: true
+  field_date_last_reviewed: true
+  field_uswds_extend_design_system: true
+  field_design_system_desc: true
   field_hrsa_meta_tags: true
   field_translated_nodes: true
   footnotes_group: true

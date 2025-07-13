@@ -3,13 +3,13 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_hrsa_row_content
-    - field.storage.paragraph.field_hrsa_feature_content_title
+    - field.storage.node.field_row_content
+    - field.storage.paragraph.field_feature_content_title
     - field.storage.paragraph.field_featured_content_box
-    - field.storage.paragraph.field_hrsa_featured_content_text
-    - field.storage.paragraph.field_hrsa_text
-    - field.storage.paragraph.field_hrsa_paragraphs
-    - field.storage.paragraph.field_hrsa_title
+    - field.storage.paragraph.field_featured_content_text
+    - field.storage.paragraph.field_uswds_extend_text
+    - field.storage.paragraph.field_uswds_extend_paragraphs
+    - field.storage.paragraph.field_uswds_extend_title
     - field.storage.paragraph.field_text
     - search_api.server.search_api_database
   module:
@@ -28,76 +28,76 @@ field_settings:
     configuration:
       type: union
       fields:
-        - 'entity:node/field_hrsa_row_content'
+        - 'entity:node/field_row_content'
         - 'entity:node/title'
         - search_api_bid
-  field_hrsa_feature_content_title:
+  field_feature_content_title:
     label: 'Row Content » Paragraph » Featured Content Box » Paragraph » Feature Content Title'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_feature_content_title'
+    property_path: 'field_row_content:entity:field_featured_content_box:entity:field_feature_content_title'
     type: text
     dependencies:
       config:
-        - field.storage.node.field_hrsa_row_content
-        - field.storage.paragraph.field_hrsa_feature_content_title
+        - field.storage.node.field_row_content
+        - field.storage.paragraph.field_feature_content_title
         - field.storage.paragraph.field_featured_content_box
       module:
         - paragraphs
-  field_hrsa_featured_content_text_1:
+  field_featured_content_text_1:
     label: 'Row Content » Paragraph » Featured Content Box » Paragraph » Featured Content Text'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_featured_content_text'
+    property_path: 'field_row_content:entity:field_featured_content_box:entity:field_featured_content_text'
     type: text
     dependencies:
       config:
-        - field.storage.node.field_hrsa_row_content
+        - field.storage.node.field_row_content
         - field.storage.paragraph.field_featured_content_box
-        - field.storage.paragraph.field_hrsa_featured_content_text
+        - field.storage.paragraph.field_featured_content_text
       module:
         - paragraphs
-  field_hrsa_text:
+  field_uswds_extend_text:
     label: 'Row Content » Paragraph » Text'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_hrsa_text'
+    property_path: 'field_row_content:entity:field_uswds_extend_text'
     type: text
     dependencies:
       config:
-        - field.storage.node.field_hrsa_row_content
-        - field.storage.paragraph.field_hrsa_text
+        - field.storage.node.field_row_content
+        - field.storage.paragraph.field_uswds_extend_text
       module:
         - paragraphs
-  field_hrsa_text_2:
+  field_uswds_extend_text_2:
     label: 'Row Content » Paragraph » Paragraphs » Paragraph » Text'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_text'
+    property_path: 'field_row_content:entity:field_uswds_extend_paragraphs:entity:field_uswds_extend_text'
     type: text
     dependencies:
       config:
-        - field.storage.node.field_hrsa_row_content
-        - field.storage.paragraph.field_hrsa_paragraphs
-        - field.storage.paragraph.field_hrsa_text
+        - field.storage.node.field_row_content
+        - field.storage.paragraph.field_uswds_extend_paragraphs
+        - field.storage.paragraph.field_uswds_extend_text
       module:
         - paragraphs
-  field_hrsa_title:
+  field_uswds_extend_title:
     label: 'Row Content » Paragraph » Paragraphs » Paragraph » Title'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_title'
+    property_path: 'field_row_content:entity:field_uswds_extend_paragraphs:entity:field_uswds_extend_title'
     type: text
     dependencies:
       config:
-        - field.storage.node.field_hrsa_row_content
-        - field.storage.paragraph.field_hrsa_paragraphs
-        - field.storage.paragraph.field_hrsa_title
+        - field.storage.node.field_row_content
+        - field.storage.paragraph.field_uswds_extend_paragraphs
+        - field.storage.paragraph.field_uswds_extend_title
       module:
         - paragraphs
   field_text:
     label: 'Row Content » Paragraph » Text'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_text'
+    property_path: 'field_row_content:entity:field_text'
     type: text
     dependencies:
       config:
-        - field.storage.node.field_hrsa_row_content
+        - field.storage.node.field_row_content
         - field.storage.paragraph.field_text
       module:
         - paragraphs
@@ -135,11 +135,11 @@ processor_settings:
     all_fields: true
     fields:
       - aggregated_field
-      - field_hrsa_feature_content_title
-      - field_hrsa_featured_content_text_1
-      - field_hrsa_text
-      - field_hrsa_text_2
-      - field_hrsa_title
+      - field_feature_content_title
+      - field_featured_content_text_1
+      - field_uswds_extend_text
+      - field_uswds_extend_text_2
+      - field_uswds_extend_title
       - field_text
     title: true
     alt: true
@@ -156,11 +156,11 @@ processor_settings:
     all_fields: true
     fields:
       - aggregated_field
-      - field_hrsa_feature_content_title
-      - field_hrsa_featured_content_text_1
-      - field_hrsa_text
-      - field_hrsa_text_2
-      - field_hrsa_title
+      - field_feature_content_title
+      - field_featured_content_text_1
+      - field_uswds_extend_text
+      - field_uswds_extend_text_2
+      - field_uswds_extend_title
       - field_text
   language_with_fallback: {  }
   rendered_item: {  }
@@ -172,11 +172,11 @@ processor_settings:
     all_fields: true
     fields:
       - aggregated_field
-      - field_hrsa_feature_content_title
-      - field_hrsa_featured_content_text_1
-      - field_hrsa_text
-      - field_hrsa_text_2
-      - field_hrsa_title
+      - field_feature_content_title
+      - field_featured_content_text_1
+      - field_uswds_extend_text
+      - field_uswds_extend_text_2
+      - field_uswds_extend_title
       - field_text
     exceptions:
       mexican: mexic
@@ -188,11 +188,11 @@ processor_settings:
     all_fields: true
     fields:
       - aggregated_field
-      - field_hrsa_feature_content_title
-      - field_hrsa_featured_content_text_1
-      - field_hrsa_text
-      - field_hrsa_text_2
-      - field_hrsa_title
+      - field_feature_content_title
+      - field_featured_content_text_1
+      - field_uswds_extend_text
+      - field_uswds_extend_text_2
+      - field_uswds_extend_title
       - field_text
     spaces: ''
     ignored: ._-
@@ -205,11 +205,11 @@ processor_settings:
     all_fields: true
     fields:
       - aggregated_field
-      - field_hrsa_feature_content_title
-      - field_hrsa_featured_content_text_1
-      - field_hrsa_text
-      - field_hrsa_text_2
-      - field_hrsa_title
+      - field_feature_content_title
+      - field_featured_content_text_1
+      - field_uswds_extend_text
+      - field_uswds_extend_text_2
+      - field_uswds_extend_title
       - field_text
 tracker_settings:
   default:

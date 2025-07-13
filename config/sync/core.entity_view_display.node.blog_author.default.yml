@@ -7,7 +7,7 @@ dependencies:
     - field.field.node.blog_author.field_bureau
     - field.field.node.blog_author.field_credentials
     - field.field.node.blog_author.field_first_name
-    - field.field.node.blog_author.field_hrsa_date_last_reviewed
+    - field.field.node.blog_author.field_date_last_reviewed
     - field.field.node.blog_author.field_is_former_employee
     - field.field.node.blog_author.field_job_title
     - field.field.node.blog_author.field_last_name
@@ -42,7 +42,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     label: inline
     settings:

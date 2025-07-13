@@ -1,0 +1,98 @@
+.list {
+  @include u-margin-left(0);
+  @include u-padding(0);
+  list-style-type: none;
+
+  > li {
+    @include u-margin-bottom(1);
+  }
+}
+
+ul.usa-list {
+  ul {
+    list-style-type: disc;
+
+    ul {
+      list-style-type: disc;
+    }
+  }
+}
+
+ol.usa-list {
+  ul {
+    list-style-type: circle;
+  }
+}
+
+.usa-list.usa-list--unstyled {
+  margin-bottom: 1em;
+  margin-top: 1em;
+
+  ul,
+  ul ul {
+    list-style-type: none;
+  }
+}
+
+.list--border {
+  > li {
+    @include u-border-bottom(1px, "base-lighter");
+    @include u-padding-y(2);
+    width: 100%;
+
+    > a {
+      text-decoration: none;
+
+      &:hover,
+      &:focus {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.list--arrows {
+  > li {
+    @include u-padding-y(2);
+    min-height: 28px;
+    padding-left: 40px;
+    position: relative;
+    &::before {
+      @include add-background-svg('chevron-circle-right', '../../../govcms/uswds_extend/images');
+      @include image-replace(24px, 28px);
+      background-size: 24px 28px;
+      content: "";
+      display: block;
+      left: 0;
+      position: absolute;
+      top: units(2);
+    }
+  }
+}
+
+.list--two-column {
+  @include at-media("mobile-lg") {
+    column-count: 2;
+    column-gap: units(4);
+  }
+
+  > li {
+    @include u-margin-bottom(0);
+    @include u-padding-bottom(
+      2
+    ); // use padding instead of margin for Safari bug with CSS columns
+    break-inside: avoid-column;
+    display: table; // break-inside alternative for Firefox
+    @include u-width("full");
+  }
+}
+
+ul {
+  &.list-type-disc {
+    list-style-type: disc !important;
+  }
+
+  &.list-type-circle {
+    list-style-type: circle !important;
+  }
+}

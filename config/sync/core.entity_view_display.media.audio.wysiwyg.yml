@@ -4,12 +4,12 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.media.wysiwyg
-    - field.field.media.audio.field_hrsa_date_last_reviewed
+    - field.field.media.audio.field_date_last_reviewed
     - field.field.media.audio.field_hrsa_file_directory
-    - field.field.media.audio.field_hrsa_media_file_size
-    - field.field.media.audio.field_hrsa_media_mime_type
-    - field.field.media.audio.field_hrsa_media_transcript
-    - field.field.media.audio.field_hrsa_summary
+    - field.field.media.audio.field_media_file_size
+    - field.field.media.audio.field_media_mime_type
+    - field.field.media.audio.field_media_transcript
+    - field.field.media.audio.field_uswds_extend_summary
     - field.field.media.audio.field_media_file
     - media.type.audio
   module:
@@ -21,7 +21,7 @@ targetEntityType: media
 bundle: audio
 mode: wysiwyg
 content:
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     label: above
     settings:
@@ -39,7 +39,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_media_file_size:
+  field_media_file_size:
     type: number_integer
     label: hidden
     settings:
@@ -57,7 +57,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_media_transcript:
+  field_media_transcript:
     type: file_default
     label: hidden
     settings:
@@ -97,8 +97,8 @@ content:
 hidden:
   created: true
   field_hrsa_file_directory: true
-  field_hrsa_media_mime_type: true
-  field_hrsa_summary: true
+  field_media_mime_type: true
+  field_uswds_extend_summary: true
   langcode: true
   name: true
   search_api_excerpt: true

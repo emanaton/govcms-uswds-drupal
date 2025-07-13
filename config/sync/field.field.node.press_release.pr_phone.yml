@@ -1,0 +1,23 @@
+uuid: 029416e9-9f2c-4673-8f23-d1400e9933c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.pr_phone
+    - node.type.press_release
+  module:
+    - telephone
+id: node.press_release.pr_phone
+field_name: pr_phone
+entity_type: node
+bundle: press_release
+label: Phone
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 301-443-3376
+default_value_callback: ''
+settings: {  }
+field_type: telephone

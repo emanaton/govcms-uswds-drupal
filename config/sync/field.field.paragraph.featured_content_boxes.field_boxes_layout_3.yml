@@ -1,0 +1,21 @@
+uuid: 28f8266b-f1e9-4e72-9b02-b1fd24e01f4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_boxes_layout_3
+    - paragraphs.paragraphs_type.featured_content_boxes
+  module:
+    - options
+id: paragraph.featured_content_boxes.field_boxes_layout_3
+field_name: field_boxes_layout_3
+entity_type: paragraph
+bundle: featured_content_boxes
+label: 'Boxes Layout'
+description: 'Select how the boxes should be sized in the available space.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

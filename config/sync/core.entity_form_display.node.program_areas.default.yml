@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.program_areas.body
-    - field.field.node.program_areas.hrsa_alt_content_link
+    - field.field.node.program_areas.alt_content_link
     - node.type.program_areas
   module:
     - content_moderation
@@ -32,7 +32,7 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  hrsa_alt_content_link:
+  alt_content_link:
     type: link_default
     weight: 122
     region: content

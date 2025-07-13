@@ -1,0 +1,19 @@
+uuid: d6423629-378e-46fe-80e4-4caf95ebf5ad
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_callout_content
+field_name: field_callout_content
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.callout_key_info.custom_icon
-    - field.field.paragraph.callout_key_info.field_hrsa_text
+    - field.field.paragraph.callout_key_info.field_uswds_extend_text
     - field.field.paragraph.callout_key_info.icon_bg_image
     - field.field.paragraph.callout_key_info.section_divider
     - paragraphs.paragraphs_type.callout_key_info
@@ -44,7 +44,7 @@ content:
         fences_label_classes: ''
     weight: 6
     region: content
-  field_hrsa_text:
+  field_uswds_extend_text:
     type: text_default
     label: hidden
     settings: {  }

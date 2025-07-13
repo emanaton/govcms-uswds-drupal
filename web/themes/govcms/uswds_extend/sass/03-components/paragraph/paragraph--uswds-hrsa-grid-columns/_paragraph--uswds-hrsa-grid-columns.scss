@@ -1,0 +1,169 @@
+.paragraph--type--uswds_grid_columns {
+  @include uswds-extend-highlight-content;
+  @include u-margin-top(3);
+
+  &.margin-top-0 {
+    @include u-margin-top(0);
+  }
+
+  &>.grid-columns__title {
+    @include u-margin-bottom(4);
+
+    +* {
+      @include u-margin-top(0);
+    }
+
+    +.field--name-field-row-content {
+      @include u-margin-top(-2);
+    }
+  }
+
+  //Widescreen background
+  .grid-container .grid-row {
+    &>.grid-columns__title {
+      & + .field--name-field-row-content {
+        @include u-margin(0);
+        .paragraph--type--wysiwyg-body {
+          @include u-margin-top(0);
+          @include u-padding(0);
+        }
+      }
+      & + * {
+        @include u-margin-top(0);
+      }
+    }
+  }
+
+  &.has-bg-color {
+    @include u-padding-y(4);
+
+    // if there's a bg color, add some padding around title
+    >.grid-columns__title {
+      @include u-padding-x(4);
+      @include u-padding-top(2);
+    }
+
+    .paragraph--type--wysiwyg-body {
+      @include u-padding-x(4);
+    }
+
+    .usa-card-group {
+      @include u-padding-x(4);
+
+      .usa-card-group {
+        @include u-padding-x(0);
+      }
+    }
+
+    // if extending the screenwide, adjust some padding/margin
+    &.uswds-extend-display-widescreen {
+
+      & > .grid-columns__title {
+        @extend .grid-container;
+      }
+
+      .usa-card-group {
+        @include u-padding-x(0);
+        .usa-card {
+          &>.grid-columns__title {
+            @include u-padding-left(1);
+          }
+        }
+      }
+
+      .tablet\:grid-col>.usa-card-group {
+        &>*[class*='tablet\:grid-col'] {
+          &:last-child {
+
+            @include at-media('tablet') {
+              @include u-margin-bottom(4);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  //NMMHH and Consumer pages theme
+  &[class*="consumer-page"],
+  .nmmhh-page {
+    .grid-columns__title {
+      @include u-font('heading', '3xl');
+      @include u-text('no-italic');
+    }
+
+    // Target blue wave image in the grid column paragraph
+    &.paragraph--type--uswds_grid_columns--blue-wave-image {
+      @include at-media('tablet') {
+        @include u-padding-bottom(2);
+      }
+
+      .usa-card:last-child {
+        &:has(.usa-button-group) {
+          @include u-margin-bottom(0);
+
+          // remove padding top/bottom if a button is the only child of the text content paragraph.
+          .paragraph--type--featured-content-box>.paragraph__text-content:has(> .usa-button-group:only-child) {
+            @include u-padding-y(0);
+
+            &>.usa-button-group:only-child {
+              @include u-margin-top(0);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .usa-card {
+    .grid-columns__title {
+      // @include u-padding-left(1); //to be checked before removing.
+      @include u-margin-bottom(4);
+    }
+  }
+
+  &+.paragraph--type--uswds_grid_columns.uswds-extend-display-widescreen {
+    @include u-margin-top(6);
+  }
+
+  //Nested columns
+  .paragraph--type--uswds_grid_columns {
+    @include u-margin-top(0);
+  }
+
+  //content
+  .paragraph--type--featured-content-boxes {
+    @include u-margin-left(1);
+    @include u-margin-right(1);
+
+    .paragraph--type--uswds_grid_columns {
+      @include u-margin-top(0);
+    }
+  }
+
+  //Accordion
+
+  .usa-card-group {
+    &>*[class*='tablet\:grid-col'] {
+      .paragraph--type--accordion {
+        @include u-margin-y(0);
+
+        &>.paragraph__title {
+          @include u-margin-top(0);
+        }
+      }
+    }
+  }
+
+  // If the column has a Horizontal Rule or a callout key info, add a
+  // specific margin bottom
+  .usa-card-group {
+    *[class*='tablet\:grid-col'] {
+
+      &:has(.uswds-extend-hr),
+      &:has(.callout-key-info) {
+        @include u-margin-bottom(3);
+      }
+    }
+  }
+}

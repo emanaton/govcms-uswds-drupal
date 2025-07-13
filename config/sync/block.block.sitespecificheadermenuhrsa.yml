@@ -9,9 +9,9 @@ dependencies:
     - system
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: sitespecificheadermenuhrsa
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: secondary_menu
 weight: -20
 provider: null

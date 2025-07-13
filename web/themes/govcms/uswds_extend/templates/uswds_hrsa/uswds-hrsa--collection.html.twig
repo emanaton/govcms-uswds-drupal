@@ -1,0 +1,39 @@
+{% set attribute = create_attribute() %}
+
+{% if header_level is not empty %}
+	{% set header_type = header_level %}
+{% endif %}
+
+<div class="usa-collection__body">
+	<{{ header_type }} {{ attribute.addClass('usa-collection__heading')}}>
+		{% if hhs_admin == 'hhs' %}
+			<a href="{{ external_url }}" rel="bookmark" class="usa-link">{{ collection_title }}</a>
+		{% else %}
+			<a href="{{ url }}" rel="bookmark" class="usa-link">{{ label }}</a>
+		{% endif %}
+	</{{ header_type }}>
+
+	{% if description is not empty %}
+		{{ description.0 }}
+	{% endif %}
+
+	{% if date is not empty or tag is not empty %}
+		<ul class="usa-collection__meta" aria-label="More information">
+			{% if tag is not empty %}
+				<li class="usa-collection__meta-item usa-tag">{{ tag }}</li>
+			{% endif %}
+			{% if date is not empty %}
+				<li class="usa-collection__meta-item">{{ date }}</li>
+			{% endif %}
+		</ul>
+	{% endif %}
+	{% if hhs_admin == 'hhs' %}
+		<ul class="usa-collection__meta" aria-label="Author">
+			<li class="usa-collection__meta-item position-relative">
+				<svg class="usa-icon position-relative bottom-neg-2px" aria-hidden="true" role="img">
+					<use xlink:href="/themes/govcms/uswds_extend/lib/uswds/img/sprite.svg#public"></use>
+				</svg>hhs.gov
+			</li>
+		</ul>
+	{% endif %}
+</div>

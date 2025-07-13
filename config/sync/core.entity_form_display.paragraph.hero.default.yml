@@ -5,17 +5,17 @@ dependencies:
   config:
     - field.field.paragraph.hero.field_background_clip
     - field.field.paragraph.hero.field_highlighted_text
-    - field.field.paragraph.hero.field_hrsa_callout_button
+    - field.field.paragraph.hero.field_callout_button
     - field.field.paragraph.hero.field_callout_buttons
-    - field.field.paragraph.hero.field_hrsa_callout_content
+    - field.field.paragraph.hero.field_callout_content
     - field.field.paragraph.hero.field_hrsa_callout_text
-    - field.field.paragraph.hero.field_hrsa_callout_title
+    - field.field.paragraph.hero.field_callout_title
     - field.field.paragraph.hero.field_hero_background_image
     - field.field.paragraph.hero.field_hero_callout_link
-    - field.field.paragraph.hero.field_hrsa_limit_lines
-    - field.field.paragraph.hero.field_hrsa_limit_lines_label_con
-    - field.field.paragraph.hero.field_hrsa_limit_lines_label_exp
-    - field.field.paragraph.hero.field_hrsa_wide_hero
+    - field.field.paragraph.hero.field_limit_lines
+    - field.field.paragraph.hero.field_limit_lines_label_con
+    - field.field.paragraph.hero.field_limit_lines_label_exp
+    - field.field.paragraph.hero.field_wide_hero
     - image.style.thumbnail
     - paragraphs.paragraphs_type.hero
   module:
@@ -66,7 +66,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_callout_button:
+  field_callout_button:
     type: link_default
     weight: 5
     region: content
@@ -74,7 +74,7 @@ content:
       placeholder_url: ''
       placeholder_title: ''
     third_party_settings: {  }
-  field_hrsa_callout_content:
+  field_callout_content:
     type: text_textarea
     weight: 4
     region: content
@@ -82,7 +82,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_callout_title:
+  field_callout_title:
     type: string_textfield
     weight: 3
     region: content
@@ -90,14 +90,14 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_limit_lines:
+  field_limit_lines:
     type: number
     weight: 8
     region: content
     settings:
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_limit_lines_label_con:
+  field_limit_lines_label_con:
     type: string_textfield
     weight: 10
     region: content
@@ -105,7 +105,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_limit_lines_label_exp:
+  field_limit_lines_label_exp:
     type: string_textfield
     weight: 9
     region: content
@@ -113,7 +113,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_wide_hero:
+  field_wide_hero:
     type: boolean_checkbox
     weight: 2
     region: content

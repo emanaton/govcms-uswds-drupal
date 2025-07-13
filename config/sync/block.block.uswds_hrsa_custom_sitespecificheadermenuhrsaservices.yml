@@ -8,9 +8,9 @@ dependencies:
     - menu_block
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
-id: uswds_hrsa_custom_sitespecificheadermenuhrsaservices
-theme: uswds_hrsa_custom
+    - uswds_extend_custom
+id: uswds_extend_custom_sitespecificheadermenuhrsaservices
+theme: uswds_extend_custom
 region: secondary_menu
 weight: 0
 provider: null
@@ -41,7 +41,7 @@ visibility:
     id: optional_display
     optional_display: false
     optional_display_default_hide: false
-    optional_display_id: uswds_hrsa_custom_sitespecificheadermenuhrsaservices
+    optional_display_id: uswds_extend_custom_sitespecificheadermenuhrsaservices
     optional_display_show_theme: true
     optional_display_override_title: ''
     context_mapping:

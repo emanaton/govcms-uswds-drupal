@@ -6,9 +6,9 @@ dependencies:
     - system
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: sitebranding
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: header
 weight: 0
 provider: null

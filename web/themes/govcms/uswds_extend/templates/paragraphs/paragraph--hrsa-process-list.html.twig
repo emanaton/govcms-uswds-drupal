@@ -1,0 +1,45 @@
+{% set header %}
+  {% if content.field_uswds_extend_title|field_value %}
+    <{{ content.field_title_element|field_value.0['#markup'] ?: 'div' }} class="paragraph__title">
+    {{ content.field_uswds_extend_title|field_value }}
+    </{{ content.field_title_element|field_value.0['#markup'] ?: 'div' }}>
+  {% endif %}
+  {{ content.field_uswds_extend_text }}
+{% endset %}
+
+{% set inner_classes = [
+  'usa-process-list',
+  'process-list-style-' ~ field_numbering_style,
+  'process-list-images-' ~ content.field_process_list_images.0['#markup']|lower,
+] %}
+
+{% set multiselect = content.field_multiselectable|field_value.0['#markup'] == "Enabled" %}
+
+{{ attach_library('uswds_extend/accordion') }}
+
+{% set classes = [
+  'paragraph',
+  'paragraph--type--' ~ paragraph.bundle|clean_class,
+  view_mode ? 'paragraph--display-mode-' ~ view_mode|clean_class,
+] %}
+
+{% set attributes = attributes.addClass(classes) %}
+
+
+{% set inner_attributes = create_attribute() %}
+{% set inner_attributes = inner_attributes.addClass('usa-accordion') %}
+{% set inner_attributes = inner_attributes.addClass(inner_classes) %}
+
+<div {{ attributes }}>
+  {{ header }}
+  {% if multiselect %}
+    <div class="accordion-expand-holder">
+      <button class="usa-button usa-button--unstyled accordion-expand-all">Expand all</button>
+    </div>
+    {% set inner_attributes = inner_attributes.addClass('usa-accordion--multiselectable') %}
+    {% set inner_attributes = inner_attributes.setAttribute('aria-multiselectable', 'true') %}
+  {% endif %}
+  <div {{ inner_attributes }}>
+    {{ content.field_uswds_extend_paragraphs|field_value }}
+  </div>
+</div>

@@ -1,0 +1,15 @@
+{% if ttitle is not null and ttitle is not empty %}
+	{% set item_attribute = create_attribute() %}
+	{% set item_attribute = item_attribute.addClass('usa-tooltip') %}
+	{% set item_attribute = item_attribute.setAttribute('data-position', tposition) %}
+	{% set item_attribute = item_attribute.setAttribute('role', 'button') %}
+	{% set item_attribute = item_attribute.setAttribute('title', ttitle|t) %}
+{% endif %}
+
+<span {{ item_attribute.addClass('tooltip') }}>
+	<span class="usa-sr-only">Helpful tip</span>
+	<svg class="usa-icon" aria-hidden="true" focusable="false" role="img">
+		<title>Help icon</title>
+		<use xlink:href="/themes/govcms/uswds_extend/lib/uswds/img/sprite.svg#help"></use>
+	</svg>
+</span>

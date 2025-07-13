@@ -6,9 +6,9 @@ dependencies:
     - field.field.node.blog.body
     - field.field.node.blog.field_authors_4
     - field.field.node.blog.field_bureau
-    - field.field.node.blog.field_hrsa_date_last_reviewed
-    - field.field.node.blog.field_hrsa_design_system
-    - field.field.node.blog.field_hrsa_design_system_desc
+    - field.field.node.blog.field_date_last_reviewed
+    - field.field.node.blog.field_uswds_extend_design_system
+    - field.field.node.blog.field_design_system_desc
     - field.field.node.blog.field_hrsa_meta_tags
     - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
@@ -26,8 +26,8 @@ third_party_settings:
   field_group:
     group_design_system:
       children:
-        - field_hrsa_design_system
-        - field_hrsa_design_system_desc
+        - field_uswds_extend_design_system
+        - field_design_system_desc
       label: 'Design System'
       region: content
       parent_name: ''
@@ -82,19 +82,19 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_date_last_reviewed:
+  field_date_last_reviewed:
     type: datetime_default
     weight: 5
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_design_system:
+  field_uswds_extend_design_system:
     type: options_select
     weight: 16
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_design_system_desc:
+  field_design_system_desc:
     type: text_textarea
     weight: 17
     region: content

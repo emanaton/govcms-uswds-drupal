@@ -29,7 +29,7 @@ function hrsa_search_api_book_update_8001() {
       $is_flattened = hrsa_search_api_book_move_menu($menu_tree, 'books-menu');
 
       if ($is_flattened) {
-        $options = $node->field_hrsa_menu_options->getValue();
+        $options = $node->field_menu_options->getValue();
         $values = [];
         foreach ($options as $option) {
           $values[] = $option['value'];
@@ -37,7 +37,7 @@ function hrsa_search_api_book_update_8001() {
         if (!in_array('flatten_top', $values)) {
           $options[] = ['value' => 'flatten_top'];
         }
-        $node->field_hrsa_menu_options->setValue($options);
+        $node->field_menu_options->setValue($options);
         $node->save();
       }
 

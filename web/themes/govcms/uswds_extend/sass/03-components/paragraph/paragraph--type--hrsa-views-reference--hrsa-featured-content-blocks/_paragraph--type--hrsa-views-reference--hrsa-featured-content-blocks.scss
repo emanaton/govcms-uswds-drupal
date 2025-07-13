@@ -1,0 +1,7 @@
+.paragraph--type--reference-view--uswds-extend-featured-content-blocks {
+  > .grid-container {
+    > h2 {
+      @include u-color('accent-warm');
+    }
+  }
+}

@@ -1,0 +1,32 @@
+uuid: 4c5f08b9-67a7-4bb1-991d-e82d86d8c2ae
+langcode: en
+status: true
+dependencies:
+  module:
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+_core:
+  default_config_hash: 1MWsgrOgoxU1XpXQj935RgmzarEq-E0SaqrbbcYF1sE
+id: uswds_extend_local_actions
+theme: uswds_extend_custom
+region: content
+weight: -20
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility:
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: uswds_extend_local_actions
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

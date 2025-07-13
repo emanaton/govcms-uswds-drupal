@@ -3,10 +3,10 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.uswds_card.field_hrsa_highlight_content
-    - field.field.paragraph.uswds_card.field_hrsa_media
-    - field.field.paragraph.uswds_card.field_hrsa_text
-    - field.field.paragraph.uswds_card.field_hrsa_title
+    - field.field.paragraph.uswds_card.field_highlight_content
+    - field.field.paragraph.uswds_card.field_uswds_extend_media
+    - field.field.paragraph.uswds_card.field_uswds_extend_text
+    - field.field.paragraph.uswds_card.field_uswds_extend_title
     - field.field.paragraph.uswds_card.field_uswds_card_button
     - field.field.paragraph.uswds_card.field_uswds_card_link
     - field.field.paragraph.uswds_card.field_uswds_card_types
@@ -21,20 +21,20 @@ targetEntityType: paragraph
 bundle: uswds_card
 mode: default
 content:
-  field_hrsa_highlight_content:
+  field_highlight_content:
     type: options_select
     weight: 0
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_media:
+  field_uswds_extend_media:
     type: media_library_widget
     weight: 4
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
-  field_hrsa_text:
+  field_uswds_extend_text:
     type: text_textarea
     weight: 5
     region: content
@@ -42,7 +42,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string_textfield
     weight: 3
     region: content

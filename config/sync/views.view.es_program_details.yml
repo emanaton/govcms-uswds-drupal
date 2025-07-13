@@ -8,9 +8,9 @@ dependencies:
     - taxonomy.vocabulary.program_types
     - taxonomy.vocabulary.resource_type
   content:
-    - 'block_content:hrsa_list_header_text:35d00e97-606b-4b1f-80d7-df31e1154250'
-    - 'block_content:hrsa_list_header_text:36a14eed-36df-4de0-9dd3-cc13d1f4fcf9'
-    - 'block_content:hrsa_list_header_text:c747b126-914d-4b3f-bbde-2ad4b9f369b8'
+    - 'block_content:list_header_text:35d00e97-606b-4b1f-80d7-df31e1154250'
+    - 'block_content:list_header_text:36a14eed-36df-4de0-9dd3-cc13d1f4fcf9'
+    - 'block_content:list_header_text:c747b126-914d-4b3f-bbde-2ad4b9f369b8'
   module:
     - better_exposed_filters
     - search_api

@@ -1,0 +1,15 @@
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    'quotation-wrapper',
+  ]
+%}
+
+{% block paragraph %}
+  <div {{ attributes.addClass(classes) }}>
+    {% if content.field_quotation|field_value is not empty %}
+      {{ content.field_quotation|field_value }}
+    {% endif %}
+  </div>
+{% endblock paragraph %}

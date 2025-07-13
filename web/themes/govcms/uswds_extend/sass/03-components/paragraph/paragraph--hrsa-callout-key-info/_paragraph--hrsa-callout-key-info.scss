@@ -1,0 +1,135 @@
+.callout-key-info {
+  @include u-font('sans', 7);
+  @include u-minh(10);
+  @include u-height("full");
+  @include u-position("relative");
+  @include u-padding-bottom(3);
+  @include u-padding-top(0);
+  @include u-margin-top(3);
+
+  @include at-media('tablet') {
+    @include u-padding-right(3);
+  }
+
+  &:has(.callout-key-info__icon) {
+    @include u-padding-left(9);
+  }
+
+  &.section-divider {
+    @include u-border-y("solid", "gray-10");
+    border-width: 3px;
+    @include u-padding-top(3);
+    @include u-margin-y(3);
+    @include u-margin-x(0);
+
+    .callout-key-info__icon {
+      @include u-left(1);
+      top: 1.5rem;
+    }
+
+    &+.section-divider {
+      @include u-margin-top(-3);
+      @include u-border-top(0);
+    }
+  }
+
+  &__icon {
+    @include u-position("absolute");
+    background-repeat: no-repeat;
+    background-size: 40px;
+    content: " ";
+    @include u-left(0.5rem);
+    @include u-top(0);
+    @include u-width(5);
+  }
+
+  &__text {
+    a {
+      @include at-media-max('mobile-lg') {
+        overflow-wrap: anywhere;
+      }
+    }
+  }
+
+  &.quote-icon {
+    .callout-key-info {
+      &__text {
+        @include u-font('sans', 8);
+      }
+
+      &__icon {
+        @include add-background-svg("quote-left-icon", "/themes/govcms/uswds_extend/images/callout-icons");
+      }
+    }
+
+  }
+
+  &.lightbulb-icon {
+    .callout-key-info__icon {
+      @include add-background-svg("icon-lightbulb", "/themes/govcms/uswds_extend/images/callout-icons");
+    }
+  }
+
+  &.treatment-icon {
+    .callout-key-info__icon {
+      @include add-background-svg("treatment-icon", "/themes/govcms/uswds_extend/images/callout-icons");
+    }
+  }
+
+  &.custom-icon {
+    @include u-display('flex');
+    grid-gap: 1.5rem;
+    @include u-flex('align-start');
+  }
+
+  &__title {
+    @include u-margin-top(0);
+    @include h3;
+    @include u-color("accent-cool-dark");
+  }
+
+  .field--name-field-uswds-extend-text {
+    @include u-margin-bottom(0);
+  }
+
+  &+.callout-key-info {
+    @include u-margin-top(0);
+  }
+}
+
+.paragraph--type--uswds_grid_columns {
+  .callout-key-info {
+    @include u-margin-top(0);
+    @include u-padding-bottom(0);
+
+    &__text {
+      @include at-media-max('tablet') {
+        @include u-padding-x(1);
+      }
+      a {
+        @include at-media-max('desktop') {
+          overflow-wrap: anywhere;
+        }
+      }
+    }
+
+    &:has(.callout-key-info__icon) {
+      .callout-key-info__text {
+        @include at-media-max('tablet') {
+          @include u-padding-x(0);
+        }
+      }
+    }
+
+    &.section-divider {
+      @include u-border-y(0);
+      @include u-padding-y(0);
+      @include u-margin(0);
+
+      .callout-key-info__icon {
+        @include u-top(0);
+        @include u-height("full");
+      }
+    }
+  }
+}

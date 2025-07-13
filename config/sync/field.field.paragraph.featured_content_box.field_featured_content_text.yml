@@ -1,0 +1,22 @@
+uuid: f85374bf-85af-4f96-bd46-73322e198c43
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_featured_content_text
+    - paragraphs.paragraphs_type.featured_content_box
+  module:
+    - text
+id: paragraph.featured_content_box.field_featured_content_text
+field_name: field_featured_content_text
+entity_type: paragraph
+bundle: featured_content_box
+label: 'Featured Content Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

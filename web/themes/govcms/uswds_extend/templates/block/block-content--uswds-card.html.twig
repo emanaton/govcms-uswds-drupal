@@ -1,0 +1,6 @@
+{% include '@uswds_extend/templates/uswds_extend/uswds-extend--card.html.twig' with {
+  title: content.field_teaser_title_and_link[0]['#title'],
+  url: content.field_teaser_title_and_link[0]['#url'],
+  image: content.field_uswds_extend_teaser_image,
+  description: content.body,
+} %}

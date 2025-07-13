@@ -3,10 +3,10 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.uswds_card.field_hrsa_highlight_content
-    - field.field.paragraph.uswds_card.field_hrsa_media
-    - field.field.paragraph.uswds_card.field_hrsa_text
-    - field.field.paragraph.uswds_card.field_hrsa_title
+    - field.field.paragraph.uswds_card.field_highlight_content
+    - field.field.paragraph.uswds_card.field_uswds_extend_media
+    - field.field.paragraph.uswds_card.field_uswds_extend_text
+    - field.field.paragraph.uswds_card.field_uswds_extend_title
     - field.field.paragraph.uswds_card.field_uswds_card_button
     - field.field.paragraph.uswds_card.field_uswds_card_link
     - field.field.paragraph.uswds_card.field_uswds_card_types
@@ -22,7 +22,7 @@ targetEntityType: paragraph
 bundle: uswds_card
 mode: default
 content:
-  field_hrsa_highlight_content:
+  field_highlight_content:
     type: list_key
     label: hidden
     settings: {  }
@@ -38,7 +38,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  field_hrsa_media:
+  field_uswds_extend_media:
     type: entity_reference_entity_view
     label: hidden
     settings:
@@ -56,7 +56,7 @@ content:
         fences_label_classes: ''
     weight: 1
     region: content
-  field_hrsa_text:
+  field_uswds_extend_text:
     type: text_default
     label: hidden
     settings: {  }
@@ -72,7 +72,7 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string
     label: hidden
     settings:

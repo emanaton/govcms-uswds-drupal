@@ -3,9 +3,9 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.accordion.field_hrsa_paragraphs
-    - field.field.paragraph.accordion.field_hrsa_text
-    - field.field.paragraph.accordion.field_hrsa_title
+    - field.field.paragraph.accordion.field_uswds_extend_paragraphs
+    - field.field.paragraph.accordion.field_uswds_extend_text
+    - field.field.paragraph.accordion.field_uswds_extend_title
     - field.field.paragraph.accordion.field_multiselectable
     - field.field.paragraph.accordion.field_title_element
     - paragraphs.paragraphs_type.accordion
@@ -19,7 +19,7 @@ targetEntityType: paragraph
 bundle: accordion
 mode: default
 content:
-  field_hrsa_paragraphs:
+  field_uswds_extend_paragraphs:
     type: entity_reference_revisions_entity_view
     label: hidden
     settings:
@@ -37,7 +37,7 @@ content:
         fences_label_classes: ''
     weight: 4
     region: content
-  field_hrsa_text:
+  field_uswds_extend_text:
     type: text_default
     label: inline
     settings: {  }
@@ -53,7 +53,7 @@ content:
         fences_label_classes: ''
     weight: 3
     region: content
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string
     label: inline
     settings:

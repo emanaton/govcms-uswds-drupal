@@ -4,10 +4,10 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.uswds_grid_columns.field_uswds_extra_format_attr
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_highlight_content
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_row_content
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_title
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_wide_hero
+    - field.field.paragraph.uswds_grid_columns.field_highlight_content
+    - field.field.paragraph.uswds_grid_columns.field_row_content
+    - field.field.paragraph.uswds_grid_columns.field_uswds_extend_title
+    - field.field.paragraph.uswds_grid_columns.field_wide_hero
     - field.field.paragraph.uswds_grid_columns.field_margin_top
     - field.field.paragraph.uswds_grid_columns.field_uswds_grid_column
     - paragraphs.paragraphs_type.uswds_grid_columns
@@ -18,13 +18,13 @@ targetEntityType: paragraph
 bundle: uswds_grid_columns
 mode: default
 content:
-  field_hrsa_highlight_content:
+  field_highlight_content:
     type: options_select
     weight: 5
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_row_content:
+  field_row_content:
     type: paragraphs
     weight: 4
     region: content
@@ -44,7 +44,7 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_hrsa_title:
+  field_uswds_extend_title:
     type: string_textfield
     weight: 3
     region: content
@@ -52,7 +52,7 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_wide_hero:
+  field_wide_hero:
     type: boolean_checkbox
     weight: 1
     region: content

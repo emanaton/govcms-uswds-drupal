@@ -9,9 +9,9 @@ dependencies:
     - uswds_extra
     - views
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: views_block__book_search_block_book_search
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: sidebar_first
 weight: -21
 provider: null

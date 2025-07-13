@@ -1,0 +1,9 @@
+uuid: c61895ab-22bf-4be7-9f9f-d8b1cb4d98b2
+langcode: en
+status: true
+dependencies: {  }
+name: 'Design Systems'
+vid: uswds_extend_design_systems
+description: 'Categorization of content useful for sorting, filtering, or labeling in content from views/entityqueues and the like.'
+weight: 0
+new_revision: false

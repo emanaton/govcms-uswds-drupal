@@ -7,9 +7,9 @@ dependencies:
     - node
     - uswds_extra
   theme:
-    - uswds_hrsa_custom
+    - uswds_extend_custom
 id: blockcontainingeveryfootnote
-theme: uswds_hrsa_custom
+theme: uswds_extend_custom
 region: content
 weight: -12
 provider: null

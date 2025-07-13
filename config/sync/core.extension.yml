@@ -182,7 +182,7 @@ theme:
   stable: 0
   classy: 0
   uswds: 0
-  uswds_hrsa: 0
-  uswds_hrsa_custom: 0
+  uswds_extend: 0
+  uswds_extend_custom: 0
   claro: 0
   gin: 0

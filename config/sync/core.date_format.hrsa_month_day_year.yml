@@ -2,7 +2,7 @@ uuid: 640ed8cc-204f-4fbd-8f46-3fb01eaa31f6
 langcode: en
 status: true
 dependencies: {  }
-id: hrsa_month_day_year
+id: uswds_extend_month_day_year
 label: 'Month Day Year'
 locked: false
 pattern: 'F j, Y'

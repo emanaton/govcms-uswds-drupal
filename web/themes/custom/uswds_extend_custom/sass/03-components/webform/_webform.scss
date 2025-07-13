@@ -1,0 +1,291 @@
+#webform-submission-constituent-requests-form-add-form,
+#webform-submission-constituent-requests-form-test-form {
+  &.usa-form--large {
+    @include at-media("tablet") {
+      @include u-maxw("full");
+    }
+  }
+
+  .form-wrapper {
+    [id*="edit-congress-form-help-text-step"] {
+      @include u-bg("blue-warm-5v");
+      @include u-padding-y(2);
+      @include u-padding-x(4);
+
+      @include at-media("tablet") {
+        max-width: 30rem;
+      }
+    }
+
+    fieldset {
+      @include u-margin-top(2);
+
+      legend {
+        @include u-font-weight(bold);
+      }
+
+      .fieldset-wrapper {
+        .usa-checkbox__label,
+        .usa-radio__label {
+          @include u-font-weight(normal);
+        }
+      }
+    }
+
+    fieldset,
+    .usa-form-group {
+      @include at-media("tablet") {
+        max-width: 30rem;
+      }
+    }
+  }
+}
+
+// Speaking Engagement Request Form
+#webform-submission-speaking-engagement-form-add-form,
+#webform-submission-speaking-engagement-form-test-form  {
+  &.usa-form--large {
+    @include at-media("mobile-lg") {
+      @include u-maxw("full");
+    }
+  }
+
+  .usa-label {
+    @include u-font-weight(normal);
+    @include u-font("sans", 2);
+    @include u-maxw("full");
+  }
+
+  .usa-textarea {
+    @include u-height(10);
+  }
+
+  .form-item-event-description,
+  .form-item-conference-hotel {
+    @media screen and (min-width: 768px) {
+      @include u-padding-x(1);
+    }
+  }
+
+  #edit-event-start-end-date
+    .webform-flex.webform-flex--1:first-child
+    .webform-flex--container {
+    @include u-margin-left(0);
+  }
+
+  #edit-meeting-event-layout,
+  #edit-speaker-layout-3,
+  #edit-speaker-layout-4,
+  #edit-speaker-layout-1,
+  #edit-speaker-layout-5 {
+    @include at-media("tablet") {
+      @include u-flex("align-start");
+    }
+  }
+
+  .form-item-draft-agenda {
+    @include u-margin-top(0);
+  }
+  #edit-when-do-you-need-a-final-commitment-by,
+  #edit-event-description,
+  #edit-comments,
+  #edit-conference-hotel,
+  .form-item-comments .usa-label {
+    @media screen and (min-width: 768px) {
+      max-width: calc(50% - 1.5rem);
+    }
+  }
+
+  #edit-actions {
+    @include u-float("right");
+  }
+
+  .form-select {
+    @include u-font("sans", 4);
+  }
+
+  input[type="submit"] {
+    @include u-padding-x(4);
+  }
+
+  .form-wrapper {
+    @include grid-gap("lg");
+    .usa-form-group {
+      .form-date,
+      ::placeholder {
+        @include u-font-weight(normal);
+        @include u-font("sans", 2);
+      }
+
+      .form-date,
+      ::placeholder {
+        @include u-color("base");
+        opacity: 1; /* Firefox */
+      }
+
+      .form-email,
+      .form-tel,
+      .form-number,
+      .form-url {
+        @include u-maxw("full");
+      }
+    }
+  }
+
+  #edit-speaker-dates-layout {
+    @include u-border('gray-70');
+    @include u-margin-x(2px);
+    @include u-padding-top(0);
+
+    legend .usa-label {
+      @include u-margin-top('05');
+    }
+
+    .fieldset-wrapper {
+      #edit-speaker-layout-date-times {
+        @include u-margin-y(1);
+        .webform-flex {
+          @media screen and (min-width: 768px) {
+            @include u-padding(0);
+          }
+        }
+      }
+
+      .form-item-speaker-request-start,
+      .form-item-speaker-request-end {
+        .usa-form-group {
+          @include u-margin-top(0);
+          &.form-item-speaker-request-start-time,
+          &.form-item-speaker-request-end-time {
+            @include u-padding-top(1);
+          }
+        }
+      }
+    }
+  }
+
+  .drag-drop-wrapper {
+    margin: 10px 0;
+  }
+
+  .drag-drop-zone {
+    @include u-border(2px, "dashed", "blue-50v");
+    padding: 20px;
+    text-align: center;
+    @include u-bg("gray-2");
+    cursor: pointer;
+    @include u-color("blue-50v");
+  }
+
+  .drag-drop-zone a {
+    @include u-text("underline");
+    @include u-color("blue-50v");
+    cursor: pointer;
+  }
+
+  .drag-drop-zone.drag-over {
+    @include u-border("blue-60v");
+    @include u-bg("blue-5v");
+  }
+
+  .drag-drop-wrapper input[type="file"] {
+    @include u-display("none" !important);
+  }
+
+  .file-list {
+    margin-top: 10px;
+    @include u-padding(0);
+    list-style: none;
+    @include u-font("sans", 4);
+    @include u-color("gray-80");
+  }
+
+  .file-list li {
+    padding: 5px 0;
+    @include u-border(1px, "dashed", "gray-80");
+  }
+
+  .file-list li:last-child {
+    @include u-border-bottom(0);
+  }
+
+  .file-details {
+    margin-top: 10px;
+    @include u-font("sans", 4);
+    @include u-color("gray-80");
+  }
+
+  .file-details div {
+    margin-bottom: 5px;
+  }
+
+  /* Completely hide the file input */
+  input[type="file"].form-file {
+    @include u-display("none");
+  }
+
+  /* Style the drag-and-drop zone */
+  .drag-drop-zone {
+    @include u-border(2px, "dashed", "blue-50v");
+    @include u-padding(3);
+    @include u-text("center");
+    @include u-bg("gray-2");
+    cursor: pointer;
+  }
+
+  .drag-drop-zone.drag-over {
+    @include u-border("blue-60v");
+    @include u-bg("blue-5v");
+  }
+
+  /* Style the file details area */
+  .file-details {
+    margin-top: 10px;
+    @include u-font("sans", 4);
+    @include u-color("gray-warm-60");
+  }
+
+  .file-details div {
+    margin-bottom: 5px;
+  }
+
+  .file-list {
+    margin-top: 10px;
+    list-style: none;
+    @include u-padding(0);
+  }
+
+  .file-list li {
+    @include u-display("flex");
+    justify-content: space-between;
+    @include u-flex("align-center");
+    margin-bottom: 5px;
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    @include u-radius("md");
+  }
+
+  .file-list li span {
+    flex-grow: 1; /* Ensures the file name takes up space */
+    padding-right: 10px; /* Adds space between the name and button */
+  }
+
+  .file-list button.remove-file {
+    @include u-bg("red-40v");
+    color: white;
+    @include u-border(0);
+    @include u-radius("sm");
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+
+  .file-list button.remove-file:hover {
+    @include u-bg("red-50");
+  }
+
+  .draft-agenda-note {
+    @include u-font("sans", 2);
+    @include u-margin-top(-2);
+  }
+
+}

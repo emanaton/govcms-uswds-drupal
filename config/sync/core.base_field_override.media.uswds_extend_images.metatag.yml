@@ -1,0 +1,20 @@
+uuid: babb6c13-85c4-4095-80ab-edd0b759b6d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.uswds_extend_images
+  module:
+    - metatag
+id: media.uswds_extend_images.metatag
+field_name: metatag
+entity_type: media
+bundle: uswds_extend_images
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed
