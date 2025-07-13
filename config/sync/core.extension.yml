@@ -92,7 +92,6 @@ module:
   menu_ui: 0
   metatag: 0
   metatag_views: 0
-  metatag_webform: 0
   migrate: 0
   migrate_drupal: 0
   migrate_plus: 0
@@ -164,10 +163,6 @@ module:
   views_bulk_operations: 0
   views_data_export: 0
   viewsreference: 0
-  webform: 0
-  webform_attachment: 0
-  webform_ui: 0
-  webform_validation: 0
   workflows: 0
   yaml_editor: 0
   yearonly: 0

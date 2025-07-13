@@ -5,18 +5,17 @@ dependencies:
   config:
     - field.storage.node.field_row_content
     - node.type.basic_page
-    - paragraphs.paragraphs_type.file_to_table
     - paragraphs.paragraphs_type.accordion
-    - paragraphs.paragraphs_type.wysiwyg_body
     - paragraphs.paragraphs_type.callout_key_info
-    - paragraphs.paragraphs_type.email_signup_form
     - paragraphs.paragraphs_type.featured_content_boxes
+    - paragraphs.paragraphs_type.file_to_table
     - paragraphs.paragraphs_type.image_map
     - paragraphs.paragraphs_type.media_grid
     - paragraphs.paragraphs_type.organization_chart
-    - paragraphs.paragraphs_type.uswds_alert
     - paragraphs.paragraphs_type.reference_view
+    - paragraphs.paragraphs_type.uswds_alert
     - paragraphs.paragraphs_type.uswds_grid_columns
+    - paragraphs.paragraphs_type.wysiwyg_body
   module:
     - entity_reference_revisions
 id: node.basic_page.field_row_content
@@ -43,7 +42,6 @@ settings:
       reference_view: reference_view
       uswds_alert: uswds_alert
       callout_key_info: callout_key_info
-      email_signup_form: email_signup_form
       uswds_grid_columns: uswds_grid_columns
     negate: 0
     target_bundles_drag_drop:

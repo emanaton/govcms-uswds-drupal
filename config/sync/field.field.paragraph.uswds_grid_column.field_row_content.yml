@@ -5,15 +5,14 @@ dependencies:
   config:
     - field.storage.paragraph.field_row_content
     - paragraphs.paragraphs_type.block_reference
-    - paragraphs.paragraphs_type.wysiwyg_body
     - paragraphs.paragraphs_type.callout_key_info
-    - paragraphs.paragraphs_type.email_signup_form
     - paragraphs.paragraphs_type.featured_content_boxes
     - paragraphs.paragraphs_type.horizontal_rule
     - paragraphs.paragraphs_type.reference_view
     - paragraphs.paragraphs_type.uswds_card
     - paragraphs.paragraphs_type.uswds_grid_column
     - paragraphs.paragraphs_type.uswds_grid_columns
+    - paragraphs.paragraphs_type.wysiwyg_body
   module:
     - entity_reference_revisions
 id: paragraph.uswds_grid_column.field_row_content
@@ -38,7 +37,6 @@ settings:
       uswds_grid_columns: uswds_grid_columns
       horizontal_rule: horizontal_rule
       block_reference: block_reference
-      email_signup_form: email_signup_form
     negate: 0
     target_bundles_drag_drop:
       accordion:

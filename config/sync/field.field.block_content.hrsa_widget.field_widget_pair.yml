@@ -5,7 +5,6 @@ dependencies:
   config:
     - block_content.type.hrsa_widget
     - field.storage.block_content.field_widget_pair
-    - paragraphs.paragraphs_type.widget_pair
   module:
     - entity_reference_revisions
 _core:
@@ -23,8 +22,7 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    target_bundles:
-      widget_pair: widget_pair
+    target_bundles: {  }
     negate: 0
     target_bundles_drag_drop:
       accordion:

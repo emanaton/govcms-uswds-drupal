@@ -2,11 +2,8 @@ uuid: 151b660d-e9a1-4b42-aff3-d8a74dfd58a4
 langcode: en
 status: true
 dependencies:
-  config:
-    - filter.format.webform_default
   module:
     - file
-    - filter
     - media
     - media_entity_download
     - search
@@ -23,6 +20,5 @@ permissions:
   - 'delete own files'
   - 'download media'
   - 'search content'
-  - 'use text format webform_default'
   - 'view media'
   - 'view published sitewide alert entities'
