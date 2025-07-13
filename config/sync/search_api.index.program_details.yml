@@ -3,14 +3,9 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_bureau
-    - field.storage.node.field_last_updated
-    - field.storage.node.field_program_type
-    - field.storage.node.field_resource_type
     - search_api.server.search_api_database
   module:
     - node
-    - taxonomy
     - search_api
 id: program_details
 name: 'Spanish Resources'
@@ -39,58 +34,6 @@ field_settings:
     dependencies:
       module:
         - node
-  field_bureau:
-    label: Bureau
-    datasource_id: 'entity:node'
-    property_path: field_bureau
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_bureau
-  field_last_updated:
-    label: 'Last Updated'
-    datasource_id: 'entity:node'
-    property_path: field_last_updated
-    type: date
-    dependencies:
-      config:
-        - field.storage.node.field_last_updated
-  field_program_type:
-    label: 'Program Type'
-    datasource_id: 'entity:node'
-    property_path: field_program_type
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_program_type
-  field_resource_type:
-    label: 'Resource Type'
-    datasource_id: 'entity:node'
-    property_path: field_resource_type
-    type: integer
-    dependencies:
-      config:
-        - field.storage.node.field_resource_type
-  name:
-    label: 'Bureau » Taxonomy term » Name'
-    datasource_id: 'entity:node'
-    property_path: 'field_bureau:entity:name'
-    type: text
-    dependencies:
-      config:
-        - field.storage.node.field_bureau
-      module:
-        - taxonomy
-  name_1:
-    label: 'Program Type » Taxonomy term » Name'
-    datasource_id: 'entity:node'
-    property_path: 'field_program_type:entity:name'
-    type: text
-    dependencies:
-      config:
-        - field.storage.node.field_program_type
-      module:
-        - taxonomy
   node_grants:
     label: 'Node access information'
     property_path: search_api_node_grants
@@ -166,8 +109,6 @@ processor_settings:
     all_fields: false
     fields:
       - aggregated_field
-      - name
-      - name_1
       - title
     title: true
     alt: true
@@ -184,8 +125,6 @@ processor_settings:
     all_fields: false
     fields:
       - aggregated_field
-      - name
-      - name_1
       - title
     ignorable: "['¿¡!?,.:;]"
     ignorable_classes:
@@ -203,8 +142,6 @@ processor_settings:
     all_fields: false
     fields:
       - aggregated_field
-      - name
-      - name_1
       - title
   language_with_fallback: {  }
   rendered_item: {  }
@@ -234,8 +171,6 @@ processor_settings:
     all_fields: false
     fields:
       - aggregated_field
-      - name
-      - name_1
       - title
 tracker_settings:
   default:

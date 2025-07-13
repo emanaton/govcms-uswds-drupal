@@ -9,18 +9,17 @@ dependencies:
     - media.type.archive
     - media.type.audio
     - media.type.hrsa_documents
-    - media.type.uswds_extend_images
     - media.type.hrsa_remote_videos
+    - media.type.uswds_extend_images
+    - node.type.basic_page
     - node.type.blog
     - node.type.blog_author
     - node.type.book
     - node.type.faq
     - node.type.home_page
-    - node.type.basic_page
     - node.type.logo
     - node.type.main_landing_page
     - node.type.press_release
-    - node.type.program_details
     - taxonomy.vocabulary.bureau_divisions
     - taxonomy.vocabulary.es_bureau_divisions
     - taxonomy.vocabulary.faqs_categories
@@ -162,7 +161,6 @@ permissions:
   - 'create media'
   - 'create new books'
   - 'create press_release content'
-  - 'create program_details content'
   - 'create terms in bureau_divisions'
   - 'create terms in es_bureau_divisions'
   - 'create terms in faqs_categories'
@@ -194,7 +192,6 @@ permissions:
   - 'delete any main_landing_page content'
   - 'delete any media'
   - 'delete any press_release content'
-  - 'delete any program_details content'
   - 'delete any uswds_extend_images media'
   - 'delete basic_page revisions'
   - 'delete blog revisions'
@@ -219,10 +216,8 @@ permissions:
   - 'delete own logo content'
   - 'delete own main_landing_page content'
   - 'delete own press_release content'
-  - 'delete own program_details content'
   - 'delete own uswds_extend_images media'
   - 'delete press_release revisions'
-  - 'delete program_details revisions'
   - 'delete sitewide alert entities'
   - 'delete terms in bureau_divisions'
   - 'delete terms in es_bureau_divisions'
@@ -247,7 +242,6 @@ permissions:
   - 'edit any logo content'
   - 'edit any main_landing_page content'
   - 'edit any press_release content'
-  - 'edit any program_details content'
   - 'edit any uswds_extend_images media'
   - 'edit config_pages entity'
   - 'edit own archive media'
@@ -263,7 +257,6 @@ permissions:
   - 'edit own logo content'
   - 'edit own main_landing_page content'
   - 'edit own press_release content'
-  - 'edit own program_details content'
   - 'edit own uswds_extend_images media'
   - 'edit sitewide alert entities'
   - 'edit terms in bureau_divisions'
@@ -306,7 +299,6 @@ permissions:
   - 'revert logo revisions'
   - 'revert main_landing_page revisions'
   - 'revert press_release revisions'
-  - 'revert program_details revisions'
   - 'take_ownership_on_clone content_moderation_state entity'
   - 'take_ownership_on_clone entity_subqueue entity'
   - 'take_ownership_on_clone file entity'
@@ -365,7 +357,6 @@ permissions:
   - 'view own unpublished content'
   - 'view own unpublished media'
   - 'view press_release revisions'
-  - 'view program_details revisions'
   - 'view published sitewide alert entities'
   - 'view the administration theme'
   - 'view unpublished sitewide alert entities'

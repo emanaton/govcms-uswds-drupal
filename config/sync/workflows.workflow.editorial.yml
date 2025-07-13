@@ -3,14 +3,13 @@ langcode: en
 status: true
 dependencies:
   config:
+    - node.type.basic_page
     - node.type.blog
     - node.type.book
     - node.type.faq
     - node.type.home_page
-    - node.type.basic_page
     - node.type.main_landing_page
     - node.type.press_release
-    - node.type.program_details
   module:
     - content_moderation
 id: editorial
@@ -76,5 +75,4 @@ type_settings:
       - home_page
       - main_landing_page
       - press_release
-      - program_details
   default_moderation_state: draft

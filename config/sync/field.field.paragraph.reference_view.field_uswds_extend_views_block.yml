@@ -5,7 +5,6 @@ dependencies:
   config:
     - field.storage.paragraph.field_uswds_extend_views_block
     - paragraphs.paragraphs_type.reference_view
-    - views.view.explore
   module:
     - viewsreference
 id: paragraph.reference_view.field_uswds_extend_views_block
@@ -16,14 +15,7 @@ label: 'Promoted Content'
 description: ''
 required: false
 translatable: true
-default_value:
-  -
-    display_id: block_1
-    options:
-      argument: ''
-      title: 0
-    data: 'a:5:{s:8:"argument";N;s:5:"limit";N;s:6:"offset";N;s:5:"title";i:0;s:5:"pager";N;}'
-    target_uuid: a2b9461e-2867-4193-891b-429483d0e94d
+default_value: {  }
 default_value_callback: ''
 settings:
   handler: 'default:view'
