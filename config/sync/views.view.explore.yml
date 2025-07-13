@@ -15,7 +15,7 @@ dependencies:
     - node
     - text
     - user
-id: hrsa_explore
+id: explore
 label: 'Content Promoted to Front Page'
 module: views
 description: 'Content Promoted to Front Page'
@@ -477,8 +477,8 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
-  hrsa_explore_block_tribal_affairs_uswds_card:
-    id: hrsa_explore_block_tribal_affairs_uswds_card
+  explore_block_tribal_affairs_uswds_card:
+    id: explore_block_tribal_affairs_uswds_card
     display_title: 'Explore - Tribal Affairs'
     display_plugin: block
     position: 4
@@ -589,8 +589,8 @@ display:
         - 'config:field.storage.node.body'
         - entity_field_info
         - views_data
-  hrsa_explore_block_uswds_card:
-    id: hrsa_explore_block_uswds_card
+  explore_block_uswds_card:
+    id: explore_block_uswds_card
     display_title: 'Explore - Rural Health - USWDS Card'
     display_plugin: block
     position: 3
@@ -736,8 +736,8 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.body'
-  hrsa_explore_design_system_block_uswds_card:
-    id: hrsa_explore_design_system_block_uswds_card
+  explore_design_system_block_uswds_card:
+    id: explore_design_system_block_uswds_card
     display_title: 'Explore - Design System - USWDS Card'
     display_plugin: block
     position: 2
@@ -933,8 +933,8 @@ display:
         - 'config:field.storage.node.body'
         - entity_field_info
         - views_data
-  hrsa_explore_provider_relief_block_uswds_card:
-    id: hrsa_explore_provider_relief_block_uswds_card
+  explore_provider_relief_block_uswds_card:
+    id: explore_provider_relief_block_uswds_card
     display_title: 'Explore - Provider Relief - USWDS Card'
     display_plugin: block
     position: 2

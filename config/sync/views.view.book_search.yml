@@ -7,7 +7,7 @@ dependencies:
   module:
     - search_api
     - user
-id: hrsa_book_search
+id: book_search
 label: 'Book Search'
 module: views
 description: ''

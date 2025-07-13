@@ -7,7 +7,7 @@ dependencies:
   module:
     - search_api
     - user
-id: hrsa_blogs
+id: blogs
 label: Blogs
 module: views
 description: 'Blog landing page that allows user to filter for blog posts.'

@@ -34,7 +34,7 @@ The common bits of functionality in the Book notes have been moved up the uswds_
     1. `web/themes/custom/uswds_hrsa_custom/sass/03-components/book-nav/_book-nav.scss`
     1. `web/themes/custom/uswds_hrsa_custom/sass/03-components/file-print/_file-print.scss`
     1. `web/themes/custom/uswds_hrsa_custom/sass/03-components/view/_view--hrsa-book-printable-pdf.scss`
-    1. `web/themes/custom/uswds_hrsa_custom/sass/03-components/view/_view--hrsa-book-search.scss`
+    1. `web/themes/custom/uswds_hrsa_custom/sass/03-components/view/_view--book-search.scss`
     1. `web/themes/custom/uswds_hrsa_custom/templates/navigation/book-navigation.html.twig`
     1. `web/themes/custom/uswds_hrsa_custom/templates/node/node--book--full.html.twig`
     1. `web/themes/custom/uswds_hrsa_custom/templates/node/node--book--teaser.html.twig`

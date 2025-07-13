@@ -1,15 +1,15 @@
-.block--id-views-blockhrsa-book-search-block-book-search:not([id]),
-.view--hrsa-book-search.view--display-tort_claims_act,
-.view--hrsa-book-search.view--display-training_technical_assistance,
-.view--hrsa-book-search.view--display-site_visit,
-.view--hrsa-book-search.view--display-compliance_manual {
+.block--id-views-blockbook-search-block-book-search:not([id]),
+.view--book-search.view--display-tort_claims_act,
+.view--book-search.view--display-training_technical_assistance,
+.view--book-search.view--display-site_visit,
+.view--book-search.view--display-compliance_manual {
   @include exposed-filter;
   margin-bottom: 1.5rem;
   max-width: none;
 }
 
-#block-uswds-hrsa-custom-views-block-hrsa-book-search-block-book-search,
-#block-views-block-hrsa-book-search-block-book-search {
+#block-uswds-hrsa-custom-views-block-book-search-block-book-search,
+#block-views-block-book-search-block-book-search {
   margin: 0 auto 1.5rem;
   line-height: inherit;
   h2,p {
@@ -42,7 +42,7 @@
   }
 }
 
-.view--hrsa-book-search-results {
+.view--book-search-results {
   margin-top: 2rem;
   .paragraph-formatter {
     display: block;

@@ -42,7 +42,7 @@ This module has been updated to make it possible for content editors to create b
       1. Drage the "Menu Options" field into the Disabled area
       1. Click Save
 1. From the Ryan White site, copy the following from  config/sync/ and import them:
-   1. views.view.hrsa_book_search.yml
+   1. views.view.book_search.yml
    1. block.block.booksmenu.yml
    1. search_api.index.books
 1. Adjust the Search Block settings

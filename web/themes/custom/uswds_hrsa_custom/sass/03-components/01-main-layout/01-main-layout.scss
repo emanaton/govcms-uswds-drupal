@@ -49,8 +49,8 @@
       .paragraph--type--reference-view {
         &.paragraph--type--reference-view--press-releases,
         &.reference-view--hrsa-promoted-blocks--blocks_uswds_card,
-        &.paragraph--type--reference-view--hrsa-explore.reference-view--hrsa_explore_blocks--uswds-card-three-cols,
-        &.paragraph--type--reference-view--hrsa-design-system-latest-updates,
+        &.paragraph--type--reference-view--explore.reference-view--explore_blocks--uswds-card-three-cols,
+        &.paragraph--type--reference-view--design-system-latest-updates,
         &.paragraph--type--reference-view.paragraph--type--reference-view--hrsa-funding-opportunity {
           @include u-position("relative");
           width: initial;
@@ -109,8 +109,8 @@
         .paragraph--type--reference-view {
           &.paragraph--type--reference-view--press-releases,
           &.reference-view--hrsa-promoted-blocks--blocks_uswds_card,
-          &.paragraph--type--reference-view--hrsa-explore.reference-view--hrsa_explore_blocks--uswds-card-three-cols,
-          &.paragraph--type--reference-view--hrsa-design-system-latest-updates,
+          &.paragraph--type--reference-view--explore.reference-view--explore_blocks--uswds-card-three-cols,
+          &.paragraph--type--reference-view--design-system-latest-updates,
           &.paragraph--type--reference-view.paragraph--type--reference-view--hrsa-funding-opportunity {
             &>.grid-container {
               @include u-padding-x(0);

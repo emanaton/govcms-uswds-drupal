@@ -60,7 +60,7 @@ main:not(.main-content--no-sidebars)>.grid-container .grid-row>.tablet\:grid-col
   }
 }
 
-.paragraph--type--reference-view--hrsa-explore {
+.paragraph--type--reference-view--explore {
   @include u-bg('blue-warm-5v');
 
   .usa-card__media {

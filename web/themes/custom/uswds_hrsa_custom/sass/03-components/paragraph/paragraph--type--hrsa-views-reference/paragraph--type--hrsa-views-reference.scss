@@ -10,8 +10,8 @@
 }
 .main-content--no-sidebars>.grid-container {
   .paragraph--type--reference-view {
-    &.paragraph--type--reference-view--hrsa-explore {
-      &.reference-view--hrsa_explore_blocks--uswds-card-three-cols {
+    &.paragraph--type--reference-view--explore {
+      &.reference-view--explore_blocks--uswds-card-three-cols {
         @include u-bg('transparent');
         @include u-margin-left(0);
         @include u-margin-right(0);
@@ -40,8 +40,8 @@
   }
   .paragraph--type--uswds_grid_columns {
     .paragraph--type--reference-view {
-      &.paragraph--type--reference-view--hrsa-explore {
-        &.reference-view--hrsa_explore_blocks--uswds-card-three-cols {
+      &.paragraph--type--reference-view--explore {
+        &.reference-view--explore_blocks--uswds-card-three-cols {
           @include u-padding(0);
           .usa-card-group {
             >.tablet\:grid-col-6 {
@@ -58,7 +58,7 @@
         }
       }
       &.paragraph--type--reference-view--press-releases,
-      &.paragraph--type--reference-view--hrsa-design-system-latest-updates,
+      &.paragraph--type--reference-view--design-system-latest-updates,
       &.reference-view--hrsa-promoted-blocks--blocks_uswds_card {
         @include u-margin(0);
         @include u-padding(0);

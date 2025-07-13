@@ -10,7 +10,7 @@ field_name: field_is_former_employee
 entity_type: node
 bundle: blog_author
 label: 'Is former employee'
-description: 'Check if author is no longer employed at HRSA.'
+description: 'Check if author is no longer employed at site.'
 required: false
 translatable: true
 default_value:

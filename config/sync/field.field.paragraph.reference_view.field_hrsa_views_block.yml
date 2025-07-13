@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.storage.paragraph.field_hrsa_views_block
     - paragraphs.paragraphs_type.reference_view
-    - views.view.hrsa_explore
+    - views.view.explore
   module:
     - viewsreference
 id: paragraph.reference_view.field_hrsa_views_block
@@ -39,9 +39,9 @@ settings:
     rest_export: 0
     embed: 0
   preselect_views:
-    hrsa_design_system_latest_updates: hrsa_design_system_latest_updates
-    hrsa_explore: hrsa_explore
-    hrsa_explore_blocks: hrsa_explore_blocks
+    design_system_latest_updates: design_system_latest_updates
+    explore: explore
+    explore_blocks: explore_blocks
     hrsa_funding_opportunity: hrsa_funding_opportunity
     press_releases: press_releases
     program_areas: program_areas
@@ -56,13 +56,13 @@ settings:
     feeds_feed: 0
     files: 0
     files_export: 0
-    hrsa_blogs: 0
-    hrsa_blog_authors: 0
-    hrsa_blog_author_recent_posts: 0
-    hrsa_book_search: 0
+    blogs: 0
+    blog_authors: 0
+    blog_author_recent_posts: 0
+    book_search: 0
     hrsa_calendar: 0
     faqs: 0
-    hrsa_logos: 0
+    logos: 0
     hrsa_opa_audits: 0
     map_state_export: 0
     media: 0

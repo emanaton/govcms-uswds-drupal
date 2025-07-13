@@ -17,12 +17,12 @@ use Drupal\Core\Access\AccessResult;
  * @implements hook_form_FORM_ID_alter().
  * @implements hook_form_views_exposed_form_alter().
  *
- * When the block_book_search display of hrsa_book_search is rendered on a book
+ * When the block_book_search display of book_search is rendered on a book
  * page, append the book ID to the search form.
  */
 function hrsa_search_api_book_form_views_exposed_form_alter(&$form, FormStateInterface $form_state, $form_id) {
   if (
-    $form_state->get('view')->id() != 'hrsa_book_search'
+    $form_state->get('view')->id() != 'book_search'
     || $form_state->get('view')->current_display != 'block_book_search'
     || !($node = \Drupal::routeMatch()->getParameter('node'))
     || !($node instanceof NodeInterface)
@@ -41,7 +41,7 @@ function hrsa_search_api_book_form_views_exposed_form_alter(&$form, FormStateInt
  */
 function hrsa_search_api_book_views_post_render(ViewExecutable $view) {
   if (
-    $view->id() == 'hrsa_book_search'
+    $view->id() == 'book_search'
     && !empty($view->args[0])
   ) {
     $node_storage = \Drupal::entityTypeManager()->getStorage('node');
@@ -171,7 +171,7 @@ function hrsa_search_api_book_block_access(Block $block, $operation, AccountInte
           $block->id(),
           [
             'booksmenu',
-            'views_block__hrsa_book_search_block_book_search',
+            'views_block__book_search_block_book_search',
           ]
         )
         && (

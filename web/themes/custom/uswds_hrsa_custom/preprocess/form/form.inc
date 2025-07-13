@@ -12,7 +12,7 @@ use Drupal\Core\Form\FormStateInterface;
  */
 function uswds_hrsa_custom_form_alter(&$form, FormStateInterface $form_state, $form_id) {
   // Alter the blogs views exposed filters
-  if ($form_id == 'views_exposed_form' && ($form['#id'] == 'views-exposed-form-hrsa-blogs-hrsa-blog-landing-page')) {
+  if ($form_id == 'views_exposed_form' && ($form['#id'] == 'views-exposed-form- blogs-hrsa-blog-landing-page')) {
     $form['exposed_form_title'] = [
       '#weight' => -1000,
       '#type' => 'markup',

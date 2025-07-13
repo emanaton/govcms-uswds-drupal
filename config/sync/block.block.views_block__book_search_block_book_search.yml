@@ -3,21 +3,21 @@ langcode: en
 status: true
 dependencies:
   config:
-    - views.view.hrsa_book_search
+    - views.view.book_search
   module:
     - node
     - uswds_hrsa_module
     - views
   theme:
     - uswds_hrsa_custom
-id: views_block__hrsa_book_search_block_book_search
+id: views_block__book_search_block_book_search
 theme: uswds_hrsa_custom
 region: sidebar_first
 weight: -21
 provider: null
-plugin: 'views_block:hrsa_book_search-block_book_search'
+plugin: 'views_block:book_search-block_book_search'
 settings:
-  id: 'views_block:hrsa_book_search-block_book_search'
+  id: 'views_block:book_search-block_book_search'
   label: ''
   label_display: '0'
   provider: views
@@ -35,7 +35,7 @@ visibility:
     id: optional_display
     optional_display: false
     optional_display_default_hide: false
-    optional_display_id: views_block__hrsa_book_search_block_book_search
+    optional_display_id: views_block__book_search_block_book_search
     optional_display_show_theme: true
     optional_display_override_title: ''
     context_mapping:

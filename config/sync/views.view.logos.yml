@@ -14,7 +14,7 @@ dependencies:
     - node
     - text
     - user
-id: hrsa_logos
+id: logos
 label: Logos
 module: views
 description: ''
