@@ -1,0 +1,22 @@
+uuid: 4053b8c5-0514-4f6b-a37e-0c9828221c48
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.featured_content_boxes
+id: paragraph.featured_content_boxes.status
+field_name: status
+entity_type: paragraph
+bundle: featured_content_boxes
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

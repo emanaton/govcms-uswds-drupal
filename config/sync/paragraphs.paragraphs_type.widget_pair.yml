@@ -1,0 +1,12 @@
+uuid: 0b2ef2b3-eea3-462e-833e-092cd54666b9
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: egdaaUcdYyjY9pzefufKr-c2x9xe5XmW84Y2YMVbgCA
+id: widget_pair
+label: 'HRSA Widget Pair'
+icon_uuid: null
+icon_default: null
+description: 'The Widget form and language the form is translated into.'
+behavior_plugins: {  }

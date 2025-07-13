@@ -2,9 +2,9 @@
   set classes = [
     'paragraph',
     'paragraph--type--' ~ paragraph.bundle|clean_class,
-    'paragraph--type--uswds-hrsa-grid-columns',
+    'paragraph--type--uswds_grid_columns',
     content.field_hrsa_highlight_content|field_value is not empty ? 'has-bg-color',
-    content.field_hrsa_highlight_content|field_value is not empty ? 'paragraph--type--uswds-hrsa-grid-columns--' ~ content.field_hrsa_highlight_content|field_value|render|clean_class,
+    content.field_hrsa_highlight_content|field_value is not empty ? 'paragraph--type--uswds_grid_columns--' ~ content.field_hrsa_highlight_content|field_value|render|clean_class,
     view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
     hrsa_background_wide ? 'hrsa-display-widescreen',
     content.field_hrsa_formatting_attributes|field_value is not empty ? content.field_hrsa_formatting_attributes|render|striptags|trim|clean_class,
@@ -39,7 +39,7 @@
 					<div class="tablet:grid-col-12">
 					{% endif %}
 					<ul class="usa-card-group">
-						{% for item in content.field_uswds_hrsa_grid_column|field_value %}
+						{% for item in content.field_uswds_grid_column|field_value %}
 							{{ item }}
 						{% endfor %}
 					</ul>

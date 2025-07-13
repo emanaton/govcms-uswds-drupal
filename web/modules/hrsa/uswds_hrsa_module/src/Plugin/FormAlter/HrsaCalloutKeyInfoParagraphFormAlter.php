@@ -13,7 +13,7 @@ use Drupal\pluginformalter\Plugin\FormAlterBase;
  *   id = "uswds_hrsa_module_paragraphs_form_alter",
  *   label = @Translation("Altering paragraphs form."),
  *   paragraph_type = {
- *    "hrsa_callout_key_info"
+ *    "callout_key_info"
  *   },
  * )
  *

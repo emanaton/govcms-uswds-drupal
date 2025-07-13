@@ -3,14 +3,14 @@
     'paragraph',
     'paragraph--type--' ~ paragraph.bundle|clean_class,
     view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
-    'hrsa-image-map-wrapper'
+    'image-map-wrapper'
   ]
 %}
 
 {% block paragraph %}
   <div{{ attributes.addClass(classes) }} map_id="{{ map_id }}">
     {% block content %}
-      <div class="image_map_prefix">{{ content.field_hrsa_image_map_prefix }}</div>
+      <div class="image_map_prefix">{{ content.field_image_map_prefix }}</div>
       <section class="hrsa-graphic__wrapper" id="js-wrapper">
         {{ svg|raw }}
       </section>
@@ -26,7 +26,7 @@
           {% endfor %}
         </div>
       </div>
-      <div class="image_map_suffix">{{ content.field_hrsa_image_map_suffix }}</div>
+      <div class="image_map_suffix">{{ content.field_image_map_suffix }}</div>
     {% endblock %}
   </div>
 {% endblock paragraph %}

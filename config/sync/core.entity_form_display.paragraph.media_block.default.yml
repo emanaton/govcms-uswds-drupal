@@ -1,0 +1,31 @@
+uuid: 2a1bf129-906c-499e-a14c-145d03136935
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.media_block.field_hrsa_media
+    - paragraphs.paragraphs_type.media_block
+  module:
+    - media_library
+id: paragraph.media_block.default
+targetEntityType: paragraph
+bundle: media_block
+mode: default
+content:
+  field_hrsa_media:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings:
+      media_types:
+        - hrsa_images
+        - hrsa_remote_videos
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_hrsa_row_content
     - field.storage.paragraph.field_hrsa_feature_content_title
-    - field.storage.paragraph.field_hrsa_featured_content_box
+    - field.storage.paragraph.field_featured_content_box
     - field.storage.paragraph.field_hrsa_featured_content_text
     - field.storage.paragraph.field_hrsa_text
     - field.storage.paragraph.field_hrsa_paragraphs
@@ -34,24 +34,24 @@ field_settings:
   field_hrsa_feature_content_title:
     label: 'HRSA Row Content » Paragraph » HRSA Featured Content Box » Paragraph » HRSA Feature Content Title'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_hrsa_featured_content_box:entity:field_hrsa_feature_content_title'
+    property_path: 'field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_feature_content_title'
     type: text
     dependencies:
       config:
         - field.storage.node.field_hrsa_row_content
         - field.storage.paragraph.field_hrsa_feature_content_title
-        - field.storage.paragraph.field_hrsa_featured_content_box
+        - field.storage.paragraph.field_featured_content_box
       module:
         - paragraphs
   field_hrsa_featured_content_text_1:
     label: 'HRSA Row Content » Paragraph » HRSA Featured Content Box » Paragraph » HRSA Featured Content Text'
     datasource_id: 'entity:node'
-    property_path: 'field_hrsa_row_content:entity:field_hrsa_featured_content_box:entity:field_hrsa_featured_content_text'
+    property_path: 'field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_featured_content_text'
     type: text
     dependencies:
       config:
         - field.storage.node.field_hrsa_row_content
-        - field.storage.paragraph.field_hrsa_featured_content_box
+        - field.storage.paragraph.field_featured_content_box
         - field.storage.paragraph.field_hrsa_featured_content_text
       module:
         - paragraphs

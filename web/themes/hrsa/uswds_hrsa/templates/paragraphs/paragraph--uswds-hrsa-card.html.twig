@@ -1,5 +1,5 @@
 {% set media_bg_color = content.media_background_color|render|striptags|trim %}
-{% set button_link = content.field_uswds_hrsa_card_button|render|striptags|trim %}
+{% set button_link = content.field_uswds_card_button|render|striptags|trim %}
 {% set card_bg_color = content.field_hrsa_highlight_content|render|striptags|trim %}
 {% set card_heading = content.field_title_element|render|striptags|trim %}
 {% set card_heading_attribute = create_attribute() %}
@@ -16,7 +16,7 @@
     'usa-card__container',
     'paragraph--type--' ~ paragraph.bundle|clean_class,
     content.field_hrsa_highlight_content|field_value is not empty ? 'has-bg-color',
-    content.field_hrsa_highlight_content|field_value is not empty ? 'paragraph--type--uswds-hrsa-card--' ~ content.field_hrsa_highlight_content|field_value|render|clean_class,
+    content.field_hrsa_highlight_content|field_value is not empty ? 'paragraph--type--uswds-card--' ~ content.field_hrsa_highlight_content|field_value|render|clean_class,
     view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
   ]
 %}
@@ -35,11 +35,11 @@
 							{% else %}
 								<{{card_heading}}{{card_heading_attribute}}>
 								{% endif %}
-								{% if content.field_uswds_hrsa_card_link.0['#url'] is not null and button_link == 'Off' %}
-									<a href="{{ content.field_uswds_hrsa_card_link.0['#url'] }}">
+								{% if content.field_uswds_card_link.0['#url'] is not null and button_link == 'Off' %}
+									<a href="{{ content.field_uswds_card_link.0['#url'] }}">
 									{% endif %}
 									{{ content.field_hrsa_title|field_value }}
-									{% if content.field_uswds_hrsa_card_link.0['#url'] is not null and button_link == 'Off' %}
+									{% if content.field_uswds_card_link.0['#url'] is not null and button_link == 'Off' %}
 									</a>
 								{% endif %}
 								{% if card_heading is empty %}
@@ -54,11 +54,11 @@
 			{% if content.field_hrsa_media|field_value is not empty %}
 				<div class="usa-card__media">
 					<div class="usa-card__img">
-						{% if content.field_uswds_hrsa_card_link.0['#url'] %}
-							<a href="{{ content.field_uswds_hrsa_card_link.0['#url'] }}">
+						{% if content.field_uswds_card_link.0['#url'] %}
+							<a href="{{ content.field_uswds_card_link.0['#url'] }}">
 							{% endif %}
 							{{ content.field_hrsa_media|field_value }}
-							{% if content.field_uswds_hrsa_card_link.0['#url'] %}
+							{% if content.field_uswds_card_link.0['#url'] %}
 							</a>
 						{% endif %}
 					</div>
@@ -69,9 +69,9 @@
 					{{ field_hrsa_text|raw }}
 				</div>
 			{% endif %}
-			{% if content.field_uswds_hrsa_card_link.0['#url'] is not null and button_link == 'On'%}
+			{% if content.field_uswds_card_link.0['#url'] is not null and button_link == 'On'%}
 				<div class="usa-card__footer {% if media_bg_color == 'On' %}bg-white{% endif %}">
-					<a href="{{ content.field_uswds_hrsa_card_link.0['#url'] }}" class="usa-button">{{ content.field_uswds_hrsa_card_link.0['#title'] }}</a>
+					<a href="{{ content.field_uswds_card_link.0['#url'] }}" class="usa-button">{{ content.field_uswds_card_link.0['#title'] }}</a>
 				</div>
 			{% endif %}
 		</div>

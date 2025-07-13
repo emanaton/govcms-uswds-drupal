@@ -1,5 +1,5 @@
 {% set has_image = false %}
-{% for item in content.field_hrsa_featured_content_box|field_value %}
+{% for item in content.field_featured_content_box|field_value %}
   {% if item['#paragraph'].field_hrsa_featured_media_image.0 is not empty %}
     {% set has_image = true %}
   {% endif %}
@@ -27,7 +27,7 @@
   {% endif %}
   <div class="featured-content-box__grid-container">
     <div class="grid-row grid-gap">
-      {% for item in content.field_hrsa_featured_content_box|field_value %}
+      {% for item in content.field_featured_content_box|field_value %}
         <div class="tablet:grid-col">{{ item }}</div>
       {% endfor %}
     </div>

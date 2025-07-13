@@ -1,4 +1,4 @@
-.paragraph--type--uswds-hrsa-grid-columns {
+.paragraph--type--uswds_grid_columns {
   @include hrsa-highlight-content;
   @include u-margin-top(3);
 
@@ -23,7 +23,7 @@
     &>.grid-columns__title {
       & + .field--name-field-hrsa-row-content {
         @include u-margin(0);
-        .paragraph--type--hrsa-body {
+        .paragraph--type--wysiwyg-body {
           @include u-margin-top(0);
           @include u-padding(0);
         }
@@ -43,7 +43,7 @@
       @include u-padding-top(2);
     }
 
-    .paragraph--type--hrsa-body {
+    .paragraph--type--wysiwyg-body {
       @include u-padding-x(4);
     }
 
@@ -93,7 +93,7 @@
     }
 
     // Target blue wave image in the grid column paragraph
-    &.paragraph--type--uswds-hrsa-grid-columns--blue-wave-image {
+    &.paragraph--type--uswds_grid_columns--blue-wave-image {
       @include at-media('tablet') {
         @include u-padding-bottom(2);
       }
@@ -122,21 +122,21 @@
     }
   }
 
-  &+.paragraph--type--uswds-hrsa-grid-columns.hrsa-display-widescreen {
+  &+.paragraph--type--uswds_grid_columns.hrsa-display-widescreen {
     @include u-margin-top(6);
   }
 
   //Nested columns
-  .paragraph--type--uswds-hrsa-grid-columns {
+  .paragraph--type--uswds_grid_columns {
     @include u-margin-top(0);
   }
 
   //HRSA content
-  .paragraph--type--hrsa-featured-content-boxes {
+  .paragraph--type--featured-content-boxes {
     @include u-margin-left(1);
     @include u-margin-right(1);
 
-    .paragraph--type--uswds-hrsa-grid-columns {
+    .paragraph--type--uswds_grid_columns {
       @include u-margin-top(0);
     }
   }
@@ -145,7 +145,7 @@
 
   .usa-card-group {
     &>*[class*='tablet\:grid-col'] {
-      .paragraph--type--hrsa-accordion {
+      .paragraph--type--accordion {
         @include u-margin-y(0);
 
         &>.paragraph__title {

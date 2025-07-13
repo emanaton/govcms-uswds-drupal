@@ -1,0 +1,10 @@
+uuid: 3ea9af10-f894-4479-a107-bd9a3b77afac
+langcode: en
+status: true
+dependencies: {  }
+id: translated_node
+label: 'HRSA Translated Node'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

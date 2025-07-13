@@ -12,7 +12,7 @@ dependencies:
     - field.field.media.hrsa_images.field_hrsa_media_mime_type
     - field.field.media.hrsa_images.field_hrsa_summary
     - field.field.media.hrsa_images.field_media_image
-    - image.style.uswds_hrsa_card_small
+    - image.style.uswds_card_small
     - media.type.hrsa_images
   module:
     - fences
@@ -27,7 +27,7 @@ content:
     label: hidden
     settings:
       image_link: ''
-      image_style: uswds_hrsa_card_small
+      image_style: uswds_card_small
       image_loading:
         attribute: lazy
     third_party_settings:

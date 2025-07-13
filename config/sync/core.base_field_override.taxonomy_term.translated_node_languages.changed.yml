@@ -1,0 +1,18 @@
+uuid: 6fc8b8bd-ac23-4a75-b5e1-0ba235b145ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.translated_node_languages
+id: taxonomy_term.translated_node_languages.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: translated_node_languages
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

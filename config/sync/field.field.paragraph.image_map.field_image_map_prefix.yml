@@ -1,0 +1,24 @@
+uuid: b45b7d78-3a0d-4f57-8039-8d48e3d98132
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_map_prefix
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.image_map
+  module:
+    - text
+id: paragraph.image_map.field_image_map_prefix
+field_name: field_image_map_prefix
+entity_type: paragraph
+bundle: image_map
+label: 'Prefix Content'
+description: 'Text to appear above the image, and to partially overlay the image in mobile view (when accordions are rendered instead of popups).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

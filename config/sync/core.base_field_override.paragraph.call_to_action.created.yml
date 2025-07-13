@@ -1,0 +1,18 @@
+uuid: 0560127d-b6ef-42a5-933a-bcad837f40af
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.call_to_action
+id: paragraph.call_to_action.created
+field_name: created
+entity_type: paragraph
+bundle: call_to_action
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

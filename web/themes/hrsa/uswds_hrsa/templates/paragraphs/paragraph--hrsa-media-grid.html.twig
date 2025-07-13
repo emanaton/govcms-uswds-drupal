@@ -9,7 +9,7 @@
   ]
 %}
 <div{{ attributes.addClass(classes) }}>
-  {% for row in content.field_hrsa_media_blocks|field_value|batch(2) %}
+  {% for row in content.field_media_blocks|field_value|batch(2) %}
     <div class="paragraph__row">
       <div class="grid-container">
         <div class="grid-row grid-gap">

@@ -8,11 +8,11 @@ dependencies:
     - field.field.node.book.field_hrsa_date_last_reviewed
     - field.field.node.book.field_hrsa_design_system
     - field.field.node.book.field_hrsa_design_system_desc
-    - field.field.node.book.field_hrsa_hero
+    - field.field.node.book.field_hero
     - field.field.node.book.field_hrsa_menu_options
     - field.field.node.book.field_hrsa_meta_tags
     - field.field.node.book.field_hrsa_row_content
-    - field.field.node.book.field_hrsa_translated_nodes
+    - field.field.node.book.field_translated_nodes
     - node.type.book
   module:
     - fences
@@ -68,13 +68,13 @@ content:
     region: content
 hidden:
   addtoany: true
+  field_hero: true
   field_hrsa_book_printable_pdf: true
   field_hrsa_date_last_reviewed: true
-  field_hrsa_hero: true
   field_hrsa_menu_options: true
   field_hrsa_meta_tags: true
   field_hrsa_row_content: true
-  field_hrsa_translated_nodes: true
+  field_translated_nodes: true
   footnotes_group: true
   langcode: true
   search_api_excerpt: true

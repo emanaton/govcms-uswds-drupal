@@ -1,0 +1,10 @@
+uuid: 62ac3a72-c8cf-47c6-8a14-2908b3323ceb
+langcode: en
+status: true
+dependencies: {  }
+id: uswds_card
+label: 'USWDS HRSA Card'
+icon_uuid: null
+icon_default: null
+description: 'Implement USWDS Cards.'
+behavior_plugins: {  }

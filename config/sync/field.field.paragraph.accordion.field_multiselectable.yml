@@ -1,0 +1,23 @@
+uuid: f66cd4ab-0495-4b5d-a673-e946240c2391
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_multiselectable
+    - paragraphs.paragraphs_type.accordion
+id: paragraph.accordion.field_multiselectable
+field_name: field_multiselectable
+entity_type: paragraph
+bundle: accordion
+label: 'Multiselectable?'
+description: 'Enable to allow multiple accordion items to be open at once.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Enabled
+  off_label: Disabled
+field_type: boolean

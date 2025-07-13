@@ -1,0 +1,109 @@
+uuid: 0f58e4ed-9139-4aad-9b96-6866ab0817ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_row_content
+    - paragraphs.paragraphs_type.featured_content_box
+    - paragraphs.paragraphs_type.uswds_grid_columns
+  module:
+    - entity_reference_revisions
+id: paragraph.featured_content_box.field_hrsa_row_content
+field_name: field_hrsa_row_content
+entity_type: paragraph
+bundle: featured_content_box
+label: 'HRSA Row Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      uswds_grid_columns: uswds_grid_columns
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 20
+        enabled: false
+      accordion_item:
+        weight: 21
+        enabled: false
+      block_reference:
+        weight: 28
+        enabled: false
+      button_link:
+        weight: 43
+        enabled: false
+      call_to_action:
+        weight: 23
+        enabled: false
+      callout_buttons:
+        weight: 34
+        enabled: false
+      callout_key_info:
+        weight: 27
+        enabled: false
+      email_signup_form:
+        weight: 36
+        enabled: false
+      featured_content_box:
+        weight: 24
+        enabled: false
+      featured_content_boxes:
+        weight: 25
+        enabled: false
+      file_to_table:
+        weight: 23
+        enabled: false
+      hero:
+        weight: 26
+        enabled: false
+      horizontal_rule:
+        weight: 40
+        enabled: false
+      image_map:
+        weight: 27
+        enabled: false
+      image_map_element:
+        weight: 28
+        enabled: false
+      media_block:
+        weight: 29
+        enabled: false
+      media_grid:
+        weight: 30
+        enabled: false
+      organization_chart:
+        weight: 31
+        enabled: false
+      reference_view:
+        weight: 33
+        enabled: false
+      translated_node:
+        weight: 37
+        enabled: false
+      uswds_alert:
+        weight: 32
+        enabled: false
+      uswds_card:
+        weight: 36
+        enabled: false
+      uswds_grid_column:
+        weight: 37
+        enabled: false
+      uswds_grid_columns:
+        weight: 38
+        enabled: true
+      widget_block:
+        weight: 34
+        enabled: false
+      widget_pair:
+        weight: 35
+        enabled: false
+      wysiwyg_body:
+        weight: 22
+        enabled: false
+field_type: entity_reference_revisions

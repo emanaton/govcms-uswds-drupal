@@ -1,0 +1,125 @@
+uuid: 9494eaa1-2dce-4518-bdaa-c5a069f749b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_row_content
+    - paragraphs.paragraphs_type.block_reference
+    - paragraphs.paragraphs_type.wysiwyg_body
+    - paragraphs.paragraphs_type.callout_key_info
+    - paragraphs.paragraphs_type.email_signup_form
+    - paragraphs.paragraphs_type.featured_content_boxes
+    - paragraphs.paragraphs_type.horizontal_rule
+    - paragraphs.paragraphs_type.reference_view
+    - paragraphs.paragraphs_type.uswds_card
+    - paragraphs.paragraphs_type.uswds_grid_column
+    - paragraphs.paragraphs_type.uswds_grid_columns
+  module:
+    - entity_reference_revisions
+id: paragraph.uswds_grid_column.field_hrsa_row_content
+field_name: field_hrsa_row_content
+entity_type: paragraph
+bundle: uswds_grid_column
+label: 'HRSA Row Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      wysiwyg_body: wysiwyg_body
+      featured_content_boxes: featured_content_boxes
+      callout_key_info: callout_key_info
+      reference_view: reference_view
+      uswds_card: uswds_card
+      uswds_grid_columns: uswds_grid_columns
+      horizontal_rule: horizontal_rule
+      block_reference: block_reference
+      email_signup_form: email_signup_form
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: -47
+        enabled: false
+      accordion_item:
+        weight: -46
+        enabled: false
+      block_reference:
+        weight: 27
+        enabled: true
+      button_link:
+        weight: 39
+        enabled: false
+      call_to_action:
+        weight: -44
+        enabled: false
+      callout_buttons:
+        weight: 30
+        enabled: false
+      callout_key_info:
+        weight: -38
+        enabled: true
+      email_signup_form:
+        weight: 34
+        enabled: true
+      featured_content_box:
+        weight: -42
+        enabled: false
+      featured_content_boxes:
+        weight: -41
+        enabled: true
+      file_to_table:
+        weight: -43
+        enabled: false
+      hero:
+        weight: -40
+        enabled: false
+      horizontal_rule:
+        weight: -25
+        enabled: true
+      image_map:
+        weight: -39
+        enabled: false
+      image_map_element:
+        weight: -37
+        enabled: false
+      media_block:
+        weight: -36
+        enabled: false
+      media_grid:
+        weight: -35
+        enabled: false
+      organization_chart:
+        weight: -34
+        enabled: false
+      reference_view:
+        weight: -32
+        enabled: true
+      translated_node:
+        weight: -27
+        enabled: false
+      uswds_alert:
+        weight: -33
+        enabled: false
+      uswds_card:
+        weight: -29
+        enabled: true
+      uswds_grid_column:
+        weight: -28
+        enabled: false
+      uswds_grid_columns:
+        weight: -26
+        enabled: true
+      widget_block:
+        weight: -31
+        enabled: false
+      widget_pair:
+        weight: -30
+        enabled: false
+      wysiwyg_body:
+        weight: -45
+        enabled: true
+field_type: entity_reference_revisions

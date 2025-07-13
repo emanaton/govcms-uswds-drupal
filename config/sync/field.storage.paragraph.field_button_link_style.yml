@@ -1,0 +1,30 @@
+uuid: 62d720bc-9fc0-419d-89a0-3ae50b04b0b9
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_button_link_style
+field_name: field_button_link_style
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: link
+      label: Link
+    -
+      value: button
+      label: Button
+    -
+      value: big_button
+      label: 'Big button'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

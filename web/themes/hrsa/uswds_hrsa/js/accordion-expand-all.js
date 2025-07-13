@@ -10,21 +10,21 @@
       var $expandLink = $('.accordion-expand-all', context);
       var $accdButton = $('.usa-accordion__heading .usa-accordion__button', context);
 
-      if (!drupalSettings.hasOwnProperty('hrsa_accordion')) {
-        drupalSettings.hrsa_accordion = {
+      if (!drupalSettings.hasOwnProperty('accordion')) {
+        drupalSettings.accordion = {
           iterator: 0
         };
       }
 
       if ($('.accordion-expand-holder', context).length) {
-        var _i = drupalSettings.hrsa_accordion.iterator;
+        var _i = drupalSettings.accordion.iterator;
         $('.accordion-expand-holder', context).each(function () {
           _i++;
           $(this).find('.accordion-expand-all').attr('aria-controls', 'expandable-' + _i);
           // Set a unique ID for each accordion wrapper.
           $(this).next('.usa-accordion').attr('id', 'expandable-' + _i);
         });
-        drupalSettings.hrsa_accordion.iterator = _i;
+        drupalSettings.accordion.iterator = _i;
       }
 
       // Accordion opening functionality

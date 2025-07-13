@@ -1,0 +1,18 @@
+uuid: 4c145025-f1ea-43fe-9658-04c532dac641
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.featured_content_boxes
+id: paragraph.featured_content_boxes.created
+field_name: created
+entity_type: paragraph
+bundle: featured_content_boxes
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

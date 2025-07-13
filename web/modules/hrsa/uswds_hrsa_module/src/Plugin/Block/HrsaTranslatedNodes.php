@@ -14,7 +14,7 @@ use Drupal\Core\Render\Markup;
  * Provides a block that links to translated nodes.
  *
  * @Block(
- *   id = "hrsa_translated_nodes",
+ *   id = "translated_nodes",
  *   admin_label = @Translation("HRSA Translated Nodes"),
  *   category = @Translation("HRSA"),
  *   label = @Translation("HRSA Translated Nodes")
@@ -41,8 +41,8 @@ class HrsaTranslatedNodes extends BlockBase {
       // Check if the entity for the current page has the HRSA Translated Nodes
       // field, and that the field is populated.
       !!$node
-      && $node->hasField('field_hrsa_translated_nodes')
-      && !!($value = $node->field_hrsa_translated_nodes->getValue())
+      && $node->hasField('field_translated_nodes')
+      && !!($value = $node->field_translated_nodes->getValue())
       && 0 < count($value)
 
       // For now, we're just getting the first value from the possible values
@@ -70,7 +70,7 @@ class HrsaTranslatedNodes extends BlockBase {
         // For a node reference field, look up the nid and construct a URL from it
         (
           'lookup' == $type
-          && !!($url = $trans->field_hrsa_translated_node->getValue())
+          && !!($url = $trans->field_translated_node->getValue())
           && !!($url = $url[0]['target_id'])
           && !!($url = Url::fromRoute('entity.node.canonical', ['node' => $url]))
         )

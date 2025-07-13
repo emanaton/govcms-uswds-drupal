@@ -1,0 +1,19 @@
+uuid: e6a1d396-322e-4a93-a51c-9775ea57acbd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_title
+    - paragraphs.paragraphs_type.uswds_grid_columns
+id: paragraph.uswds_grid_columns.field_hrsa_title
+field_name: field_hrsa_title
+entity_type: paragraph
+bundle: uswds_grid_columns
+label: Title
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

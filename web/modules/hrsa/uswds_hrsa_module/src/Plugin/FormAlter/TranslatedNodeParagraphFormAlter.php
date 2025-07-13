@@ -13,7 +13,7 @@ use Drupal\pluginformalter\Plugin\FormAlterBase;
  *   id = "uswds_hrsa_module_paragraphs_form_alter",
  *   label = @Translation("Altering paragraphs form."),
  *   paragraph_type = {
- *    "hrsa_translated_node"
+ *    "translated_node"
  *   },
  * )
  *
@@ -45,7 +45,7 @@ class TranslatedNodeParagraphFormAlter extends FormAlterBase {
       ]
     ];
 
-    $form['subform']['field_hrsa_translated_node']['#states'] = [
+    $form['subform']['field_translated_node']['#states'] = [
       'visible' => [
         $identifier => ['value' => 'lookup'],
       ]

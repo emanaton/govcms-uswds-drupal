@@ -22,7 +22,7 @@ function uswds_hrsa_preprocess_block(&$variables) {
       if (
         array_key_exists('#paragraph', $element)
         && 'hrsa_uswds_modal' == $element['#paragraph']->getType()
-        && 'alert_red' == $element['#paragraph']->field_hrsa_link_style->getValue()[0]['value']
+        && 'alert_red' == $element['#paragraph']->field_button_link_style->getValue()[0]['value']
       ) {
         $variables['attributes']['class'][] = 'modal-alert-red';
         echo '';

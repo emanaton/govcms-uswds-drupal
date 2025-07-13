@@ -1,0 +1,21 @@
+uuid: f4de3cda-b4e1-4ced-bee3-d9ca6b8843e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_limit_lines_label_exp
+    - paragraphs.paragraphs_type.hero
+id: paragraph.hero.field_hrsa_limit_lines_label_exp
+field_name: field_hrsa_limit_lines_label_exp
+entity_type: paragraph
+bundle: hero
+label: 'Limit Lines Label Expand'
+description: 'If the number of lines displayed is above zero, then set the label to display on the link to show the remaining lines. Leave blank to show <code>[+]</code> at the end of the displayed text.'
+required: false
+translatable: true
+default_value:
+  -
+    value: Expand
+default_value_callback: ''
+settings: {  }
+field_type: string

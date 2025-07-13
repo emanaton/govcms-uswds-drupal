@@ -1,0 +1,10 @@
+uuid: bfa6c3fa-936a-499c-9da2-9aa374c00cc3
+langcode: en
+status: true
+dependencies: {  }
+id: uswds_alert
+label: 'HRSA USWDS Alert'
+icon_uuid: null
+icon_default: null
+description: 'Implement a USWDS Alert box.'
+behavior_plugins: {  }

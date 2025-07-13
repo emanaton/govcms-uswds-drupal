@@ -9,10 +9,10 @@
   }
 
   //HRSA grid columns paragraph
-  .paragraph--type--uswds-hrsa-grid-columns {
+  .paragraph--type--uswds_grid_columns {
     .usa-card {
       & > .grid-columns__title,
-      & > .paragraph--type--hrsa-body {
+      & > .paragraph--type--wysiwyg-body {
         @include at-media("tablet") {
           @include u-padding-left(2);
         }
@@ -21,7 +21,7 @@
     &.has-bg-color:not(.hrsa-display-widescreen) {
       .usa-card {
         &>.grid-columns__title,
-        &>.paragraph--type--hrsa-body {
+        &>.paragraph--type--wysiwyg-body {
           @include u-padding-left(0);
           @include at-media("tablet") {
             @include u-padding-left(0);
@@ -32,7 +32,7 @@
     &.has-bg-color.hrsa-display-widescreen {
       .usa-card {
         &>.grid-columns__title,
-        &>.paragraph--type--hrsa-body {
+        &>.paragraph--type--wysiwyg-body {
           @include u-padding-left(0);
           @include at-media("tablet") {
             @include u-padding-left(2);
@@ -44,7 +44,7 @@
 
   //No sidebar layout
   .main-content--no-sidebars > .grid-container {
-    .paragraph--type--uswds-hrsa-grid-columns {
+    .paragraph--type--uswds_grid_columns {
       //Remove the widescreen size from the paragraphs inside HRSA grid columns paragraph
       .paragraph--type--reference-view {
         &.paragraph--type--reference-view--press-releases,
@@ -85,7 +85,7 @@
       }
 
       //Nested columns
-      .paragraph--type--uswds-hrsa-grid-columns {
+      .paragraph--type--uswds_grid_columns {
         @include u-padding-x(2);
         @include at-media-max("tablet") {
           @include u-padding-x(0);
@@ -98,7 +98,7 @@
 
         .usa-card {
           &>.grid-columns__title,
-          &>.paragraph--type--hrsa-body {
+          &>.paragraph--type--wysiwyg-body {
             @include at-media("tablet") {
               @include u-padding-left(0);
             }
@@ -143,7 +143,7 @@
 
     [class*="field__item"] {
       //Adjust the spacing of the HRSA row content inside HRSA grid columns paragraph immediately preceded by field__item class.
-      & > .paragraph--type--uswds-hrsa-grid-columns {
+      & > .paragraph--type--uswds_grid_columns {
         .paragraph--type--featured-content-boxes {
           @include u-margin-x(0);
           @include at-media("tablet") {
@@ -152,7 +152,7 @@
         }
 
         //Nested columns
-        .paragraph--type--uswds-hrsa-grid-columns {
+        .paragraph--type--uswds_grid_columns {
           .paragraph--type--featured-content-boxes {
             @include at-media("tablet") {
               @include u-margin-x(0);
@@ -222,7 +222,7 @@
   }
 
   // Add a margin top to the featured content boxes paragraph if it is immediately preceded by HRSA body.
-  .paragraph--type--hrsa-body {
+  .paragraph--type--wysiwyg-body {
     + .paragraph--type--featured-content-boxes.has-bg-color {
       @include u-margin-top(4);
     }

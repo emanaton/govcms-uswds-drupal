@@ -1,9 +1,0 @@
-uuid: 451c095b-07a2-4ee7-8d55-4903f06f6f89
-langcode: en
-status: true
-dependencies: {  }
-name: 'HRSA Translated Node Languages'
-vid: hrsa_translated_node_languages
-description: null
-weight: 0
-new_revision: false

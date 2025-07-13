@@ -38,7 +38,7 @@
       @include u-top(-1);
     }
   }
-  .paragraph--type--uswds-hrsa-card {
+  .paragraph--type--uswds-card {
     @include hrsa-highlight-content;
   }
 
@@ -63,7 +63,7 @@
         @include u-border(0);
       }
     }
-    .paragraph--type--uswds-hrsa-card {
+    .paragraph--type--uswds-card {
       &.usa-card__container {
         &.has-bg-color {
           .usa-card__media {

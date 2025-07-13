@@ -1,0 +1,23 @@
+uuid: f6531df6-eafc-4876-a865-c2558f49d916
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_wide_hero
+    - paragraphs.paragraphs_type.hero
+id: paragraph.hero.field_hrsa_wide_hero
+field_name: field_hrsa_wide_hero
+entity_type: paragraph
+bundle: hero
+label: 'Display Wide Hero'
+description: 'Display this as a wide hero image pushing past the borders of the page, as opposed to having the image be constrained by content width.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,18 @@
+uuid: d375be14-a718-4864-a172-52fd279a509f
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.image_map
+id: paragraph.image_map.created
+field_name: created
+entity_type: paragraph
+bundle: image_map
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

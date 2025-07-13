@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.blog.field_hrsa_design_system
     - field.field.node.blog.field_hrsa_design_system_desc
     - field.field.node.blog.field_hrsa_meta_tags
-    - field.field.node.blog.field_hrsa_translated_nodes
+    - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
     - node.type.blog
     - workflows.workflow.editorial
@@ -110,7 +110,17 @@ content:
       sidebar: true
       use_details: true
     third_party_settings: {  }
-  field_hrsa_translated_nodes:
+  field_topics_4:
+    type: entity_reference_autocomplete_tags
+    weight: 4
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_translated_nodes:
     type: paragraphs
     weight: 17
     region: content
@@ -129,16 +139,6 @@ content:
         collapse_edit_all: collapse_edit_all
         convert: '0'
         duplicate: duplicate
-    third_party_settings: {  }
-  field_topics_4:
-    type: entity_reference_autocomplete_tags
-    weight: 4
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
     third_party_settings: {  }
   langcode:
     type: language_select

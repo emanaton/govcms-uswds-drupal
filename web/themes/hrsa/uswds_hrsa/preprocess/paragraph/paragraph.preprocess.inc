@@ -19,7 +19,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
   $paragraph = \Drupal::service('entity.repository')->getTranslationFromContext($paragraph);
 
   switch ($paragraph->getType()) {
-    case 'hrsa_callout_key_info':
+    case 'callout_key_info':
       // Get the icon URL and add it to the variables array for use in the twig
       if (
         ($taxonomy_term = $variables["content"]["field_icon"][0]["#entity"])
@@ -40,7 +40,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
 
       break;
 
-    case 'hrsa_uswds_alert':
+    case 'uswds_alert':
       $paragraph = $variables['paragraph'];
       $variables['attributes']['class'][] = 'usa-alert';
       $variables['attributes']['class'][] = 'field';
@@ -52,7 +52,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
 
       break;
 
-    case 'hrsa_accordion':
+    case 'accordion':
       if (!array_key_exists('classes', $variables)) {
         $variables['classes'] = [];
       }
@@ -60,19 +60,19 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
       // reason, so adding them back in for the sake of theming.
       $variables['classes'] = array_merge($variables['classes'], [
         'paragraph',
-        'paragraph--type--hrsa-accordion',
+        'paragraph--type--accordion',
       ]);
       break;
 
-    case 'hrsa_accordion_item':
+    case 'accordion_item':
       $variables['accordion_id'] = (
-      !!($set_id = $paragraph->get('field_hrsa_accordion_id')->value)
+      !!($set_id = $paragraph->get('field_accordion_id')->value)
         ? $set_id
         : 'accordion-' . $variables['paragraph']->id->value
       );
       break;
 
-    case 'hrsa_hero':
+    case 'hero':
       $variables['formatted'] = 'plain_text' != (
         !empty($paragraph->field_hrsa_callout_content)
         && !empty($paragraph->field_hrsa_callout_content->format)
@@ -80,7 +80,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
           : 'plain_text'
         );
 
-      $variables['hrsa_hero_wide'] = (
+      $variables['hero_wide'] = (
         !!($wide_hero = $paragraph->field_hrsa_wide_hero)
         && !!$wide_hero->value
       );
@@ -115,18 +115,18 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
 
       break;
 
-    case 'hrsa_image_map':
-      $variables['#attached']['library'][] = 'uswds_hrsa/hrsa_image_map';
+    case 'image_map':
+      $variables['#attached']['library'][] = 'uswds_hrsa/image_map';
 
       // Generate javascript DrupalSettings object to run popup and accorion
       // portions of the map.
       $IDs = [];
       $file_storage = \Drupal::entityTypeManager()->getStorage('file');
-      foreach ($paragraph->field_hrsa_image_map_elements->getValue() as $element) {
+      foreach ($paragraph->field_image_map_elements->getValue() as $element) {
         $e = \Drupal\paragraphs\Entity\Paragraph::load( $element['target_id'] );
-        $id = $e->field_hrsa_image_map_id->getValue();
-        $popup = $e->field_hrsa_image_map_popup->getValue();
-        $title = $e->field_hrsa_image_map_popup_title->getValue();
+        $id = $e->field_image_map_id->getValue();
+        $popup = $e->field_image_map_popup->getValue();
+        $title = $e->field_image_map_popup_title->getValue();
         $IDs[$id[0]['value']] = [
           'id' => $id[0]['value'],
           'icon' => '',
@@ -134,7 +134,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
           'popup' => $popup[0]['value'],
         ];
         if (
-          ($icon = $e->field_hrsa_image_map_icon->getValue())
+          ($icon = $e->field_image_map_icon->getValue())
           && !empty($icon[0]["target_id"])
           && ($file = $file_storage->load($icon[0]["target_id"]))
         ) {
@@ -148,14 +148,14 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
       // background image is provided).
       $svg = '';
       if (
-        ($svg_file = $paragraph->field_hrsa_image_map_svg->getValue())
+        ($svg_file = $paragraph->field_image_map_svg->getValue())
         && ($svg_file = File::load($svg_file[0]['target_id']))
         && ($svg_file = file_get_contents($svg_file->getFileUri()))
       ) {
         $svg = $svg_file;
 
         if (
-          ($background_file = $paragraph->field_hrsa_image_map_background->getValue())
+          ($background_file = $paragraph->field_image_map_background->getValue())
           && ($background_file = File::load($background_file[0]['target_id'])->createFileUrl())
         ) {
           $dom = new \DOMDocument();
@@ -186,7 +186,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
       $variables['svg'] = $svg;
       break;
 
-    case 'hrsa_uswds_alert':
+    case 'uswds_alert':
       $variables['attributes']['class'][] = 'usa-alert';
       $variables['attributes']['class'][] = 'field';
       $options = $paragraph->field_uswds_alert_options->getValue();
@@ -294,7 +294,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
         $variables['react_wrapper_classes'][] = 'react-app-wide';
       }
 
-    case 'uswds_hrsa_grid_columns':
+    case 'uswds_grid_columns':
       $variables['hrsa_background_wide'] = (
       !!($wide_hero = $paragraph->field_hrsa_wide_hero)
         && !!$wide_hero->value
@@ -329,12 +329,12 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
       $variables['uses_images'] = !!$process_list_parents[$pid]->field_process_list_images->value;
       break;
 
-    case 'hrsa_link':
+    case 'button_link':
       $variables['in_modal'] = 'hrsa_uswds_modal' == $paragraph->getParentEntity()->bundle();
-      $variables['content']['field_hrsa_link_style'][0]['#machine'] = $paragraph->field_hrsa_link_style->value;
+      $variables['content']['field_button_link_style'][0]['#machine'] = $paragraph->field_button_link_style->value;
       break;
 
-    case 'uswds_hrsa_card':
+    case 'uswds_card':
       $text = $paragraph->field_hrsa_text->value;
 
       // If the card has any modals set, then insert them where the placeholders
@@ -393,7 +393,7 @@ function uswds_hrsa_preprocess_paragraph(&$variables) {
  *
  * Apply the selected layout class to the boxes container.
  */
-function uswds_hrsa_preprocess_paragraph__hrsa_featured_content_boxes(&$variables)
+function uswds_hrsa_preprocess_paragraph__featured_content_boxes(&$variables)
 {
   if (
     !empty($variables['paragraph'])

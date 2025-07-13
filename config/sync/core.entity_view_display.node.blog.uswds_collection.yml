@@ -11,7 +11,7 @@ dependencies:
     - field.field.node.blog.field_hrsa_design_system
     - field.field.node.blog.field_hrsa_design_system_desc
     - field.field.node.blog.field_hrsa_meta_tags
-    - field.field.node.blog.field_hrsa_translated_nodes
+    - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
     - node.type.blog
   module:
@@ -91,8 +91,8 @@ hidden:
   field_authors_4: true
   field_bureau: true
   field_hrsa_meta_tags: true
-  field_hrsa_translated_nodes: true
   field_topics_4: true
+  field_translated_nodes: true
   footnotes_group: true
   langcode: true
   search_api_excerpt: true

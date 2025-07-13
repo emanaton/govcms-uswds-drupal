@@ -11,8 +11,8 @@
 
 {% block paragraph %}
   {% for item in content.field_hrsa_row_content|field_value %}
-    {% if "uswds_hrsa_card" == item["#paragraph"].bundle() %}
-      {% set card_type = item["#paragraph"].field_uswds_hrsa_card_types.value|render|striptags|trim %}
+    {% if "uswds_card" == item["#paragraph"].bundle() %}
+      {% set card_type = item["#paragraph"].field_uswds_card_types.value|render|striptags|trim %}
       {% if card_type %}
         {% set card_classes = card_classes|merge([card_type]) %}
       {% endif %}

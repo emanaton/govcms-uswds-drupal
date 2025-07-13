@@ -1,0 +1,18 @@
+uuid: 6f7627be-977a-4d42-8af6-48754dc78df9
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.wysiwyg_body
+id: paragraph.wysiwyg_body.created
+field_name: created
+entity_type: paragraph
+bundle: wysiwyg_body
+label: 'Authored on'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

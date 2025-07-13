@@ -1,0 +1,23 @@
+uuid: 41a7ca11-eed9-408f-9d70-99b4caafd10c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_uswds_alert_type
+    - paragraphs.paragraphs_type.uswds_alert
+  module:
+    - options
+id: paragraph.uswds_alert.field_uswds_alert_type
+field_name: field_uswds_alert_type
+entity_type: paragraph
+bundle: uswds_alert
+label: 'USWDS Alert Type'
+description: 'Select the type of alert box. Note that each of these will be printed with a corresponding icon (unless the no-icon option is selected); see <a href="https://designsystem.digital.gov/components/alert/">the USWDS Alert page</a> for details.'
+required: true
+translatable: true
+default_value:
+  -
+    value: info
+default_value_callback: ''
+settings: {  }
+field_type: list_string

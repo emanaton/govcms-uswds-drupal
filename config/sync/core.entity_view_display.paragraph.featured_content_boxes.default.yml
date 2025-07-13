@@ -1,0 +1,90 @@
+uuid: 9306e56f-b934-4b39-b41d-18cba77acc76
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.featured_content_boxes.field_hrsa_boxes_layout
+    - field.field.paragraph.featured_content_boxes.field_hrsa_boxes_layout_3
+    - field.field.paragraph.featured_content_boxes.field_featured_content_box
+    - field.field.paragraph.featured_content_boxes.field_hrsa_grid_title
+    - field.field.paragraph.featured_content_boxes.field_hrsa_highlight_content
+    - paragraphs.paragraphs_type.featured_content_boxes
+  module:
+    - entity_reference_revisions
+    - fences
+    - options
+    - text
+id: paragraph.featured_content_boxes.default
+targetEntityType: paragraph
+bundle: featured_content_boxes
+mode: default
+content:
+  field_featured_content_box:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_hrsa_boxes_layout_3:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
+  field_hrsa_grid_title:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_hrsa_highlight_content:
+    type: list_key
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+hidden:
+  field_hrsa_boxes_layout: true
+  search_api_excerpt: true

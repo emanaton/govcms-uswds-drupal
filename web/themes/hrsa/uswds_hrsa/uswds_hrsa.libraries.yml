@@ -54,9 +54,9 @@ accordion:
     - uswds_hrsa/uswds
     - core/once
 
-hrsa_image_map:
+image_map:
   js:
-    js/hrsa-image-map.js: {}
+    js/image-map.js: {}
   dependencies:
     - uswds_hrsa/global_js
     - uswds_hrsa/uswds

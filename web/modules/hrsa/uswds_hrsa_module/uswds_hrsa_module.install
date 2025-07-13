@@ -147,7 +147,7 @@ function xuswds_hrsa_module_update_8005(&$sandbox) {
       !!($root_parent = $paragraph_entity->getParentEntity())
       && !!($root_field = $paragraph_entity->parent_field_name->value)
     ) {
-      $new_paragraph = Paragraph::create(['type' => 'hrsa_accordion']);
+      $new_paragraph = Paragraph::create(['type' => 'accordion']);
       $new_paragraph_located = FALSE;
 
       if (
@@ -164,7 +164,7 @@ function xuswds_hrsa_module_update_8005(&$sandbox) {
         || ($multi = !!$paragraph_entity->field_uswds_accordion_multi->value)
       ) {
         // If these values are set, then we need to consider expanding the
-        // hrsa_accordion and hrsa_accordion_item paragraphs to accommodate
+        // accordion and accordion_item paragraphs to accommodate
         // these settings.
         if (function_exists('xdebug_break')) {
           xdebug_break();
@@ -194,7 +194,7 @@ function xuswds_hrsa_module_update_8005(&$sandbox) {
 
       foreach ($paragraph_entity->field_uswds_paragraphs->referencedEntities() as $paragraph_sub_entity) {
         $new_sub_paragraph = Paragraph::create(
-          ['type' => 'hrsa_accordion_item']
+          ['type' => 'accordion_item']
         );
 
         // Transfer the fields from the old paragraph to the new one.

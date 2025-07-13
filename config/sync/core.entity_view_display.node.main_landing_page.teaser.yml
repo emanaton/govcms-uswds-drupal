@@ -16,7 +16,7 @@ dependencies:
     - field.field.node.main_landing_page.field_hrsa_promo_image
     - field.field.node.main_landing_page.field_hrsa_promoted_section_page
     - field.field.node.main_landing_page.field_hrsa_row_content
-    - field.field.node.main_landing_page.field_hrsa_translated_nodes
+    - field.field.node.main_landing_page.field_translated_nodes
     - field.field.node.main_landing_page.field_promoted_to_oat_home
     - field.field.node.main_landing_page.hrsa_promoted_section_prb
     - node.type.main_landing_page
@@ -64,8 +64,8 @@ hidden:
   field_hrsa_promo_image: true
   field_hrsa_promoted_section_page: true
   field_hrsa_row_content: true
-  field_hrsa_translated_nodes: true
   field_promoted_to_oat_home: true
+  field_translated_nodes: true
   footnotes_group: true
   hrsa_promoted_section_prb: true
   langcode: true

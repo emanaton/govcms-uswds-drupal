@@ -36,7 +36,7 @@
     }
   };
 
-  Drupal.behaviors.hrsa_image_map = {
+  Drupal.behaviors.image_map = {
     attach: function (context, settings) {
 
       // the drupalSettings.uswds_hrsa.image_map object is an array keyed by
@@ -59,7 +59,7 @@
       //     }
       // }
 
-      once('hrsa_image_map', 'html', context).forEach(function (element) {
+      once('image_map', 'html', context).forEach(function (element) {
 
         //Target specific map id.
         $("div[map_id]", context).each(function (i, el) {

@@ -1,0 +1,10 @@
+uuid: a6a73d12-2a85-423e-9f77-e9aeb68e918b
+langcode: en
+status: true
+dependencies: {  }
+id: accordion_item
+label: 'HRSA Accordion Item'
+icon_uuid: null
+icon_default: null
+description: 'Single item in an Accordion Group'
+behavior_plugins: {  }

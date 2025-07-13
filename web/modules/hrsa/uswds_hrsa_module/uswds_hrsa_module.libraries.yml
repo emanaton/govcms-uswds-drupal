@@ -1,8 +1,8 @@
-hrsa_translated_nodes_button:
+translated_nodes_button:
   version: 1.x
   css:
     theme:
-      css/hrsa_translated_nodes_button.css: {}
+      css/translated_nodes_button.css: {}
 optional_display_block:
   js:
     js/optional_display_condition.js: {}

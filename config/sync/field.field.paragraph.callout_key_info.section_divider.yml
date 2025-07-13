@@ -1,0 +1,21 @@
+uuid: bf5f9a35-1b70-4b22-96ab-042248c68d3e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.section_divider
+    - paragraphs.paragraphs_type.callout_key_info
+id: paragraph.callout_key_info.section_divider
+field_name: section_divider
+entity_type: paragraph
+bundle: callout_key_info
+label: 'Section Divider'
+description: 'Check to add horizontal rules at the top and bottom of the section. (This does not apply to nested layout paragraphs.)'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

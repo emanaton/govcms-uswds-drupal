@@ -11,9 +11,9 @@ theme: uswds_hrsa_custom
 region: breadcrumb
 weight: 0
 provider: null
-plugin: hrsa_translated_nodes
+plugin: translated_nodes
 settings:
-  id: hrsa_translated_nodes
+  id: translated_nodes
   label: 'HRSA Translated Nodes'
   label_display: '0'
   provider: uswds_hrsa_module

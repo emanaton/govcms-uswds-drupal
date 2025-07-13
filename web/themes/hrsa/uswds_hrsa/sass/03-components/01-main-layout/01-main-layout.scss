@@ -82,7 +82,7 @@
     }
 
     //Override hrsa media grid paragraph
-    .paragraph--type--hrsa-media-grid {
+    .paragraph--type--media-grid {
       @include hrsa-main-content-wide-bleed($max-width-1400);
     }
   }

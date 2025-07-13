@@ -1,0 +1,22 @@
+uuid: 301351af-3a2b-46e8-bc0d-597d5d84d9dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.status
+field_name: status
+entity_type: paragraph
+bundle: media_block
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

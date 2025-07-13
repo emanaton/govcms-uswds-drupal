@@ -36,7 +36,7 @@ content:
       closed_mode_threshold: 0
       add_mode: dropdown
       form_display_mode: default
-      default_paragraph_type: hrsa_widget_pair
+      default_paragraph_type: widget_pair
       features:
         add_above: '0'
         collapse_edit_all: collapse_edit_all

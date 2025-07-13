@@ -1,0 +1,21 @@
+uuid: 9d17301a-c472-4055-894a-c1f94ff1347e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_hrsa_wide_hero
+    - paragraphs.paragraphs_type.uswds_grid_columns
+id: paragraph.uswds_grid_columns.field_hrsa_wide_hero
+field_name: field_hrsa_wide_hero
+entity_type: paragraph
+bundle: uswds_grid_columns
+label: 'Display Wide Screen'
+description: 'Display this as a widescreen background pushing past the borders of the page.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

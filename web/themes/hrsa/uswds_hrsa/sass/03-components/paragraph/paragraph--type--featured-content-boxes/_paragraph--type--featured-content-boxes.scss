@@ -95,7 +95,7 @@
   // add some top margin to text or featured box paragraphs that follow this paragraph
   + .paragraph--type--uswds-text,
   + .paragraph--type--featured-content-boxes,
-  + .paragraph--type--hrsa-body {
+  + .paragraph--type--wysiwyg-body {
     @include u-margin-top(4);
   }
 }

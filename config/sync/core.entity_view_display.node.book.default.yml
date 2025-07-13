@@ -7,11 +7,11 @@ dependencies:
     - field.field.node.book.field_hrsa_date_last_reviewed
     - field.field.node.book.field_hrsa_design_system
     - field.field.node.book.field_hrsa_design_system_desc
-    - field.field.node.book.field_hrsa_hero
+    - field.field.node.book.field_hero
     - field.field.node.book.field_hrsa_menu_options
     - field.field.node.book.field_hrsa_meta_tags
     - field.field.node.book.field_hrsa_row_content
-    - field.field.node.book.field_hrsa_translated_nodes
+    - field.field.node.book.field_translated_nodes
     - node.type.book
   module:
     - datetime
@@ -31,6 +31,24 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 0
+    region: content
+  field_hero:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 4
     region: content
   field_hrsa_book_printable_pdf:
     type: file_default
@@ -66,24 +84,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 3
-    region: content
-  field_hrsa_hero:
-    type: entity_reference_revisions_entity_view
-    label: hidden
-    settings:
-      view_mode: default
-      link: ''
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 4
     region: content
   field_hrsa_meta_tags:
     type: metatag_empty_formatter
@@ -129,7 +129,7 @@ hidden:
   field_hrsa_design_system: true
   field_hrsa_design_system_desc: true
   field_hrsa_menu_options: true
-  field_hrsa_translated_nodes: true
+  field_translated_nodes: true
   footnotes_group: true
   langcode: true
   search_api_excerpt: true

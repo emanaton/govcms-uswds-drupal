@@ -4,16 +4,16 @@
     @include u-flex("justify");
   }
 
-  &:has(.block--id-hrsa-translated-nodes:first-child) {
+  &:has(.block--id-translated-nodes:first-child) {
     @include at-media("tablet") {
       @include u-flex("justify-end");
     }
-    .block--id-hrsa-translated-nodes {
+    .block--id-translated-nodes {
       @include u-margin-bottom(2);
     }
   }
 
-  .block--id-hrsa-translated-nodes {
+  .block--id-translated-nodes {
     @include u-text("right");
 
     @include at-media-max("tablet") {

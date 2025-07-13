@@ -1,0 +1,19 @@
+uuid: 527f4167-1680-4a6f-8d06-0250fe5f18f1
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_image_map_prefix
+field_name: field_image_map_prefix
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

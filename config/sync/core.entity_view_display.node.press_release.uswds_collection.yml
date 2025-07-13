@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.press_release.field_hrsa_date_last_reviewed
     - field.field.node.press_release.field_hrsa_meta_tags
     - field.field.node.press_release.field_hrsa_row_content
-    - field.field.node.press_release.field_hrsa_translated_nodes
+    - field.field.node.press_release.field_translated_nodes
     - field.field.node.press_release.hrsa_display_header_fields
     - field.field.node.press_release.hrsa_pr_administration
     - field.field.node.press_release.hrsa_pr_bureau_office
@@ -104,7 +104,7 @@ hidden:
   field_hrsa_date_last_reviewed: true
   field_hrsa_meta_tags: true
   field_hrsa_row_content: true
-  field_hrsa_translated_nodes: true
+  field_translated_nodes: true
   footnotes_group: true
   hrsa_display_header_fields: true
   hrsa_pr_bureau_office: true

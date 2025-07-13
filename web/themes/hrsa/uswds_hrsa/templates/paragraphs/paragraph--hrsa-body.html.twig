@@ -19,9 +19,9 @@
 			{% if content.field_text|field_value is not empty %}
 				{{ content.field_text|field_value }}
 			{% endif %}
-      {# field_hrsa_body is being used on OD in the hrsa_body paragraph #}
-      {% if content.field_hrsa_body|field_value is not empty %}
-        {{ content.field_hrsa_body|field_value }}
+      {# field_wysiwyg_body is being used on OD in the wysiwyg_body paragraph #}
+      {% if content.field_wysiwyg_body|field_value is not empty %}
+        {{ content.field_wysiwyg_body|field_value }}
       {% endif %}
 		{% endblock %}
 	</div>

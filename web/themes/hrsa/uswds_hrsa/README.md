@@ -51,7 +51,7 @@ n/a
 
 ### 1.2.11
 The HRSA USWDS Alert paragraph type has been updated to include various bits of functionality, and the site needs to be updated to acoomodate this.
-1. Create the `hrsa_uswds_alert` paragraph type (see implementation on WWW).
+1. Create the `uswds_alert` paragraph type (see implementation on WWW).
 1. Add the `Supplemental Content` field to the `faqs_categories` taxonomy (or create the taxonomy if it doesn't exist; follow the implementation on WWW).
 1. Reconfigure the `faqs` view, if present (if not, then create it based on implementation on WWW, along with the associated entity queue).
     1. For each display, add a Relationship to the field_hrsa_categories taxonomy.
@@ -65,12 +65,12 @@ The HRSA USWDS Alert paragraph type has been updated to include various bits of 
 
 ### 1.2.12
 USWDS Alert Option box template formatting has been added to the repo uswds_hrsa.  If the alert option is on a site, then perform following steps:
-1. Remove the file: /web/themes/custom/uswds_hrsa_custom/templates/paragraphs/paragraph--hrsa-uswds-alert.html.twig
-2. Remove the function uswds_hrsa_custom_preprocess_paragraph__hrsa_uswds_alert from the preprocessor: web/themes/custom/uswds_hrsa_custom/preprocess/paragraph/paragraph.preprocess.inc
+1. Remove the file: /web/themes/custom/uswds_hrsa_custom/templates/paragraphs/paragraph--uswds-alert.html.twig
+2. Remove the function uswds_hrsa_custom_preprocess_paragraph__uswds_alert from the preprocessor: web/themes/custom/uswds_hrsa_custom/preprocess/paragraph/paragraph.preprocess.inc
 
 
 ### 1.2.18
-Added setting to make the heros wide or not depending on need. When upgrading, add the boolean field_hrsa_wide_hero field to the hrsa_hero paragraph type. See the implementation on WWW for a working example.
+Added setting to make the heros wide or not depending on need. When upgrading, add the boolean field_hrsa_wide_hero field to the hero paragraph type. See the implementation on WWW for a working example.
 
 ### 1.2.19
 n/a (various fixes to books functionality)

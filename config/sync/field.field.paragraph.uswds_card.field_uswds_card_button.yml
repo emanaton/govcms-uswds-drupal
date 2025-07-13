@@ -1,0 +1,23 @@
+uuid: 800ce186-e990-4040-9811-fcad174d177f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_uswds_card_button
+    - paragraphs.paragraphs_type.uswds_card
+id: paragraph.uswds_card.field_uswds_card_button
+field_name: field_uswds_card_button
+entity_type: paragraph
+bundle: uswds_card
+label: 'Link as Button'
+description: 'Display the link as a button. When selected, the "Link text" is required and will be used as the button title. If unselected, then "Link text" is optional, and will be used as the "title" value (hover text) of this card''s header.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

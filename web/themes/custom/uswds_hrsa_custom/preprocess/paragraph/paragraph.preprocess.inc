@@ -11,7 +11,7 @@ use Drupal\Core\Template\Attribute;
  *
  * Apply the selected layout class to the boxes container.
  */
-function uswds_hrsa_custom_preprocess_paragraph__hrsa_featured_content_boxes(&$variables) {
+function uswds_hrsa_custom_preprocess_paragraph__featured_content_boxes(&$variables) {
   if (
     !empty($variables['paragraph'])
     && !!($paragraph = $variables['paragraph'])
@@ -26,7 +26,7 @@ function uswds_hrsa_custom_preprocess_paragraph__hrsa_featured_content_boxes(&$v
 /**
  * Implements theme_preprocess_HOOK()
  */
-function uswds_hrsa_custom_preprocess_paragraph__hrsa_organization_chart(&$variables) {
+function uswds_hrsa_custom_preprocess_paragraph__organization_chart(&$variables) {
   $paragraph = $variables['paragraph'];
   $term = $paragraph->organization_chart_parent->entity;
   $office_types = $term->office_type->getSettings()['allowed_values'];

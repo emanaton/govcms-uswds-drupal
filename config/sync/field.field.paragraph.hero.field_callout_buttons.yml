@@ -1,0 +1,109 @@
+uuid: f44ee56f-23c6-40a7-a95f-79a3fe25f0b0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_callout_buttons
+    - paragraphs.paragraphs_type.callout_buttons
+    - paragraphs.paragraphs_type.hero
+  module:
+    - entity_reference_revisions
+id: paragraph.hero.field_callout_buttons
+field_name: field_callout_buttons
+entity_type: paragraph
+bundle: hero
+label: 'HRSA callout buttons'
+description: 'See implementation on the NMMHH landing page on MCHB.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      callout_buttons: callout_buttons
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 27
+        enabled: false
+      accordion_item:
+        weight: 28
+        enabled: false
+      block_reference:
+        weight: 28
+        enabled: false
+      button_link:
+        weight: 39
+        enabled: false
+      call_to_action:
+        weight: 32
+        enabled: false
+      callout_buttons:
+        weight: 30
+        enabled: true
+      callout_key_info:
+        weight: 31
+        enabled: false
+      email_signup_form:
+        weight: 36
+        enabled: false
+      featured_content_box:
+        weight: 33
+        enabled: false
+      featured_content_boxes:
+        weight: 34
+        enabled: false
+      file_to_table:
+        weight: 26
+        enabled: false
+      hero:
+        weight: 35
+        enabled: false
+      horizontal_rule:
+        weight: 36
+        enabled: false
+      image_map:
+        weight: 37
+        enabled: false
+      image_map_element:
+        weight: 38
+        enabled: false
+      media_block:
+        weight: 40
+        enabled: false
+      media_grid:
+        weight: 41
+        enabled: false
+      organization_chart:
+        weight: 42
+        enabled: false
+      reference_view:
+        weight: 45
+        enabled: false
+      translated_node:
+        weight: 43
+        enabled: false
+      uswds_alert:
+        weight: 44
+        enabled: false
+      uswds_card:
+        weight: 48
+        enabled: false
+      uswds_grid_column:
+        weight: 49
+        enabled: false
+      uswds_grid_columns:
+        weight: 50
+        enabled: false
+      widget_block:
+        weight: 46
+        enabled: false
+      widget_pair:
+        weight: 47
+        enabled: false
+      wysiwyg_body:
+        weight: 29
+        enabled: false
+field_type: entity_reference_revisions

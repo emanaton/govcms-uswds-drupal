@@ -13,7 +13,7 @@
   {% set button_attribute = button_attribute.setAttribute('aria-controls', "" ~ modal_id) %}
   {% set button_attribute = button_attribute.setAttribute('data-open-modal', '') %}
   {% set button_attribute = button_attribute.addClass('usa-button') %}
-  {% if content.field_hrsa_link_style|field_value.0['#markup'] == "Link" %}
+  {% if content.field_button_link_style|field_value.0['#markup'] == "Link" %}
     {% set button_attribute = button_attribute.addClass('usa-button--unstyled') %}
   {% endif %}
   {% if url_trigger_key is defined %}
@@ -42,7 +42,7 @@
     {% set modal_attribute = modal_attribute.addClass('usa-modal--lg') %}
   {% endif %}
 
-  {% if content.field_hrsa_link_style|field_value.0['#markup'] == "Alert (Red)" %}
+  {% if content.field_button_link_style|field_value.0['#markup'] == "Alert (Red)" %}
     {% set modal_attribute = modal_attribute.addClass('usa-modal--alert-red') %}
   {% endif %}
 

@@ -14,7 +14,7 @@ dependencies:
     - field.field.node.basic_page.field_hrsa_promoted_section_page
     - field.field.node.basic_page.field_hrsa_row_content
     - field.field.node.basic_page.field_hrsa_teaser_image
-    - field.field.node.basic_page.field_hrsa_translated_nodes
+    - field.field.node.basic_page.field_translated_nodes
     - field.field.node.basic_page.field_promoted_to_oat_home
     - field.field.node.basic_page.hrsa_promoted_section_prb
     - image.style.thumbnail
@@ -208,7 +208,14 @@ content:
     third_party_settings:
       imce:
         enabled: true
-  field_hrsa_translated_nodes:
+  field_promoted_to_oat_home:
+    type: boolean_checkbox
+    weight: 14
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_translated_nodes:
     type: paragraphs
     weight: 18
     region: content
@@ -227,13 +234,6 @@ content:
         collapse_edit_all: collapse_edit_all
         convert: '0'
         duplicate: duplicate
-    third_party_settings: {  }
-  field_promoted_to_oat_home:
-    type: boolean_checkbox
-    weight: 14
-    region: content
-    settings:
-      display_label: true
     third_party_settings: {  }
   hrsa_promoted_section_prb:
     type: boolean_checkbox

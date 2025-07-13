@@ -476,7 +476,7 @@
   }
 
   //HRSA Grid columns
-  .paragraph--type--uswds-hrsa-grid-columns {
+  .paragraph--type--uswds_grid_columns {
     @include u-margin-top(6);
 
     .paragraph__title {
@@ -503,14 +503,14 @@
     }
 
     //Accordion
-    .paragraph--type--hrsa-accordion {
+    .paragraph--type--accordion {
       h3.paragraph__title {
         @include custom-h3();
       }
     }
   }
 
-  .paragraph--type--hrsa-accordion {
+  .paragraph--type--accordion {
     @include u-margin-top(6);
 
     .usa-accordion {
@@ -531,10 +531,10 @@
     }
   }
 
-  .paragraph--type--hrsa-body {
+  .paragraph--type--wysiwyg-body {
     @include u-margin-top(6);
 
-    &+*:not(.paragraph--type--hrsa-body) {
+    &+*:not(.paragraph--type--wysiwyg-body) {
       @include u-margin-top(4);
     }
   }

@@ -1,0 +1,22 @@
+uuid: 8b1e4284-4bf6-4198-8906-d434e93b4918
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.organization_chart
+id: paragraph.organization_chart.status
+field_name: status
+entity_type: paragraph
+bundle: organization_chart
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

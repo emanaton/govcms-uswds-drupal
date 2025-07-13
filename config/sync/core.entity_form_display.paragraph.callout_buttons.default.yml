@@ -1,0 +1,41 @@
+uuid: 344d75d8-a398-463a-8382-6cf1747cab54
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.callout_buttons.field_hrsa_button
+    - field.field.paragraph.callout_buttons.field_icon_background_image
+    - paragraphs.paragraphs_type.callout_buttons
+  module:
+    - link
+    - svg_image_field
+id: paragraph.callout_buttons.default
+targetEntityType: paragraph
+bundle: callout_buttons
+mode: default
+content:
+  field_hrsa_button:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_icon_background_image:
+    type: svg_image_field_widget
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_max_width: 35
+      preview_image_max_height: null
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

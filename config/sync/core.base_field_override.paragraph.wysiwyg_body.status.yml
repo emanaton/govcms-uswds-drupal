@@ -1,0 +1,22 @@
+uuid: d5bae63f-b763-427b-b255-9b0f1dff6c83
+langcode: en
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.wysiwyg_body
+id: paragraph.wysiwyg_body.status
+field_name: status
+entity_type: paragraph
+bundle: wysiwyg_body
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

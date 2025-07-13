@@ -1,0 +1,21 @@
+uuid: e295808e-7e6c-44eb-b8e8-81a4431f54ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.icon_bg_image
+    - paragraphs.paragraphs_type.callout_key_info
+  module:
+    - options
+id: paragraph.callout_key_info.icon_bg_image
+field_name: icon_bg_image
+entity_type: paragraph
+bundle: callout_key_info
+label: 'Icon Background Image'
+description: 'Select an icon image to display. If the custom icon is selected, the custom Icon image must be added.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

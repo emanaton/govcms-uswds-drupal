@@ -1,0 +1,23 @@
+uuid: 4b14d48a-b2b4-4088-a092-f60bf72a911d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_email_list
+    - paragraphs.paragraphs_type.email_signup_form
+  module:
+    - options
+id: paragraph.email_signup_form.field_email_list
+field_name: field_email_list
+entity_type: paragraph
+bundle: email_signup_form
+label: 'Email List'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: USHHSHRSA_105
+default_value_callback: ''
+settings: {  }
+field_type: list_string

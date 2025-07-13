@@ -71,8 +71,8 @@ n/a
 n/a
 
 ## Field Ids to Add:
-   1. field_hrsa_row_content:entity:field_hrsa_featured_content_box:entity:field_hrsa_feature_content_title
-   2. field_hrsa_row_content:entity:field_hrsa_featured_content_box:entity:field_hrsa_featured_content_text
+   1. field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_feature_content_title
+   2. field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_featured_content_text
    3. field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_text
    4. field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_title
    5. field_hrsa_row_content:entity:field_hrsa_text

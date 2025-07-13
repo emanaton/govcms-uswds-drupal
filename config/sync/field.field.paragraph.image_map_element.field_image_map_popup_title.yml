@@ -1,0 +1,19 @@
+uuid: e2dd5764-b97d-4b77-968c-b474e47a4126
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_map_popup_title
+    - paragraphs.paragraphs_type.image_map_element
+id: paragraph.image_map_element.field_image_map_popup_title
+field_name: field_image_map_popup_title
+entity_type: paragraph
+bundle: image_map_element
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

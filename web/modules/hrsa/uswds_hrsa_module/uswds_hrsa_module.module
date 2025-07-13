@@ -1501,7 +1501,7 @@ function uswds_hrsa_module_populate_callout_icons_taxonomy() {
 
 /**
  * Populate the Callout Icons taxonomy with the provided terms.
- * 
+ *
  * @param array $terms
  *  An associative array of terms to be added to the 'callout_icons' vocabulary.
  */
@@ -1514,7 +1514,7 @@ function _uswds_hrsa_module_populate_callout_icons_taxonomy(&$terms) {
         'name' => $name,
         'vid' => 'callout_icons',
       ]);
-    
+
     // If the term already exists, skip it
     if (!empty($term)) {
       continue;
@@ -1575,10 +1575,10 @@ function _uswds_hrsa_module_update_existing_icons() {
     $icons[$term->getName()] = $term->id();
   }
 
-  // Get all paragraphs of type 'hrsa_callout_key_info'.
+  // Get all paragraphs of type 'callout_key_info'.
   $paragraph_ids = \Drupal::entityQuery('paragraph')
     ->sort('id')
-    ->condition('type', 'hrsa_callout_key_info')
+    ->condition('type', 'callout_key_info')
     ->accessCheck(FALSE)
     ->execute();
 
@@ -1613,7 +1613,7 @@ function _uswds_hrsa_module_update_existing_icons() {
         case 'custom_icon':
           $custom_icon = $paragraph->get('custom_icon')->getValue();
 
-          // If the custom icon field is not empty, load the file and set the icon. 
+          // If the custom icon field is not empty, load the file and set the icon.
           if (is_array($custom_icon) && isset($custom_icon[0])) {
             $alt = empty($custom_icon[0]["alt"]) ? 'Custom icon' : $custom_icon[0]["alt"];
             // Load the file using the target_id from the custom_icon field.
