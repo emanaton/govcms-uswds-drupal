@@ -4,13 +4,13 @@ status: true
 dependencies:
   module:
     - paragraphs
-    - uswds_hrsa_module
+    - uswds_extra
 id: paragraph.field_paragraph_style
 field_name: field_paragraph_style
 entity_type: paragraph
 type: uswds_hrsa_paragrahh_style
 settings: {  }
-module: uswds_hrsa_module
+module: uswds_extra
 locked: false
 cardinality: 1
 translatable: true

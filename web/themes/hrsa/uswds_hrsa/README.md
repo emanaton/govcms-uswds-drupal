@@ -109,7 +109,7 @@ Update the search settings:
 
 ### 2.37
  Please remove any FAQ related code from the project repo that deals with generating the edit links.
-1. If present, remove the edit-link and timestamp related code within the `uswds_hrsa_custom_preprocess_node__faq` from `web/themes/custom/uswds_hrsa_custom/preprocess/node/node.inc`. This code is now lives within the uswds_hrsa module.
+1. If present, remove the edit-link and timestamp related code within the `uswds_hrsa_custom_preprocess_node__faq` from `web/themes/custom/uswds_hrsa_custom/preprocess/node/node.inc`. This code is now lives within the uswds_extra.
 1. If present, delete `web/themes/custom/uswds_hrsa_custom/templates/views/views-view-unformatted--faqs.html.twig`.
 1. If present, delete `web/themes/custom/uswds_hrsa_custom/sass/03-components/links/_links.scss`.
 1. If present, delete `web/themes/custom/uswds_hrsa_custom/templates/node/node--faq--teaser.html.twig`.

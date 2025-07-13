@@ -4,7 +4,7 @@ status: true
 dependencies:
   module:
     - system
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa
 _core:

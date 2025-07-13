@@ -9,7 +9,7 @@ dependencies:
     - field.field.paragraph.reference_view.field_title_element
     - paragraphs.paragraphs_type.reference_view
   module:
-    - uswds_hrsa_module
+    - uswds_extra
     - viewsreference
 id: paragraph.reference_view.default
 targetEntityType: paragraph

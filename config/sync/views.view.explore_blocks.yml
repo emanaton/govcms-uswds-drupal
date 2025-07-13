@@ -14,7 +14,7 @@ dependencies:
   module:
     - block_content
     - entityqueue
-    - uswds_hrsa_module
+    - uswds_extra
 id: explore_blocks
 label: 'Explore - Promoted Main Landing Pages'
 module: views

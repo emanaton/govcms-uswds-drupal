@@ -6,7 +6,7 @@ dependencies:
     - system.menu.account
   module:
     - system
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa
 id: hrsa_account_menu

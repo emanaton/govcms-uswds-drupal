@@ -5,7 +5,7 @@ dependencies:
   module:
     - footnotes_all_block
     - node
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa_custom
 id: blockcontainingeveryfootnote

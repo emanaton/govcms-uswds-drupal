@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   module:
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa_custom
 _core:

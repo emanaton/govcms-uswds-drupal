@@ -37,7 +37,7 @@
       {# Print Previous link if we are not on the first page. #}
       {% if items.previous %}
         <li class="usa-pagination__item usa-pagination__arrow">
-          {# The `resource_list_fragment` variable is being provided by uswds_hrsa_module_preprocess_pager() #}
+          {# The `resource_list_fragment` variable is being provided by uswds_extra_preprocess_pager() #}
           <a class="usa-pagination__link usa-pagination__previous-page" aria-label="Previous page" href="{{ items.previous.href }}{{ resource_list_fragment }}" rel="prev"{{ items.previous.attributes|without('href', 'title', 'rel') }}>
             <svg class="usa-icon" aria-hidden="true" role="img">
               <use xlink:href="{{ uswds_path }}/img/sprite.svg#navigate_before"></use>

@@ -1,0 +1,449 @@
+<?php
+
+/**
+ * @file
+ * Various install/uninstall hooks for the Metatag Views module.
+ */
+
+use Drupal\Core\Field\BaseFieldDefinition;
+use Drupal\Core\Field\FieldStorageDefinitionInterface;
+use Drupal\Core\StringTranslation\TranslatableMarkup;
+use Drupal\node\Entity\Node;
+use Drupal\node\NodeInterface;
+use Drupal\paragraphs\Entity\Paragraph;
+use Drupal\file\Entity\File;
+use Drupal\taxonomy\Entity\Term;
+
+/**
+ * Implements hook_install().
+ */
+function uswds_extra_install() {
+  // Enable hrsa_display_extender plugin.
+  $config = \Drupal::service('config.factory')->getEditable('views.settings');
+  $display_extenders = $config->get('display_extenders') ?: [];
+  $display_extenders[] = 'hrsa_display_extender';
+  $config->set('display_extenders', $display_extenders);
+  $config->save();
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function uswds_extra_uninstall() {
+  // Disable hrsa_display_extender plugin.
+  $config = \Drupal::service('config.factory')->getEditable('views.settings');
+  $display_extenders = $config->get('display_extenders') ?: [];
+
+  $key = array_search('hrsa_display_extender', $display_extenders);
+  if ($key !== FALSE) {
+    unset($display_extenders[$key]);
+    $config->set('display_extenders', $display_extenders);
+    $config->save();
+  }
+}
+
+/**
+ * Install the new taxonomy report view.
+ */
+function uswds_extra_update_8001() {
+  \Drupal::service('config.installer')->installDefaultConfig('module', 'uswds_extra');
+}
+
+/**
+ * Update all Meta Module description fields with Meta Description values
+ */
+function uswds_extra_update_8004($sandbox) {
+  $metatag_manager = \Drupal::service('metatag.manager');
+  $messages = [];
+
+  // Loop over all the node types that have the old meta description field.
+  foreach (uswdsd_hrsa_module_get_entities_with_field('field_hrsa_meta_description') as $bundle => $info) {
+
+    // Check if the node type has the new field_meta_tags, and error out if it
+    // doesn't.
+    if (array_key_exists('field_meta_tags', $info['fields'])) {
+      // Fetch all the nodes of this type that have a populated old meta
+      // description field.
+      $query = \Drupal::entityQuery('node')
+        ->condition('type', $bundle)
+        ->condition('field_hrsa_meta_description', '', '<>')
+        ->accessCheck(FALSE);
+      $results = $query->execute();
+      $count = 0;
+      foreach ($results as $result) {
+        // Update each node's Meta Tag module "description" field with the
+        // content of the old meta description field.
+        $node = Node::load($result);
+        $meta_tags = $metatag_manager->tagsFromEntityWithDefaults($node);
+        $meta_tags['description'] = $node->get('field_hrsa_meta_description')->value;
+        $node->set('field_meta_tags', serialize($meta_tags));
+        $node->save();
+        $count++;
+      }
+      $messages[] = 'Updated ' . $count . ' meta descriptions on "' . $bundle . '" nodes.';
+    }
+    else {
+      $message = 'Could not move "field_hrsa_meta_description" on "' . $bundle . '" nodes because it has no "field_meta_tags" field to move to.';
+      \Drupal::logger('uswds_extra')
+        ->error('UPDATE FAILURE: ' . $message);
+      $messages[] = $message;
+    }
+  }
+
+  return implode('<br><br>', $messages);
+}
+
+/**
+ * Update all accordion paragraphs to use standard/canonical version.
+ *
+ * Disabling for now; keeping the code so we can run it on sites on a case by case basis.
+ */
+function xuswds_extra_update_8005(&$sandbox) {
+  if (!isset($sandbox['total'])) {
+    // Get all paragraphs of the old uswds_accordion type.
+    $results = \Drupal::entityQuery('paragraph')
+      ->condition('type', "uswds_accordion")
+      ->accessCheck(FALSE)
+      ->execute();
+
+    // If no results found, then bomb out.
+    if (!$results) {
+      $sandbox['#finished'] = 1;
+      return;
+    }
+
+    $sandbox['total'] = count($results);
+    $sandbox['count'] = 0;
+    $sandbox['current'] = 0;
+    // Setting the chunk size to five in order to brach process these in small
+    // enough bits that the stage and prod servers shouldn't bomb out.
+    $sandbox['chunk'] = array_chunk($results, 5, TRUE);
+  }
+
+  // If no results found, then bomb out.
+  if (
+    !($chunk = $sandbox['chunk'][$sandbox['current']])
+    || !($paragraph_entities = \Drupal::entityTypeManager()->getStorage('paragraph')->loadMultiple($chunk))
+  ) {
+    \Drupal::messenger()->addMessage(
+      t(
+        'Could not load chunk @current of paragraphs to process.',
+        [
+          '@current' => $sandbox['current'],
+        ]
+      ),
+      'warning'
+    );
+    $sandbox['#finished'] = 1;
+    return;
+  }
+
+  foreach ($paragraph_entities as $paragraph_entity) {
+
+    // If a parent entity and field can be found, then create a replacement
+    // paragraph and insert that one in place of the old one; if not found,
+    // then just delete this orphaned paragraph.
+    if (
+      !!($root_parent = $paragraph_entity->getParentEntity())
+      && !!($root_field = $paragraph_entity->parent_field_name->value)
+    ) {
+      $new_paragraph = Paragraph::create(['type' => 'accordion']);
+      $new_paragraph_located = FALSE;
+
+      if (
+        $paragraph_entity->hasField('field_uswds_accordion_multi')
+        && $new_paragraph->hasField('field_multiselectable')
+      ) {
+        $new_paragraph->field_multiselectable->setValue(
+          $paragraph_entity->field_uswds_accordion_multi->getValue()
+        );
+      };
+
+      if (
+        ($bordered = !!$paragraph_entity->field_uswds_accordion_bordered->value)
+        || ($multi = !!$paragraph_entity->field_uswds_accordion_multi->value)
+      ) {
+        // If these values are set, then we need to consider expanding the
+        // accordion and accordion_item paragraphs to accommodate
+        // these settings.
+        if (function_exists('xdebug_break')) {
+          xdebug_break();
+        }
+        $types = [];
+        if ($bordered) {$types[] = 'bordered';}
+        if ($multi) {$types[] = 'multi';}
+        try {
+          $url = $root_parent->toUrl()->setOption('absolute', TRUE)->toString();
+        }
+        catch (\Drupal\Core\Entity\Exception\UndefinedLinkTemplateException $e) {
+          $url = '';
+        }
+        \Drupal::messenger()->addMessage(
+          t(
+            'The @type property was set for paragraph @pid on node @eid at @url.',
+            [
+              '@type' => implode(' and ', $types),
+              '@pid' => $paragraph_entity->id(),
+              '@eid' => $root_parent->id(),
+              '@url' => $url,
+            ]
+          ),
+          'warning'
+        );
+      }
+
+      foreach ($paragraph_entity->field_uswds_paragraphs->referencedEntities() as $paragraph_sub_entity) {
+        $new_sub_paragraph = Paragraph::create(
+          ['type' => 'accordion_item']
+        );
+
+        // Transfer the fields from the old paragraph to the new one.
+        foreach (
+          [
+            'field_uswds_body' => 'field_hrsa_text',
+            'field_uswds_title' => 'field_hrsa_title',
+            'field_title_element' => 'field_title_element',
+          ] as $from => $to
+        ) {
+          if (
+            $new_sub_paragraph->hasField($to)
+            && $paragraph_sub_entity->hasField($from)
+          ) {
+            $new_sub_paragraph->$to->setValue(
+              $paragraph_sub_entity->$from->getValue()
+            );
+          }
+        }
+        $new_sub_paragraph->save();
+        try {
+          $new_paragraph->get('field_hrsa_paragraphs')->appendItem($new_sub_paragraph);
+        }
+        catch (InvalidArgumentException $e) {
+          // do nothing
+        }
+        $paragraph_sub_entity->delete();
+      }
+
+      $new_paragraph->save();
+
+      // Search through the parent entity/field, find the reference to the old
+      // paragraph, and replace it with a reference to the new one.
+      if ($root_field_content = $root_parent->get($root_field)->getValue()) {
+        foreach ($root_field_content as &$rfc) {
+          if ($rfc['target_id'] == $paragraph_entity->id()) {
+            $rfc = [
+              'target_id' => $new_paragraph->id(),
+              'target_revision_id' => $new_paragraph->getRevisionId(),
+            ];
+            $new_paragraph_located = TRUE;
+            break;
+          }
+        }
+        if ($new_paragraph_located) {
+          $root_parent->$root_field->setValue($root_field_content);
+          $root_parent->save();
+        }
+        else {
+          \Drupal::messenger()->addMessage(
+            t(
+              'Paragraph @pid is an orphan, so was not added back to node @eid.',
+              [
+                '@pid' => $paragraph_entity->id(),
+                '@eid' => $root_parent->id(),
+              ]
+            )
+          );
+
+          // The old paragraph is actually and orphan, so no need to replace it
+          // with a new one.
+          $new_paragraph->delete();
+        }
+      }
+    }
+
+    $paragraph_entity->delete();
+    $sandbox['count']++;
+  }
+
+  $sandbox['current']++;
+
+  \Drupal::messenger()->addMessage(t(
+    '@count of @total paragraphs transitioned.',
+    [
+      '@count' => $sandbox['count'],
+      '@total' => $sandbox['total'],
+    ]
+  ));
+
+  // When we're done, we're done.
+  if ($sandbox['count'] >= $sandbox['total']) {
+    $sandbox['#finished'] = 1;
+  }
+  else {
+    $sandbox['#finished'] = ($sandbox['count'] / $sandbox['total']);
+  }
+}
+
+function uswds_extra_update_8006(&$sandbox) {
+
+  $fields = \Drupal\uswds_extra\OptionalDisplayOptions::fetchFieldDefinitions();
+
+  \Drupal::entityDefinitionUpdateManager()
+    ->installFieldStorageDefinition(
+      'field_hrsa_optional_block_display',
+      'node',
+      'node',
+      $fields['field_hrsa_optional_block_display']
+    );
+
+  \Drupal::entityDefinitionUpdateManager()
+    ->installFieldStorageDefinition(
+      'field_hrsa_optional_block_hide',
+      'node',
+      'node',
+      $fields['field_hrsa_optional_block_hide']
+    );
+}
+
+/**
+ * Set existing blocks to use the new Optional Display system.
+ *
+ * @param $sandbox
+ *
+ * @return void
+ *
+ * DISABLED for now until bugs can be worked out.
+ */
+function xuswds_extra_update_8007(&$sandbox) {
+
+  // If the batch processing isn't set up yet, then this is the first run
+  // through, so set it up!
+  if (!isset($sandbox['total'])) {
+
+    // If there are multiple themes that start with uswds_hrsa_custom (as is the
+    // case on www), then show the theme by default when enabling these options.
+    $enabled_themes = array_filter(
+      \Drupal::service('theme_handler')->listInfo(),
+      function($v, $k) {
+        return (
+          str_starts_with($k, 'uswds_hrsa_custom')
+          && !!$v->status
+        );
+      },
+      ARRAY_FILTER_USE_BOTH
+    );
+    $sandbox['optional_display_show_theme'] = (count($enabled_themes) > 1);
+
+    $blocks = \Drupal::service('entity_type.manager')->getStorage('block')->loadMultiple();
+    $sandbox['total'] = count($blocks);
+
+    if (empty($sandbox['total'])) {
+      $sandbox['#finished'] = 1;
+      return;
+    }
+
+    $sandbox['blocks'] = array_chunk(array_keys($blocks), 5);
+    $sandbox['chunks'] = count($sandbox['blocks']);
+    $sandbox['current'] = 0;
+    $sandbox['current_chunk'] = 0;
+  }
+
+  $blocks = $sandbox['blocks'][$sandbox['current_chunk']];
+  $blocks = \Drupal::service('entity_type.manager')->getStorage('block')->loadMultiple($blocks);
+
+  foreach ($blocks as $id => $block) {
+    // Process any block that uses the Pages (a.k.a. "request_path") settings
+    // to show/hide blocks to instead use the Optional Display system.
+//    $visibility = $block->getVisibility();
+//    if (
+//      array_key_exists('request_path', $visibility)
+//      && ($request_path = $visibility['request_path'])
+//      && ($pages = explode("\r\n", $request_path['pages']))
+//    ) {
+      $optional_display = [
+        'optional_display' => 0,
+//        'optional_display_default_hide' => (int) !$request_path['negate'],
+        'optional_display_default_hide' => 0,
+        'optional_display_id' => $block->id(),
+        'optional_display_show_theme' => $sandbox['optional_display_show_theme'],
+        'optional_display_override_title' => '',
+        'context_mapping' => [
+          'node' => '@node.node_route_context:node',
+        ],
+        'negate' => 0,
+      ];
+      $block->setVisibilityConfig('optional_display', $optional_display);
+
+      // Choose where to populate the "hide" or "show" field on the nodes based
+      // on what approach the Pages settings had been using
+      // (i.e. "Show for the listed pages" or "Hide for the listed pages").
+//      $field_name = 'field_hrsa_optional_block_' . ($optional_display['optional_display_default_hide'] ? 'display' : 'hide');
+
+//      foreach ($pages as $page) {
+//        // Find all the aliases that match each of the values listed under Pages
+//        $path_query = \Drupal::database()->select('path_alias', 'a');
+//        $path_query->addField('a', 'path');
+//        $path_query->addField('a', 'alias');
+//        $path_query->condition('a.alias', str_replace('*', '%', $page), 'LIKE');
+//
+//        // Fetch all the nodes referenced by these aliases, and also keep an
+//        // internal reference (via $node_ref) of which aliases get used (or
+//        // rather, which ones *don't* get used).
+//        if (
+//          ($node_ref = $path_query->execute()->fetchAllKeyed())
+//          && ($nodes = str_replace('/node/', '', array_keys($node_ref)))
+//          && ($nodes = \Drupal::entityTypeManager()->getStorage('node')->loadMultiple($nodes))
+//        ) {
+//          foreach ($nodes as $node) {
+//            // Add the current block ID to this node's
+//            // field_hrsa_optional_block_display or
+//            // field_hrsa_optional_block_hide settings.
+//            $values = $node->hasField($field_name) ? $node->{$field_name}->getValue() : [];
+//            if (!in_array($optional_display['optional_display_id'], $values)) {
+//              $values[] = $optional_display['optional_display_id'];
+//            }
+//            $node->{$field_name}->setValue($values);
+//
+//            // Unset the current node ID from the $node_ref so that we know at
+//            // the end if we have anything non-node-related for the Paths
+//            // visibility settings to deal with.
+//            unset($node_ref['/node/' . $node->id()]);
+//            $node->save();
+//          }
+//
+//          // If there are $node_ref values left, then the Pages settings
+//          // addressed more than just nodes, and those aliases need to be
+//          // preserved in the Pages settings; if $node_ref is empty, then we've
+//          // dealt with all the aliases that needed dealing with, and the Pages
+//          // settings can be removed.
+//          if ($node_ref) {
+//            $request_path['pages'] = implode("\r\n", $node_ref);
+//          }
+//          else {
+//            $request_path = [];
+//          }
+//          $block->setVisibilityConfig('request_path', $request_path);
+          $block->save();
+//        }
+//      }
+//    }
+    $sandbox['current']++;
+  }
+
+
+  $sandbox['current_chunk']++;
+
+  if ($sandbox['current'] >= $sandbox['total']) {
+    $sandbox['#finished'] = 1;
+  }
+  else {
+    $sandbox['#finished'] = ($sandbox['current'] / $sandbox['total']);
+  }
+}
+
+/**
+ * Forcefully sets the Field UI field prefix to 'field_' to replace any existing null prefix default setting.
+ */
+function uswds_extra_update_8008(&$sandbox) {
+  \Drupal::service('config.factory')->getEditable('field_ui.settings')->set('field_prefix', 'field_')->save();
+}

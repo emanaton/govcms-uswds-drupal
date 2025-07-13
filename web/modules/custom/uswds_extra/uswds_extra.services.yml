@@ -1,0 +1,12 @@
+services:
+  uswds_extra.taxonomy_usage:
+    class: Drupal\uswds_extra\HrsaTaxonomyUsage
+    arguments: ['@config.factory']
+  uswds_extra.delete_duplicate_alias:
+    class: Drupal\uswds_extra\Controller\DeleteDuplicateAlias
+    arguments: ['@config.factory']
+  uswds_extra.twig.extension:
+    arguments: ['@language_manager', '@url_generator']
+    class: Drupal\uswds_extra\Template\TwigExtension
+    tags:
+      - { name: twig.extension }

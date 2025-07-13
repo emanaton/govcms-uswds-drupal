@@ -6,7 +6,7 @@ dependencies:
     - system.menu.espanol-sidebar
   module:
     - menu_block
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa_custom
 id: espanolsidebar

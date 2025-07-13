@@ -8,7 +8,7 @@ dependencies:
     - menu_block
     - node
     - system
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa_custom
 id: hrsa_side_menu_opa

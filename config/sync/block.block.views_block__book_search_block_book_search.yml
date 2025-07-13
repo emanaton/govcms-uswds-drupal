@@ -6,7 +6,7 @@ dependencies:
     - views.view.book_search
   module:
     - node
-    - uswds_hrsa_module
+    - uswds_extra
     - views
   theme:
     - uswds_hrsa_custom

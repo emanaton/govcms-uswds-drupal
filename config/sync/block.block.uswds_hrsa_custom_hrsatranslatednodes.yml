@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   module:
-    - uswds_hrsa_module
+    - uswds_extra
   theme:
     - uswds_hrsa_custom
 id: uswds_hrsa_custom_hrsatranslatednodes
@@ -16,7 +16,7 @@ settings:
   id: translated_nodes
   label: 'Translated Nodes'
   label_display: '0'
-  provider: uswds_hrsa_module
+  provider: uswds_extra
 visibility:
   optional_display:
     id: optional_display

@@ -11147,35 +11147,6 @@
             "time": "2025-07-09T17:46:15+00:00"
         },
         {
-            "name": "hrsa/uswds_hrsa_module",
-            "version": "dev-hrsa-stage",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:IQ-Solutions/uswds-hrsa-module.git",
-                "reference": "c9f844ad59a72d46220888dac3441ae861136bab"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/IQ-Solutions/uswds-hrsa-module/zipball/c9f844ad59a72d46220888dac3441ae861136bab",
-                "reference": "c9f844ad59a72d46220888dac3441ae861136bab",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/core": "^9.0 || ^10.0",
-                "drupal/views_data_export": "^1"
-            },
-            "type": "drupal-custom-module",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "description": "Support module for the USWDS shared theme.",
-            "support": {
-                "source": "https://github.com/IQ-Solutions/uswds-hrsa-module/tree/hrsa-stage",
-                "issues": "https://github.com/IQ-Solutions/uswds-hrsa-module/issues"
-            },
-            "time": "2025-07-10T13:17:36+00:00"
-        },
-        {
             "name": "itamair/geophp",
             "version": "1.6",
             "source": {
@@ -16189,8 +16160,7 @@
         "drupal/ultimate_cron": 10,
         "drupal/viewsreference": 10,
         "drupal/webform_validation": 15,
-        "hrsa/uswds_hrsa": 20,
-        "hrsa/uswds_hrsa_module": 20
+        "hrsa/uswds_hrsa": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
