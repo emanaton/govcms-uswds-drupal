@@ -195,8 +195,8 @@ function uswds_extend_form_system_theme_settings_alter(&$form, FormStateInterfac
     '#type' => 'textfield',
     '#required' => TRUE,
     '#title' => t('Action'),
-    '#description' => t('Destination URL for the search form; defaults to "https://search.usa.gov/search".'),
-    '#default_value' => theme_get_setting('uswds_search_action') ?? 'https://search.usa.gov/search',
+    '#description' => t('Destination URL for the search form; defaults to "https://govcms.com".'),
+    '#default_value' => theme_get_setting('uswds_search_action') ?? 'https://govcms.com',
   ];
 
   // Only show these control on the current theme's settings page

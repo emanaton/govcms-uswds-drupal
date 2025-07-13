@@ -175,7 +175,7 @@ settings:
   draft_pending_single_message: ''
   draft_pending_multiple_message: ''
   confirmation_type: url
-  confirmation_url: 'https://data.hrsa.gov/hdslocator/?display=map&tool=[webform-submission:values:query]&zip=[webform-submission:values:tool]'
+  confirmation_url: 'https://govcms.com'
   confirmation_title: ''
   confirmation_message: ''
   confirmation_attributes: {  }

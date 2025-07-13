@@ -64,7 +64,7 @@ function uswds_extend_form_search_block_form_alter(&$form, &$form_state) {
     ];
 
   // Send search query to Search.gov
-  $form['#action'] = theme_get_setting('uswds_search_action') ?? "https://search.usa.gov/search";
+  $form['#action'] = theme_get_setting('uswds_search_action') ?? "https://govcms.com";
 }
 
 /**
