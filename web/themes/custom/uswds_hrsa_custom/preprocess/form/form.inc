@@ -44,18 +44,6 @@ function uswds_hrsa_custom_form_alter(&$form, FormStateInterface $form_state, $f
     ];
   }
 
-  // Alter the FO views exposed filters
-  if ('views_exposed_form' == $form_id && 'views-exposed-form-funding-opportunities-page-1' == $form['#id']) {
-    $form['exposed_form_title'] = [
-      '#weight' => -1000,
-      '#type' => 'markup',
-      '#markup' => '<h2>' . t('Filter Grant Funding Opportunities:') . '</h2>'
-    ];
-    $form['status']['#options']['All'] = array_key_exists('filter-field_fo_opportunity_status_field', $form['#info']) ? $form['#info']['filter-field_fo_opportunity_status_field']['label'] : t('Status');
-    $form['bureau']['#options']['All'] = array_key_exists('filter-field_fo_bureau_target_id', $form['#info']) ? $form['#info']['filter-field_fo_bureau_target_id']['label'] : t('Bureau');
-    //$form['search']['#attributes']['placeholder'] = array_key_exists('filter-combine', $form['#info']) ? $form['#info']['filter-combine']['label'] : t('TST--Keywords');
-  }
-
   // Alter the press releases views exposed filters
   if ('views_exposed_form' == $form_id && 'views-exposed-form-press-releases-hrsa-pr-page' == $form['#id']) {
     $form['exposed_form_title'] = [

@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.translated_node.field_hrsa_node_language
-    - field.field.paragraph.translated_node.field_hrsa_translated_link
+    - field.field.paragraph.translated_node.field_uswds_extra_node_language
+    - field.field.paragraph.translated_node.field_uswds_extra_transed_link
     - field.field.paragraph.translated_node.field_translated_node
     - field.field.paragraph.translated_node.field_reference_type
     - paragraphs.paragraphs_type.translated_node
@@ -16,7 +16,24 @@ targetEntityType: paragraph
 bundle: translated_node
 mode: default
 content:
-  field_hrsa_node_language:
+  field_translated_node:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_uswds_extra_node_language:
     type: entity_reference_label
     label: above
     settings:
@@ -33,7 +50,7 @@ content:
         fences_label_classes: ''
     weight: 0
     region: content
-  field_hrsa_translated_link:
+  field_uswds_extra_transed_link:
     type: link
     label: above
     settings:
@@ -53,23 +70,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 2
-    region: content
-  field_translated_node:
-    type: entity_reference_label
-    label: above
-    settings:
-      link: true
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 1
     region: content
 hidden:
   field_reference_type: true

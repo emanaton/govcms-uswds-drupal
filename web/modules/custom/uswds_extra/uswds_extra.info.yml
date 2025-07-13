@@ -1,7 +1,7 @@
 name: USWDS Module
 description: Support module for the USWDS shared theme.
 type: module
-package: HRSA
+package: USWDS
 version: '2.75'
 core_version_requirement: ^9 || ^10
 dependencies:

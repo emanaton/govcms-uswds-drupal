@@ -1,6 +1,6 @@
 services:
   uswds_extra.taxonomy_usage:
-    class: Drupal\uswds_extra\HrsaTaxonomyUsage
+    class: Drupal\uswds_extra\UswdsExtraTaxonomyUsage
     arguments: ['@config.factory']
   uswds_extra.delete_duplicate_alias:
     class: Drupal\uswds_extra\Controller\DeleteDuplicateAlias

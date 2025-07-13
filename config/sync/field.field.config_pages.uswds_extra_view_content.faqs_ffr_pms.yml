@@ -1,0 +1,24 @@
+uuid: b48e194f-c8d4-4dcb-af98-5de5f342ecdd
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.uswds_extra_view_content
+    - field.storage.config_pages.faqs_ffr_pms
+    - filter.format.full_html
+  module:
+    - text
+id: config_pages.uswds_extra_view_content.faqs_ffr_pms
+field_name: faqs_ffr_pms
+entity_type: config_pages
+bundle: uswds_extra_view_content
+label: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQsQ'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

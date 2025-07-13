@@ -33,13 +33,13 @@ function uswds_hrsa_preprocess_page(&$variables) {
   // web/themes/contrib/uswds/preprocess/layout/page.preprocess.inc in response
   // to the `uswds_government_banner` theme setting checkbox being checked.
   // However, we also want this banner to show up on pages that have the
-  // `field_hrsa_formatting_attributes` field with a term selected that has
+  // `field_uswds_extra_format_attr` field with a term selected that has
   // the `field_uswds_government_banner` checkbox set, so this code is doing the
   // same thing as is being done in the uswds base theme, but triggered on the
   // checkbox on that taxonomy.
   if (
     empty($variables['government_banner'])
-    && !!($term_obj = uswds_hrsa_has_hrsa_formatting_attributes())
+    && !!($term_obj = uswds_hrsa_has_uswds_extra_format_attr())
     && $term_obj->hasField('field_uswds_government_banner')
     && !!($enable_banner = $term_obj->get('field_uswds_government_banner')->getValue())
     && !!$enable_banner[0]['value']

@@ -1,7 +1,7 @@
 {% if fld is not empty %}
 
   {% if button_href is empty%}
-    {% set button_href = hrsa_resolve_url(fld) %}
+    {% set button_href = uswds_extra_resolve_url(fld) %}
   {% endif %}
 
   {% if button_href %}

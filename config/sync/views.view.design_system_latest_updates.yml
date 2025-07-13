@@ -217,7 +217,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:

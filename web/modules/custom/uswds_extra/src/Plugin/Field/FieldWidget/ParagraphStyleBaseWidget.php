@@ -7,7 +7,7 @@ use Drupal\Core\Form\FormStateInterface;
 
 /**
  * Base widget class that should be used by other widgets of this
- * uswds_hrsa_paragrahh_style field type.
+ * uswds_extra_paragraph_style field type.
  */
 abstract class ParagraphStyleBaseWidget extends WidgetBase {
   const VALUE_SEPARATOR = '||';

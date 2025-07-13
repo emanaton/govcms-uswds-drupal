@@ -145,7 +145,7 @@ display:
           expose:
             operator: ''
       style:
-        type: hrsa_two_col_list
+        type: two_col_list
         options:
           uses_fields: false
       row:
@@ -210,7 +210,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -223,8 +223,8 @@ display:
           combine_checkbox_filter:
             combine_checkbox_filter: false
             combine_checkbox_filter_label: ''
-          hrsa_settings:
-            hrsa_formatting_attributes: false
+          uswds_extra_settings:
+            uswds_extra_format_attr: false
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: ''
@@ -274,7 +274,7 @@ display:
         groups:
           1: AND
       style:
-        type: hrsa_uswds_cards
+        type: uswds_extra_cards
         options:
           uses_fields: false
           column-mobile: ''
@@ -312,7 +312,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -325,8 +325,8 @@ display:
           combine_checkbox_filter:
             combine_checkbox_filter: false
             combine_checkbox_filter_label: ''
-          hrsa_settings:
-            hrsa_formatting_attributes: false
+          uswds_extra_settings:
+            uswds_extra_format_attr: false
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: ''
@@ -374,7 +374,7 @@ display:
         groups:
           1: AND
       style:
-        type: hrsa_uswds_cards
+        type: uswds_extra_cards
         options:
           uses_fields: false
           column-mobile: ''
@@ -412,7 +412,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -425,8 +425,8 @@ display:
           combine_checkbox_filter:
             combine_checkbox_filter: false
             combine_checkbox_filter_label: ''
-          hrsa_settings:
-            hrsa_formatting_attributes: false
+          uswds_extra_settings:
+            uswds_extra_format_attr: false
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: ''
@@ -474,7 +474,7 @@ display:
         groups:
           1: AND
       style:
-        type: hrsa_uswds_cards
+        type: uswds_extra_cards
         options:
           uses_fields: false
           column-mobile: ''
@@ -512,7 +512,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -525,8 +525,8 @@ display:
           combine_checkbox_filter:
             combine_checkbox_filter: false
             combine_checkbox_filter_label: ''
-          hrsa_settings:
-            hrsa_formatting_attributes: false
+          uswds_extra_settings:
+            uswds_extra_format_attr: false
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: ''
@@ -594,7 +594,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -607,8 +607,8 @@ display:
           combine_checkbox_filter:
             combine_checkbox_filter: false
             combine_checkbox_filter_label: ''
-          hrsa_settings:
-            hrsa_formatting_attributes: false
+          uswds_extra_settings:
+            uswds_extra_format_attr: false
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: ''
@@ -653,7 +653,7 @@ display:
         groups:
           1: AND
       style:
-        type: hrsa_uswds_cards
+        type: uswds_extra_cards
         options:
           uses_fields: false
           column-mobile: ''
@@ -691,7 +691,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -704,8 +704,8 @@ display:
           combine_checkbox_filter:
             combine_checkbox_filter: false
             combine_checkbox_filter_label: ''
-          hrsa_settings:
-            hrsa_formatting_attributes: false
+          uswds_extra_settings:
+            uswds_extra_format_attr: false
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: ''

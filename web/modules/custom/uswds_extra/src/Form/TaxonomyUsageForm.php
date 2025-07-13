@@ -4,7 +4,7 @@ namespace Drupal\uswds_extra\Form;
 
 use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Render\Markup;
-use Drupal\uswds_extra\HrsaTaxonomyUsage;
+use Drupal\uswds_extra\UswdsExtraTaxonomyUsage;
 use Drupal\Core\Form\ConfigFormBase;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Link;
@@ -24,7 +24,7 @@ class TaxonomyUsageForm extends ConfigFormBase {
   const SETTINGS = 'uswds_extra.taxonomy_usage';
 
   /**
-   * A HrsaTaxonomyUsage object.
+   * A UswdsExtraTaxonomyUsage object.
    */
   protected $taxusage;
 

@@ -58,7 +58,7 @@
       @include set-text-and-bg($button-active, $context: $button-context);
     }
 
-    &.hrsa-trans-button {
+    &.uswds-extra-trans-button {
       @include u-bg($trans-button-color);
 
       &:hover {

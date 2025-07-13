@@ -18,12 +18,12 @@
 <article{{ attributes.addClass('resource-teaser') }}>
   {{ sticky_tag }}
   <h2{{ title_attributes.addClass('resource-teaser__title') }}>
-    {% set title_url = node.field_hrsa_resource_link.0.url ? node.field_hrsa_resource_link.0.url : url %}
+    {% set title_url = node.field_uswds_extra_resource_link.0.url ? node.field_uswds_extra_resource_link.0.url : url %}
     <a href="{{ title_url }}">{{ label|field_value }}</a>
   </h2>
   {% if content|render|striptags|trim != '' %}
     <div{{ content_attributes.addClass('resource-teaser__content') }}>
-      {{ content|without('field_hrsa_resource_link') }}
+      {{ content|without('field_uswds_extra_resource_link') }}
     </div>
   {% endif %}
   {{ title_prefix }}

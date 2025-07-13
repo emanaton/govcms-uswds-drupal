@@ -1,0 +1,24 @@
+uuid: 868ba211-3e6c-41ff-877c-b18eab58600c
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.uswds_extra_view_content
+    - field.storage.config_pages.faqs_prb_audit_fund
+    - filter.format.full_html
+  module:
+    - text
+id: config_pages.uswds_extra_view_content.faqs_prb_audit_fund
+field_name: faqs_prb_audit_fund
+entity_type: config_pages
+bundle: uswds_extra_view_content
+label: 'PRB Reporting and Auditing FAQ'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

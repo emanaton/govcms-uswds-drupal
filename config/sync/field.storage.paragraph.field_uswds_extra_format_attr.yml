@@ -1,0 +1,20 @@
+uuid: ed28a5df-7419-4f05-9476-946758a330dc
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - taxonomy
+id: paragraph.field_uswds_extra_format_attr
+field_name: field_uswds_extra_format_attr
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

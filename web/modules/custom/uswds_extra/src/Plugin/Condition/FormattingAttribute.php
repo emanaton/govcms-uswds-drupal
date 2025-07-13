@@ -17,7 +17,7 @@ use Symfony\Component\DependencyInjection\ContainerInterface;
  */
 class FormattingAttribute extends ConditionPluginBase implements ContainerFactoryPluginInterface {
 
-  const TAXONOMY_ID = 'hrsa_formatting_attributes';
+  const TAXONOMY_ID = 'uswds_extra_format_attr';
 
   /**
    * Array of possible values.
@@ -124,8 +124,8 @@ class FormattingAttribute extends ConditionPluginBase implements ContainerFactor
     if (
       // Only evaluate if the current node has a populated formatting field...
       ($node = \Drupal::routeMatch()->getParameter('node'))
-      && $node->hasField('field_hrsa_formatting_attributes')
-      && ($values = $node->get('field_hrsa_formatting_attributes')->getValue())
+      && $node->hasField('field_uswds_extra_format_attr')
+      && ($values = $node->get('field_uswds_extra_format_attr')->getValue())
       && !empty($values)
       && !empty($values[0]['target_id'])
       // ...and if the current block has format restrictions set for it.

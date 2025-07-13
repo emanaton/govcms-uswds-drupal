@@ -217,11 +217,11 @@ class OptionalDisplay extends ConditionPluginBase implements ContainerFactoryPlu
       && ($view = Views::getView($view_id))
       && ($view->setDisplay($display_id))
       && !!($extenders = $view->getDisplay()->getExtenders())
-      && (array_key_exists('hrsa_display_extender', $extenders))
-      && !empty($extenders['hrsa_display_extender']->options)
-      && array_key_exists('optional_display', $extenders['hrsa_display_extender']->options)
-      && !empty($extenders['hrsa_display_extender']->options['optional_display'][$field_name])
-      && ($_values = array_values(array_filter($extenders['hrsa_display_extender']->options['optional_display'][$field_name])))
+      && (array_key_exists('uswds_extra_display_extender', $extenders))
+      && !empty($extenders['uswds_extra_display_extender']->options)
+      && array_key_exists('optional_display', $extenders['uswds_extra_display_extender']->options)
+      && !empty($extenders['uswds_extra_display_extender']->options['optional_display'][$field_name])
+      && ($_values = array_values(array_filter($extenders['uswds_extra_display_extender']->options['optional_display'][$field_name])))
       && !empty($_values)
       && in_array($form_id, $_values)
     ) {
@@ -233,8 +233,8 @@ class OptionalDisplay extends ConditionPluginBase implements ContainerFactoryPlu
 
     if (
       ($node = $this->requestStack->getCurrentRequest()->get('node'))
-      && $node->hasField('field_hrsa_' . $field_name)
-      && ($_values = $node->get('field_hrsa_' . $field_name)->getValue())
+      && $node->hasField('field_uswds_extra_' . $field_name)
+      && ($_values = $node->get('field_uswds_extra_' . $field_name)->getValue())
       && (array_walk($_values, function(&$v) {$v = $v['value'];}))
       && !empty($_values)
       && in_array($form_id, $_values)

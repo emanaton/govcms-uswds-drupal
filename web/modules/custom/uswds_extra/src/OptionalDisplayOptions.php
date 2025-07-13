@@ -75,7 +75,7 @@ class OptionalDisplayOptions {
    */
   public static function fetchFieldDefinitions(): array {
     return [
-      'field_hrsa_optional_block_hide' => BaseFieldDefinition::create('list_string')
+      'field_uswds_extra_optional_block_hide' => BaseFieldDefinition::create('list_string')
         ->setLabel(new TranslatableMarkup('Optional Block Hide'))
         ->setDescription(new TranslatableMarkup('Select blocks to hide on this page.'))
         ->setSettings([
@@ -93,7 +93,7 @@ class OptionalDisplayOptions {
         ->setDisplayConfigurable('view', FALSE)
         ->setRequired(FALSE)
         ->setTranslatable(TRUE),
-      'field_hrsa_optional_block_display' => BaseFieldDefinition::create('list_string')
+      'field_uswds_extra_optional_block_display' => BaseFieldDefinition::create('list_string')
         ->setLabel(new TranslatableMarkup('Optional Block Display'))
         ->setDescription(new TranslatableMarkup('Select blocks to display on this page.'))
         ->setSettings([

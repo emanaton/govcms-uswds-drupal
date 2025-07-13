@@ -1,0 +1,20 @@
+uuid: f28affd0-2d0f-400b-b6e1-5559428530d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.uswds_extra_format_attr
+  module:
+    - path
+id: taxonomy_term.uswds_extra_format_attr.path
+field_name: path
+entity_type: taxonomy_term
+bundle: uswds_extra_format_attr
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

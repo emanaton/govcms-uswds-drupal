@@ -15,17 +15,17 @@ foreach (glob(dirname(__FILE__) . '/preprocess/*') as $dirname) {
 /**
  * Utility function to check if the current node has a formatting field value.
  *
- * If the `field_hrsa_formatting_attributes` field is present and populated,
+ * If the `field_uswds_extra_format_attr` field is present and populated,
  * then the associated term object is returned, otherwise FALSE is returned.
  *
  * @return false | Drupal\taxonomy\Entity\Term
  */
-function uswds_hrsa_has_hrsa_formatting_attributes() {
+function uswds_hrsa_has_uswds_extra_format_attr() {
   if (
     (
       ($node = \Drupal::routeMatch()->getParameter('node'))
-      && $node->hasField('field_hrsa_formatting_attributes')
-      && ($values = $node->get('field_hrsa_formatting_attributes')->getValue())
+      && $node->hasField('field_uswds_extra_format_attr')
+      && ($values = $node->get('field_uswds_extra_format_attr')->getValue())
       && !empty($values)
       && ($term_obj = Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($values[0]['target_id']))
     )
@@ -36,9 +36,9 @@ function uswds_hrsa_has_hrsa_formatting_attributes() {
       && $view->initDisplay()
       && $view->setDisplay($display_id)
       && !!($extenders = $view->getDisplay()->getExtenders())
-      && (array_key_exists('hrsa_display_extender', $extenders))
-      && !empty($extenders['hrsa_display_extender']->options['hrsa_settings']['hrsa_formatting_attributes'])
-      && ($tid = $extenders['hrsa_display_extender']->options['hrsa_settings']['hrsa_formatting_attributes'][0]['target_id'])
+      && (array_key_exists('uswds_extra_display_extender', $extenders))
+      && !empty($extenders['uswds_extra_display_extender']->options['uswds_extra_settings']['uswds_extra_format_attr'])
+      && ($tid = $extenders['uswds_extra_display_extender']->options['uswds_extra_settings']['uswds_extra_format_attr'][0]['target_id'])
       && ($term_obj = Drupal::entityTypeManager()->getStorage('taxonomy_term')->load($tid))
     )
   ) {

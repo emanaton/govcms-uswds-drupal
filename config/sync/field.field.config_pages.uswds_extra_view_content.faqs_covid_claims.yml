@@ -1,0 +1,24 @@
+uuid: 212cbdde-524f-453d-8e11-155f8bea9d92
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.uswds_extra_view_content
+    - field.storage.config_pages.faqs_covid_claims
+    - filter.format.full_html
+  module:
+    - text
+id: config_pages.uswds_extra_view_content.faqs_covid_claims
+field_name: faqs_covid_claims
+entity_type: config_pages
+bundle: uswds_extra_view_content
+label: 'COVID-19 Claims Reimbursement FAQ'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

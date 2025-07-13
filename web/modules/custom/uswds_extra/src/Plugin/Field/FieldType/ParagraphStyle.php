@@ -14,9 +14,9 @@ use Drupal\Core\TypedData\ListDataDefinition;
  * of another field
  *
  * @FieldType(
- *   id = "uswds_hrsa_paragrahh_style",
+ *   id = "uswds_extra_paragraph_style",
  *   label = @Translation("Paragraph Style"),
- *   default_widget = "uswds_hrsa_paragrahh_style_widget",
+ *   default_widget = "uswds_extra_paragraph_style_widget",
  *   default_formatter = "",
  *   cardinality = 1
  * )

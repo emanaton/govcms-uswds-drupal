@@ -6,6 +6,6 @@ machine: red
 description: null
 name: prod
 weight: null
-url: 'https://prod-hrsagov.cloud.hhs.gov'
+url: 'https://prod-DOMAIN.gov'
 fg_color: '#ffffff'
 bg_color: '#7d0000'

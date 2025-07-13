@@ -7,10 +7,10 @@ use Drupal\Core\Form\FormStateInterface;
 
 /**
  * @FieldWidget(
- *  id = "uswds_hrsa_paragrahh_style_radio_widget",
+ *  id = "uswds_extra_paragraph_style_radio_widget",
  *  label = @Translation("Radio Widget"),
  *  field_types = {
- *    "uswds_hrsa_paragrahh_style"
+ *    "uswds_extra_paragraph_style"
  *  }
  * )
  */

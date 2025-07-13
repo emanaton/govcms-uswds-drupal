@@ -1,0 +1,39 @@
+uuid: 5f88f470-a732-4c36-8f44-b7577226222b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_uswds_extra_format_attr
+    - paragraphs.paragraphs_type.uswds_grid_columns
+    - taxonomy.vocabulary.uswds_extra_format_attr
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: paragraph.uswds_grid_columns.field_uswds_extra_format_attr
+field_name: field_uswds_extra_format_attr
+entity_type: paragraph
+bundle: uswds_grid_columns
+label: 'Formatting Attributes'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      uswds_extra_format_attr: uswds_extra_format_attr
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,39 @@
+uuid: fd31e79e-1cb7-4b3d-9e72-3417cb5b0cba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_uswds_extra_format_attr
+    - node.type.basic_page
+    - taxonomy.vocabulary.uswds_extra_format_attr
+  module:
+    - entityconnect
+third_party_settings:
+  entityconnect:
+    buttons:
+      button_add: 0
+      button_edit: 0
+    icons:
+      icon_add: 0
+      icon_edit: 0
+id: node.basic_page.field_uswds_extra_format_attr
+field_name: field_uswds_extra_format_attr
+entity_type: node
+bundle: basic_page
+label: 'Formatting Attributes'
+description: 'Allows editors to flexibly add classes to a page layout.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      uswds_extra_format_attr: uswds_extra_format_attr
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

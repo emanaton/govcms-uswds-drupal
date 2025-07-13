@@ -39,7 +39,7 @@ class TranslatedNodeParagraphFormAlter extends FormAlterBase {
       . '['. implode('][', array_slice($parents, 1)) . ']';
     $identifier = ':input[name="' . $identifier . '"]';
 
-    $form['subform']['field_hrsa_translated_link']['#states'] = [
+    $form['subform']['field_uswds_extra_transed_link']['#states'] = [
       'visible' => [
         $identifier => ['value' => 'path'],
       ]

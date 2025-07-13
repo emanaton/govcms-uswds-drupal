@@ -1,5 +1,5 @@
 {
-  "name" : "hrsa/uswds_extra",
+  "name" : "govcms/uswds_extra",
   "description" : "Support module for the USWDS shared theme.",
   "type" : "drupal-custom-module",
   "license" : "GPL-2.0+",

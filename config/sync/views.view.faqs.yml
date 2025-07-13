@@ -826,7 +826,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_covid_claims]'
+            value: '[config_page:uswds_extra_view_content:faqs_covid_claims]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -1022,7 +1022,7 @@ display:
           plugin_id: text
           empty: false
           content:
-            value: '[config_page:hrsa_view_content:faqs_covid_coverage]'
+            value: '[config_page:uswds_extra_view_content:faqs_covid_coverage]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -1218,7 +1218,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_ffr_pms]'
+            value: '[config_page:uswds_extra_view_content:faqs_ffr_pms]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -1228,7 +1228,7 @@ display:
             title: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs | HRSA'
             description: 'Find answers to general questions, payment management systems, and electronic Handbooks (EHBs) here.'
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -1437,7 +1437,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_grantee]'
+            value: '[config_page:uswds_extra_view_content:faqs_grantee]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -1447,7 +1447,7 @@ display:
             title: 'Grants COVID-19 Grantee FAQ | HRSA'
             description: 'Find your Covid-19 Grantee questions answered here. Including information about administrative flexibilities and deadline extensions.'
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:
@@ -1709,7 +1709,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_opa_]'
+            value: '[config_page:uswds_extra_view_content:faqs_opa_]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -1910,7 +1910,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: "[config_page:hrsa_view_content:faqs_prb_audit_fund]\r\n"
+            value: "[config_page:uswds_extra_view_content:faqs_prb_audit_fund]\r\n"
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -2119,7 +2119,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_prb_distro]'
+            value: '[config_page:uswds_extra_view_content:faqs_prb_distro]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -2323,7 +2323,7 @@ display:
           plugin_id: text
           empty: false
           content:
-            value: '[config_page:hrsa_view_content:faqs_prb_info]'
+            value: '[config_page:uswds_extra_view_content:faqs_prb_info]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -2522,7 +2522,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_prb_targeted_dist]'
+            value: '[config_page:uswds_extra_view_content:faqs_prb_targeted_dist]'
             format: restricted_text
           tokenize: false
       exposed_block: false
@@ -2766,7 +2766,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:faqs_opa_]'
+            value: '[config_page:uswds_extra_view_content:faqs_opa_]'
             format: restricted_text
           tokenize: false
       exposed_block: false

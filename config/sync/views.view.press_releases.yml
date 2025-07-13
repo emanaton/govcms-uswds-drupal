@@ -488,7 +488,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:press_release_view_description]'
+            value: '[config_page:uswds_extra_view_content:press_release_view_description]'
             format: full_html
           tokenize: false
       footer: {  }
@@ -799,7 +799,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           combine_checkbox_filter:
@@ -1310,7 +1310,7 @@ display:
             title: 'Press Releases | HRSA'
             description: 'Discover the latest press releases from the Health Resources & Sevices Administration (HRSA).'
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: false
           anchor_tag:

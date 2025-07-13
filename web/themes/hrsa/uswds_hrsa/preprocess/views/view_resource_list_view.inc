@@ -21,7 +21,7 @@ function uswds_hrsa_form_views_exposed_form_alter(&$form, \Drupal\Core\Form\Form
   if (
     $form_id != 'views_exposed_form'
     || !($view = $form_state->get('view'))
-    || !uswds_hrsa_is_resource_list_view($view, $view_options)
+    || !uswds_extra_is_resource_list_view($view, $view_options)
   ) {
     return;
   }
@@ -58,7 +58,7 @@ function uswds_hrsa_form_views_exposed_form_alter(&$form, \Drupal\Core\Form\Form
   // to cause them to lay out appropriately.
   $secondary_count = 0;
   $combine_checkboxes = [];
-  $combine_checkboxes_enable = uswds_hrsa_is_combine_checkbox_view($view, $view_options_combine);
+  $combine_checkboxes_enable = uswds_extra_is_combine_checkbox_view($view, $view_options_combine);
   foreach (Element::children($form) as $key) {
     if (
       !empty($form[$key]['#group'])
@@ -145,7 +145,7 @@ function uswds_hrsa_preprocess_views_view(&$variables) {
   // only operate on "resource list" views.
   if (
     !($view = $variables['view'])
-    || !uswds_hrsa_is_resource_list_view($view, $view_options)
+    || !uswds_extra_is_resource_list_view($view, $view_options)
   ) {
     return;
   }
@@ -154,8 +154,8 @@ function uswds_hrsa_preprocess_views_view(&$variables) {
   // to use to set the target anchor.
   if (
     !!($extenders = $view->getDisplay()->getExtenders())
-    && !empty($extenders['hrsa_display_extender']->options['anchor_tag'])
-    && !!($anchor_options = $extenders['hrsa_display_extender']->options['anchor_tag'])
+    && !empty($extenders['uswds_extra_display_extender']->options['anchor_tag'])
+    && !!($anchor_options = $extenders['uswds_extra_display_extender']->options['anchor_tag'])
     && $anchor_options['anchor_tag']
   ) {
     $variables['anchor_tag_text'] = (
@@ -243,7 +243,7 @@ function uswds_hrsa_fix_bef_checkbox_filters(&$form, \Drupal\Core\Form\FormState
  * @return void
  */
 function uswds_hrsa_views_pre_render(ViewExecutable $view) {
-  if (uswds_hrsa_is_resource_list_view($view)) {
+  if (uswds_extra_is_resource_list_view($view)) {
 
     // Add class to each row for custom styling.
     $style_plugin = $view->style_plugin;

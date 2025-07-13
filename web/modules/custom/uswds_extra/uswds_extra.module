@@ -47,7 +47,7 @@ function uswds_extra_populate_entity_queue($entityqueue_id, $entity_query, $unse
   $entityqueue->save();
 }
 
-function uswdsd_hrsa_module_get_entities_with_field($field_name, $field_entity_type = 'node', $entity_type_id = 'node_type') {
+function uswds_extra_get_entities_with_field($field_name, $field_entity_type = 'node', $entity_type_id = 'node_type') {
 
   $entityFieldManager = \Drupal::service('entity_field.manager');
   $bundles = \Drupal::entityTypeManager()
@@ -262,7 +262,7 @@ function uswds_extra_content_to_basic_block($content, $block_select_properties) 
  * @return void
  */
 function uswds_extra_copy_config_field_to_header_block($config_field, $paragraph_type, $paragraph_field, $dest_field, $block_select_properties) {
-  $content = config_pages_config('hrsa_view_content')->get($config_field)->getValue();
+  $content = config_pages_config('uswds_extra_view_content')->get($config_field)->getValue();
   uswds_extra_content_to_header_block($content, $paragraph_type, $paragraph_field, $dest_field, $block_select_properties);
 }
 
@@ -461,8 +461,8 @@ Recently Added Asc|</pre>',
       $output .= uswds_extra_render_help_dl(
         'Create the view-specific twig file to format the rows correctly:',
         [
-          'Create a file named <code>node--NODE-ID--reference-list.html.twig</code> (obviously, replacing NODE-ID with your view\'s ID, with any underscores converted to dashes) in the <code>web/themes/custom/uswds_hrsa_custom/templates/node/</code> directory',
-          'The base template to include is <code>@uswds_hrsa/templates/reference-list/reference-list.content.html.twig</code>, and a call looks something like: <pre>{% include \'@uswds_hrsa/templates/reference-list/reference-list.content.html.twig\' with {
+          'Create a file named <code>node--NODE-ID--reference-list.html.twig</code> (obviously, replacing NODE-ID with your view\'s ID, with any underscores converted to dashes) in the <code>web/themes/custom/SITE_MODULE/templates/node/</code> directory',
+          'The base template to include is <code>@uswds_theme/templates/reference-list/reference-list.content.html.twig</code>, and a call looks something like: <pre>{% include \'@uswds_theme/templates/reference-list/reference-list.content.html.twig\' with {
   isFeatured: node.isSticky(),
   head: header,
   c1: column_1,
@@ -480,31 +480,31 @@ Recently Added Asc|</pre>',
           'The header, columns, and description are most easily passed in by defining local variables, each of which is populated with a call to the @uswds_twigs; e.g.',
           [
             'example header: <pre>{% set header %}
-  {% include \'@uswds_hrsa/templates/reference-list/reference-list.header.html.twig\' with {
+  {% include \'@uswds_theme/templates/reference-list/reference-list.header.html.twig\' with {
     attr: title_attributes,
     lbl: label,
-    uri: content.field_hrsa_resource_link|field_value,
+    uri: content.field_uswds_extra_resource_link|field_value,
   } %}
 {% endset %}</pre>',
             'example columns (note that columns can have as many or as few field entries as you like: <pre>{% set column_1 %}
-  {% include \'@uswds_hrsa/templates/reference-list/reference-list.meta-field.html.twig\' with {
+  {% include \'@uswds_theme/templates/reference-list/reference-list.meta-field.html.twig\' with {
     lbl: \'Awardee:\',
-    fld: content.field_hrsa_awardee,
+    fld: content.field_awardee,
   } %}
-  {% include \'@uswds_hrsa/templates/reference-list/reference-list.meta-field.html.twig\' with {
+  {% include \'@uswds_theme/templates/reference-list/reference-list.meta-field.html.twig\' with {
     lbl: \'Reach:\',
     fld: content.field_dir_of_res_reach,
   } %}
 {% endset %}</pre>',
             'example button column: <pre>{% set column_3 %}
-  {% include \'@uswds_hrsa/templates/reference-list/reference-list.button-field.html.twig\' with {
+  {% include \'@uswds_theme/templates/reference-list/reference-list.button-field.html.twig\' with {
     lbl: \'Visit Awardee Website\',
-    fld: content.field_hrsa_resource_link,
+    fld: content.field_uswds_extra_resource_link,
     urltooltip: true,
   } %}
-  {% include \'@uswds_hrsa/templates/reference-list/reference-list.button-field.html.twig\' with {
+  {% include \'@uswds_theme/templates/reference-list/reference-list.button-field.html.twig\' with {
     lbl: \'View Program Page\',
-    fld: content.field_hrsa_program_url,
+    fld: content.field_program_url,
     cls: [ \'usa-button--outline\' ],
   } %}
 {% endset %}</pre>',
@@ -513,8 +513,8 @@ Recently Added Asc|</pre>',
               '<code>cls</code> is optional',
             ],
             'example description: <pre>{% set description %}
-  {% include \'@uswds_hrsa/templates/reference-list/reference-list.description-field.html.twig\' with {
-    fld: content.field_hrsa_short_description,
+  {% include \'@uswds_theme/templates/reference-list/reference-list.description-field.html.twig\' with {
+    fld: content.field_short_description,
   } %}
 {% endset %}</pre>',
           ],
@@ -571,7 +571,7 @@ function uswds_extra_render_help_list($list) {
  *   Twig functions to alter.
  */
 function uswds_extra_twig_tweak_functions_alter(array &$functions): void {
-  $functions[] = new TwigFunction('hrsa_resolve_url', function ($value) {
+  $functions[] = new TwigFunction('uswds_extra_resolve_url', function ($value) {
     $output = NULL;
     if (is_object($value)) {
       echo '';
@@ -627,7 +627,7 @@ function uswds_extra_twig_tweak_tests_alter(array &$tests): void {
 function uswds_extra_views_pre_view(ViewExecutable $view, $display_id, array &$args) {
   if (
     !empty($view->getExposedInput())
-    && uswds_hrsa_is_resource_list_view($view, $options)
+    && uswds_extra_is_resource_list_view($view, $options)
     && !empty($options['reference_list_suppress_headers'])
     && is_array($options['reference_list_suppress_headers'])
     && !!($suppress = array_filter($options['reference_list_suppress_headers']))
@@ -647,18 +647,18 @@ function uswds_extra_views_pre_view(ViewExecutable $view, $display_id, array &$a
  *
  * @return bool
  */
-function uswds_hrsa_is_resource_list_view($view, &$options = [], $options_key = 'reference_list') {
+function uswds_extra_is_resource_list_view($view, &$options = [], $options_key = 'reference_list') {
   if (
     !!($extenders = $view->getDisplay()->getExtenders())
-    && (array_key_exists('hrsa_display_extender', $extenders))
-    && !empty($extenders['hrsa_display_extender']->options['reference_list']['reference_list_enabled'])
+    && (array_key_exists('uswds_extra_display_extender', $extenders))
+    && !empty($extenders['uswds_extra_display_extender']->options['reference_list']['reference_list_enabled'])
   ) {
     $options = (
       !!$options_key
-        ? $extenders['hrsa_display_extender']->options[$options_key]
-        : $extenders['hrsa_display_extender']->options
+        ? $extenders['uswds_extra_display_extender']->options[$options_key]
+        : $extenders['uswds_extra_display_extender']->options
     );
-    return !!$extenders['hrsa_display_extender']->options['reference_list']['reference_list_enabled'];
+    return !!$extenders['uswds_extra_display_extender']->options['reference_list']['reference_list_enabled'];
   }
   return FALSE;
 }
@@ -672,13 +672,13 @@ function uswds_hrsa_is_resource_list_view($view, &$options = [], $options_key = 
  *
  * @return bool
  */
-function uswds_hrsa_is_token_rewrite_view($view, &$options = []) {
+function uswds_extra_is_token_rewrite_view($view, &$options = []) {
   if (
     !!($extenders = $view->getDisplay()->getExtenders())
-    && (array_key_exists('hrsa_display_extender', $extenders))
-    && !empty($extenders['hrsa_display_extender']->options['token_eval_field_rewrite']['token_eval_field_rewrite'])
+    && (array_key_exists('uswds_extra_display_extender', $extenders))
+    && !empty($extenders['uswds_extra_display_extender']->options['token_eval_field_rewrite']['token_eval_field_rewrite'])
   ) {
-    $options = $extenders['hrsa_display_extender']->options['token_eval_field_rewrite'];
+    $options = $extenders['uswds_extra_display_extender']->options['token_eval_field_rewrite'];
     return !!$options['token_eval_field_rewrite'];
   }
   return FALSE;
@@ -693,13 +693,13 @@ function uswds_hrsa_is_token_rewrite_view($view, &$options = []) {
  *
  * @return bool
  */
-function uswds_hrsa_is_combine_checkbox_view($view, &$options = []) {
+function uswds_extra_is_combine_checkbox_view($view, &$options = []) {
   if (
     !!($extenders = $view->getDisplay()->getExtenders())
-    && (array_key_exists('hrsa_display_extender', $extenders))
-    && !empty($extenders['hrsa_display_extender']->options['combine_checkbox_filter']['combine_checkbox_filter'])
+    && (array_key_exists('uswds_extra_display_extender', $extenders))
+    && !empty($extenders['uswds_extra_display_extender']->options['combine_checkbox_filter']['combine_checkbox_filter'])
   ) {
-    $options = $extenders['hrsa_display_extender']->options['combine_checkbox_filter'];
+    $options = $extenders['uswds_extra_display_extender']->options['combine_checkbox_filter'];
     return !!$options['combine_checkbox_filter'];
   }
   return FALSE;
@@ -719,7 +719,7 @@ function uswds_extra_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $fo
 
     $collapsable_menus = uswds_extra_get_config_key('collapsable_menus', []);
 
-    $form['hrsa_collapsable_menu'] = [
+    $form['uswds_extra_collapsable_menu'] = [
       '#type' => 'checkbox',
       '#title' => 'Enabled Collapsable Menu',
       '#description' => 'Set whether this menu will display [+] next to child menus to allow users to expand them easily.',
@@ -737,7 +737,7 @@ function uswds_extra_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $fo
   if (
     'views_exposed_form' == $form_id
     && !!($view = $form_state->get('view'))
-    && uswds_hrsa_is_resource_list_view($view, $view_options, 'anchor_tag')
+    && uswds_extra_is_resource_list_view($view, $view_options, 'anchor_tag')
   ) {
     if (
       $view_options['anchor_tag']
@@ -762,11 +762,11 @@ function uswds_extra_form_node_form_alter(&$form, FormStateInterface $form_state
     '#title' => t('Optional Blocks'),
     '#group' => 'advanced',
     '#weight' => 99,
-    'field_hrsa_optional_block_hide' => $form['field_hrsa_optional_block_hide'],
-    'field_hrsa_optional_block_display' => $form['field_hrsa_optional_block_display'],
+    'field_uswds_extra_optional_block_hide' => $form['field_uswds_extra_optional_block_hide'],
+    'field_uswds_extra_optional_block_display' => $form['field_uswds_extra_optional_block_display'],
   ];
-  unset($form['field_hrsa_optional_block_hide']);
-  unset($form['field_hrsa_optional_block_display']);
+  unset($form['field_uswds_extra_optional_block_hide']);
+  unset($form['field_uswds_extra_optional_block_display']);
 }
 
 /**
@@ -792,7 +792,7 @@ function uswds_extra_preprocess_pager(&$variables) {
     && !!($display_id = $route->getDefault('display_id'))
     && !!($view = Views::getView($view_id))
     && !!($view->setDisplay($display_id))
-    && uswds_hrsa_is_resource_list_view($view, $view_options, 'anchor_tag')
+    && uswds_extra_is_resource_list_view($view, $view_options, 'anchor_tag')
   ) {
     // Set the fragment for use in the twig file. Ideally, it would be nice to
     // just modify the $variables['items'] array in situ here, but doing so
@@ -828,7 +828,7 @@ function uswds_extra_menu_block_form_submit_save(&$form, \Drupal\Core\Form\FormS
     && array_key_exists('parent', $settings)
   ) {
     $id = md5($settings['parent']);
-    $collapsable_menus[$id] = !!$form_state->getValue('hrsa_collapsable_menu');
+    $collapsable_menus[$id] = !!$form_state->getValue('uswds_extra_collapsable_menu');
     uswds_extra_set_config_key('collapsable_menus', $collapsable_menus);
   }
 }
@@ -870,7 +870,7 @@ function uswds_extra_set_config_key($key = FALSE, $value = FALSE) {
  */
 function uswds_extra_token_info() {
 
-  $types['hrsa-settings'] = [
+  $types['uswds-extra-settings'] = [
     'name' => t('Settings'),
     'description' => t('Values provided by the Settings form.'),
   ];
@@ -886,7 +886,7 @@ function uswds_extra_token_info() {
   return [
     'types' => $types,
     'tokens' => [
-      'hrsa-settings' => $custom,
+      'uswds-extra-settings' => $custom,
     ],
   ];
 }
@@ -898,13 +898,13 @@ function uswds_extra_tokens($type, $tokens, array $data, array $options, Bubblea
   $sites = ['dev', 'stg', 'prod', 'aka', 'live', ];
   $replacements = [];
   //If the type is the one that we want.
-  if ($type == 'hrsa-settings') {
-    $config = \Drupal::config('uswds_extra.hrsa_settings');
+  if ($type == 'uswds-extra-settings') {
+    $config = \Drupal::config('uswds_extra.uswds_extra_settings');
     foreach ($tokens as $name => $original) {
       [, $site] = explode('-', $name);
       if (
         in_array($site, $sites)
-        && !!($url = $config->get('hrsa_settings_url_' . $site))
+        && !!($url = $config->get('uswds_extra_settings_url_' . $site))
       ) {
         $replacements[$original] = $url;
       }
@@ -917,7 +917,7 @@ function uswds_extra_tokens($type, $tokens, array $data, array $options, Bubblea
 
 function uswds_extra_preprocess_views_view_field(&$variables) {
   $view = $variables['view'];
-  if (uswds_hrsa_is_token_rewrite_view($view,$options)) {
+  if (uswds_extra_is_token_rewrite_view($view,$options)) {
     // get the Drupal token service which replaces tokens with tokens' data
     $token_service = \Drupal::token();
 
@@ -1079,7 +1079,7 @@ function uswds_extra_cron() {
  *
  * @param $source_dir
  *        Optionally pass in the source directory; the `content_sync` dir in
- *        the site's `hrsa_custom` module is assumed.
+ *        the site's `site_custom` module is assumed.
  *
  * @return array
  */
@@ -1096,7 +1096,7 @@ function uswds_extra_single_content_sync_importer($file_pattern, $source_dir = F
   }
   else {
     if (!$source_dir) {
-      $source_dir = \Drupal::service('extension.list.module')->getPath('hrsa_custom') . '/content_sync';
+      $source_dir = \Drupal::service('extension.list.module')->getPath('site_custom') . '/content_sync';
     }
     $items = glob($source_dir. '/' . $file_pattern);
 
@@ -1125,7 +1125,7 @@ function uswds_extra_form_menu_link_content_form_alter(array &$form, FormStateIn
     return;
   }
 
-  $form['options']['hrsa_settings'] = [
+  $form['options']['uswds_extra_settings'] = [
     '#type' => 'details',
     '#title' => t('Settings'),
     '#weight' => -3,
@@ -1137,18 +1137,18 @@ function uswds_extra_form_menu_link_content_form_alter(array &$form, FormStateIn
     $options[$language->getId()] = $language->getName() . ' (' . $language->getId() . ')';
   }
 
-  $form['options']['hrsa_settings']['hrsa_language_set'] = [
+  $form['options']['uswds_extra_settings']['uswds_extra_language_set'] = [
     '#type' => 'select',
     '#title' => 'Language',
     '#description' => 'Select a language to force this menu item to be rendered in. This setting will propagate to child menu items.',
-    '#default_value' => $menu_link_options['hrsa_settings']['hrsa_language_set'] ?? 0,
+    '#default_value' => $menu_link_options['uswds_extra_settings']['uswds_extra_language_set'] ?? 0,
     '#options' => $options,
   ];
 
-  // If any of the vlaues in the hrsa_settings group have been set, then show
+  // If any of the vlaues in the uswds_extra_settings group have been set, then show
   // the group as opened.
-  $is_open = !!$form['options']['hrsa_settings']['hrsa_language_set']['#default_value'];
-  $form['options']['hrsa_settings']['#open'] = $is_open;
+  $is_open = !!$form['options']['uswds_extra_settings']['uswds_extra_language_set']['#default_value'];
+  $form['options']['uswds_extra_settings']['#open'] = $is_open;
 
 }
 
@@ -1167,10 +1167,10 @@ function uswds_extra_menu_link_content_form_entity_builder($entity_type, $menu_l
     $menu_link->isDefaultTranslation()
     || !$menu_link->isDefaultTranslationAffectedOnly()
   ) {
-    $uswds_extra = ['hrsa_settings' => $form_state->getValue('hrsa_settings')];
+    $uswds_extra = ['uswds_extra_settings' => $form_state->getValue('uswds_extra_settings')];
 
-    foreach ($uswds_extra['hrsa_settings'] as $attribute_name => &$attribute_value) {
-      $uswds_extra['container_hrsa_language'][$attribute_name] = $attribute_value;
+    foreach ($uswds_extra['uswds_extra_settings'] as $attribute_name => &$attribute_value) {
+      $uswds_extra['container_uswds_extra_language'][$attribute_name] = $attribute_value;
     }
 
     $menu_link_options = array_filter($uswds_extra);
@@ -1207,7 +1207,7 @@ function uswds_extra_menu_link_content_form_entity_builder($entity_type, $menu_l
  *   TRUE if the attribute is a container attribute.
  */
 function uswds_extra_is_container_attribute($attribute_name) {
-  $attributes = \Drupal::config('uswds_extra.config')->get('hrsa_settings') ?: [];
+  $attributes = \Drupal::config('uswds_extra.config')->get('uswds_extra_settings') ?: [];
   $info = $attributes[$attribute_name];
   $possible_container_attribute = strpos($attribute_name, 'container_') === 0;
   $disabled_container = isset($info['container']) && !$info['container'];
@@ -1226,7 +1226,7 @@ function uswds_extra_preprocess_menu(&$variables) {
 }
 
 /**
- * Helper function to recursively set list item hrsa_settings.
+ * Helper function to recursively set list item uswds_extra_settings.
  */
 function _uswds_extra_preprocess_menu_items(&$items, $parent_langcode = FALSE) {
   static $languages = FALSE;
@@ -1251,8 +1251,8 @@ function _uswds_extra_preprocess_menu_items(&$items, $parent_langcode = FALSE) {
         // item and store the code to pass it on to any child items.
         (
           !!$options
-          && array_key_exists('hrsa_settings', $options)
-          && !!($langcode = $options['hrsa_settings']['hrsa_language_set'])
+          && array_key_exists('uswds_extra_settings', $options)
+          && !!($langcode = $options['uswds_extra_settings']['uswds_extra_language_set'])
         )
         || !!($langcode = $parent_langcode)
       ) {
@@ -1347,7 +1347,7 @@ function uswds_extra_update_optional_display($block_id, $pages) {
   // Choose where to populate the "hide" or "show" field on the nodes based
   // on what approach the Pages settings had been using
   // (i.e. "Show for the listed pages" or "Hide for the listed pages").
-  $field_name = 'field_hrsa_optional_block_' . ($optional_display_settings['optional_display_default_hide'] ? 'display' : 'hide');
+  $field_name = 'field_uswds_extra_optional_block_' . ($optional_display_settings['optional_display_default_hide'] ? 'display' : 'hide');
 
   foreach ($pages as $page) {
     // Find all the aliases that match each of the values listed under Pages
@@ -1366,8 +1366,8 @@ function uswds_extra_update_optional_display($block_id, $pages) {
     ) {
       foreach ($nodes as $node) {
         // Add the current block ID to this node's
-        // field_hrsa_optional_block_display or
-        // field_hrsa_optional_block_hide settings.
+        // field_uswds_extra_optional_block_display or
+        // field_uswds_extra_optional_block_hide settings.
         $values = $node->hasField($field_name) ? $node->{$field_name}->getValue() : [];
         if (!in_array(
           $optional_display_settings['optional_display_id'],
@@ -1462,7 +1462,7 @@ function uswds_extra_delete_entity_queue($queue_id)
     return $message;
   } catch (\Exception $e) {
     // Log the error and return a message.
-    \Drupal::logger('hrsa_custom')->error('Failed to delete entity queue @queue_id: @message', [
+    \Drupal::logger('uswds_extra')->error('Failed to delete entity queue @queue_id: @message', [
       '@queue_id' => $queue_id,
       '@message' => $e->getMessage(),
     ]);

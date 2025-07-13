@@ -6,6 +6,6 @@ machine: dev
 description: null
 name: dev
 weight: null
-url: 'https://dev-hrsagov.cloud.hhs.gov'
+url: 'https://dev-DOMAIN.gov'
 fg_color: '#fafafa'
 bg_color: '#055500'

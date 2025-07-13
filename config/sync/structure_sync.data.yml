@@ -57,16 +57,4 @@ blocks:
         -
           target_id: '2523'
           target_revision_id: '30280'
-  -
-    info: 'Funding Opportunity View Header'
-    langcode: en
-    uuid: 6a7dddd1-65f8-42b8-b4d9-fd99671beaef
-    bundle: hrsa_list_header_text
-    revision_id: null
-    rev_id_current: null
-    fields:
-      field_hrsa_row_content:
-        -
-          target_id: '2522'
-          target_revision_id: '40385'
 log: 1

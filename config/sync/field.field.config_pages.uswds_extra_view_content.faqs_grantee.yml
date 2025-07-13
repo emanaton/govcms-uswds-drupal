@@ -1,0 +1,24 @@
+uuid: 82dc936e-1d7d-4031-b0b3-a7a5a13d64b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.uswds_extra_view_content
+    - field.storage.config_pages.faqs_grantee
+    - filter.format.full_html
+  module:
+    - text
+id: config_pages.uswds_extra_view_content.faqs_grantee
+field_name: faqs_grantee
+entity_type: config_pages
+bundle: uswds_extra_view_content
+label: 'Grants COVID-19 Grantee FAQ'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

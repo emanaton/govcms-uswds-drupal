@@ -1,0 +1,24 @@
+uuid: 5343a02e-4d72-4927-b3b3-a372fd950bf0
+langcode: en
+status: true
+dependencies:
+  config:
+    - config_pages.type.uswds_extra_view_content
+    - field.storage.config_pages.faqs_covid_coverage
+    - filter.format.full_html
+  module:
+    - text
+id: config_pages.uswds_extra_view_content.faqs_covid_coverage
+field_name: faqs_covid_coverage
+entity_type: config_pages
+bundle: uswds_extra_view_content
+label: 'COVID-19 Coverage Assistance Fund FAQ'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

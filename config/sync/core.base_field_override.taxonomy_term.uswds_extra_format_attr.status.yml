@@ -1,0 +1,22 @@
+uuid: c3521114-cf89-4b43-a5bb-c228e263452a
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.uswds_extra_format_attr
+id: taxonomy_term.uswds_extra_format_attr.status
+field_name: status
+entity_type: taxonomy_term
+bundle: uswds_extra_format_attr
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

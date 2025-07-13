@@ -265,7 +265,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: '[config_page:hrsa_view_content:blog_view_description]'
+            value: '[config_page:uswds_extra_view_content:blog_view_description]'
             format: full_html
           tokenize: false
       display_extenders: {  }

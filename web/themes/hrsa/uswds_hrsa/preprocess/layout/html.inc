@@ -18,7 +18,7 @@ function uswds_hrsa_preprocess_html(&$variables) {
   // nmmhh-page, which is the class that is ultimately included in the
   // <body> DOM element.
   if (
-    !!($term_obj = uswds_hrsa_has_hrsa_formatting_attributes())
+    !!($term_obj = uswds_hrsa_has_uswds_extra_format_attr())
     && $term_obj->hasField('field_css_body_class')
     && !!($body_class = $term_obj->get('field_css_body_class')->getValue())
     && !!($body_class = $body_class[0]['value'])

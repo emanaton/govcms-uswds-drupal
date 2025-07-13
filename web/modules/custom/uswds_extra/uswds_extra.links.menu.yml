@@ -4,9 +4,9 @@ uswds_extra.taxonomy_usage:
   parent: system.admin_config_search
   route_name: uswds_extra.taxonomy_usage
   weight: 10
-uswds_extra.hrsa_settings:
+uswds_extra.uswds_extra_settings:
   title: Settings
   description: Site settings specific to the project
   parent: system.admin_config_system
-  route_name: uswds_extra.hrsa_settings
+  route_name: uswds_extra.uswds_extra_settings
   weight: 10

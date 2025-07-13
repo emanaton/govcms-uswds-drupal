@@ -5,11 +5,11 @@ uswds_extra.taxonomy_usage:
     _form: 'Drupal\uswds_extra\Form\TaxonomyUsageForm'
   requirements:
     _permission: 'view taxonomy usage report'
-uswds_extra.hrsa_settings:
-  path: '/admin/config/system/hrsa_settings'
+uswds_extra.uswds_extra_settings:
+  path: '/admin/config/system/uswds_extra_settings'
   defaults:
     _title: 'Settings'
-    _form: 'Drupal\uswds_extra\Form\HrsaSettings'
+    _form: 'Drupal\uswds_extra\Form\UswdsExtraSettings'
   requirements:
     _permission: 'administer site configuration'
 entity.uswds_extra.delete_duplicate_alias:

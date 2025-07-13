@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.uswds_grid_columns.field_hrsa_formatting_attributes
+    - field.field.paragraph.uswds_grid_columns.field_uswds_extra_format_attr
     - field.field.paragraph.uswds_grid_columns.field_hrsa_highlight_content
     - field.field.paragraph.uswds_grid_columns.field_hrsa_row_content
     - field.field.paragraph.uswds_grid_columns.field_hrsa_title
@@ -18,12 +18,6 @@ targetEntityType: paragraph
 bundle: uswds_grid_columns
 mode: default
 content:
-  field_hrsa_formatting_attributes:
-    type: options_select
-    weight: 0
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   field_hrsa_highlight_content:
     type: options_select
     weight: 5
@@ -71,6 +65,12 @@ content:
     region: content
     settings:
       display_label: true
+    third_party_settings: {  }
+  field_uswds_extra_format_attr:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
     third_party_settings: {  }
   field_uswds_grid_column:
     type: paragraphs

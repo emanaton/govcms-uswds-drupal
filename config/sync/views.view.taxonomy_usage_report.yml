@@ -305,7 +305,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: '[hrsa-settings:url-live]node/{{ nid }}'
+            text: '[uswds-extra-settings:url-live]node/{{ nid }}'
             make_link: false
             path: ''
             absolute: false
@@ -626,7 +626,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           reference_list:
             reference_list_enabled: false
             reference_list_exposed_title: 'Filter Resources'
@@ -669,7 +669,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           token_eval_field_rewrite:
             token_eval_field_rewrite: true
           reference_list:
@@ -712,7 +712,7 @@ display:
         metatag_display_extender:
           metatags: {  }
           tokenize: false
-        hrsa_display_extender:
+        uswds_extra_display_extender:
           reference_list:
             reference_list_enabled: 0
             reference_list_exposed_title: 'Filter Resources'
