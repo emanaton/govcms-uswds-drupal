@@ -4,7 +4,7 @@ status: true
 dependencies: {  }
 _core:
   default_config_hash: YblBq-H9SDaHKLjmTjsVwAu_hDtycEnYjNEmYwolsLk
-name: 'HRSA Language'
+name: 'Language'
 vid: hrsa_language
 description: 'The languages HRSA supports.'
 weight: 0

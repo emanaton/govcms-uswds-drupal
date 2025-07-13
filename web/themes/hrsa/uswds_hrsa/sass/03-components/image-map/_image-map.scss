@@ -113,7 +113,7 @@
     @include u-text($theme-color-accent-cool-dark);
   }
 
-  .usa-accordion-hrsa {
+  .usa-accordion-{
     @include at-media('tablet') {
       display: none;
     }

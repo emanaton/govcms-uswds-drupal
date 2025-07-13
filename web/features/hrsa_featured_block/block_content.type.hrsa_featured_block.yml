@@ -2,6 +2,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: hrsa_featured_block
-label: 'HRSA Promoted Block'
+label: 'Promoted Block'
 revision: 0
 description: 'Blocks promoted to the home page.'

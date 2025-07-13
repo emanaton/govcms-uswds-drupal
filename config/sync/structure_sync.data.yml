@@ -58,7 +58,7 @@ blocks:
           target_id: '2523'
           target_revision_id: '30280'
   -
-    info: 'HRSA Funding Opportunity View Header'
+    info: 'Funding Opportunity View Header'
     langcode: en
     uuid: 6a7dddd1-65f8-42b8-b4d9-fd99671beaef
     bundle: hrsa_list_header_text

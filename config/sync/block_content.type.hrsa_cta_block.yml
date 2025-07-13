@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: hrsa_cta_block
-label: 'HRSA CTA Block'
+label: 'CTA Block'
 revision: false
 description: 'A block with a title, body, and customizable link.'

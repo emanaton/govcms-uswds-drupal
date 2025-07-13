@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: side-menu---web-style-guide
 label: 'Side menu - Web Style Guide'
-description: 'HRSA Web Style Guide'
+description: 'Web Style Guide'
 locked: false

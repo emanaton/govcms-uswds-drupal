@@ -20,7 +20,7 @@ ckeditor5-stylesheets:
   - css/styles.css
 
 regions:
-  header_top: 'HRSA Co-branding Header'
+  header_top: 'Co-branding Header'
   header: 'Site Branding Header'
   primary_menu: 'Primary Menu'
   secondary_menu: 'Secondary Menu'

@@ -14,7 +14,7 @@ provider: null
 plugin: translated_nodes
 settings:
   id: translated_nodes
-  label: 'HRSA Translated Nodes'
+  label: 'Translated Nodes'
   label_display: '0'
   provider: uswds_hrsa_module
 visibility:

@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: hrsa_list_header_text
-label: 'HRSA List Header Text'
+label: 'List Header Text'
 revision: true
 description: 'Text that goes at the top of List pages such as Libraries, FAQs, Health Center Stories'

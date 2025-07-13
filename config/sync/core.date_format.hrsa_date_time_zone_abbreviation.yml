@@ -5,6 +5,6 @@ dependencies: {  }
 _core:
   default_config_hash: EpnLX4LshLyxrz26AdIL4n69x9E38lBJnewYy5jp80k
 id: hrsa_date_time_zone_abbreviation
-label: 'HRSA Date/Time/Zone Abbreviation'
+label: 'Date/Time/Zone Abbreviation'
 locked: false
 pattern: 'F j, Y g:i a T'

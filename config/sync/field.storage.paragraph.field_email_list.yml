@@ -64,13 +64,13 @@ settings:
       label: 'Nursing Health Workforce Updates'
     -
       value: USHHSHRSA_142
-      label: 'HRSA Virtual Job Fairs'
+      label: 'Virtual Job Fairs'
     -
       value: USHHSHRSA_171
       label: 'Workforce Connections Newsletter'
     -
       value: HRSA-subscribe
-      label: 'HRSA eNews'
+      label: 'eNews'
   allowed_values_function: ''
 module: options
 locked: false

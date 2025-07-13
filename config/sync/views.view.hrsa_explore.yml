@@ -16,7 +16,7 @@ dependencies:
     - text
     - user
 id: hrsa_explore
-label: 'HRSA Content Promoted to Front Page'
+label: 'Content Promoted to Front Page'
 module: views
 description: 'Content Promoted to Front Page'
 tag: HRSA
@@ -1217,7 +1217,7 @@ display:
           plugin_id: entity_queue
           required: false
           limit_queue: homepage_promoted_content
-      display_description: 'HRSA pages Promoted to Front '
+      display_description: 'pages Promoted to Front '
       display_extenders: {  }
       block_description: 'All Pages Promoted to Front'
     cache_metadata:

@@ -8,7 +8,7 @@ dependencies:
     - search_api
     - user
 id: hrsa_blogs
-label: 'HRSA Blogs'
+label: 'Blogs'
 module: views
 description: 'Blog landing page that allows user to filter for blog posts.'
 tag: ''
@@ -21,7 +21,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: 'HRSA Blogs'
+      title: 'Blogs'
       fields:
         aggregated_field:
           id: aggregated_field

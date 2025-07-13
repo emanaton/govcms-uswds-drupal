@@ -165,7 +165,7 @@ settings:
           label: 'Column: Three Fourths'
           element: '<div class="grid-col-9">'
         -
-          label: 'HRSA Horizontal Rule'
+          label: 'Horizontal Rule'
           element: '<div class="hrsa-hr">'
         -
           label: 'Unstyled List Format'
@@ -231,7 +231,7 @@ settings:
           label: 'Hotline Emphasized Text'
           element: '<p class="emphasized-text">'
         -
-          label: 'HRSA Quote Text'
+          label: 'Quote Text'
           element: '<p class="hrsa-quote-text">'
     linkit_extension:
       linkit_enabled: true

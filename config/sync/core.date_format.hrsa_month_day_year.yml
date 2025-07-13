@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: hrsa_month_day_year
-label: 'HRSA Month Day Year'
+label: 'Month Day Year'
 locked: false
 pattern: 'F j, Y'

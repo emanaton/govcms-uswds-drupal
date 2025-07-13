@@ -10,7 +10,7 @@ dependencies:
     - node
     - user
 id: hrsa_blog_author_recent_posts
-label: 'HRSA Blog Author Recent Posts'
+label: 'Blog Author Recent Posts'
 module: views
 description: "A feed of a blog author's most recent posts"
 tag: ''

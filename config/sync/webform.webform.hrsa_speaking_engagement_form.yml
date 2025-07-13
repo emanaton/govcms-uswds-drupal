@@ -9,8 +9,8 @@ uid: 1
 template: false
 archive: false
 id: hrsa_speaking_engagement_form
-title: 'HRSA Speaking Engagement Request Form'
-description: '<p>HRSA Speaking Engagement Request Form</p>'
+title: 'Speaking Engagement Request Form'
+description: '<p>Speaking Engagement Request Form</p>'
 categories: {  }
 elements: |-
   introductory_text:
@@ -280,12 +280,12 @@ elements: |-
         hrsa_speaker_request_start:
           '#type': datetime
           '#date_date_min': today
-          '#title': 'HRSA speaker request start'
+          '#title': 'speaker request start'
           '#required': true
         hrsa_speaker_request_end:
           '#type': datetime
           '#date_date_min': today
-          '#title': 'HRSA speaker request end'
+          '#title': 'speaker request end'
           '#required': true
     speaker_cost:
       '#type': textfield

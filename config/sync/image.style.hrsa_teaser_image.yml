@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 name: hrsa_teaser_image
-label: 'HRSA Teaser Image (161×233)'
+label: 'Teaser Image (161×233)'
 effects:
   4acf9d4d-ae51-4b39-ba94-974109e67a0e:
     uuid: 4acf9d4d-ae51-4b39-ba94-974109e67a0e

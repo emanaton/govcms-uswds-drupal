@@ -1,14 +1,14 @@
 uswds_hrsa_module.taxonomy_usage:
   path: '/admin/config/search/taxonomy_usage'
   defaults:
-    _title: 'HRSA Taxonomy Usage Report'
+    _title: 'Taxonomy Usage Report'
     _form: 'Drupal\uswds_hrsa_module\Form\TaxonomyUsageForm'
   requirements:
     _permission: 'view hrsa taxonomy usage report'
 uswds_hrsa_module.hrsa_settings:
   path: '/admin/config/system/hrsa_settings'
   defaults:
-    _title: 'HRSA Settings'
+    _title: 'Settings'
     _form: 'Drupal\uswds_hrsa_module\Form\HrsaSettings'
   requirements:
     _permission: 'administer site configuration'

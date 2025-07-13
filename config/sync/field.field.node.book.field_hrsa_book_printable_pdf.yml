@@ -36,7 +36,7 @@ id: node.book.field_hrsa_book_printable_pdf
 field_name: field_hrsa_book_printable_pdf
 entity_type: node
 bundle: book
-label: 'HRSA Book Printable PDF'
+label: 'Book Printable PDF'
 description: ''
 required: false
 translatable: true

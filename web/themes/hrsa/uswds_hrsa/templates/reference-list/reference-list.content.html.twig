@@ -36,14 +36,14 @@
 {% if isHrsaFunded %}
   {% set rtags = rtags|merge([{
     cls: [ 'resource-list--tag--secondary' ],
-    lbl: 'HRSA Funded',
+    lbl: 'Funded',
   }]) %}
 {% endif %}
 
 {% if isHrsaAuthored %}
   {% set rtags = rtags|merge([{
     cls: [ 'resource-list--tag--primary' ],
-    lbl: 'HRSA Authored',
+    lbl: 'Authored',
   }]) %}
 {% endif %}
 

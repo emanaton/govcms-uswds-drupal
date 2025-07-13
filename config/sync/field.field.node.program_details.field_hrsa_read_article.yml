@@ -11,7 +11,7 @@ id: node.program_details.field_hrsa_read_article
 field_name: field_hrsa_read_article
 entity_type: node
 bundle: program_details
-label: 'HRSA Read Article'
+label: 'Read Article'
 description: ''
 required: false
 translatable: true

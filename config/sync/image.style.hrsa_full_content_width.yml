@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 name: hrsa_full_content_width
-label: 'HRSA Full Content Width (930×523)'
+label: 'Full Content Width (930×523)'
 effects:
   15f395b1-2be6-447c-a4cf-af3460cdacfb:
     uuid: 15f395b1-2be6-447c-a4cf-af3460cdacfb

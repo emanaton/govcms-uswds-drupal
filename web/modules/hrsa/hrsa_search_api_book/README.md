@@ -28,18 +28,18 @@ This module has been updated to make it possible for content editors to create b
       1. Click Add Field
       1. Refer to the Field Ids to Add Section for the fields to be added
       1. Choose the "List (text)" field type
-      1. Enter "HRSA Menu Options" for the name (machine name must be "field_hrsa_menu_options")
+      1. Enter "Menu Options" for the name (machine name must be "field_hrsa_menu_options")
       1. Click Save
       1. In Value List enter `flatten_top|Set top level menu (the link to the book's front page) on the same level as its immediate children.`
       1. Set Allowed number of values to unlimited
       1. Click Save
       1. Click Save again on the field options page
    1. Click the "Manage Form Display" tab
-      1. Drag the "HRSA Menu Options" field so it's just under the "HRSA Book Printable PDF" in the "Top Level Page Only" tab
-      1. Change the "HRSA Menu Options" widget type to "Check Boxes/Radio Buttons"
+      1. Drag the "Menu Options" field so it's just under the "Book Printable PDF" in the "Top Level Page Only" tab
+      1. Change the "Menu Options" widget type to "Check Boxes/Radio Buttons"
       1. Click Save
    1. Click the "Manage Display" tab
-      1. Drage the "HRSA Menu Options" field into the Disabled area
+      1. Drage the "Menu Options" field into the Disabled area
       1. Click Save
 1. From the Ryan White site, copy the following from  config/sync/ and import them:
    1. views.view.hrsa_book_search.yml

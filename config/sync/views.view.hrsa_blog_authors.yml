@@ -9,7 +9,7 @@ dependencies:
     - node
     - user
 id: hrsa_blog_authors
-label: 'HRSA Blog Authors'
+label: 'Blog Authors'
 module: views
 description: 'A list of authors who write blog posts for HRSA'
 tag: ''
@@ -22,7 +22,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: 'HRSA Blog Authors'
+      title: 'Blog Authors'
       fields:
         title:
           id: title

@@ -10,7 +10,7 @@ dependencies:
     - node
     - user
 id: hrsa_design_system_latest_updates
-label: 'HRSA Design System Latest Updates'
+label: 'Design System Latest Updates'
 module: views
 description: ''
 tag: ''
@@ -23,7 +23,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: 'HRSA Design System Latest Updates'
+      title: 'Design System Latest Updates'
       fields:
         title:
           id: title
@@ -242,7 +242,7 @@ display:
           pager_options: {  }
           display_id: {  }
           use_ajax: {  }
-      block_description: 'HRSA Design System Latest Updates'
+      block_description: 'Design System Latest Updates'
     cache_metadata:
       max-age: -1
       contexts:

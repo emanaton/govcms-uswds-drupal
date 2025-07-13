@@ -477,7 +477,7 @@ Recently Added Asc|</pre>',
             '<code>desc</code> is optional',
             'albeit if you pass nothing in, an empty row will be generated'
           ],
-          'The header, columns, and description are most easily passed in by defining local variables, each of which is populated with a call to the @uswds_hrsa twigs; e.g.',
+          'The header, columns, and description are most easily passed in by defining local variables, each of which is populated with a call to the @uswds_twigs; e.g.',
           [
             'example header: <pre>{% set header %}
   {% include \'@uswds_hrsa/templates/reference-list/reference-list.header.html.twig\' with {

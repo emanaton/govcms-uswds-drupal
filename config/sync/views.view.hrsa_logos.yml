@@ -15,7 +15,7 @@ dependencies:
     - text
     - user
 id: hrsa_logos
-label: 'HRSA Logos'
+label: 'Logos'
 module: views
 description: ''
 tag: ''

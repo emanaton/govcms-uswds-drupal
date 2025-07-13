@@ -6,8 +6,8 @@ dependencies:
     - sitemap
 third_party_settings:
   sitemap:
-    sitemap_display_name: 'HRSA Links'
+    sitemap_display_name: 'Links'
 id: cobranded-header-menu
 label: 'Cobranded Header Menu'
-description: 'HRSA Cobranded Header Menu'
+description: 'Cobranded Header Menu'
 locked: false

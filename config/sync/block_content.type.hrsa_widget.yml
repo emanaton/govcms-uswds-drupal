@@ -5,6 +5,6 @@ dependencies: {  }
 _core:
   default_config_hash: nh7HbkZHaaKBxlwarYfqMiNvO_dP00_8BfkAdUucG0M
 id: hrsa_widget
-label: 'HRSA Widget'
+label: 'Widget'
 revision: false
 description: 'Use for adding widgets like Find a Health Center, Find a Migrant and Seasonal Head Start or Find a Ryan White HIV/AIDS Program Medical Provider.'

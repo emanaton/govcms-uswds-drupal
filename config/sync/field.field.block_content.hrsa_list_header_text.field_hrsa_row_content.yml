@@ -14,7 +14,7 @@ id: block_content.hrsa_list_header_text.field_hrsa_row_content
 field_name: field_hrsa_row_content
 entity_type: block_content
 bundle: hrsa_list_header_text
-label: 'HRSA Row Content'
+label: 'Row Content'
 description: ''
 required: false
 translatable: true

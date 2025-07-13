@@ -3,6 +3,6 @@ langcode: en
 status: true
 dependencies: {  }
 id: hrsa_date_time
-label: 'HRSA Date/Time'
+label: 'Date/Time'
 locked: false
 pattern: 'F j, Y g:i a'

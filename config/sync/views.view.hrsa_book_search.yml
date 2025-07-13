@@ -8,7 +8,7 @@ dependencies:
     - search_api
     - user
 id: hrsa_book_search
-label: 'HRSA Book Search'
+label: 'Book Search'
 module: views
 description: ''
 tag: ''

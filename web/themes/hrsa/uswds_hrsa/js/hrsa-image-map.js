@@ -64,7 +64,7 @@
         //Target specific map id.
         $("div[map_id]", context).each(function (i, el) {
 
-          var accordionButtons = $(el).find(".usa-accordion-hrsa .usa-accordion__button");
+          var accordionButtons = $(el).find(".usa-accordion-.usa-accordion__button");
           var modalButtons = $(el).find("svg.hrsa-graphic #Icons > g.icon");
 
           //Overlay modals for desktop view.

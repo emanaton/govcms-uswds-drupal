@@ -17,14 +17,14 @@
 {% if 1 == node.field_hrsa_sponsored.value %}
   {% set rtags = rtags|merge([{
       cls: [ 'resource-list--tag--secondary' ],
-      lbl: 'HRSA Funded',
+      lbl: 'Funded',
   }]) %}
 {% endif %}
 
 {% if 1 == node.field_hrsa_authored.value %}
   {% set rtags = rtags|merge([{
       cls: [ 'resource-list--tag--primary' ],
-      lbl: 'HRSA Authored',
+      lbl: 'Authored',
   }]) %}
 {% endif %}
 

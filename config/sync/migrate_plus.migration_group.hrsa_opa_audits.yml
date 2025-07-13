@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: hrsa_opa_audits
-label: 'HRSA OPA Audits'
+label: 'OPA Audits'
 description: 'OPA Audit Imports'
 source_type: csv
 module: null

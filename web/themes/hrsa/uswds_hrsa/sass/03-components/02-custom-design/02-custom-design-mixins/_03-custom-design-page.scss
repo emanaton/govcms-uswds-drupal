@@ -460,7 +460,7 @@
 }
 
 @mixin custom-paragraphs($font-color-card: $custom-darkest-gray) {
-  //HRSA paragraphs
+  //paragraphs
   .paragraph--type--featured-content-boxes {
     >.paragraph__title {
       @include custom-h2();
@@ -475,7 +475,7 @@
     }
   }
 
-  //HRSA Grid columns
+  //Grid columns
   .paragraph--type--uswds_grid_columns {
     @include u-margin-top(6);
 

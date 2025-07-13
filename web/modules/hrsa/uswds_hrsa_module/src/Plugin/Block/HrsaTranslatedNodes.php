@@ -15,7 +15,7 @@ use Drupal\Core\Render\Markup;
  *
  * @Block(
  *   id = "translated_nodes",
- *   admin_label = @Translation("HRSA Translated Nodes"),
+ *   admin_label = @Translation("Translated Nodes"),
  *   category = @Translation("HRSA"),
  *   label = @Translation("HRSA Translated Nodes")
  * )
