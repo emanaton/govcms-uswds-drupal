@@ -20,8 +20,8 @@ id: node.basic_page.field_hrsa_promo_image
 field_name: field_hrsa_promo_image
 entity_type: node
 bundle: basic_page
-label: 'HRSA Promo Image'
-description: 'HRSA Optional Content'
+label: 'Promo Image'
+description: 'Optional Content'
 required: false
 translatable: false
 default_value: {  }

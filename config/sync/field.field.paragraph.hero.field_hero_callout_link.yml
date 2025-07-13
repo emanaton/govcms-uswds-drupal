@@ -11,7 +11,7 @@ id: paragraph.hero.field_hero_callout_link
 field_name: field_hero_callout_link
 entity_type: paragraph
 bundle: hero
-label: 'HRSA hero callout link'
+label: 'hero callout link'
 description: ''
 required: false
 translatable: true

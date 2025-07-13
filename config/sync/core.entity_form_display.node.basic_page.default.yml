@@ -71,7 +71,7 @@ third_party_settings:
     group_hrsa_settings:
       children:
         - field_hrsa_formatting_attributes
-      label: 'HRSA Settings'
+      label: Settings
       region: content
       parent_name: ''
       weight: 18

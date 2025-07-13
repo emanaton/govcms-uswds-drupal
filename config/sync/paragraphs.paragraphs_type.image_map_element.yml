@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies: {  }
 id: image_map_element
-label: 'HRSA Image Map Element'
+label: 'Image Map Element'
 icon_uuid: null
 icon_default: null
-description: 'Interactive element added to a HRSA Image Map.'
+description: 'Interactive element added to a Image Map.'
 behavior_plugins: {  }

@@ -32,7 +32,7 @@ field_settings:
         - 'entity:node/title'
         - search_api_bid
   field_hrsa_feature_content_title:
-    label: 'Row Content » Paragraph » HRSA Featured Content Box » Paragraph » HRSA Feature Content Title'
+    label: 'Row Content » Paragraph » Featured Content Box » Paragraph » Feature Content Title'
     datasource_id: 'entity:node'
     property_path: 'field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_feature_content_title'
     type: text
@@ -44,7 +44,7 @@ field_settings:
       module:
         - paragraphs
   field_hrsa_featured_content_text_1:
-    label: 'Row Content » Paragraph » HRSA Featured Content Box » Paragraph » HRSA Featured Content Text'
+    label: 'Row Content » Paragraph » Featured Content Box » Paragraph » Featured Content Text'
     datasource_id: 'entity:node'
     property_path: 'field_hrsa_row_content:entity:field_featured_content_box:entity:field_hrsa_featured_content_text'
     type: text
@@ -67,7 +67,7 @@ field_settings:
       module:
         - paragraphs
   field_hrsa_text_2:
-    label: 'Row Content » Paragraph » HRSA Paragraphs » Paragraph » Text'
+    label: 'Row Content » Paragraph » Paragraphs » Paragraph » Text'
     datasource_id: 'entity:node'
     property_path: 'field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_text'
     type: text
@@ -79,7 +79,7 @@ field_settings:
       module:
         - paragraphs
   field_hrsa_title:
-    label: 'Row Content » Paragraph » HRSA Paragraphs » Paragraph » Title'
+    label: 'Row Content » Paragraph » Paragraphs » Paragraph » Title'
     datasource_id: 'entity:node'
     property_path: 'field_hrsa_row_content:entity:field_hrsa_paragraphs:entity:field_hrsa_title'
     type: text

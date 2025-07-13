@@ -820,7 +820,7 @@ display:
           use_more: {  }
           link_display: {  }
           pager: {  }
-      block_description: 'HRSA News and Announcements'
+      block_description: 'News and Announcements'
     cache_metadata:
       max-age: -1
       contexts:
@@ -1125,7 +1125,7 @@ display:
       link_url: /about/news/press-releases
       header: {  }
       display_extenders: {  }
-      block_description: 'HRSA News and Announcements'
+      block_description: 'News and Announcements'
     cache_metadata:
       max-age: -1
       contexts:

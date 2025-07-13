@@ -19,7 +19,7 @@ elements: |-
     '#next_button_label': Next
     congress_form_help_text_step1:
       '#type': processed_text
-      '#text': '<p><em><strong>We would be happy to connect with you! This form is intended for Members of Congress and their staff to communicate with HRSA regarding constituent casework. If you are not a staffer, please contact the Office of Legislation directly by sending an email to legislation@hrsa.gov for assistance.&nbsp;</strong></em></p>'
+      '#text': '<p><em><strong>We would be happy to connect with you! This form is intended for Members of Congress and their staff to communicate with regarding constituent casework. If you are not a staffer, please contact the Office of Legislation directly by sending an email to legislation@hrsa.gov for assistance.&nbsp;</strong></em></p>'
       '#format': full_html
     congress_email_address:
       '#type': radios
@@ -40,7 +40,7 @@ elements: |-
     congress_form_help_text_step2:
       '#type': processed_text
       '#text': |
-        <p><em><strong>Please enter the information for the point of contact in your office with whom HRSA should correspond regarding this matter.</strong></em></p>
+        <p><em><strong>Please enter the information for the point of contact in your office with whom should correspond regarding this matter.</strong></em></p>
       '#format': full_html
     full_name:
       '#type': textfield
@@ -106,7 +106,7 @@ elements: |-
       '#required': true
     hrsa_area_issue:
       '#type': radios
-      '#title': 'Please select the area of HRSA that your issue pertains to (if known)'
+      '#title': 'Please select the area of that your issue pertains to (if known)'
       '#options':
         'Health Center Program': 'Health Center Program'
         'Health Professional Shortage Areas': 'Health Professional Shortage Areas'
@@ -139,7 +139,7 @@ elements: |-
     '#prev_button_label': Back
     no_congress_email_confirmation_message:
       '#type': processed_text
-      '#text': '<p>We would be happy to connect with you! This form is intended for Members of Congress and their staff to communicate with HRSA regarding constituent casework. If you are not a staffer and want to reach us, please email the Office of Legislation at <a href="mailto:legislation@hrsa.gov">legislation@hrsa.gov</a> for assistance. Please use the link below to complete the form to contact HRSA OL and submit your constituent casework request.</p>'
+      '#text': '<p>We would be happy to connect with you! This form is intended for Members of Congress and their staff to communicate with regarding constituent casework. If you are not a staffer and want to reach us, please email the Office of Legislation at <a href="mailto:legislation@hrsa.gov">legislation@hrsa.gov</a> for assistance. Please use the link below to complete the form to contact OL and submit your constituent casework request.</p>'
       '#format': full_html
   privacy_statement:
     '#type': webform_wizard_page
@@ -156,7 +156,7 @@ elements: |-
       '#required': true
     privacy_processed_text:
       '#type': processed_text
-      '#text': '<p>A privacy release form provided by the congressional office, signed by the constituent must be submitted to HRSA OL in order for us to communicate with your office regarding a constituent case. HRSA OL generally cannot begin to investigate your request until we have received the signed privacy release form. Your office should have a standard form which authorizes an agency to share information with you regarding your constituent’s case.&nbsp; You will receive instructions for submitting to us once you submit your request.</p>'
+      '#text': '<p>A privacy release form provided by the congressional office, signed by the constituent must be submitted to OL in order for us to communicate with your office regarding a constituent case. OL generally cannot begin to investigate your request until we have received the signed privacy release form. Your office should have a standard form which authorizes an agency to share information with you regarding your constituent’s case.&nbsp; You will receive instructions for submitting to us once you submit your request.</p>'
       '#format': full_html
     actions:
       '#type': webform_actions

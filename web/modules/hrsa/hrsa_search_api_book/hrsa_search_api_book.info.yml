@@ -1,4 +1,4 @@
-name: HRSA Search API Book
+name: Search API Book
 type: module
 description: Provides integation with book and search api.
 package: HRSA

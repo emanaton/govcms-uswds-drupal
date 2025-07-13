@@ -2,7 +2,7 @@
 
 /**
  * @file
- * Enables modules and site configuration for a hrsa site installation.
+ * Enables modules and site configuration for a site installation.
  */
 
 use Drupal\contact\Entity\ContactForm;

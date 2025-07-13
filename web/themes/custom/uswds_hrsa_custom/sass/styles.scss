@@ -1,4 +1,4 @@
-// Load HRSA and site override variables for USWDS.
+// Load and site override variables for USWDS.
 @import '../../../hrsa/uswds_hrsa/sass/00-uswds-variables/**/*.scss';
 @import '00-uswds-variables/**/*.scss';
 
@@ -8,7 +8,7 @@
 // Import Breakpoint Sass plugin
 @import '../node_modules/breakpoint-sass/stylesheets/breakpoint';
 
-// Import HRSA styles.
+// Import styles.
 @import '../../../hrsa/uswds_hrsa/sass/01-core/**/*.scss';
 @import '../../../hrsa/uswds_hrsa/sass/02-elements/**/*.scss';
 @import '../../../hrsa/uswds_hrsa/sass/03-components/**/*.scss';

@@ -1,4 +1,4 @@
-// main HRSA footer
+// main footer
 @use "sass:math";
 
 .hrsa-footer {}
@@ -98,7 +98,7 @@
 
 .hrsa-footer__top-callout-link {}
 
-// Footer HRSA logo
+// Footer logo
 .hrsa-footer__logo {
   a {
     @include add-background-svg('hrsa-logo-white', '../../../hrsa/uswds_hrsa/images');

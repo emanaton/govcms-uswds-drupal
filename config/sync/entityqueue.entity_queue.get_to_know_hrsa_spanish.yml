@@ -5,7 +5,7 @@ dependencies:
   module:
     - block_content
 id: get_to_know_hrsa_spanish
-label: 'Get To Know HRSA (Spanish)'
+label: 'Get To Know (Spanish)'
 handler: simple
 handler_configuration: {  }
 entity_settings:

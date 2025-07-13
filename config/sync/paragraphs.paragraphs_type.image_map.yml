@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: image_map
-label: 'HRSA Image Map'
+label: 'Image Map'
 icon_uuid: null
 icon_default: null
 description: 'Augments an image with interactive elements.'

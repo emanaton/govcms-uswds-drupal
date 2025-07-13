@@ -93,7 +93,7 @@
 
   .usa-hero__button,
   .usa-hero__buttons {
-    // custom class for HRSA hero
+    // custom class for hero
     @include u-margin-top(4);
 
     @include at-media('tablet') {

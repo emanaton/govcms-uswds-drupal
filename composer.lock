@@ -11168,7 +11168,7 @@
             "license": [
                 "GPL-2.0+"
             ],
-            "description": "Support module for the USWDS HRSA shared theme.",
+            "description": "Support module for the USWDS shared theme.",
             "support": {
                 "source": "https://github.com/IQ-Solutions/uswds-hrsa-module/tree/hrsa-stage",
                 "issues": "https://github.com/IQ-Solutions/uswds-hrsa-module/issues"

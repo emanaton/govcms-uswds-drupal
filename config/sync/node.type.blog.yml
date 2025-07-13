@@ -16,7 +16,7 @@ third_party_settings:
     when_to_delete: 1
 name: Blog
 type: blog
-description: 'Use to display content that raises awareness of HRSA programs, supplemental information re: funding opportunities, and promotoe new departmental initiatives and priorities.'
+description: 'Use to display content that raises awareness of programs, supplemental information re: funding opportunities, and promotoe new departmental initiatives and priorities.'
 help: null
 new_revision: true
 preview_mode: 1

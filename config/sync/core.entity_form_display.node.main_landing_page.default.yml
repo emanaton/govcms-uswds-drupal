@@ -35,7 +35,7 @@ third_party_settings:
       children:
         - field_hrsa_highlight
         - field_hrsa_announcement
-      label: 'HRSA Optional Announcement'
+      label: 'Optional Announcement'
       region: content
       parent_name: ''
       weight: 1
@@ -49,7 +49,7 @@ third_party_settings:
       children:
         - field_hrsa_row_content
         - field_hrsa_promo_image
-      label: 'HRSA Optional Row Content'
+      label: 'Optional Row Content'
       region: content
       parent_name: ''
       weight: 3
@@ -63,7 +63,7 @@ third_party_settings:
     group_hrsa_settings:
       children:
         - field_hrsa_formatting_attributes
-      label: 'HRSA Settings'
+      label: Settings
       region: content
       parent_name: ''
       weight: 14

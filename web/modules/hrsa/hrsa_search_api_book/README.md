@@ -1,4 +1,4 @@
-# HRSA Search api book
+# Search api book
 
 This module adds two custom search_api processors: BookDepth and BookID. With these processors you can add book to
 search_api.  This module also makes it possible to have one search block exposed view form that will send the user
@@ -22,7 +22,7 @@ This module has been updated to make it possible for content editors to create b
 
 1. NOTE: DO NOT run this module's update hooks until AFTER completing the following steps
    1. This module's update hook import any existing book menus into the Book Menu created in these steps
-1. Add the HRSA Menu Options field to the Book node type
+1. Add the Menu Options field to the Book node type
    1. Create Field
       1. Open Structure -> Content Type -> Book Page -> Manage Fields (i.e. /admin/structure/types/manage/book/fields)
       1. Click Add Field

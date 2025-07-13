@@ -3,6 +3,6 @@ langcode: zxx
 status: true
 dependencies: {  }
 id: sitespecificheader-menu-services
-label: 'Site Specific Header Menu - HRSA Services'
+label: 'Site Specific Header Menu - Services'
 description: 'Links specific to the site located in the header'
 locked: false

@@ -11,7 +11,7 @@ third_party_settings:
     parent: 'main:'
 name: Logo
 type: logo
-description: 'Use to store HRSA logos.'
+description: 'Use to store logos.'
 help: null
 new_revision: true
 preview_mode: 1

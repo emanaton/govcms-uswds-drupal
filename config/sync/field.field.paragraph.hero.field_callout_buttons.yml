@@ -12,7 +12,7 @@ id: paragraph.hero.field_callout_buttons
 field_name: field_callout_buttons
 entity_type: paragraph
 bundle: hero
-label: 'HRSA callout buttons'
+label: 'callout buttons'
 description: 'See implementation on the NMMHH landing page on MCHB.'
 required: false
 translatable: false

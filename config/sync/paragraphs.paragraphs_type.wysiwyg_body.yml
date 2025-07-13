@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: wysiwyg_body
-label: 'HRSA Body'
+label: Body
 icon_uuid: null
 icon_default: null
 description: 'Text field for paragraphs/cards/row content'

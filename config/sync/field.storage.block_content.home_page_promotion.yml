@@ -13,7 +13,7 @@ settings:
   allowed_values:
     -
       value: '0'
-      label: 'HRSA Main Site'
+      label: 'Main Site'
     -
       value: '1'
       label: 'Rural Health'

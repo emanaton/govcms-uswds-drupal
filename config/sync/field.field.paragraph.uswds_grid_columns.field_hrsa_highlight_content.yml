@@ -11,7 +11,7 @@ id: paragraph.uswds_grid_columns.field_hrsa_highlight_content
 field_name: field_hrsa_highlight_content
 entity_type: paragraph
 bundle: uswds_grid_columns
-label: 'HRSA Highlight Content'
+label: 'Highlight Content'
 description: ''
 required: false
 translatable: true

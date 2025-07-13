@@ -2,7 +2,7 @@
 
 /**
  * @file
- * Install, update and uninstall functions for the hrsa installation profile.
+ * Install, update and uninstall functions for the installation profile.
  */
 
 use Drupal\user\Entity\User;

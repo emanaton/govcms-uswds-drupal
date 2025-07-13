@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: horizontal_rule
-label: 'HRSA Horizontal Rule'
+label: 'Horizontal Rule'
 icon_uuid: null
 icon_default: null
 description: 'This is a horizontal rule style to separate a content section.'

@@ -12,7 +12,7 @@ id: node.press_release.field_translated_nodes
 field_name: field_translated_nodes
 entity_type: node
 bundle: press_release
-label: 'HRSA Translated Nodes'
+label: 'Translated Nodes'
 description: ''
 required: false
 translatable: true

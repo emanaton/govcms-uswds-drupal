@@ -12,7 +12,7 @@ id: paragraph.featured_content_boxes.field_featured_content_box
 field_name: field_featured_content_box
 entity_type: paragraph
 bundle: featured_content_boxes
-label: 'HRSA Featured Content Box'
+label: 'Featured Content Box'
 description: ''
 required: false
 translatable: true

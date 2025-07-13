@@ -1,5 +1,5 @@
-name: 'USWDS HRSA Custom'
-description: 'USWDS HRSA Custom theme.'
+name: 'USWDS Custom'
+description: 'USWDS Custom theme.'
 type: theme
 base theme: uswds_hrsa
 core_version_requirement: ^8.9 || ^9 || ^10

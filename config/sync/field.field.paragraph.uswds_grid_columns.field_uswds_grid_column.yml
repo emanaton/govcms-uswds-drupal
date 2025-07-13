@@ -12,7 +12,7 @@ id: paragraph.uswds_grid_columns.field_uswds_grid_column
 field_name: field_uswds_grid_column
 entity_type: paragraph
 bundle: uswds_grid_columns
-label: 'USWDS HRSA Grid Column'
+label: 'USWDS Grid Column'
 description: ''
 required: false
 translatable: true

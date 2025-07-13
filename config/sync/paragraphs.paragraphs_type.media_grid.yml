@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: media_grid
-label: 'HRSA Media Grid'
+label: 'Media Grid'
 icon_uuid: null
 icon_default: null
 description: 'Grid of media blocks'

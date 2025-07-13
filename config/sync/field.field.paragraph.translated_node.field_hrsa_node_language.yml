@@ -23,7 +23,7 @@ field_name: field_hrsa_node_language
 entity_type: paragraph
 bundle: translated_node
 label: Language
-description: 'Edit the HRSA Translated Node Languages taxonomy to add additional values here.'
+description: 'Edit the Translated Node Languages taxonomy to add additional values here.'
 required: true
 translatable: true
 default_value:

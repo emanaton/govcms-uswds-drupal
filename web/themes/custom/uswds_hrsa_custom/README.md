@@ -1,4 +1,4 @@
-# USWDS HRSA Customization subtheme
+# USWDS Customization subtheme
 
 The purpose of this subtheme is for site specific customizations (e.g., templates,
 Sass, images, JS, etc.) to override or add to the

@@ -14,7 +14,7 @@ id: node.press_release.field_hrsa_row_content
 field_name: field_hrsa_row_content
 entity_type: node
 bundle: press_release
-label: 'HRSA Row Content'
+label: 'Row Content'
 description: ''
 required: false
 translatable: true

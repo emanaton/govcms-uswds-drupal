@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 name: uswds_card_small
-label: 'USWDS HRSA Card - small (960×448)'
+label: 'USWDS Card - small (960×448)'
 effects:
   eef16af2-0fd3-4870-acdf-dd032acb12e6:
     uuid: eef16af2-0fd3-4870-acdf-dd032acb12e6

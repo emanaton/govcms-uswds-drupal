@@ -50,7 +50,7 @@ function uswds_hrsa_module_update_8001() {
 }
 
 /**
- * Update all Meta Module description fields with HRSA Meta Description values
+ * Update all Meta Module description fields with Meta Description values
  */
 function uswds_hrsa_module_update_8004($sandbox) {
   $metatag_manager = \Drupal::service('metatag.manager');

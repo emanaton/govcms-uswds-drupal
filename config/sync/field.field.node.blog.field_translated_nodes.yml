@@ -12,7 +12,7 @@ id: node.blog.field_translated_nodes
 field_name: field_translated_nodes
 entity_type: node
 bundle: blog
-label: 'HRSA Translated Nodes'
+label: 'Translated Nodes'
 description: ''
 required: false
 translatable: true

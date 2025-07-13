@@ -12,7 +12,7 @@ id: paragraph.media_grid.field_media_blocks
 field_name: field_media_blocks
 entity_type: paragraph
 bundle: media_grid
-label: 'HRSA Media Blocks'
+label: 'Media Blocks'
 description: ''
 required: false
 translatable: true

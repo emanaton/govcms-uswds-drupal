@@ -314,9 +314,9 @@ function uswds_hrsa_module_help($route_name, RouteMatchInterface $route_match) {
   switch ($route_name) {
     case 'help.page.uswds_hrsa_module':
       $output .= '<h3>' . t('About') . '</h3>';
-      $output .= '<p>' . t('The USWDS HRSA Module module provides support to the USWDS HRSA theme.') . '</p>';
+      $output .= '<p>' . t('The USWDS Module module provides support to the USWDS theme.') . '</p>';
       $output .= '<h3>' . t('Reference List Views') . '</h3>';
-      $output .= '<p>' . t('There are a set of "Reference List Views" that have a similar customized layout and functionality, and special theming and layout considerations have been added to this module and to USWDS HRSA theme.') . '</p>';
+      $output .= '<p>' . t('There are a set of "Reference List Views" that have a similar customized layout and functionality, and special theming and layout considerations have been added to this module and to USWDS theme.') . '</p>';
       $output .= uswds_hrsa_module_render_help_dl(
         'Create Content Type:',
         [
@@ -437,7 +437,7 @@ Recently Added Asc|</pre>',
             [
               'Open Structure -> Block Layout -> Custom Block Library (i.e. /admin/structure/block/block-content)',
               'Click Add Custom Block',
-              'Click to add HRSA List Header Text',
+              'Click to add List Header Text',
               'The "Block description" should match the view name',
               'The body will be added by content editors, but feel free to add some testing text to it now if you wish',
               'Click Save',
@@ -871,8 +871,8 @@ function uswds_hrsa_module_set_config_key($key = FALSE, $value = FALSE) {
 function uswds_hrsa_module_token_info() {
 
   $types['hrsa-settings'] = [
-    'name' => t('HRSA Settings'),
-    'description' => t('Values provided by the HRSA Settings form.'),
+    'name' => t('Settings'),
+    'description' => t('Values provided by the Settings form.'),
   ];
 
   foreach (['dev', 'stg', 'prod', 'aka', 'live', ] as $type) {
@@ -1111,7 +1111,7 @@ function uswds_hrsa_module_single_content_sync_importer($file_pattern, $source_d
 /**
  * Implements hook_form_BASE_FORM_ID_alter().
  *
- * Modify the menu add/edit form to include HRSA specific settings.
+ * Modify the menu add/edit form to include specific settings.
  */
 function uswds_hrsa_module_form_menu_link_content_form_alter(array &$form, FormStateInterface $form_state, $form_id) {
   $form['#entity_builders']['uswds_hrsa_module'] = 'uswds_hrsa_module_menu_link_content_form_entity_builder';
@@ -1127,7 +1127,7 @@ function uswds_hrsa_module_form_menu_link_content_form_alter(array &$form, FormS
 
   $form['options']['hrsa_settings'] = [
     '#type' => 'details',
-    '#title' => t('HRSA Settings'),
+    '#title' => t('Settings'),
     '#weight' => -3,
     '#tree' => TRUE,
   ];

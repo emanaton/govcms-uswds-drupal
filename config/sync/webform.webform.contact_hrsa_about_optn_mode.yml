@@ -11,8 +11,8 @@ uid: 1
 template: false
 archive: false
 id: contact_hrsa_about_optn_mode
-title: 'Contact HRSA about the OPTN Modernization Initiative'
-description: 'The form for Contact HRSA about the OPTN Modernization Initiative.'
+title: 'Contact about the OPTN Modernization Initiative'
+description: 'The form for Contact about the OPTN Modernization Initiative.'
 categories: {  }
 elements: |-
   name:

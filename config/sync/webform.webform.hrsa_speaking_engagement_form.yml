@@ -15,7 +15,7 @@ categories: {  }
 elements: |-
   introductory_text:
     '#type': webform_markup
-    '#markup': '<p>The public is invited to request the HRSA Administrator or a liaison to speak at an upcoming event. Please complete the form below in its entirety so that HRSA understands the context of this request.</p><p>Please do not use this form for interviews or media-related inquiries. Media-related inquiries need to be submitted via <a href="https://www.hhs.gov/request-for-comment-form/index.html?Agency=HRSA">this form</a>.</p><p><strong>A minimum of one month’s advanced notice is required for a request to be considered.</strong> All communication from HRSA, for both approvals and denials, will be directed to the point of contact listed in the form.</p><p><em>Please note: Submitting a Speaking Engagement Request Form does not guarantee that a HRSA representative will attend the upcoming event.</em></p><p>For questions related to this speaking engagement form, please reach out to: <a href="mailto:HRSASpeakingRequests@hrsa.gov">HRSASpeakingRequests@hrsa.gov</a>.</p><p>Required fields are marked with an asterisk (<abbr class="usa-hint usa-hint--required" title="required">*</abbr>).</p><p>Please enter ''N/A'' in any field where the information is not applicable.</p><p>&nbsp;</p>'
+    '#markup': '<p>The public is invited to request the Administrator or a liaison to speak at an upcoming event. Please complete the form below in its entirety so that understands the context of this request.</p><p>Please do not use this form for interviews or media-related inquiries. Media-related inquiries need to be submitted via <a href="https://www.hhs.gov/request-for-comment-form/index.html?Agency=HRSA">this form</a>.</p><p><strong>A minimum of one month’s advanced notice is required for a request to be considered.</strong> All communication from HRSA, for both approvals and denials, will be directed to the point of contact listed in the form.</p><p><em>Please note: Submitting a Speaking Engagement Request Form does not guarantee that a representative will attend the upcoming event.</em></p><p>For questions related to this speaking engagement form, please reach out to: <a href="mailto:HRSASpeakingRequests@hrsa.gov">HRSASpeakingRequests@hrsa.gov</a>.</p><p>Required fields are marked with an asterisk (<abbr class="usa-hint usa-hint--required" title="required">*</abbr>).</p><p>Please enter ''N/A'' in any field where the information is not applicable.</p><p>&nbsp;</p>'
   contact_information_text:
     '#type': webform_markup
     '#markup': '<h2>Contact Information</h2>'
@@ -24,7 +24,7 @@ elements: |-
     '#align_items': center
     name_of_organization_s_requesting_hrsa_administrator:
       '#type': textfield
-      '#title': 'Name of organization(s) requesting HRSA administrator'
+      '#title': 'Name of organization(s) requesting administrator'
       '#required': true
       '#required_error': 'Please enter Organization'
     title:
@@ -274,7 +274,7 @@ elements: |-
     '#type': webform_flexbox
     speaker_dates_layout:
       '#type': fieldset
-      '#title': '<p class="usa-label">For what date(s) and time(s) are you requesting a HRSA speaker?</p>'
+      '#title': '<p class="usa-label">For what date(s) and time(s) are you requesting a speaker?</p>'
       speaker_layout_date_times:
         '#type': webform_flexbox
         hrsa_speaker_request_start:
@@ -297,7 +297,7 @@ elements: |-
     '#align_items': center
     surrogate_speaker:
       '#type': select
-      '#title': 'If the HRSA administrator cannot participate in the event, is your organization interested in an alternate HRSA speaker? If you’d like a specific alternate HRSA speaker, please list in the next question.'
+      '#title': 'If the administrator cannot participate in the event, is your organization interested in an alternate speaker? If you’d like a specific alternate speaker, please list in the next question.'
       '#options':
         'yes': 'Yes'
         'no': 'No'
@@ -305,7 +305,7 @@ elements: |-
       '#required_error': 'Please enter if interested'
     specific_hrsa_staff:
       '#type': textarea
-      '#title': 'Please list any specific HRSA staff you’d be interested in as an alternative speaker'
+      '#title': 'Please list any specific staff you’d be interested in as an alternative speaker'
       '#required': true
       '#maxlength': 1000
   speaker_layout_3:
@@ -313,7 +313,7 @@ elements: |-
     '#align_items': center
     have_you_extended_this_speaking_request_to_any_other_hrsa_staff:
       '#type': textarea
-      '#title': 'Have you extended this speaking request to any other HRSA staff and/or HHS staff? If not, comment "N/A" in the box.'
+      '#title': 'Have you extended this speaking request to any other staff and/or HHS staff? If not, comment "N/A" in the box.'
       '#maxlength': 1000
       '#required': true
       '#required_error': 'Please enter if speaking request has been extended'
@@ -328,7 +328,7 @@ elements: |-
     '#align_items': top
     topics:
       '#type': textarea
-      '#title': 'What topics would you like HRSA to speak on?'
+      '#title': 'What topics would you like to speak on?'
       '#maxlength': 1000
       '#required': true
       '#required_error': 'Please enter topics'
@@ -339,7 +339,7 @@ elements: |-
           - draft-agenda-container
       draft_agenda:
         '#type': select
-        '#title': 'Is a draft agenda currently available?  If yes, please email the draft agenda to the HRSA Speaker Request inbox at <a href="mailto:HRSASpeakingRequests@hrsa.gov">HRSASpeakingRequests@hrsa.gov</a>.'
+        '#title': 'Is a draft agenda currently available?  If yes, please email the draft agenda to the Speaker Request inbox at <a href="mailto:HRSASpeakingRequests@hrsa.gov">HRSASpeakingRequests@hrsa.gov</a>.'
         '#options':
           'yes': 'Yes'
           'no': 'No'
@@ -356,10 +356,10 @@ elements: |-
       '#required_error': 'Please enter if others expected to attend'
     have_you_had_other_hrsa_presenters_at_this_event_in_the_past_if:
       '#type': textarea
-      '#title': 'Have you had other HRSA presenters at this event in the past? If yes, who participated?'
+      '#title': 'Have you had other presenters at this event in the past? If yes, who participated?'
       '#maxlength': 1000
       '#required': true
-      '#required_error': 'Please enter if other hrsa presenters were at this event in the past'
+      '#required_error': 'Please enter if other presenters were at this event in the past'
   speaker_layout_6:
     '#type': webform_flexbox
     '#align_items': center
@@ -369,7 +369,7 @@ elements: |-
       '#maxlength': 5000
   public_burden_text:
     '#type': webform_markup
-    '#markup': '<p class="usa-label">Form Approved&nbsp;<br>OMB No. 0906-0104&nbsp;<br>Exp. 11/30/2027&nbsp;<br>Public Burden Statement: The purpose of this form is for members of the public to request the Administrator or their liaison at a speaking engagement. An agency may not conduct or sponsor, and a person is not required to respond to, a collection of information unless it displays a currently valid OMB control number. The OMB control number for this information collection is 0906-0104 and it is valid until 11/30/2027. This information collection is voluntary. Data will be private to the extent permitted by the law. Public reporting burden for this collection of information is estimated to average 30 minutes per response, including the time for reviewing instructions, searching existing data sources, and completing and reviewing the collection of information. Send comments regarding this burden estimate or any other aspect of this collection of information, including suggestions for reducing this burden, to HRSA Information Collection Clearance Officer, 5600 Fishers Lane, Room 14NWH04, Rockville, Maryland, 20857 or&nbsp;<a href="mailto:paperwork@hrsa.gov"><u>paperwork@hrsa.gov</u></a>. Please see&nbsp;<a href="https://www.hrsa.gov/about/508-resources">https://www.hrsa.gov/about/508-resources</a>&nbsp;for the HRSA digital accessibility statement.</p>'
+    '#markup': '<p class="usa-label">Form Approved&nbsp;<br>OMB No. 0906-0104&nbsp;<br>Exp. 11/30/2027&nbsp;<br>Public Burden Statement: The purpose of this form is for members of the public to request the Administrator or their liaison at a speaking engagement. An agency may not conduct or sponsor, and a person is not required to respond to, a collection of information unless it displays a currently valid OMB control number. The OMB control number for this information collection is 0906-0104 and it is valid until 11/30/2027. This information collection is voluntary. Data will be private to the extent permitted by the law. Public reporting burden for this collection of information is estimated to average 30 minutes per response, including the time for reviewing instructions, searching existing data sources, and completing and reviewing the collection of information. Send comments regarding this burden estimate or any other aspect of this collection of information, including suggestions for reducing this burden, to Information Collection Clearance Officer, 5600 Fishers Lane, Room 14NWH04, Rockville, Maryland, 20857 or&nbsp;<a href="mailto:paperwork@hrsa.gov"><u>paperwork@hrsa.gov</u></a>. Please see&nbsp;<a href="https://www.hrsa.gov/about/508-resources">https://www.hrsa.gov/about/508-resources</a>&nbsp;for the digital accessibility statement.</p>'
   submission_json:
     '#type': webform_attachment_twig
     '#title': 'Submission json'
@@ -485,7 +485,7 @@ settings:
   confirmation_type: page
   confirmation_url: ''
   confirmation_title: ''
-  confirmation_message: '<p>Thank you for your interest in having HRSA leadership attend and provide remarks at your event. You should hear back from us within about 5 business days.</p>'
+  confirmation_message: '<p>Thank you for your interest in having leadership attend and provide remarks at your event. You should hear back from us within about 5 business days.</p>'
   confirmation_attributes: {  }
   confirmation_back: true
   confirmation_back_label: ''
@@ -586,7 +586,7 @@ handlers:
       sender_mail: ''
       sender_name: ''
       subject: _default
-      body: '<p>Your submission has been received. Thank you for your interest in having HRSA leadership attend and provide remarks at your event. You should hear back from us within about 5 business days.</p>'
+      body: '<p>Your submission has been received. Thank you for your interest in having leadership attend and provide remarks at your event. You should hear back from us within about 5 business days.</p>'
       excluded_elements: {  }
       ignore_access: false
       exclude_empty: true

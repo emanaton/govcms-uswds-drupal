@@ -23,7 +23,7 @@ id: node.basic_page.field_hrsa_row_content
 field_name: field_hrsa_row_content
 entity_type: node
 bundle: basic_page
-label: 'HRSA Row Content'
+label: 'Row Content'
 description: ''
 required: false
 translatable: true

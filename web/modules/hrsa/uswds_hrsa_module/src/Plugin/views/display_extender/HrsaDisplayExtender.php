@@ -13,14 +13,14 @@ use Drupal\Core\StringTranslation\StringTranslationTrait;
 use Drupal\Core\StringTranslation\TranslatableMarkup;
 
 /**
- * HRSA display extender plugin.
+ * display extender plugin.
  *
  * @ingroup views_display_extender_plugins
  *
  * @ViewsDisplayExtender(
  *   id = "hrsa_display_extender",
- *   title = @Translation("HRSA display extender"),
- *   help = @Translation("HRSA settings for this view."),
+ *   title = @Translation("display extender"),
+ *   help = @Translation("settings for this view."),
  *   no_ui = FALSE
  * )
  */
@@ -178,7 +178,7 @@ class HrsaDisplayExtender extends DisplayExtenderPluginBase {
             '<div>'
             . '<p>'
             . $this->t(
-              'This combines any filters set as a checkbox into single fieldset formatted to HRSA standards with an optional label on the container.',
+              'This combines any filters set as a checkbox into single fieldset formatted to standards with an optional label on the container.',
             )
             . '</p>'
             . '</div>',
@@ -205,7 +205,7 @@ class HrsaDisplayExtender extends DisplayExtenderPluginBase {
         $form['hrsa_formatting_attributes'] = [
           '#type' => 'entity_autocomplete',
           '#target_type' => 'taxonomy_term',
-          '#title' => $this->t('HRSA Formatting Attributes'),
+          '#title' => $this->t('Formatting Attributes'),
           '#description' => $this->t('Add class to the page.'),
           '#default_value' => (
             empty($this->options['hrsa_settings']['hrsa_formatting_attributes'])
@@ -399,7 +399,7 @@ class HrsaDisplayExtender extends DisplayExtenderPluginBase {
    */
   public function optionsSummary(&$categories, &$options) {
     $categories['hrsa'] = [
-      'title' => $this->t('HRSA Settings'),
+      'title' => $this->t('Settings'),
       'column' => 'second',
     ];
     $optional_summary_hide_blocks = implode(', ', array_filter($this->options['optional_display']['optional_block_hide']));
@@ -450,7 +450,7 @@ class HrsaDisplayExtender extends DisplayExtenderPluginBase {
     ];
     $options['hrsa_settings'] = [
       'category' => 'hrsa',
-      'title' => $this->t('HRSA Settings'),
+      'title' => $this->t('Settings'),
       'value' =>
         !empty($this->options['hrsa_settings']['hrsa_formatting_attributes'])
           ? $this->t(\Drupal\taxonomy\Entity\Term::load($this->options['hrsa_settings']['hrsa_formatting_attributes'][0]['target_id'])->get('name')->value)

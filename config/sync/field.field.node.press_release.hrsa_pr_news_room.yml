@@ -11,7 +11,7 @@ id: node.press_release.hrsa_pr_news_room
 field_name: hrsa_pr_news_room
 entity_type: node
 bundle: press_release
-label: 'HRSA NEWS ROOM'
+label: 'NEWS ROOM'
 description: ''
 required: false
 translatable: true

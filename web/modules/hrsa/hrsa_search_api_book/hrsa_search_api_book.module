@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file HRSA Search API book module.
+ * @file Search API book module.
  */
 
 use Drupal\Core\Form\FormStateInterface;

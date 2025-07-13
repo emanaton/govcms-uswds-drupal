@@ -20,7 +20,7 @@ id: paragraph.uswds_grid_columns.field_hrsa_formatting_attributes
 field_name: field_hrsa_formatting_attributes
 entity_type: paragraph
 bundle: uswds_grid_columns
-label: 'HRSA Formatting Attributes'
+label: 'Formatting Attributes'
 description: ''
 required: false
 translatable: true

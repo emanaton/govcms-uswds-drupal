@@ -4,7 +4,7 @@ uswds_hrsa_module.taxonomy_usage:
     _title: 'Taxonomy Usage Report'
     _form: 'Drupal\uswds_hrsa_module\Form\TaxonomyUsageForm'
   requirements:
-    _permission: 'view hrsa taxonomy usage report'
+    _permission: 'view taxonomy usage report'
 uswds_hrsa_module.hrsa_settings:
   path: '/admin/config/system/hrsa_settings'
   defaults:

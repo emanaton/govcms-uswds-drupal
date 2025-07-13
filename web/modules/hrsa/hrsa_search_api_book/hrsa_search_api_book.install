@@ -2,14 +2,14 @@
 
 /**
  * @file
- * HRSA Search API Book module's updates.
+ * Search API Book module's updates.
  */
 
 use Drupal\node\Entity\Node;
 
 
 /**
- * Convert existing HRSA books to new style of book.
+ * Convert existing books to new style of book.
  */
 function hrsa_search_api_book_update_8001() {
   $book_manager = \Drupal::service('book.manager');

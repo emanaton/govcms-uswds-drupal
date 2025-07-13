@@ -8,7 +8,7 @@ function uswds_hrsa_preprocess_page(&$variables) {
   // Set the path to the USWDS distribution.
   $variables['uswds_path'] = base_path() . 'themes/hrsa/uswds_hrsa/lib/uswds';
 
-  // Provide the HRSA footer settings
+  // Provide the footer settings
   $variables['hrsa_footer_sign_up'] = theme_get_setting('hrsa_footer_sign_up');
   $variables['hrsa_footer_sign_up_text'] = theme_get_setting('hrsa_footer_sign_up_text');
   $variables['hrsa_footer_sign_up_button_text'] = theme_get_setting('hrsa_footer_sign_up_button_text');

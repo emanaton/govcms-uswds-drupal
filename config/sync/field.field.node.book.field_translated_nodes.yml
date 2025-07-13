@@ -12,7 +12,7 @@ id: node.book.field_translated_nodes
 field_name: field_translated_nodes
 entity_type: node
 bundle: book
-label: 'HRSA Translated Nodes'
+label: 'Translated Nodes'
 description: ''
 required: false
 translatable: true

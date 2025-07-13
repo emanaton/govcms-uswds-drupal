@@ -20,7 +20,7 @@ id: node.main_landing_page.field_hrsa_formatting_attributes
 field_name: field_hrsa_formatting_attributes
 entity_type: node
 bundle: main_landing_page
-label: 'HRSA Formatting Attributes'
+label: 'Formatting Attributes'
 description: 'Allows editors to flexibly add classes to a page layout.'
 required: false
 translatable: true

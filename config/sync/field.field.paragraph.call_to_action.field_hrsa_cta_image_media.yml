@@ -12,7 +12,7 @@ id: paragraph.call_to_action.field_hrsa_cta_image_media
 field_name: field_hrsa_cta_image_media
 entity_type: paragraph
 bundle: call_to_action
-label: 'HRSA CTA Image Media'
+label: 'CTA Image Media'
 description: 'Select an image from a previously created Image Media.'
 required: true
 translatable: false

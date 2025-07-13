@@ -2,7 +2,7 @@
 
 /**
  * @file
- * Custom theme setting form elements for the HRSA theme.
+ * Custom theme setting form elements for the theme.
  */
 
 use Drupal\Core\Form\FormStateInterface;

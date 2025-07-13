@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: main
 label: 'Main Navigation - HRSA'
-description: 'Main Navigation for HRSA Site'
+description: 'Main Navigation for Site'
 locked: true

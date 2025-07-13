@@ -9,7 +9,7 @@ id: paragraph.hero.field_hrsa_callout_text
 field_name: field_hrsa_callout_text
 entity_type: paragraph
 bundle: hero
-label: 'HRSA callout text'
+label: 'callout text'
 description: ''
 required: false
 translatable: true

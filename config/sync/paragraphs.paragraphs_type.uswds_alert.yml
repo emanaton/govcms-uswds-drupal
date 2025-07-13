@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: uswds_alert
-label: 'HRSA USWDS Alert'
+label: 'USWDS Alert'
 icon_uuid: null
 icon_default: null
 description: 'Implement a USWDS Alert box.'

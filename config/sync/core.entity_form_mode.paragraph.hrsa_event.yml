@@ -5,7 +5,7 @@ dependencies:
   module:
     - paragraphs
 id: paragraph.hrsa_event
-label: 'event'
+label: event
 description: ''
 targetEntityType: paragraph
 cache: true

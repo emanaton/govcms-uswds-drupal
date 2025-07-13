@@ -4,6 +4,6 @@ status: true
 dependencies: {  }
 name: 'Event Topics'
 vid: hrsa_event_topics
-description: 'The topics used to categorize the HRSA Events.'
+description: 'The topics used to categorize the Events.'
 weight: 0
 new_revision: false

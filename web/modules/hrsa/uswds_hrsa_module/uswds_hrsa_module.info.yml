@@ -1,5 +1,5 @@
-name: USWDS HRSA Module
-description: Support module for the USWDS HRSA shared theme.
+name: USWDS Module
+description: Support module for the USWDS shared theme.
 type: module
 package: HRSA
 version: '2.75'

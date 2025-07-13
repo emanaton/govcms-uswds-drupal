@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: call_to_action
-label: 'HRSA Call to Action'
+label: 'Call to Action'
 icon_uuid: null
 icon_default: null
 description: 'Full page width Call to action optionally used on the home page or main landing pages.  Includes text and image.   As seen on the home page of Blood Stem Cell.'

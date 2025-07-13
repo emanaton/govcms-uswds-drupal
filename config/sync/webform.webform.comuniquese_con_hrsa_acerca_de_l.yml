@@ -11,8 +11,8 @@ uid: 1
 template: false
 archive: false
 id: comuniquese_con_hrsa_acerca_de_l
-title: 'Comuníquese con la HRSA acerca de la iniciativa de modernización de la OPTN'
-description: 'Spanish form for Contact HRSA about the OPTN Modernization Initiative.'
+title: 'Comuníquese con la acerca de la iniciativa de modernización de la OPTN'
+description: 'Spanish form for Contact about the OPTN Modernization Initiative.'
 categories:
   - Widget
 elements: |-

@@ -70,7 +70,7 @@ settings:
       label: 'Workforce Connections Newsletter'
     -
       value: HRSA-subscribe
-      label: 'eNews'
+      label: eNews
   allowed_values_function: ''
 module: options
 locked: false

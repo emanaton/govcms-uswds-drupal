@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: organization_chart
-label: 'HRSA Organization Chart'
+label: 'Organization Chart'
 icon_uuid: null
 icon_default: null
 description: 'Output an organization chart.'

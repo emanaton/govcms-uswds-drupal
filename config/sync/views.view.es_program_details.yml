@@ -505,7 +505,7 @@ display:
       display_extenders:
         metatag_display_extender:
           metatags:
-            description: 'Encuentre recursos de HRSA en español para aumentar la conciencia sobre los programas e iniciativas financiados por HRSA.'
+            description: 'Encuentre recursos de en español para aumentar la conciencia sobre los programas e iniciativas financiados por HRSA.'
           tokenize: false
         hrsa_display_extender:
           token_eval_field_rewrite:

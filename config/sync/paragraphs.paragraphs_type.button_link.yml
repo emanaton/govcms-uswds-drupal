@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: button_link
-label: 'HRSA Link'
+label: Link
 icon_uuid: null
 icon_default: null
 description: 'A link or button.'

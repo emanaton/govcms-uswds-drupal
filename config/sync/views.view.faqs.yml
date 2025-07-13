@@ -855,7 +855,7 @@ display:
     position: 4
     display_options:
       enabled: true
-      title: 'FAQs for The HRSA COVID-19 Coverage Assistance Fund'
+      title: 'FAQs for The COVID-19 Coverage Assistance Fund'
       filters:
         status:
           id: status
@@ -1226,7 +1226,7 @@ display:
         metatag_display_extender:
           metatags:
             title: 'Grants SF-425 Federal Financial Report (FFR) Integration into the Payment Management System (PMS) FAQs | HRSA'
-            description: 'Find answers to general questions, payment management systems, and HRSA electronic Handbooks (EHBs) here.'
+            description: 'Find answers to general questions, payment management systems, and electronic Handbooks (EHBs) here.'
           tokenize: false
         hrsa_display_extender:
           token_eval_field_rewrite:

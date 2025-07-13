@@ -17,7 +17,7 @@ use Drupal\Core\Render\Markup;
  *   id = "translated_nodes",
  *   admin_label = @Translation("Translated Nodes"),
  *   category = @Translation("HRSA"),
- *   label = @Translation("HRSA Translated Nodes")
+ *   label = @Translation("Translated Nodes")
  * )
  */
 class HrsaTranslatedNodes extends BlockBase {
@@ -38,7 +38,7 @@ class HrsaTranslatedNodes extends BlockBase {
     ];
 
     if (
-      // Check if the entity for the current page has the HRSA Translated Nodes
+      // Check if the entity for the current page has the Translated Nodes
       // field, and that the field is populated.
       !!$node
       && $node->hasField('field_translated_nodes')

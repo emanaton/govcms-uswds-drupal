@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: callout_key_info
-label: 'HRSA Callout Key Info'
+label: 'Callout Key Info'
 icon_uuid: null
 icon_default: null
 description: 'Display an icon background image on the left side of the text.'

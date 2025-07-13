@@ -11,7 +11,7 @@ id: paragraph.callout_buttons.field_hrsa_button
 field_name: field_hrsa_button
 entity_type: paragraph
 bundle: callout_buttons
-label: 'HRSA button'
+label: button
 description: ''
 required: false
 translatable: true

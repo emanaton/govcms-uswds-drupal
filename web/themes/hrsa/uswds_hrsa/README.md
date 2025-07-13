@@ -1,4 +1,4 @@
-# HRSA USWDS Subtheme
+# USWDS Subtheme
 
 This theme is to be used as a subtheme of the
 [USWDS Drupal theme](https://drupal.org/project/uswds).
@@ -50,7 +50,7 @@ The common bits of functionality in the Book notes have been moved up the uswds_
 n/a
 
 ### 1.2.11
-The HRSA USWDS Alert paragraph type has been updated to include various bits of functionality, and the site needs to be updated to acoomodate this.
+The USWDS Alert paragraph type has been updated to include various bits of functionality, and the site needs to be updated to acoomodate this.
 1. Create the `uswds_alert` paragraph type (see implementation on WWW).
 1. Add the `Supplemental Content` field to the `faqs_categories` taxonomy (or create the taxonomy if it doesn't exist; follow the implementation on WWW).
 1. Reconfigure the `faqs` view, if present (if not, then create it based on implementation on WWW, along with the associated entity queue).

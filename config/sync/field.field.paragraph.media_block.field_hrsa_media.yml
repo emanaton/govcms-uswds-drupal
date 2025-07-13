@@ -21,7 +21,7 @@ id: paragraph.media_block.field_hrsa_media
 field_name: field_hrsa_media
 entity_type: paragraph
 bundle: media_block
-label: 'HRSA Media'
+label: Media
 description: 'Choose a previously created piece of media (image or video)'
 required: false
 translatable: true

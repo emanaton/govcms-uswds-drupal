@@ -100,7 +100,7 @@ function uswds_hrsa_form_views_exposed_form_alter(&$form, \Drupal\Core\Form\Form
     $combine_checkboxes['#type'] = 'fieldset';
     $combine_checkboxes['#attributes']['class'][] = 'fieldgroup';
 
-    // set the fieldset's title to the value set in the HRSA Settings for this
+    // set the fieldset's title to the value set in the Settings for this
     $combine_checkboxes['#title'] = $view_options_combine['combine_checkbox_filter_label'];
 
     $form['combine_checkboxes'] = $combine_checkboxes;
@@ -135,7 +135,7 @@ function uswds_hrsa_form_views_exposed_form_alter(&$form, \Drupal\Core\Form\Form
 /**
  * Implements hook_preprocess_views_view().
  *
- * Adjust view per HRSA Display Extender settings.
+ * Adjust view per Display Extender settings.
  *
  * @param $variables
  *

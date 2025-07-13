@@ -5,7 +5,7 @@ dependencies: {  }
 _core:
   default_config_hash: Wt9UgLVxdSc_MnquB8jrB3X8uYyz8Dyy_SFwVqXPvto
 id: widget_block
-label: 'HRSA Widget Block'
+label: 'Widget Block'
 icon_uuid: null
 icon_default: null
 description: 'Use when you want to add a widget to a page.'

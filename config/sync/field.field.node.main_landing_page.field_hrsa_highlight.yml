@@ -11,7 +11,7 @@ id: node.main_landing_page.field_hrsa_highlight
 field_name: field_hrsa_highlight
 entity_type: node
 bundle: main_landing_page
-label: 'HRSA Highlight'
+label: Highlight
 description: 'Select to highlight content.'
 required: false
 translatable: true

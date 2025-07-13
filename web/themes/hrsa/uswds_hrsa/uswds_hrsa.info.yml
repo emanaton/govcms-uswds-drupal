@@ -1,5 +1,5 @@
 name: 'USWDS HRSA'
-description: 'USWDS HRSA theme.'
+description: 'USWDS theme.'
 type: theme
 base theme: uswds
 core_version_requirement: ^8.9 || ^9 || ^10

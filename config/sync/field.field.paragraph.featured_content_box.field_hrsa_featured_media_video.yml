@@ -20,7 +20,7 @@ id: paragraph.featured_content_box.field_hrsa_featured_media_video
 field_name: field_hrsa_featured_media_video
 entity_type: paragraph
 bundle: featured_content_box
-label: 'HRSA Featured Media Video'
+label: 'Featured Media Video'
 description: ''
 required: false
 translatable: true

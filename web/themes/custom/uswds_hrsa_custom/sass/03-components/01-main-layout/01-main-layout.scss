@@ -8,7 +8,7 @@
     }
   }
 
-  //HRSA grid columns paragraph
+  //grid columns paragraph
   .paragraph--type--uswds_grid_columns {
     .usa-card {
       & > .grid-columns__title,
@@ -45,7 +45,7 @@
   //No sidebar layout
   .main-content--no-sidebars > .grid-container {
     .paragraph--type--uswds_grid_columns {
-      //Remove the widescreen size from the paragraphs inside HRSA grid columns paragraph
+      //Remove the widescreen size from the paragraphs inside grid columns paragraph
       .paragraph--type--reference-view {
         &.paragraph--type--reference-view--press-releases,
         &.reference-view--hrsa-promoted-blocks--blocks_uswds_card,
@@ -73,7 +73,7 @@
         }
       }
 
-      //Adjust margins of the HRSA row content that has a BG color and inside HRSA grid columns paragraph
+      //Adjust margins of the row content that has a BG color and inside grid columns paragraph
       .paragraph--type--featured-content-boxes {
         &.has-bg-color {
           @include u-margin-x(2);
@@ -105,7 +105,7 @@
           }
         }
 
-        //Remove padding left and right inside the nested HRSA grid columns paragraphs
+        //Remove padding left and right inside the nested grid columns paragraphs
         .paragraph--type--reference-view {
           &.paragraph--type--reference-view--press-releases,
           &.reference-view--hrsa-promoted-blocks--blocks_uswds_card,
@@ -120,7 +120,7 @@
       }
     }
 
-    //Remove the widescreen size from the HRSA views reference paragraph that contains USWDS cards
+    //Remove the widescreen size from the views reference paragraph that contains USWDS cards
     .paragraph--type--reference-view.paragraph--type--reference-view--hrsa-promoted-blocks {
       &:has(.view--display-uswds_card_three_cols) {
         @include u-position("relative");
@@ -142,7 +142,7 @@
     }
 
     [class*="field__item"] {
-      //Adjust the spacing of the HRSA row content inside HRSA grid columns paragraph immediately preceded by field__item class.
+      //Adjust the spacing of the row content inside grid columns paragraph immediately preceded by field__item class.
       & > .paragraph--type--uswds_grid_columns {
         .paragraph--type--featured-content-boxes {
           @include u-margin-x(0);
@@ -221,7 +221,7 @@
     }
   }
 
-  // Add a margin top to the featured content boxes paragraph if it is immediately preceded by HRSA body.
+  // Add a margin top to the featured content boxes paragraph if it is immediately preceded by body.
   .paragraph--type--wysiwyg-body {
     + .paragraph--type--featured-content-boxes.has-bg-color {
       @include u-margin-top(4);

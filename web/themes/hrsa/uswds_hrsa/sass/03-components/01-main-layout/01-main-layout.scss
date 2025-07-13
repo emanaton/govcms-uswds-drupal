@@ -1,7 +1,7 @@
 //Custom styles for the screen max width 1400px
 .hrsa-width-1400 {
 
-  //Override HRSA cobranded header layout
+  //Override cobranded header layout
   .hrsa-cobranded-header__layout {
     @include grid-container;
   }
@@ -27,7 +27,7 @@
     }
   }
 
-  //Override HRSA MCHB hot line
+  //Override MCHB hot line
   .block--mchb-crisis-line {
     @include at-media('tablet-lg') {
       @include screen-max-width($max-width-1400);
@@ -71,7 +71,7 @@
       }
     }
 
-    // //Override hrsa reference view paragraph
+    // //Override reference view paragraph
     // .paragraph--type--reference-view {
     //   @include hrsa-main-content-wide-bleed($max-width-1400);
     // }
@@ -81,7 +81,7 @@
       @include hrsa-main-content-wide-bleed($max-width-1400);
     }
 
-    //Override hrsa media grid paragraph
+    //Override media grid paragraph
     .paragraph--type--media-grid {
       @include hrsa-main-content-wide-bleed($max-width-1400);
     }

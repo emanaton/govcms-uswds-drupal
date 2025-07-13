@@ -20,7 +20,7 @@ id: node.main_landing_page.field_hrsa_promo_image
 field_name: field_hrsa_promo_image
 entity_type: node
 bundle: main_landing_page
-label: 'HRSA Promo Image'
+label: 'Promo Image'
 description: ''
 required: false
 translatable: false

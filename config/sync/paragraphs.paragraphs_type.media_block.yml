@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: media_block
-label: 'HRSA Media Block'
+label: 'Media Block'
 icon_uuid: null
 icon_default: null
 description: 'Either a graphic, image, or video.'

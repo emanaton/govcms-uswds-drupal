@@ -36,7 +36,7 @@ id: paragraph.hero.field_hero_background_image
 field_name: field_hero_background_image
 entity_type: paragraph
 bundle: hero
-label: 'HRSA hero background image'
+label: 'hero background image'
 description: 'If an image is provided, it will be used as the background image for this hero.'
 required: false
 translatable: true

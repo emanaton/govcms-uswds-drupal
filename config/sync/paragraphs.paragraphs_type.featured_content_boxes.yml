@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: featured_content_boxes
-label: 'HRSA Featured Content Boxes'
+label: 'Featured Content Boxes'
 icon_uuid: null
 icon_default: null
 description: 'Grid of Featured Content Boxes with the option to highlight with a simple blue or yellow background color.'

@@ -4,5 +4,5 @@ status: true
 dependencies: {  }
 id: hrsa-design-system
 label: 'Main Navigation - Design System'
-description: 'Main navigation for the HRSA Design System'
+description: 'Main navigation for the Design System'
 locked: false

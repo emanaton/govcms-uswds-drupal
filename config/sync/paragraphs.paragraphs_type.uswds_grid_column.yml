@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies: {  }
 id: uswds_grid_column
-label: 'USWDS HRSA Grid Column'
+label: 'USWDS Grid Column'
 icon_uuid: null
 icon_default: null
-description: 'Provides HRSA Row Content and Desktop/tablet widths.'
+description: 'Provides Row Content and Desktop/tablet widths.'
 behavior_plugins: {  }

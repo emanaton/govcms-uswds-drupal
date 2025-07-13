@@ -14,7 +14,7 @@ id: paragraph.hero.field_hrsa_callout_content
 field_name: field_hrsa_callout_content
 entity_type: paragraph
 bundle: hero
-label: 'HRSA callout content'
+label: 'callout content'
 description: 'Formatting this as "Plain Text" will cause the field to be highlighted in the traditional way; selecting anything else will leave the formatting completely to the content of the field.'
 required: false
 translatable: true

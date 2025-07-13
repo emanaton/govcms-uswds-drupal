@@ -11,7 +11,7 @@ id: paragraph.button_link.field_button_link
 field_name: field_button_link
 entity_type: paragraph
 bundle: button_link
-label: 'HRSA Link'
+label: Link
 description: ''
 required: false
 translatable: true

@@ -11,7 +11,7 @@ id: paragraph.featured_content_boxes.field_hrsa_boxes_layout_3
 field_name: field_hrsa_boxes_layout_3
 entity_type: paragraph
 bundle: featured_content_boxes
-label: 'HRSA Boxes Layout'
+label: 'Boxes Layout'
 description: 'Select how the boxes should be sized in the available space.'
 required: false
 translatable: true

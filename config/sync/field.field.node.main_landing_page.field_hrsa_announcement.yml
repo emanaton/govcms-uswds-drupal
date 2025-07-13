@@ -11,7 +11,7 @@ id: node.main_landing_page.field_hrsa_announcement
 field_name: field_hrsa_announcement
 entity_type: node
 bundle: main_landing_page
-label: 'HRSA Announcement'
+label: Announcement
 description: ''
 required: false
 translatable: true

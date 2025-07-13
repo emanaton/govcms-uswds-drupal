@@ -71,7 +71,7 @@ class FormattingAttribute extends ConditionPluginBase implements ContainerFactor
 
     if (empty($this->formatterValues)) {
       $form['no_formatting_attributes'] = [
-        '#markup' => '<p>No formatting options have yet been added to the "HRSA Formatting Attributes" taxonomy.</p>'
+        '#markup' => '<p>No formatting options have yet been added to the "Formatting Attributes" taxonomy.</p>'
       ];
     }
     else {

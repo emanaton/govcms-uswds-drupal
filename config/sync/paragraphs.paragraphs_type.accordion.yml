@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: accordion
-label: 'HRSA Accordion'
+label: Accordion
 icon_uuid: null
 icon_default: null
 description: 'Group of Accordion Items'

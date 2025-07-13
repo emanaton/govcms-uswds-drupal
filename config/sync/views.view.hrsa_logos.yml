@@ -15,7 +15,7 @@ dependencies:
     - text
     - user
 id: hrsa_logos
-label: 'Logos'
+label: Logos
 module: views
 description: ''
 tag: ''
@@ -206,7 +206,7 @@ display:
               combine:
                 plugin_id: default
                 advanced:
-                  placeholder_text: 'Search HRSA logos by keywords, e.g., rural.'
+                  placeholder_text: 'Search logos by keywords, e.g., rural.'
                   collapsible: false
                   is_secondary: false
                 options_show_only_used: false
@@ -348,7 +348,7 @@ display:
           admin_label: ''
           plugin_id: result
           empty: false
-          content: '<b>@start</b> - <b>@end</b> of <b>@total</b> HRSA logos'
+          content: '<b>@start</b> - <b>@end</b> of <b>@total</b> logos'
         entity_block_content:
           id: entity_block_content
           table: views
@@ -400,7 +400,7 @@ display:
             combine_checkbox_filter_label: ''
           reference_list:
             reference_list_enabled: 1
-            reference_list_exposed_title: 'Search HRSA logos'
+            reference_list_exposed_title: 'Search logos'
             reference_list_suppress_headers:
               result: 0
             reference_list_show_more: none
