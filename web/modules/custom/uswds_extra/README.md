@@ -3,7 +3,7 @@
 This module provides support for the shared USWDS theme.
 
 # Display Extender
-The views module is being extended to include settings specific to HRSA
+The views module is being extended to include settings specific to USWDS Extra
 functionality via the Views Display Extender plugin, which provides the means to
 add additional configuration options to views. As we have more specialty views
 formatting needs across the sites, we can expand the implementation of this
