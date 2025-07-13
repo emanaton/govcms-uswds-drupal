@@ -5,4 +5,4 @@
 - cd into web/
 - run _backstop reference_ to capture screenshots from production site
 - run _backstop test_ to capture screenshots from local site
-- in your browser open, https://hrsa-bhw.lndo.site/backstop_data/html_report/ to see a report
+- in your browser open, https://TLD.local/backstop_data/html_report/ to see a report

@@ -7,8 +7,6 @@ Files in this theme (or the USWDS) should not be modified directly. Any
 customizations for a specific site should be done in an addtional child theme.
 Compilation of Sass should also be done in that child theme.
 
-A starter child theme can be found here: https://github.com/forumone/hrsa-uswds-custom
-
 **NOTE: If you upgrade this base theme, you MUST recompile the CSS in any child themes
 so they pull in the new changes.**
 
@@ -27,7 +25,7 @@ When upgrading a site to a newer tag/version of this repo, check your current ve
 
 ### 1.2.9
 
-The common bits of functionality in the Book notes have been moved up the uswds_hrsa shared module. Please make the following adjustments to accommodate that.
+The common bits of functionality in the Book notes have been moved up the shared module. Please make the following adjustments to accommodate that.
 1. If present, locate and remove:
     1.  the `uswds_hrsa_custom_preprocess_node__book` hook
     1. `web/themes/custom/uswds_hrsa_custom/sass/01-core/mixins/_exposed-filters.scss`
