@@ -13,7 +13,7 @@ entity_settings:
   handler: 'default:block_content'
   handler_settings:
     target_bundles:
-      hrsa_featured_block: hrsa_featured_block
+      featured_block: featured_block
     sort:
       field: _none
       direction: ASC

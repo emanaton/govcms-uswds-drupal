@@ -8,7 +8,7 @@ dependencies:
     - filter.format.restricted_text
     - media.type.archive
     - media.type.audio
-    - media.type.hrsa_documents
+    - media.type.documents
     - media.type.hrsa_remote_videos
     - media.type.uswds_extend_images
     - node.type.basic_page
@@ -23,9 +23,7 @@ dependencies:
     - taxonomy.vocabulary.bureau_divisions
     - taxonomy.vocabulary.es_bureau_divisions
     - taxonomy.vocabulary.faqs_categories
-    - taxonomy.vocabulary.hrsa_categories
-    - taxonomy.vocabulary.hrsa_event_topics
-    - taxonomy.vocabulary.hrsa_event_type
+    - taxonomy.vocabulary.categories
     - taxonomy.vocabulary.hrsa_file_path_segments
     - taxonomy.vocabulary.organization_charts
     - taxonomy.vocabulary.program
@@ -143,17 +141,17 @@ permissions:
   - 'clone paragraph entity'
   - 'create archive media'
   - 'create audio media'
+  - 'create basic_block block content'
   - 'create basic_page content'
   - 'create blog content'
   - 'create blog_author content'
   - 'create book content'
   - 'create content translations'
+  - 'create documents media'
   - 'create faq content'
+  - 'create featured_block block content'
   - 'create home_page content'
-  - 'create hrsa_basic_block block content'
   - 'create hrsa_cta_block block content'
-  - 'create hrsa_documents media'
-  - 'create hrsa_featured_block block content'
   - 'create hrsa_remote_videos media'
   - 'create list_header_text block content'
   - 'create logo content'
@@ -162,9 +160,9 @@ permissions:
   - 'create new books'
   - 'create press_release content'
   - 'create terms in bureau_divisions'
+  - 'create terms in categories'
   - 'create terms in es_bureau_divisions'
   - 'create terms in faqs_categories'
-  - 'create terms in hrsa_categories'
   - 'create terms in hrsa_event_topics'
   - 'create terms in hrsa_event_type'
   - 'create terms in hrsa_file_path_segments'
@@ -178,14 +176,14 @@ permissions:
   - 'delete all sitewide alert revisions'
   - 'delete any archive media'
   - 'delete any audio media'
+  - 'delete any basic_block block content'
   - 'delete any basic_page content'
   - 'delete any blog content'
   - 'delete any blog_author content'
   - 'delete any book content'
+  - 'delete any documents media'
   - 'delete any faq content'
-  - 'delete any hrsa_basic_block block content'
-  - 'delete any hrsa_documents media'
-  - 'delete any hrsa_featured_block block content'
+  - 'delete any featured_block block content'
   - 'delete any hrsa_remote_videos media'
   - 'delete any list_header_text block content'
   - 'delete any logo content'
@@ -209,9 +207,9 @@ permissions:
   - 'delete own blog content'
   - 'delete own blog_author content'
   - 'delete own book content'
+  - 'delete own documents media'
   - 'delete own faq content'
   - 'delete own files'
-  - 'delete own hrsa_documents media'
   - 'delete own hrsa_remote_videos media'
   - 'delete own logo content'
   - 'delete own main_landing_page content'
@@ -235,9 +233,9 @@ permissions:
   - 'edit any blog content'
   - 'edit any blog_author content'
   - 'edit any book content'
+  - 'edit any documents media'
   - 'edit any faq content'
   - 'edit any home_page content'
-  - 'edit any hrsa_documents media'
   - 'edit any hrsa_remote_videos media'
   - 'edit any logo content'
   - 'edit any main_landing_page content'
@@ -250,9 +248,9 @@ permissions:
   - 'edit own blog content'
   - 'edit own blog_author content'
   - 'edit own book content'
+  - 'edit own documents media'
   - 'edit own faq content'
   - 'edit own home_page content'
-  - 'edit own hrsa_documents media'
   - 'edit own hrsa_remote_videos media'
   - 'edit own logo content'
   - 'edit own main_landing_page content'
@@ -260,9 +258,9 @@ permissions:
   - 'edit own uswds_extend_images media'
   - 'edit sitewide alert entities'
   - 'edit terms in bureau_divisions'
+  - 'edit terms in categories'
   - 'edit terms in es_bureau_divisions'
   - 'edit terms in faqs_categories'
-  - 'edit terms in hrsa_categories'
   - 'edit terms in hrsa_event_topics'
   - 'edit terms in hrsa_event_type'
   - 'edit terms in hrsa_file_path_segments'
@@ -306,8 +304,8 @@ permissions:
   - 'take_ownership_on_clone node entity'
   - 'translate any entity'
   - 'translate editable entities'
-  - 'update any hrsa_basic_block block content'
-  - 'update any hrsa_featured_block block content'
+  - 'update any basic_block block content'
+  - 'update any featured_block block content'
   - 'update any hrsa_structural_block block content'
   - 'update any list_header_text block content'
   - 'update any media'

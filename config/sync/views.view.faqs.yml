@@ -7,7 +7,7 @@ dependencies:
     - entityqueue.entity_queue.faqs_template
     - field.storage.node.body
     - field.storage.node.field_faq_question
-    - field.storage.node.field_hrsa_categories
+    - field.storage.node.field_categories
     - field.storage.taxonomy_term.field_supplemental_content
     - node.type.faq
   module:
@@ -37,7 +37,7 @@ display:
           id: field_supplemental_content
           table: taxonomy_term__field_supplemental_content
           field: field_supplemental_content
-          relationship: field_hrsa_categories
+          relationship: field_categories
           group_type: group
           admin_label: ''
           plugin_id: field
@@ -96,10 +96,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_categories:
-          id: field_hrsa_categories
-          table: node__field_hrsa_categories
-          field: field_hrsa_categories
+        field_categories:
+          id: field_categories
+          table: node__field_categories
+          field: field_categories
           relationship: none
           group_type: group
           admin_label: ''
@@ -108,7 +108,7 @@ display:
           exclude: true
           alter:
             alter_text: true
-            text: '<h2>{{ field_hrsa_categories }}</h2>{{ field_supplemental_content }}'
+            text: '<h2>{{ field_categories }}</h2>{{ field_supplemental_content }}'
             make_link: false
             path: ''
             absolute: false
@@ -415,7 +415,7 @@ display:
         options:
           grouping:
             -
-              field: field_hrsa_categories
+              field: field_categories
               rendered: true
               rendered_strip: false
           row_class: ''
@@ -446,13 +446,13 @@ display:
           plugin_id: entity_queue
           required: true
           limit_queue: faqs_template
-        field_hrsa_categories:
-          id: field_hrsa_categories
-          table: node__field_hrsa_categories
-          field: field_hrsa_categories
+        field_categories:
+          id: field_categories
+          table: node__field_categories
+          field: field_categories
           relationship: none
           group_type: group
-          admin_label: 'field_hrsa_categories: Taxonomy term'
+          admin_label: 'field_categories: Taxonomy term'
           plugin_id: standard
           required: false
       use_ajax: false
@@ -479,7 +479,7 @@ display:
         - 'config:entityqueue.entity_queue.faqs_template'
         - 'config:field.storage.node.body'
         - 'config:field.storage.node.field_faq_question'
-        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_categories'
         - 'config:field.storage.taxonomy_term.field_supplemental_content'
         - entity_field_info
         - views_data
@@ -522,7 +522,7 @@ display:
         - 'config:entityqueue.entity_queue.faqs_template'
         - 'config:field.storage.node.body'
         - 'config:field.storage.node.field_faq_question'
-        - 'config:field.storage.node.field_hrsa_categories'
+        - 'config:field.storage.node.field_categories'
         - 'config:field.storage.taxonomy_term.field_supplemental_content'
         - entity_field_info
         - views_data

@@ -1,0 +1,20 @@
+uuid: fa0fb5bf-541b-4555-9111-b5b3f48d79f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.uswds_language
+  module:
+    - metatag
+id: taxonomy_term.uswds_language.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: uswds_language
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

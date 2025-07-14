@@ -1,0 +1,21 @@
+uuid: cc74669c-568c-4b5c-8f8b-a45614932457
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_508_compliant
+    - media.type.documents
+  module:
+    - options
+id: media.documents.field_hrsa_508_compliant
+field_name: field_hrsa_508_compliant
+entity_type: media
+bundle: documents
+label: '508 Compliant'
+description: "Is this file 508 Compliant?  If you don't know, leave unselected."
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

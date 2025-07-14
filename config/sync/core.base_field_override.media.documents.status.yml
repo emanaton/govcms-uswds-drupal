@@ -1,0 +1,22 @@
+uuid: ebc58d90-267d-4e2f-9a7c-d6a5c6815977
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.documents
+id: media.documents.status
+field_name: status
+entity_type: media
+bundle: documents
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

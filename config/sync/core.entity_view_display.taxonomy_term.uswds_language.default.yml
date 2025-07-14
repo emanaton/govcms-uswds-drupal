@@ -1,0 +1,71 @@
+uuid: 600d2872-691a-4560-9e18-cbbc3af6d7ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.uswds_language.field_langcode
+    - field.field.taxonomy_term.uswds_language.field_translated_title
+    - taxonomy.vocabulary.uswds_language
+  module:
+    - fences
+    - text
+_core:
+  default_config_hash: 61Mj3uFTn4Oun8wWXnfoT88s2PUMkBJMTJjHm32MAIU
+id: taxonomy_term.uswds_language.default
+targetEntityType: taxonomy_term
+bundle: uswds_language
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+  field_langcode:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
+    region: content
+  field_translated_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 2
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

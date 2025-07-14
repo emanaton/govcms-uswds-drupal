@@ -1,9 +1,0 @@
-uuid: f10e8284-f2b4-478c-b265-a2b17c2c7c20
-langcode: en
-status: true
-dependencies: {  }
-name: 'Event Topics'
-vid: hrsa_event_topics
-description: 'The topics used to categorize the Events.'
-weight: 0
-new_revision: false

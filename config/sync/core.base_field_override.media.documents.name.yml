@@ -1,0 +1,20 @@
+uuid: 7757c42b-af15-4950-8e13-9d526cb74ec2
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.documents
+id: media.documents.name
+field_name: name
+entity_type: media
+bundle: documents
+label: Name
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: ''
+default_value_callback: ''
+settings: {  }
+field_type: string

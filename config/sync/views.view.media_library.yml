@@ -484,8 +484,8 @@ display:
         - user
         - user.permissions
       tags:
-        - 'config:core.entity_view_display.media.hrsa_documents.default'
-        - 'config:core.entity_view_display.media.hrsa_documents.media_library'
+        - 'config:core.entity_view_display.media.documents.default'
+        - 'config:core.entity_view_display.media.documents.media_library'
         - 'config:core.entity_view_display.media.uswds_extend_images.default'
         - 'config:core.entity_view_display.media.uswds_extend_images.media_library'
         - 'config:core.entity_view_display.media.hrsa_remote_videos.default'
@@ -787,8 +787,8 @@ display:
         - user
         - user.permissions
       tags:
-        - 'config:core.entity_view_display.media.hrsa_documents.default'
-        - 'config:core.entity_view_display.media.hrsa_documents.media_library'
+        - 'config:core.entity_view_display.media.documents.default'
+        - 'config:core.entity_view_display.media.documents.media_library'
         - 'config:core.entity_view_display.media.uswds_extend_images.default'
         - 'config:core.entity_view_display.media.uswds_extend_images.media_library'
         - 'config:core.entity_view_display.media.hrsa_remote_videos.default'
@@ -1112,8 +1112,8 @@ display:
         - 'url.query_args:sort_by'
         - user.permissions
       tags:
-        - 'config:core.entity_view_display.media.hrsa_documents.default'
-        - 'config:core.entity_view_display.media.hrsa_documents.media_library'
+        - 'config:core.entity_view_display.media.documents.default'
+        - 'config:core.entity_view_display.media.documents.media_library'
         - 'config:core.entity_view_display.media.uswds_extend_images.default'
         - 'config:core.entity_view_display.media.uswds_extend_images.media_library'
         - 'config:core.entity_view_display.media.hrsa_remote_videos.default'

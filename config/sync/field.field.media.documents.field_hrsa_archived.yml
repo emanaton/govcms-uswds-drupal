@@ -1,0 +1,23 @@
+uuid: 24325ed7-3950-41d0-84a2-0cc19fb9216d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_hrsa_archived
+    - media.type.documents
+id: media.documents.field_hrsa_archived
+field_name: field_hrsa_archived
+entity_type: media
+bundle: documents
+label: Archived
+description: 'Archival status - check to display with archived file lists and remove for, active file lists.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Archived
+  off_label: Active
+field_type: boolean

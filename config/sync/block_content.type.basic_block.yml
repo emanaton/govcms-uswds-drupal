@@ -1,0 +1,8 @@
+uuid: 63188235-a3d0-433f-95fe-bcb3e82d5b2e
+langcode: en
+status: true
+dependencies: {  }
+id: basic_block
+label: 'Basic Block'
+revision: false
+description: 'A basic block containing content that may be created, edited, and deleted by selected roles.'

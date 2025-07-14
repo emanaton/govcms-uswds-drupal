@@ -1,0 +1,18 @@
+uuid: dd95f3cc-b4ad-4089-a077-19f3f78f2f00
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.uswds_language
+id: taxonomy_term.uswds_language.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: uswds_language
+label: Changed
+description: 'The time that the term was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

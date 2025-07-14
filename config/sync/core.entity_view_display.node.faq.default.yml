@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.node.faq.body
-    - field.field.node.faq.field_hrsa_categories
+    - field.field.node.faq.field_categories
     - field.field.node.faq.field_date_last_reviewed
     - field.field.node.faq.field_faq_question
     - node.type.faq
@@ -39,6 +39,23 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
+  field_categories:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 4
+    region: content
   field_date_last_reviewed:
     type: datetime_default
     label: inline
@@ -72,23 +89,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 2
-    region: content
-  field_hrsa_categories:
-    type: entity_reference_label
-    label: hidden
-    settings:
-      link: false
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: none
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 4
     region: content
   links:
     settings: {  }

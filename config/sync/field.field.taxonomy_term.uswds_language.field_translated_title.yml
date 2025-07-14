@@ -1,0 +1,21 @@
+uuid: 3e38340e-e97d-4100-a59f-a3251d62a8ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_translated_title
+    - taxonomy.vocabulary.uswds_language
+_core:
+  default_config_hash: Hln0Ii_ushJeQ7pyJzO_RClA87Rcj9Pcgo5iHIROSK0
+id: taxonomy_term.uswds_language.field_translated_title
+field_name: field_translated_title
+entity_type: taxonomy_term
+bundle: uswds_language
+label: 'Translated Title'
+description: 'The translated title, e.g. <em>Spanish</em> would be <em>Español</em>. '
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

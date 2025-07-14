@@ -1,0 +1,18 @@
+uuid: f1a57369-526d-4c61-bf2e-bcffd67fb3df
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.uswds_language
+id: taxonomy_term.uswds_language.name
+field_name: name
+entity_type: taxonomy_term
+bundle: uswds_language
+label: Name
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

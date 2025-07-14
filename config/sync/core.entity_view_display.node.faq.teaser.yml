@@ -5,7 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.faq.body
-    - field.field.node.faq.field_hrsa_categories
+    - field.field.node.faq.field_categories
     - field.field.node.faq.field_date_last_reviewed
     - field.field.node.faq.field_faq_question
     - node.type.faq
@@ -34,23 +34,7 @@ content:
         fences_label_classes: ''
     weight: 2
     region: content
-  field_faq_question:
-    type: basic_string
-    label: hidden
-    settings: {  }
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 1
-    region: content
-  field_hrsa_categories:
+  field_categories:
     type: entity_reference_label
     label: hidden
     settings:
@@ -66,6 +50,22 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 0
+    region: content
+  field_faq_question:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 1
     region: content
 hidden:
   addtoany: true

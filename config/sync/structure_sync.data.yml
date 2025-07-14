@@ -4,7 +4,7 @@ blocks:
     info: 'MCHB Crisis Line'
     langcode: en
     uuid: 9a198835-1f53-41c6-bba0-df91d61551b6
-    bundle: hrsa_basic_block
+    bundle: basic_block
     revision_id: null
     rev_id_current: null
     fields:

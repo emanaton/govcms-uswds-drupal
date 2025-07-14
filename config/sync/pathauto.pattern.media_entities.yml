@@ -18,7 +18,7 @@ selection_criteria:
       media: media
     bundles:
       audio: audio
-      hrsa_documents: hrsa_documents
+      documents: documents
       uswds_extend_images: uswds_extend_images
       hrsa_remote_videos: hrsa_remote_videos
 selection_logic: and

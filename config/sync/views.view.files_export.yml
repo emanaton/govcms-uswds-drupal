@@ -10,7 +10,7 @@ dependencies:
     - field.storage.media.field_hrsa_report_year
     - field.storage.media.field_uswds_extend_summary
     - media.type.audio
-    - media.type.hrsa_documents
+    - media.type.documents
     - media.type.uswds_extend_images
     - user.role.administrator
     - user.role.content_editor
@@ -1167,7 +1167,7 @@ display:
           operator: in
           value:
             audio: audio
-            hrsa_documents: hrsa_documents
+            documents: documents
           group: 1
           exposed: false
           expose:
@@ -2446,7 +2446,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_documents: hrsa_documents
+            documents: documents
           group: 1
           exposed: false
           expose:
@@ -4513,7 +4513,7 @@ display:
           plugin_id: bundle
           operator: in
           value:
-            hrsa_documents: hrsa_documents
+            documents: documents
           group: 1
           exposed: false
           expose:

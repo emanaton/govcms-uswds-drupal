@@ -1,0 +1,52 @@
+uuid: afcada53-7953-4b4c-aa47-6002dababac0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_media_file
+    - media.type.documents
+  module:
+    - content_translation
+    - file
+    - filefield_paths
+third_party_settings:
+  filefield_paths:
+    enabled: true
+    file_path:
+      value: 'hrsa/[media:field_hrsa_file_directory:entity:parents]/[media:field_hrsa_file_directory:entity:name]'
+      options:
+        slashes: false
+        pathauto: false
+        transliterate: false
+    file_name:
+      value: '[file:ffp-name-only-original].[file:ffp-extension-original]'
+      options:
+        slashes: false
+        pathauto: true
+        transliterate: true
+    redirect: false
+    retroactive_update: false
+    active_updating: true
+  content_translation:
+    translation_sync:
+      target_id: target_id
+      display: display
+      description: description
+id: media.documents.field_media_file
+field_name: field_media_file
+entity_type: media
+bundle: documents
+label: File
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'txt doc docx pdf ppt pptx xls xlsx'
+  max_filesize: ''
+  description_field: true
+field_type: file
