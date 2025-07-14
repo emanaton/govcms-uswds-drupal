@@ -1,8 +1,0 @@
-uuid: 5798ae95-522a-401c-bac8-cd71b5dd4cfc
-langcode: zxx
-status: true
-dependencies: {  }
-id: oral-health
-label: 'Side menu - Oral Health'
-description: 'Oral Health'
-locked: false

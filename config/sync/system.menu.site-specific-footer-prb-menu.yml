@@ -1,8 +1,0 @@
-uuid: 1ad2e90b-53c5-4de6-9d5e-17b4ae450161
-langcode: zxx
-status: true
-dependencies: {  }
-id: site-specific-footer-prb-menu
-label: 'Site Specific Footer Menu - Provider Relief (PRB)'
-description: 'Site Specific Footer Menu - Provider Relief (PRB)'
-locked: false

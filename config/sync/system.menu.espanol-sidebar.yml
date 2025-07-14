@@ -1,8 +1,0 @@
-uuid: 2607ef25-8878-415a-ba91-8aae0eaf1f7d
-langcode: zxx
-status: true
-dependencies: {  }
-id: espanol-sidebar
-label: 'Espanol Sidebar'
-description: ''
-locked: false

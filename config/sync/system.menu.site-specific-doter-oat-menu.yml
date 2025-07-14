@@ -1,8 +1,0 @@
-uuid: 496cb366-49ea-495a-a7bb-f1c81a2292cd
-langcode: zxx
-status: true
-dependencies: {  }
-id: site-specific-doter-oat-menu
-label: 'Site Specific Footer Menu - Office for the Advancement of Telehealth'
-description: ''
-locked: false

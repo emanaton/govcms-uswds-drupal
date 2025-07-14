@@ -1,8 +1,0 @@
-uuid: 69ddd8ae-b057-4ee8-82ae-16fef91d3941
-langcode: zxx
-status: true
-dependencies: {  }
-id: hrsa-hansens-disease
-label: 'Side Menu - Hansen’s Disease'
-description: 'Side Menu: Hansen’s Disease'
-locked: false

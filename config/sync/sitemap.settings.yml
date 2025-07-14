@@ -4,6 +4,8 @@ message:
   value: ''
   format: full_html
 plugins:
+  frontpage:
+    enabled: false
   'menu:main':
     enabled: true
     weight: 0
@@ -12,16 +14,6 @@ plugins:
       show_disabled: true
     id: 'menu:main'
     provider: sitemap
-  'menu:hrsa-vaccine-compensation':
-    enabled: true
-    weight: 0
-    settings:
-      title: 'Side Menu - Vaccine Compensation'
-      show_disabled: false
-    id: 'menu:hrsa-vaccine-compensation'
-    provider: sitemap
-  frontpage:
-    enabled: false
 include_css: false
 show_front: false
 show_titles: true

@@ -1,8 +1,0 @@
-uuid: fe361f88-f9ad-4715-83b4-bea2c1159211
-langcode: zxx
-status: true
-dependencies: {  }
-id: hrsa-design-system
-label: 'Main Navigation - Design System'
-description: 'Main navigation for the Design System'
-locked: false

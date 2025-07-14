@@ -1,8 +1,0 @@
-uuid: 99c8792a-a0db-4d6c-8e2a-a34244a94f20
-langcode: en
-status: true
-dependencies: {  }
-id: main-navigation--optn
-label: 'Main Navigation - OPTN'
-description: 'Main navigation menu for OPTN only'
-locked: false
