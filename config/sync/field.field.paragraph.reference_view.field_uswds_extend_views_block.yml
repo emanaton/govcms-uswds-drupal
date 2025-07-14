@@ -34,7 +34,6 @@ settings:
     design_system_latest_updates: design_system_latest_updates
     explore: explore
     explore_blocks: explore_blocks
-    hrsa_funding_opportunity: hrsa_funding_opportunity
     press_releases: press_releases
     program_areas: program_areas
     promoted_blocks: promoted_blocks
@@ -52,7 +51,6 @@ settings:
     blog_authors: 0
     blog_author_recent_posts: 0
     book_search: 0
-    hrsa_calendar: 0
     faqs: 0
     logos: 0
     opa_audits: 0

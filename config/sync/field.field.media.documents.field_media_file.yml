@@ -13,7 +13,7 @@ third_party_settings:
   filefield_paths:
     enabled: true
     file_path:
-      value: 'hrsa/[media:field_file_directory:entity:parents]/[media:field_file_directory:entity:name]'
+      value: 'govcms/[media:field_file_directory:entity:parents]/[media:field_file_directory:entity:name]'
       options:
         slashes: false
         pathauto: false

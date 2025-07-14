@@ -3,6 +3,6 @@ langcode: zxx
 status: true
 dependencies: {  }
 id: main
-label: 'Main Navigation - HRSA'
+label: 'Main Navigation'
 description: 'Main Navigation for Site'
 locked: true

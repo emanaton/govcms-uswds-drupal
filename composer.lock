@@ -11139,7 +11139,7 @@
             "license": [
                 "GPL-2.0+"
             ],
-            "description": "HRSA Theme",
+            "description": "USWDS Extend Theme",
             "support": {
                 "source": "https://github.com/IQ-Solutions/uswds-extend/tree/hrsa-stage",
                 "issues": "https://github.com/IQ-Solutions/uswds-extend/issues"

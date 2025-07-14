@@ -350,7 +350,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: 'hrsa-blog-{{ uuid }}'
+            text: 'govcms-blog-{{ uuid }}'
             make_link: false
             path: ''
             absolute: false

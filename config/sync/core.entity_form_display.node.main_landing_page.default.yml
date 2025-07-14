@@ -31,7 +31,7 @@ dependencies:
     - text
 third_party_settings:
   field_group:
-    group_hrsa_opti:
+    group_opti:
       children:
         - field_highlight
         - field_announcement
@@ -45,7 +45,7 @@ third_party_settings:
         show_empty_fields: false
         id: ''
         effect: none
-    group_hrsa_optional:
+    group_optional:
       children:
         - field_row_content
         - field_promo_image

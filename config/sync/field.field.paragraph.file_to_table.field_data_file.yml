@@ -13,7 +13,7 @@ third_party_settings:
   filefield_paths:
     enabled: true
     file_path:
-      value: 'hrsa/file_to_table/[date:custom:Y]-[date:custom:m]'
+      value: 'govcms/file_to_table/[date:custom:Y]-[date:custom:m]'
       options:
         slashes: false
         pathauto: false

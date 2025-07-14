@@ -9,16 +9,7 @@ third_party_settings:
   menu_ui:
     available_menus:
       - default-menu
-      - ac-main-navigation
-      - hrsa-design-system
       - main
-      - prb-main-navigation
-      - rural-health-main-navigation
-      - hrsa-funding-grants
-      - hrsa-hansens-disease
-      - hrsa-opa
-      - side-menu---oral-health-spanish
-      - hrsa-vaccine-compensation
     parent: 'main:'
     link_enabled: false
   node_revision_delete:

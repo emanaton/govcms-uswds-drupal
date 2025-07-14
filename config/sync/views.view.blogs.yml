@@ -161,8 +161,8 @@ display:
         - user.permissions
       tags:
         - 'config:search_api.index.blogs'
-  hrsa_blog_landing_page:
-    id: hrsa_blog_landing_page
+  blog_landing_page:
+    id: blog_landing_page
     display_title: 'Blog Landing Page'
     display_plugin: page
     position: 1

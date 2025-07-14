@@ -26,7 +26,7 @@ dependencies:
     - text
 third_party_settings:
   field_group:
-    group_hrsa_book_content:
+    group_book_content:
       children:
         - group_top_level_page_only
         - group_all_pages
@@ -48,7 +48,7 @@ third_party_settings:
         - field_menu_options
       label: 'Top Level Page Only'
       region: content
-      parent_name: group_hrsa_book_content
+      parent_name: group_book_content
       weight: 16
       format_type: tab
       format_settings:
@@ -63,7 +63,7 @@ third_party_settings:
         - field_row_content
       label: 'All Pages'
       region: content
-      parent_name: group_hrsa_book_content
+      parent_name: group_book_content
       weight: 17
       format_type: tab
       format_settings:

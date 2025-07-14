@@ -15,7 +15,7 @@ settings:
       value: hhs
       label: 'HHS Press Release'
     -
-      value: hrsa
+      value: govcms
       label: 'Press Release'
   allowed_values_function: ''
 module: options

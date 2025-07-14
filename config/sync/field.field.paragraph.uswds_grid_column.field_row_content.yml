@@ -19,7 +19,7 @@ id: paragraph.uswds_grid_column.field_row_content
 field_name: field_row_content
 entity_type: paragraph
 bundle: uswds_grid_column
-label: 'HRSA Row Content'
+label: 'Row Content'
 description: ''
 required: false
 translatable: true

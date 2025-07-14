@@ -18,7 +18,7 @@ provider: null
 plugin: 'menu_block:site-specific-header-menu'
 settings:
   id: 'menu_block:site-specific-header-menu'
-  label: 'Site Specific Header Menu - HRSA'
+  label: 'Site Specific Header Menu'
   label_display: '0'
   provider: menu_block
   follow: false

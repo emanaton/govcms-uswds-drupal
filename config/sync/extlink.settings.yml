@@ -8,8 +8,8 @@ extlink_follow_no_override: false
 extlink_subdomains: true
 extlink_alert: false
 extlink_alert_text: 'This link will take you to an external web site. We are not responsible for their content.'
-extlink_exclude: '(https?:\/\/)((([a-zA-Z0-9-]+\.)*hrsa\.gov)|((prod|stg|dev)-[^.]*\.cloud\.hhs\.gov)|(((www\.)?(organdonor|donaciondeorganos))\.gov)|(hrsa\.my\.site\.com)|(hrsa\.force\.com))'
-extlink_include: '([.]govdelivery[.])|([.]hrsa-gov[.])|([.]facebook[.]com\/organdonor[.]gov)'
+extlink_exclude: '(https?:\/\/)((([a-zA-Z0-9-]+\.)*govcms\.gov)|((prod|stg|dev)-[^.]*\.cloud\.hhs\.gov)|(((www\.)?(organdonor|donaciondeorganos))\.gov)|(govcms\.my\.site\.com)|(govcms\.force\.com))'
+extlink_include: '([.]govdelivery[.])|([.]govcms-gov[.])|([.]facebook[.]com\/organdonor[.]gov)'
 extlink_class: ext
 extlink_label: '(link is external)'
 extlink_img_class: false

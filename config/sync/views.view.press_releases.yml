@@ -506,8 +506,8 @@ display:
         - 'config:field.storage.node.uswds_extend_pr_date'
         - 'config:field.storage.node.pr_keywords'
         - 'config:field.storage.node.pr_resource_link'
-  hrsa_pr_block:
-    id: hrsa_pr_block
+  pr_block:
+    id: pr_block
     display_title: 'News and Announcements Block'
     display_plugin: block
     position: 1
@@ -1307,8 +1307,8 @@ display:
       display_extenders:
         metatag_display_extender:
           metatags:
-            title: 'Press Releases | HRSA'
-            description: 'Discover the latest press releases from the Health Resources & Sevices Administration (HRSA).'
+            title: 'Press Releases'
+            description: 'Discover the latest press releases from the Gov CMS.'
           tokenize: false
         uswds_extra_display_extender:
           token_eval_field_rewrite:

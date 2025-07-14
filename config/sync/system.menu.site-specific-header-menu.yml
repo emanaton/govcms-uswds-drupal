@@ -8,6 +8,6 @@ third_party_settings:
   sitemap:
     sitemap_display_name: About
 id: site-specific-header-menu
-label: 'Site Specific Header Menu - HRSA'
-description: 'Links specific to HRSA.gov located in the header'
+label: 'Site Specific Header Menu'
+description: 'Links specific to site located in the header'
 locked: false

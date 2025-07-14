@@ -21,7 +21,6 @@ field_settings:
       fields:
         - 'entity:node/field_bureau'
         - 'entity:node/field_description'
-        - 'entity:node/field_hrsa_meta_description'
         - 'entity:node/field_program_type'
         - 'entity:node/field_resource_title'
         - 'entity:node/field_resource_type'

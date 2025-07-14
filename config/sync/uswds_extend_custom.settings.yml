@@ -34,12 +34,12 @@ uswds_extend_footer_widget_button_url: 'https://govcms.com'
 uswds_extend_footer_social: 1
 uswds_extend_footer_social_facebook: 'https://www.facebook.com/govcms/'
 uswds_extend_footer_social_twitter: 'https://twitter.com/govcms'
-uswds_extend_footer_social_youtube: 'https://www.youtube.com/user/HRSAtube'
+uswds_extend_footer_social_youtube: 'https://www.youtube.com/user/govcms'
 uswds_extend_footer_social_linkedin: 'https://www.linkedin.com/company/govcms'
 uswds_extend_footer_social_instagram: 'https://www.instagram.com/govcms'
 uswds_extend_footer_contact: 1
 uswds_extend_footer_contact_text: 'Contact Us'
-uswds_extend_footer_contact_url: 'mailto:contact@hrsa.gov'
+uswds_extend_footer_contact_url: 'mailto:govcms@emanaton.com'
 uswds_paragraphs_edge_to_edge: 0
 uswds_menu_accordion_duplicate_parent: 0
 uswds_menu_bypass:
@@ -55,7 +55,7 @@ uswds_form_optional_label: 0
 uswds_extend_footer_contact_info:
   value: "<p><a href=\"/about/contact\">Contact Us</a></p>\r\n"
   format: full_html
-hrsa_org_chart_single_left: 1
+org_chart_single_left: 1
 logo_url: ''
 logo_alt_text: ''
 uswds_search_keys: affiliate

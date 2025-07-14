@@ -10,16 +10,11 @@ third_party_settings:
     available_menus:
       - default-menu
       - ac-main-navigation
-      - hrsa-design-system
       - main
       - main-navigation--optn
       - main-navigation---oat
       - prb-main-navigation
       - rural-health-main-navigation
-      - hrsa-funding-grants
-      - hrsa-hansens-disease
-      - hrsa-opa
-      - hrsa-vaccine-compensation
       - side-menu---cicp-home
       - side-menu---web-style-guide
     parent: 'default-menu:'

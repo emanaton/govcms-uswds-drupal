@@ -18,7 +18,7 @@ provider: null
 plugin: 'menu_block:site-specific-footer-menu'
 settings:
   id: 'menu_block:site-specific-footer-menu'
-  label: 'About HRSA'
+  label: 'About USWDS Extend'
   label_display: '0'
   provider: menu_block
   follow: false
