@@ -11091,62 +11091,6 @@
             "time": "2024-07-18T09:59:12+00:00"
         },
         {
-            "name": "hrsa/uswds_extend_search_api_book",
-            "version": "2.0",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:IQ-Solutions/uswds-extend-search-api-book.git",
-                "reference": "fff4a9c3248db1b0037a0597f0c618ef6b8943ba"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/IQ-Solutions/uswds-extend-search-api-book/zipball/fff4a9c3248db1b0037a0597f0c618ef6b8943ba",
-                "reference": "fff4a9c3248db1b0037a0597f0c618ef6b8943ba",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/core": "^9.0 || ^10.0"
-            },
-            "type": "drupal-custom-module",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "description": "Plugin that ads books to search api",
-            "support": {
-                "source": "https://github.com/IQ-Solutions/uswds-extend-search-api-book/tree/2.0",
-                "issues": "https://github.com/IQ-Solutions/uswds-extend-search-api-book/issues"
-            },
-            "time": "2023-09-25T19:31:28+00:00"
-        },
-        {
-            "name": "hrsa/uswds_extend",
-            "version": "dev-hrsa-stage",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:IQ-Solutions/uswds-extend.git",
-                "reference": "c59b86908e94d176bf66291ce56e6d7ce6cbb879"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/IQ-Solutions/uswds-extend/zipball/c59b86908e94d176bf66291ce56e6d7ce6cbb879",
-                "reference": "c59b86908e94d176bf66291ce56e6d7ce6cbb879",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/core": "^8.8.0 || ^9.0 || ^10"
-            },
-            "type": "drupal-custom-theme",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "description": "USWDS Extend Theme",
-            "support": {
-                "source": "https://github.com/IQ-Solutions/uswds-extend/tree/hrsa-stage",
-                "issues": "https://github.com/IQ-Solutions/uswds-extend/issues"
-            },
-            "time": "2025-07-09T17:46:15+00:00"
-        },
-        {
             "name": "itamair/geophp",
             "version": "1.6",
             "source": {
@@ -16159,8 +16103,7 @@
         "drupal/tamper": 15,
         "drupal/ultimate_cron": 10,
         "drupal/viewsreference": 10,
-        "drupal/webform_validation": 15,
-        "hrsa/uswds_extend": 20
+        "drupal/webform_validation": 15
     },
     "prefer-stable": true,
     "prefer-lowest": false,

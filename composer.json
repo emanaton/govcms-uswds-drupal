@@ -146,8 +146,6 @@
         "drupal/yaml_editor": "^1.2",
         "drupal/yearonly": "^9.1",
         "drush/drush": "^12.4.1",
-        "hrsa/uswds_extend_search_api_book": "^2.0",
-        "hrsa/uswds_extend": "dev-hrsa-stage",
         "mglaman/composer-drupal-lenient": "^1.0",
         "oomphinc/composer-installers-extender": "^2.0",
         "vlucas/phpdotenv": "^5.3",
@@ -219,14 +217,8 @@
             "web/profiles/contrib/{$name}": [
                 "type:drupal-profile"
             ],
-            "web/profiles/hrsa/{$name}": [
-                "type:drupal-custom-profile"
-            ],
             "web/themes/contrib/{$name}": [
                 "type:drupal-theme"
-            ],
-            "web/themes/hrsa/{$name}": [
-                "type:drupal-custom-theme"
             ],
             "drush/Commands/contrib/{$name}": [
                 "type:drupal-drush"
