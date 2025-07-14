@@ -1,9 +1,0 @@
-uuid: f8d6e39f-e50d-4592-82c4-34af5b4e7636
-langcode: en
-status: true
-dependencies: {  }
-name: 'ES Program Types'
-vid: program_types
-description: null
-weight: 0
-new_revision: false

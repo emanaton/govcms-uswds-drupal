@@ -9,7 +9,7 @@ dependencies:
     - uswds_extra
   theme:
     - uswds_extend_custom
-id: uswds_extend_custom_sitespecificheadermenuhrsaservices
+id: uswds_extend_custom_sitespecificheadermenuservices
 theme: uswds_extend_custom
 region: secondary_menu
 weight: 0
@@ -41,7 +41,7 @@ visibility:
     id: optional_display
     optional_display: false
     optional_display_default_hide: false
-    optional_display_id: uswds_extend_custom_sitespecificheadermenuhrsaservices
+    optional_display_id: uswds_extend_custom_sitespecificheadermenuservices
     optional_display_show_theme: true
     optional_display_override_title: ''
     context_mapping:

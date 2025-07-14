@@ -1,9 +1,0 @@
-uuid: 816f4c8b-92ec-46be-a9fc-8d455063c18c
-langcode: en
-status: true
-dependencies: {  }
-name: 'ES Resource Types'
-vid: resource_type
-description: null
-weight: 0
-new_revision: false

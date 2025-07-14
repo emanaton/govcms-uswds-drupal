@@ -21,14 +21,11 @@ dependencies:
     - node.type.main_landing_page
     - node.type.press_release
     - taxonomy.vocabulary.bureau_divisions
-    - taxonomy.vocabulary.es_bureau_divisions
     - taxonomy.vocabulary.faqs_categories
     - taxonomy.vocabulary.categories
     - taxonomy.vocabulary.hrsa_file_path_segments
     - taxonomy.vocabulary.organization_charts
     - taxonomy.vocabulary.program
-    - taxonomy.vocabulary.program_types
-    - taxonomy.vocabulary.resource_type
     - taxonomy.vocabulary.topics
     - workflows.workflow.editorial
   module:

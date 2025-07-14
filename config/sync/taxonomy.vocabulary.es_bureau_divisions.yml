@@ -1,9 +1,0 @@
-uuid: 671201e4-220b-4375-894e-d4a9448e229e
-langcode: en
-status: true
-dependencies: {  }
-name: 'ES Bureau Divisions'
-vid: es_bureau_divisions
-description: null
-weight: 0
-new_revision: false
