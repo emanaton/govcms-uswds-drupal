@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:hrsa_structural_block:289ec86b-d3d0-4875-87a6-2fc9219e36ae'
+    - 'block_content:structural_block:289ec86b-d3d0-4875-87a6-2fc9219e36ae'
   module:
     - block_content
     - node

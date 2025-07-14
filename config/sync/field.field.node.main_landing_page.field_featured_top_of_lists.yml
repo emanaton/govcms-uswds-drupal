@@ -1,0 +1,23 @@
+uuid: 82e47355-fbc2-4852-9718-5fab49357c03
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured_top_of_lists
+    - node.type.main_landing_page
+id: node.main_landing_page.field_featured_top_of_lists
+field_name: field_featured_top_of_lists
+entity_type: node
+bundle: main_landing_page
+label: 'Featured at top of lists'
+description: 'Content with a Featured Image and text at top of lists'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -3,10 +3,10 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.paragraph.call_to_action.field_hrsa_cta_button_link
-    - field.field.paragraph.call_to_action.field_hrsa_cta_call_to_action
-    - field.field.paragraph.call_to_action.field_hrsa_cta_image_media
-    - field.field.paragraph.call_to_action.field_hrsa_cta_title
+    - field.field.paragraph.call_to_action.field_call_to_action_button
+    - field.field.paragraph.call_to_action.field_cta_call_to_action
+    - field.field.paragraph.call_to_action.field_cta_image_media
+    - field.field.paragraph.call_to_action.field_cta_title
     - paragraphs.paragraphs_type.call_to_action
   module:
     - link
@@ -17,7 +17,7 @@ targetEntityType: paragraph
 bundle: call_to_action
 mode: default
 content:
-  field_hrsa_cta_button_link:
+  field_call_to_action_button:
     type: link_default
     weight: 2
     region: content
@@ -25,7 +25,7 @@ content:
       placeholder_url: ''
       placeholder_title: ''
     third_party_settings: {  }
-  field_hrsa_cta_call_to_action:
+  field_cta_call_to_action:
     type: text_textarea
     weight: 1
     region: content
@@ -33,7 +33,7 @@ content:
       rows: 3
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_cta_image_media:
+  field_cta_image_media:
     type: paragraphs
     weight: 3
     region: content
@@ -53,7 +53,7 @@ content:
         convert: '0'
         duplicate: duplicate
     third_party_settings: {  }
-  field_hrsa_cta_title:
+  field_cta_title:
     type: string_textfield
     weight: 0
     region: content

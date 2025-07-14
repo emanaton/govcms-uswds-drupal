@@ -8,7 +8,7 @@ dependencies:
     - field.field.paragraph.hero.field_callout_button
     - field.field.paragraph.hero.field_callout_buttons
     - field.field.paragraph.hero.field_callout_content
-    - field.field.paragraph.hero.field_hrsa_callout_text
+    - field.field.paragraph.hero.field_callout_text
     - field.field.paragraph.hero.field_callout_title
     - field.field.paragraph.hero.field_hero_background_image
     - field.field.paragraph.hero.field_hero_callout_link
@@ -172,8 +172,8 @@ content:
     weight: 7
     region: content
 hidden:
+  field_callout_text: true
   field_hero_callout_link: true
-  field_hrsa_callout_text: true
   field_limit_lines: true
   field_limit_lines_label_con: true
   field_limit_lines_label_exp: true

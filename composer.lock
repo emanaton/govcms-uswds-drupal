@@ -11091,16 +11091,16 @@
             "time": "2024-07-18T09:59:12+00:00"
         },
         {
-            "name": "hrsa/hrsa_search_api_book",
+            "name": "hrsa/uswds_extend_search_api_book",
             "version": "2.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:IQ-Solutions/hrsa-search-api-book.git",
+                "url": "git@github.com:IQ-Solutions/uswds-extend-search-api-book.git",
                 "reference": "fff4a9c3248db1b0037a0597f0c618ef6b8943ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/IQ-Solutions/hrsa-search-api-book/zipball/fff4a9c3248db1b0037a0597f0c618ef6b8943ba",
+                "url": "https://api.github.com/repos/IQ-Solutions/uswds-extend-search-api-book/zipball/fff4a9c3248db1b0037a0597f0c618ef6b8943ba",
                 "reference": "fff4a9c3248db1b0037a0597f0c618ef6b8943ba",
                 "shasum": ""
             },
@@ -11113,8 +11113,8 @@
             ],
             "description": "Plugin that ads books to search api",
             "support": {
-                "source": "https://github.com/IQ-Solutions/hrsa-search-api-book/tree/2.0",
-                "issues": "https://github.com/IQ-Solutions/hrsa-search-api-book/issues"
+                "source": "https://github.com/IQ-Solutions/uswds-extend-search-api-book/tree/2.0",
+                "issues": "https://github.com/IQ-Solutions/uswds-extend-search-api-book/issues"
             },
             "time": "2023-09-25T19:31:28+00:00"
         },

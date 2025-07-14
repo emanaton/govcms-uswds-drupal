@@ -5,20 +5,20 @@ dependencies:
   config:
     - core.entity_view_mode.node.uswds_collection
     - field.field.node.main_landing_page.body
-    - field.field.node.main_landing_page.field_hrsa_announcement
+    - field.field.node.main_landing_page.field_announcement
     - field.field.node.main_landing_page.field_date_last_reviewed
     - field.field.node.main_landing_page.field_uswds_extend_design_system
     - field.field.node.main_landing_page.field_design_system_desc
-    - field.field.node.main_landing_page.field_hrsa_featured_top_of_lists
+    - field.field.node.main_landing_page.field_featured_top_of_lists
     - field.field.node.main_landing_page.field_uswds_extra_format_attr
-    - field.field.node.main_landing_page.field_hrsa_highlight
-    - field.field.node.main_landing_page.field_hrsa_meta_tags
+    - field.field.node.main_landing_page.field_highlight
+    - field.field.node.main_landing_page.field_meta_tags
     - field.field.node.main_landing_page.field_promo_image
-    - field.field.node.main_landing_page.field_hrsa_promoted_section_page
+    - field.field.node.main_landing_page.field_promoted_section_page
     - field.field.node.main_landing_page.field_row_content
     - field.field.node.main_landing_page.field_translated_nodes
     - field.field.node.main_landing_page.field_promoted_to_oat_home
-    - field.field.node.main_landing_page.hrsa_promoted_section_prb
+    - field.field.node.main_landing_page.promoted_section_prb
     - node.type.main_landing_page
   module:
     - datetime
@@ -94,17 +94,17 @@ content:
 hidden:
   addtoany: true
   body: true
-  field_hrsa_announcement: true
-  field_hrsa_featured_top_of_lists: true
-  field_hrsa_highlight: true
-  field_hrsa_meta_tags: true
-  field_hrsa_promoted_section_page: true
+  field_announcement: true
+  field_featured_top_of_lists: true
+  field_highlight: true
+  field_meta_tags: true
   field_promo_image: true
+  field_promoted_section_page: true
   field_promoted_to_oat_home: true
   field_row_content: true
   field_translated_nodes: true
   field_uswds_extra_format_attr: true
   footnotes_group: true
-  hrsa_promoted_section_prb: true
   langcode: true
+  promoted_section_prb: true
   search_api_excerpt: true

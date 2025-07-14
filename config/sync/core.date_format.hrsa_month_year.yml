@@ -1,8 +1,0 @@
-uuid: 976e3771-edc7-42dc-aeda-035bb702a7d0
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_month_year
-label: 'Month Year'
-locked: false
-pattern: 'F Y'

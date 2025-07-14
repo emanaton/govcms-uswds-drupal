@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.media.audio.field_date_last_reviewed
-    - field.field.media.audio.field_hrsa_file_directory
+    - field.field.media.audio.field_file_directory
     - field.field.media.audio.field_media_file_size
     - field.field.media.audio.field_media_mime_type
     - field.field.media.audio.field_media_transcript
@@ -42,7 +42,7 @@ content:
 hidden:
   created: true
   field_date_last_reviewed: true
-  field_hrsa_file_directory: true
+  field_file_directory: true
   field_media_file_size: true
   field_media_mime_type: true
   field_media_transcript: true

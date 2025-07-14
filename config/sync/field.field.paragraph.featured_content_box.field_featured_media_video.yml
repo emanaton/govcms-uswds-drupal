@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.storage.paragraph.field_featured_media_video
-    - media.type.hrsa_remote_videos
+    - media.type.remote_videos
     - paragraphs.paragraphs_type.featured_content_box
   module:
     - entityconnect
@@ -30,7 +30,7 @@ settings:
   handler: 'default:media'
   handler_settings:
     target_bundles:
-      hrsa_remote_videos: hrsa_remote_videos
+      remote_videos: remote_videos
     sort:
       field: changed
       direction: ASC

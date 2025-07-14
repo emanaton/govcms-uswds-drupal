@@ -129,16 +129,16 @@ resourceFields:
     publicName: field_file_size
     enhancer:
       id: ''
-  field_hrsa_508_compliant:
+  field_508_compliant:
     disabled: false
-    fieldName: field_hrsa_508_compliant
-    publicName: field_hrsa_508_compliant
+    fieldName: field_508_compliant
+    publicName: field_508_compliant
     enhancer:
       id: ''
-  field_hrsa_archived:
+  field_archived:
     disabled: false
-    fieldName: field_hrsa_archived
-    publicName: field_hrsa_archived
+    fieldName: field_archived
+    publicName: field_archived
     enhancer:
       id: ''
   field_date_last_reviewed:
@@ -147,22 +147,22 @@ resourceFields:
     publicName: field_date_last_reviewed
     enhancer:
       id: ''
-  field_hrsa_file_directory:
+  field_file_directory:
     disabled: false
-    fieldName: field_hrsa_file_directory
-    publicName: field_hrsa_file_directory
+    fieldName: field_file_directory
+    publicName: field_file_directory
     enhancer:
       id: ''
-  field_hrsa_owner:
+  field_owner:
     disabled: false
-    fieldName: field_hrsa_owner
-    publicName: field_hrsa_owner
+    fieldName: field_owner
+    publicName: field_owner
     enhancer:
       id: ''
-  field_hrsa_report_year:
+  field_report_year:
     disabled: false
-    fieldName: field_hrsa_report_year
-    publicName: field_hrsa_report_year
+    fieldName: field_report_year
+    publicName: field_report_year
     enhancer:
       id: ''
   field_uswds_extend_summary:

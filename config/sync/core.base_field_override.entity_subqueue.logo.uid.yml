@@ -1,0 +1,20 @@
+uuid: faee2060-9bc8-46ed-bd89-bcea25944ffe
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.logo
+id: entity_subqueue.logo.uid
+field_name: uid
+entity_type: entity_subqueue
+bundle: logo
+label: 'User ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\entityqueue\Entity\EntitySubqueue::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

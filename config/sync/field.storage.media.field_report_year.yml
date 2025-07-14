@@ -1,0 +1,20 @@
+uuid: ad52220b-343d-41e4-ad0e-1d43c79fcc5c
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - media
+id: media.field_report_year
+field_name: field_report_year
+entity_type: media
+type: datetime
+settings:
+  datetime_type: date
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

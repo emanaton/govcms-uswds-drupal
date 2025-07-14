@@ -1,0 +1,19 @@
+uuid: cff5967c-5b58-4dea-a5ea-0bf1b2a18fab
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_cta_call_to_action
+field_name: field_cta_call_to_action
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

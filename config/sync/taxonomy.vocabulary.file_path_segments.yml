@@ -1,0 +1,9 @@
+uuid: 4d3271c2-5c59-4359-9c31-084b6b8435a1
+langcode: en
+status: true
+dependencies: {  }
+name: 'File Path Segments'
+vid: file_path_segments
+description: 'File directory path'
+weight: 0
+new_revision: false

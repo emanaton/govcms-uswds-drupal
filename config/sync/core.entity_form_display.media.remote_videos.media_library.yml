@@ -1,0 +1,52 @@
+uuid: 19fce296-1822-4f1d-ae20-6b4f48f6fc69
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_form_mode.media.media_library
+    - field.field.media.remote_videos.field_media_file_size
+    - field.field.media.remote_videos.field_media_link_download
+    - field.field.media.remote_videos.field_uswds_extend_summary
+    - field.field.media.remote_videos.field_uswds_extend_video_caption
+    - field.field.media.remote_videos.field_media_oembed_video
+    - media.type.remote_videos
+id: media.remote_videos.media_library
+targetEntityType: media
+bundle: remote_videos
+mode: media_library
+content:
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_media_file_size: true
+  field_media_link_download: true
+  field_media_oembed_video: true
+  field_uswds_extend_summary: true
+  field_uswds_extend_video_caption: true
+  path: true
+  status: true
+  uid: true

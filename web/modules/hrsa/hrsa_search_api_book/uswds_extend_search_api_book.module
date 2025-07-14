@@ -1,0 +1,193 @@
+<?php
+
+/**
+ * @file Search API book module.
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\node\NodeInterface;
+use Drupal\Core\Entity\EntityInterface;
+use Drupal\path_alias\Entity\PathAlias;
+use Drupal\views\ViewExecutable;
+use Drupal\block\Entity\Block;
+use Drupal\Core\Session\AccountInterface;
+use Drupal\Core\Access\AccessResult;
+
+/**
+ * @implements hook_form_FORM_ID_alter().
+ * @implements hook_form_views_exposed_form_alter().
+ *
+ * When the block_book_search display of book_search is rendered on a book
+ * page, append the book ID to the search form.
+ */
+function uswds_extend_search_api_book_form_views_exposed_form_alter(&$form, FormStateInterface $form_state, $form_id) {
+  if (
+    $form_state->get('view')->id() != 'book_search'
+    || $form_state->get('view')->current_display != 'block_book_search'
+    || !($node = \Drupal::routeMatch()->getParameter('node'))
+    || !($node instanceof NodeInterface)
+    || empty($node->book['bid'])
+  ) {
+    return;
+  }
+
+  $form['#action'] .= '/' . $node->book['bid'];
+}
+
+/**
+ * Implements hook_views_pre_build().
+ *
+ * Set the title of the book search page to match the current book.
+ */
+function uswds_extend_search_api_book_views_post_render(ViewExecutable $view) {
+  if (
+    $view->id() == 'book_search'
+    && !empty($view->args[0])
+  ) {
+    $node_storage = \Drupal::entityTypeManager()->getStorage('node');
+    $node = $node_storage->load($view->args[0]);
+    $title = t(
+      'Search @book_title',
+      [
+        '@book_title' => $node->getTitle(),
+      ]
+    );
+
+    // Set view and page titles.
+    $view->setTitle($title);
+    \Drupal::routeMatch()->getRouteObject()->setDefault(
+      '_title',
+      $title
+    );
+  }
+}
+
+/**
+ * Implements hook_entity_delete().
+ *
+ * If a search alias has been created for this book, then delete it when the
+ * book is deleted.
+ */
+function uswds_extend_search_api_book_entity_delete(EntityInterface $entity) {
+  if (
+    !($entity instanceof NodeInterface)
+    || 'book' != $entity->getType()
+  ) {
+    return;
+  }
+
+  // The book info has already been deleted from the $entity at this point, so
+  // just make a check with the entity ID; if this is a top-level book node,
+  // then it will have an alias, and if it's a child, then it won't.
+  $system_path = '/search/book/' . $entity->id();
+  $path_alias_repository = \Drupal::service('path_alias.repository');
+  if ($path_info = $path_alias_repository->lookupBySystemPath($system_path, $entity->language()->getId())) {
+    PathAlias::load($path_info['id'])->delete();
+  }
+
+}
+
+/**
+ * Implements hook_entity_insert().
+ */
+function uswds_extend_search_api_book_entity_insert(EntityInterface $entity) {
+  uswds_extend_search_api_book_update_book_search_alias($entity);
+}
+
+/**
+ * Implements hook_entity_update().
+ */
+function uswds_extend_search_api_book_entity_update(EntityInterface $entity) {
+  uswds_extend_search_api_book_update_book_search_alias($entity);
+}
+
+/**
+ * Utility function to add/update a per-book alias to the search page.
+ *
+ * Creates and updates an alias from <book URL>/search to the search view at
+ * /search/books/<bid>.
+ *
+ * @param EntityInterface $entity
+ *
+ * @return void
+ * @throws \Drupal\Core\Entity\EntityMalformedException
+ * @throws \Drupal\Core\Entity\EntityStorageException
+ */
+function uswds_extend_search_api_book_update_book_search_alias(EntityInterface $entity) {
+  // Only operate on books, and only on the top-level book node (which happens
+  // when bid and nid match).
+  if (
+    !($entity instanceof NodeInterface)
+    || 'book' != $entity->getType()
+    || empty($entity->book['bid'])
+    || $entity->id() != $entity->book['bid']
+  ) {
+    return;
+  }
+
+  $alias_manager = \Drupal::service('path_alias.manager');
+  $alias_path = $alias_manager->getAliasByPath('/node/' . $entity->book['bid']) . '/search';
+
+  $system_path = '/search/book/' . $entity->book['bid'];
+//  $alias_path = $entity->toUrl()->toString() . '/search';
+  $path_alias_repository = \Drupal::service('path_alias.repository');
+  // If a search path exists, then check to see if the URL to the book has
+  // changed, and update the alias if so; if no alias yet exists, then create
+  // it.
+  if ($path_info = $path_alias_repository->lookupBySystemPath($system_path, $entity->language()->getId())) {
+    if ($alias_path != $path_info['alias']) {
+      $alias = PathAlias::load($path_info['id']);
+      $alias->setAlias($alias_path);
+      $alias->save();
+    }
+  } else {
+    $path_alias = PathAlias::create([
+      'path' => $system_path,
+      'alias' => $alias_path,
+    ]);
+
+    $path_alias->save();
+  }
+}
+
+/**
+ * Implements hook_block_access().
+ *
+ * Hide the book menu and book search sidebar forms from everywhere but the
+ * child pages of books.
+ */
+function uswds_extend_search_api_book_block_access(Block $block, $operation, AccountInterface $account) {
+  $node = \Drupal::routeMatch()->getParameter('node');
+  $is_book_page = !!$node && !empty($node->book['bid']);
+  $is_topmost_book_page = $is_book_page && $node->id() == $node->book['bid'];
+
+  if (
+    $operation == 'view'
+    && (
+      (
+        // Hide these blocks if this node is not in a book, or if this is the
+        // topmost page of the book.
+        in_array(
+          $block->id(),
+          [
+            'booksmenu',
+            'views_block__book_search_block_book_search',
+          ]
+        )
+        && (
+          !$is_book_page
+          || $is_topmost_book_page
+        )
+      )
+      || (
+        // Hide this block if this node is in a book and this is the topmost
+        // page of that book.
+        'uswds_extend_page_title' == $block->id()
+        && $is_topmost_book_page
+      )
+    )
+  ) {
+    return AccessResult::forbiddenIf(TRUE)->addCacheableDependency($block);
+  }
+  return AccessResult::neutral();
+}

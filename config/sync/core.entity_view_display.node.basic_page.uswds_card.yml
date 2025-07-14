@@ -8,16 +8,16 @@ dependencies:
     - field.field.node.basic_page.field_date_last_reviewed
     - field.field.node.basic_page.field_uswds_extend_design_system
     - field.field.node.basic_page.field_design_system_desc
-    - field.field.node.basic_page.field_hrsa_featured_top_of_lists
+    - field.field.node.basic_page.field_featured_top_of_lists
     - field.field.node.basic_page.field_uswds_extra_format_attr
-    - field.field.node.basic_page.field_hrsa_meta_tags
+    - field.field.node.basic_page.field_meta_tags
     - field.field.node.basic_page.field_promo_image
-    - field.field.node.basic_page.field_hrsa_promoted_section_page
+    - field.field.node.basic_page.field_promoted_section_page
     - field.field.node.basic_page.field_row_content
     - field.field.node.basic_page.field_uswds_extend_teaser_image
     - field.field.node.basic_page.field_translated_nodes
     - field.field.node.basic_page.field_promoted_to_oat_home
-    - field.field.node.basic_page.hrsa_promoted_section_prb
+    - field.field.node.basic_page.promoted_section_prb
     - node.type.basic_page
   module:
     - fences
@@ -72,9 +72,9 @@ hidden:
   addtoany: true
   field_date_last_reviewed: true
   field_design_system_desc: true
-  field_hrsa_featured_top_of_lists: true
-  field_hrsa_meta_tags: true
-  field_hrsa_promoted_section_page: true
+  field_featured_top_of_lists: true
+  field_meta_tags: true
+  field_promoted_section_page: true
   field_promoted_to_oat_home: true
   field_row_content: true
   field_translated_nodes: true
@@ -82,7 +82,7 @@ hidden:
   field_uswds_extend_teaser_image: true
   field_uswds_extra_format_attr: true
   footnotes_group: true
-  hrsa_promoted_section_prb: true
   langcode: true
   links: true
+  promoted_section_prb: true
   search_api_excerpt: true

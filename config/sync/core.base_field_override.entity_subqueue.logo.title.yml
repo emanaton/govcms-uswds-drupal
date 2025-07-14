@@ -1,0 +1,18 @@
+uuid: 3e535268-f069-43ad-8f1b-848fed7464e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.logo
+id: entity_subqueue.logo.title
+field_name: title
+entity_type: entity_subqueue
+bundle: logo
+label: Title
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

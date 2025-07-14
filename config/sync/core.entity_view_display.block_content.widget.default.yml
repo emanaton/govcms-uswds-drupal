@@ -1,0 +1,61 @@
+uuid: 2c4b6194-2096-4e59-b4d6-cae385bf2418
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.widget
+    - field.field.block_content.widget.field_widget_image
+    - field.field.block_content.widget.field_widget_pair
+    - image.style.thumbnail
+  module:
+    - entity_reference_revisions
+    - fences
+    - media
+_core:
+  default_config_hash: G7ByfweIz_B_FEa-sjm5ZBG29ZaOUH5Th9ItZLcmPRw
+id: block_content.widget.default
+targetEntityType: block_content
+bundle: widget
+mode: default
+content:
+  field_widget_image:
+    type: media_thumbnail
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: thumbnail
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: none
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 3
+    region: content
+  field_widget_pair:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 5
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

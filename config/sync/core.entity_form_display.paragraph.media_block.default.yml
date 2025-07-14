@@ -19,7 +19,7 @@ content:
     settings:
       media_types:
         - uswds_extend_images
-        - hrsa_remote_videos
+        - remote_videos
     third_party_settings: {  }
   translation:
     weight: 10

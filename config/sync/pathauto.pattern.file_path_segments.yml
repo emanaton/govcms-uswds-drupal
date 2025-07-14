@@ -17,7 +17,7 @@ selection_criteria:
     context_mapping:
       taxonomy_term: taxonomy_term
     bundles:
-      hrsa_file_path_segments: hrsa_file_path_segments
+      file_path_segments: file_path_segments
 selection_logic: and
 weight: -5
 relationships: {  }

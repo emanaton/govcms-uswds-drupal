@@ -19,7 +19,7 @@
         },
         {
             "type": "vcs",
-            "url": "git@github.com:IQ-Solutions/hrsa-search-api-book.git"
+            "url": "git@github.com:IQ-Solutions/uswds-extend-search-api-book.git"
         }
     ],
     "require": {
@@ -146,7 +146,7 @@
         "drupal/yaml_editor": "^1.2",
         "drupal/yearonly": "^9.1",
         "drush/drush": "^12.4.1",
-        "hrsa/hrsa_search_api_book": "^2.0",
+        "hrsa/uswds_extend_search_api_book": "^2.0",
         "hrsa/uswds_extend": "dev-hrsa-stage",
         "mglaman/composer-drupal-lenient": "^1.0",
         "oomphinc/composer-installers-extender": "^2.0",

@@ -1,0 +1,52 @@
+uuid: 25d1a80a-bd58-4726-a53a-54934f173af8
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.media_library
+    - field.field.media.remote_videos.field_media_file_size
+    - field.field.media.remote_videos.field_media_link_download
+    - field.field.media.remote_videos.field_uswds_extend_summary
+    - field.field.media.remote_videos.field_uswds_extend_video_caption
+    - field.field.media.remote_videos.field_media_oembed_video
+    - image.style.medium
+    - media.type.remote_videos
+  module:
+    - fences
+    - image
+id: media.remote_videos.media_library
+targetEntityType: media
+bundle: remote_videos
+mode: media_library
+content:
+  thumbnail:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings:
+      fences:
+        fences_field_tag: div
+        fences_field_classes: ''
+        fences_field_items_wrapper_tag: none
+        fences_field_items_wrapper_classes: ''
+        fences_field_item_tag: div
+        fences_field_item_classes: ''
+        fences_label_tag: div
+        fences_label_classes: ''
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_media_file_size: true
+  field_media_link_download: true
+  field_media_oembed_video: true
+  field_uswds_extend_summary: true
+  field_uswds_extend_video_caption: true
+  langcode: true
+  name: true
+  search_api_excerpt: true
+  uid: true

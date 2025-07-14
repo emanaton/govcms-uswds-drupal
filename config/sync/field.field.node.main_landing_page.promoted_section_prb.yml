@@ -1,0 +1,23 @@
+uuid: 54f16581-df83-44d8-b4c6-7ba6e29bc702
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.promoted_section_prb
+    - node.type.main_landing_page
+id: node.main_landing_page.promoted_section_prb
+field_name: promoted_section_prb
+entity_type: node
+bundle: main_landing_page
+label: 'Promoted to Provider Relief home page'
+description: 'This is similar to Promote to Front Page except that this promotes to Provder Relief (PRB''s) "front" page.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,8 +1,0 @@
-uuid: 0eb42f89-b82f-44e4-813a-39a967e1c1a7
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_date_time_zone
-label: Date/Time/Zone
-locked: false
-pattern: 'F j, Y g:i a e'

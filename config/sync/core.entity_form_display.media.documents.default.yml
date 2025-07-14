@@ -4,12 +4,12 @@ status: true
 dependencies:
   config:
     - field.field.media.documents.field_file_size
-    - field.field.media.documents.field_hrsa_508_compliant
-    - field.field.media.documents.field_hrsa_archived
+    - field.field.media.documents.field_508_compliant
+    - field.field.media.documents.field_archived
     - field.field.media.documents.field_date_last_reviewed
-    - field.field.media.documents.field_hrsa_file_directory
-    - field.field.media.documents.field_hrsa_owner
-    - field.field.media.documents.field_hrsa_report_year
+    - field.field.media.documents.field_file_directory
+    - field.field.media.documents.field_owner
+    - field.field.media.documents.field_report_year
     - field.field.media.documents.field_uswds_extend_summary
     - field.field.media.documents.field_media_file
     - field.field.media.documents.field_mime_type
@@ -30,44 +30,28 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_date_last_reviewed:
-    type: datetime_default
-    weight: 8
-    region: content
-    settings: {  }
-    third_party_settings: {  }
-  field_hrsa_508_compliant:
+  field_508_compliant:
     type: options_select
     weight: 7
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_archived:
+  field_archived:
     type: boolean_checkbox
     weight: 9
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
-  field_hrsa_file_directory:
-    type: options_select
-    weight: 3
+  field_date_last_reviewed:
+    type: datetime_default
+    weight: 8
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_owner:
-    type: entity_reference_autocomplete
-    weight: 6
-    region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-  field_hrsa_report_year:
-    type: datetime_default
-    weight: 5
+  field_file_directory:
+    type: options_select
+    weight: 3
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -80,6 +64,22 @@ content:
     third_party_settings:
       imce:
         enabled: true
+  field_owner:
+    type: entity_reference_autocomplete
+    weight: 6
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_report_year:
+    type: datetime_default
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   field_uswds_extend_summary:
     type: text_textarea
     weight: 4

@@ -1,0 +1,18 @@
+uuid: 602a5499-7cb9-4a9b-9102-5426d42b8771
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.structural_block
+id: block_content.structural_block.changed
+field_name: changed
+entity_type: block_content
+bundle: structural_block
+label: Changed
+description: 'The time that the content block was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

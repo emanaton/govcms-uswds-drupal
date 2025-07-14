@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.field.node.press_release.body
     - field.field.node.press_release.field_date_last_reviewed
-    - field.field.node.press_release.field_hrsa_meta_tags
+    - field.field.node.press_release.field_meta_tags
     - field.field.node.press_release.field_row_content
     - field.field.node.press_release.field_translated_nodes
     - field.field.node.press_release.display_header_fields
@@ -14,11 +14,11 @@ dependencies:
     - field.field.node.press_release.pr_contact
     - field.field.node.press_release.uswds_extend_pr_date
     - field.field.node.press_release.pr_email
-    - field.field.node.press_release.hrsa_pr_keywords
+    - field.field.node.press_release.pr_keywords
     - field.field.node.press_release.pr_news_room
     - field.field.node.press_release.pr_phone
     - field.field.node.press_release.pr_resource_link
-    - field.field.node.press_release.hrsa_pr_rss_feed
+    - field.field.node.press_release.pr_rss_feed
     - field.field.node.press_release.uswds_extend_supporting_content
     - node.type.press_release
     - workflows.workflow.editorial
@@ -118,7 +118,7 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_meta_tags:
+  field_meta_tags:
     type: metatag_firehose
     weight: 12
     region: content
@@ -221,39 +221,6 @@ content:
               propagate: '0'
               apply_to_parent: '0'
               recurse: '0'
-  hrsa_pr_keywords:
-    type: string_textarea
-    weight: 14
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings:
-      conditional_fields:
-        a54589c9-0c2c-47ac-b0fc-eb6433099adb:
-          entity_type: node
-          bundle: press_release
-          dependee: pr_administration
-          settings:
-            state: '!visible'
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                value: hrsa
-            effect: show
-            effect_options: {  }
-            selector: ''
-  hrsa_pr_rss_feed:
-    type: boolean_checkbox
-    weight: 15
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   langcode:
     type: language_select
     weight: 2
@@ -303,6 +270,32 @@ content:
       placeholder: ''
       size: 60
     third_party_settings: {  }
+  pr_keywords:
+    type: string_textarea
+    weight: 14
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings:
+      conditional_fields:
+        a54589c9-0c2c-47ac-b0fc-eb6433099adb:
+          entity_type: node
+          bundle: press_release
+          dependee: pr_administration
+          settings:
+            state: '!visible'
+            condition: value
+            grouping: AND
+            values_set: 1
+            value: ''
+            values: {  }
+            value_form:
+              -
+                value: hrsa
+            effect: show
+            effect_options: {  }
+            selector: ''
   pr_news_room:
     type: link_default
     weight: 23
@@ -344,6 +337,13 @@ content:
             effect: show
             effect_options: {  }
             selector: ''
+  pr_rss_feed:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   promote:
     type: boolean_checkbox
     weight: 3

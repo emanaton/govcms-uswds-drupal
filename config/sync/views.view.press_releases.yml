@@ -10,7 +10,7 @@ dependencies:
     - entityqueue.entity_queue.press_releases
     - field.storage.node.body
     - field.storage.node.uswds_extend_pr_date
-    - field.storage.node.hrsa_pr_keywords
+    - field.storage.node.pr_keywords
     - field.storage.node.pr_resource_link
     - node.type.press_release
   module:
@@ -232,10 +232,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        hrsa_pr_keywords:
-          id: hrsa_pr_keywords
-          table: node__hrsa_pr_keywords
-          field: hrsa_pr_keywords
+        pr_keywords:
+          id: pr_keywords
+          table: node__pr_keywords
+          field: pr_keywords
           relationship: none
           group_type: group
           admin_label: ''
@@ -457,7 +457,7 @@ display:
             group_items: {  }
           fields:
             title: title
-            hrsa_pr_keywords: hrsa_pr_keywords
+            pr_keywords: pr_keywords
       style:
         type: default
       row:
@@ -504,7 +504,7 @@ display:
         - user.permissions
       tags:
         - 'config:field.storage.node.uswds_extend_pr_date'
-        - 'config:field.storage.node.hrsa_pr_keywords'
+        - 'config:field.storage.node.pr_keywords'
         - 'config:field.storage.node.pr_resource_link'
   hrsa_pr_block:
     id: hrsa_pr_block
@@ -1211,10 +1211,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        hrsa_pr_keywords:
-          id: hrsa_pr_keywords
-          table: node__hrsa_pr_keywords
-          field: hrsa_pr_keywords
+        pr_keywords:
+          id: pr_keywords
+          table: node__pr_keywords
+          field: pr_keywords
           relationship: none
           group_type: group
           admin_label: ''
@@ -1341,7 +1341,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:field.storage.node.hrsa_pr_keywords'
+        - 'config:field.storage.node.pr_keywords'
   press_release_rss_feed:
     id: press_release_rss_feed
     display_title: 'RSS Feed'
@@ -1755,10 +1755,10 @@ display:
           expose:
             operator_limit_selection: false
             operator_list: {  }
-        hrsa_pr_rss_feed_value:
-          id: hrsa_pr_rss_feed_value
-          table: node__hrsa_pr_rss_feed
-          field: hrsa_pr_rss_feed_value
+        pr_rss_feed_value:
+          id: pr_rss_feed_value
+          table: node__pr_rss_feed
+          field: pr_rss_feed_value
           relationship: none
           group_type: group
           admin_label: ''

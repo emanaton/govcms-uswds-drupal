@@ -1,0 +1,18 @@
+uuid: 6b7f1209-a26c-421e-948d-d5fe10608b2a
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.file_path_segments
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: taxonomy_term.file_path_segments
+target_entity_type_id: taxonomy_term
+target_bundle: file_path_segments
+default_langcode: site_default
+language_alterable: false

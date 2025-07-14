@@ -1,0 +1,18 @@
+uuid: 4ec01262-b716-4ba2-a533-ea4113680847
+langcode: en
+status: true
+dependencies:
+  config:
+    - entityqueue.entity_queue.logo
+id: entity_subqueue.logo.changed
+field_name: changed
+entity_type: entity_subqueue
+bundle: logo
+label: Changed
+description: 'The time that the subqueue was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

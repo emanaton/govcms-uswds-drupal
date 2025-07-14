@@ -1,0 +1,10 @@
+uuid: 13e183c2-fef2-4b67-81e8-608515e2641c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: EpnLX4LshLyxrz26AdIL4n69x9E38lBJnewYy5jp80k
+id: filedate_time_zone_abbreviation
+label: 'Date/Time/Zone Abbreviation'
+locked: false
+pattern: 'F j, Y g:i a T'

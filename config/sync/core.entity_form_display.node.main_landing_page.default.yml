@@ -4,20 +4,20 @@ status: true
 dependencies:
   config:
     - field.field.node.main_landing_page.body
-    - field.field.node.main_landing_page.field_hrsa_announcement
+    - field.field.node.main_landing_page.field_announcement
     - field.field.node.main_landing_page.field_date_last_reviewed
     - field.field.node.main_landing_page.field_uswds_extend_design_system
     - field.field.node.main_landing_page.field_design_system_desc
-    - field.field.node.main_landing_page.field_hrsa_featured_top_of_lists
+    - field.field.node.main_landing_page.field_featured_top_of_lists
     - field.field.node.main_landing_page.field_uswds_extra_format_attr
-    - field.field.node.main_landing_page.field_hrsa_highlight
-    - field.field.node.main_landing_page.field_hrsa_meta_tags
+    - field.field.node.main_landing_page.field_highlight
+    - field.field.node.main_landing_page.field_meta_tags
     - field.field.node.main_landing_page.field_promo_image
-    - field.field.node.main_landing_page.field_hrsa_promoted_section_page
+    - field.field.node.main_landing_page.field_promoted_section_page
     - field.field.node.main_landing_page.field_row_content
     - field.field.node.main_landing_page.field_translated_nodes
     - field.field.node.main_landing_page.field_promoted_to_oat_home
-    - field.field.node.main_landing_page.hrsa_promoted_section_prb
+    - field.field.node.main_landing_page.promoted_section_prb
     - node.type.main_landing_page
     - workflows.workflow.editorial
   module:
@@ -33,8 +33,8 @@ third_party_settings:
   field_group:
     group_hrsa_opti:
       children:
-        - field_hrsa_highlight
-        - field_hrsa_announcement
+        - field_highlight
+        - field_announcement
       label: 'Optional Announcement'
       region: content
       parent_name: ''
@@ -79,11 +79,11 @@ third_party_settings:
     group_promotion_options:
       children:
         - promote
-        - hrsa_promoted_section_prb
-        - field_hrsa_promoted_section_page
+        - promoted_section_prb
+        - field_promoted_section_page
         - field_promoted_to_oat_home
         - sticky
-        - field_hrsa_featured_top_of_lists
+        - field_featured_top_of_lists
       label: 'PROMOTION OPTIONS'
       region: content
       parent_name: ''
@@ -135,6 +135,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_announcement:
+    type: text_textarea
+    weight: 13
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
   field_date_last_reviewed:
     type: datetime_default
     weight: 5
@@ -149,28 +157,20 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings: {  }
-  field_hrsa_announcement:
-    type: text_textarea
-    weight: 13
-    region: content
-    settings:
-      rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_hrsa_featured_top_of_lists:
+  field_featured_top_of_lists:
     type: boolean_checkbox
     weight: 33
     region: content
     settings:
       display_label: true
     third_party_settings: {  }
-  field_hrsa_highlight:
+  field_highlight:
     type: options_select
     weight: 12
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_meta_tags:
+  field_meta_tags:
     type: metatag_firehose
     weight: 12
     region: content
@@ -178,19 +178,19 @@ content:
       sidebar: true
       use_details: true
     third_party_settings: {  }
-  field_hrsa_promoted_section_page:
-    type: boolean_checkbox
-    weight: 29
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_promo_image:
     type: media_library_widget
     weight: 6
     region: content
     settings:
       media_types: {  }
+    third_party_settings: {  }
+  field_promoted_section_page:
+    type: boolean_checkbox
+    weight: 29
+    region: content
+    settings:
+      display_label: true
     third_party_settings: {  }
   field_promoted_to_oat_home:
     type: boolean_checkbox
@@ -251,13 +251,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  hrsa_promoted_section_prb:
-    type: boolean_checkbox
-    weight: 28
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   langcode:
     type: language_select
     weight: 2
@@ -280,6 +273,13 @@ content:
   promote:
     type: boolean_checkbox
     weight: 27
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  promoted_section_prb:
+    type: boolean_checkbox
+    weight: 28
     region: content
     settings:
       display_label: true

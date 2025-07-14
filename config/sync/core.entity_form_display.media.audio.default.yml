@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.media.audio.field_date_last_reviewed
-    - field.field.media.audio.field_hrsa_file_directory
+    - field.field.media.audio.field_file_directory
     - field.field.media.audio.field_media_file_size
     - field.field.media.audio.field_media_mime_type
     - field.field.media.audio.field_media_transcript
@@ -27,7 +27,7 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_file_directory:
+  field_file_directory:
     type: options_select
     weight: 3
     region: content

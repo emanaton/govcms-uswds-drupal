@@ -3,8 +3,8 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.media.uswds_extend_images.field_hrsa_file_directory
-    - field.field.media.uswds_extend_images.field_hrsa_image_caption
+    - field.field.media.uswds_extend_images.field_file_directory
+    - field.field.media.uswds_extend_images.field_image_caption
     - field.field.media.uswds_extend_images.field_media_file_size
     - field.field.media.uswds_extend_images.field_media_image_height
     - field.field.media.uswds_extend_images.field_media_image_width
@@ -28,13 +28,13 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_file_directory:
+  field_file_directory:
     type: options_select
     weight: 3
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_hrsa_image_caption:
+  field_image_caption:
     type: string_textfield
     weight: 4
     region: content

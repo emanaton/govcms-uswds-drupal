@@ -3,11 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.media.field_hrsa_508_compliant
-    - field.storage.media.field_hrsa_archived
+    - field.storage.media.field_508_compliant
+    - field.storage.media.field_archived
     - field.storage.media.field_date_last_reviewed
-    - field.storage.media.field_hrsa_owner
-    - field.storage.media.field_hrsa_report_year
+    - field.storage.media.field_owner
+    - field.storage.media.field_report_year
     - field.storage.media.field_uswds_extend_summary
     - media.type.audio
     - media.type.documents
@@ -410,7 +410,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -486,7 +486,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -831,10 +831,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_report_year:
-          id: field_hrsa_report_year
-          table: media__field_hrsa_report_year
-          field: field_hrsa_report_year
+        field_report_year:
+          id: field_report_year
+          table: media__field_report_year
+          field: field_report_year
           relationship: none
           group_type: group
           admin_label: ''
@@ -884,7 +884,7 @@ display:
           type: datetime_default
           settings:
             timezone_override: ''
-            format_type: hrsa_date_time
+            format_type: date_time
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -895,10 +895,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_owner:
-          id: field_hrsa_owner
-          table: media__field_hrsa_owner
-          field: field_hrsa_owner
+        field_owner:
+          id: field_owner
+          table: media__field_owner
+          field: field_owner
           relationship: none
           group_type: group
           admin_label: ''
@@ -958,10 +958,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_508_compliant:
-          id: field_hrsa_508_compliant
-          table: media__field_hrsa_508_compliant
-          field: field_hrsa_508_compliant
+        field_508_compliant:
+          id: field_508_compliant
+          table: media__field_508_compliant
+          field: field_508_compliant
           relationship: none
           group_type: group
           admin_label: ''
@@ -1020,10 +1020,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_archived:
-          id: field_hrsa_archived
-          table: media__field_hrsa_archived
-          field: field_hrsa_archived
+        field_archived:
+          id: field_archived
+          table: media__field_archived
+          field: field_archived
           relationship: none
           group_type: group
           admin_label: ''
@@ -1215,10 +1215,10 @@ display:
             bundle: bundle
             field_date_last_reviewed: field_date_last_reviewed
             field_uswds_extend_summary: field_uswds_extend_summary
-            field_hrsa_report_year: field_hrsa_report_year
-            field_hrsa_owner: field_hrsa_owner
-            field_hrsa_508_compliant: field_hrsa_508_compliant
-            field_hrsa_archived: field_hrsa_archived
+            field_report_year: field_report_year
+            field_owner: field_owner
+            field_508_compliant: field_508_compliant
+            field_archived: field_archived
           default: '-1'
           info:
             filename:
@@ -1298,28 +1298,28 @@ display:
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_report_year:
+            field_report_year:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_owner:
+            field_owner:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_508_compliant:
+            field_508_compliant:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_archived:
+            field_archived:
               sortable: true
               default_sort_order: asc
               align: ''
@@ -1363,11 +1363,11 @@ display:
         - url.query_args
         - user.roles
       tags:
-        - 'config:field.storage.media.field_hrsa_508_compliant'
-        - 'config:field.storage.media.field_hrsa_archived'
+        - 'config:field.storage.media.field_508_compliant'
+        - 'config:field.storage.media.field_archived'
         - 'config:field.storage.media.field_date_last_reviewed'
-        - 'config:field.storage.media.field_hrsa_owner'
-        - 'config:field.storage.media.field_hrsa_report_year'
+        - 'config:field.storage.media.field_owner'
+        - 'config:field.storage.media.field_report_year'
         - 'config:field.storage.media.field_uswds_extend_summary'
   data_export_1:
     id: data_export_1
@@ -1745,7 +1745,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -1821,7 +1821,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -2166,10 +2166,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_report_year:
-          id: field_hrsa_report_year
-          table: media__field_hrsa_report_year
-          field: field_hrsa_report_year
+        field_report_year:
+          id: field_report_year
+          table: media__field_report_year
+          field: field_report_year
           relationship: none
           group_type: group
           admin_label: ''
@@ -2219,7 +2219,7 @@ display:
           type: datetime_default
           settings:
             timezone_override: ''
-            format_type: hrsa_date_time
+            format_type: date_time
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -2230,10 +2230,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_owner:
-          id: field_hrsa_owner
-          table: media__field_hrsa_owner
-          field: field_hrsa_owner
+        field_owner:
+          id: field_owner
+          table: media__field_owner
+          field: field_owner
           relationship: none
           group_type: group
           admin_label: ''
@@ -2293,10 +2293,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_508_compliant:
-          id: field_hrsa_508_compliant
-          table: media__field_hrsa_508_compliant
-          field: field_hrsa_508_compliant
+        field_508_compliant:
+          id: field_508_compliant
+          table: media__field_508_compliant
+          field: field_508_compliant
           relationship: none
           group_type: group
           admin_label: ''
@@ -2355,10 +2355,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_archived:
-          id: field_hrsa_archived
-          table: media__field_hrsa_archived
-          field: field_hrsa_archived
+        field_archived:
+          id: field_archived
+          table: media__field_archived
+          field: field_archived
           relationship: none
           group_type: group
           admin_label: ''
@@ -2518,11 +2518,11 @@ display:
         - request_format
         - user.roles
       tags:
-        - 'config:field.storage.media.field_hrsa_508_compliant'
-        - 'config:field.storage.media.field_hrsa_archived'
+        - 'config:field.storage.media.field_508_compliant'
+        - 'config:field.storage.media.field_archived'
         - 'config:field.storage.media.field_date_last_reviewed'
-        - 'config:field.storage.media.field_hrsa_owner'
-        - 'config:field.storage.media.field_hrsa_report_year'
+        - 'config:field.storage.media.field_owner'
+        - 'config:field.storage.media.field_report_year'
         - 'config:field.storage.media.field_uswds_extend_summary'
   data_export_2:
     id: data_export_2
@@ -2900,7 +2900,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -2976,7 +2976,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -3321,10 +3321,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_report_year:
-          id: field_hrsa_report_year
-          table: media__field_hrsa_report_year
-          field: field_hrsa_report_year
+        field_report_year:
+          id: field_report_year
+          table: media__field_report_year
+          field: field_report_year
           relationship: none
           group_type: group
           admin_label: ''
@@ -3374,7 +3374,7 @@ display:
           type: datetime_default
           settings:
             timezone_override: ''
-            format_type: hrsa_date_time
+            format_type: date_time
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -3385,10 +3385,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_owner:
-          id: field_hrsa_owner
-          table: media__field_hrsa_owner
-          field: field_hrsa_owner
+        field_owner:
+          id: field_owner
+          table: media__field_owner
+          field: field_owner
           relationship: none
           group_type: group
           admin_label: ''
@@ -3448,10 +3448,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_508_compliant:
-          id: field_hrsa_508_compliant
-          table: media__field_hrsa_508_compliant
-          field: field_hrsa_508_compliant
+        field_508_compliant:
+          id: field_508_compliant
+          table: media__field_508_compliant
+          field: field_508_compliant
           relationship: none
           group_type: group
           admin_label: ''
@@ -3510,10 +3510,10 @@ display:
           multi_type: separator
           separator: ', '
           field_api_classes: false
-        field_hrsa_archived:
-          id: field_hrsa_archived
-          table: media__field_hrsa_archived
-          field: field_hrsa_archived
+        field_archived:
+          id: field_archived
+          table: media__field_archived
+          field: field_archived
           relationship: none
           group_type: group
           admin_label: ''
@@ -3675,11 +3675,11 @@ display:
         - request_format
         - user.roles
       tags:
-        - 'config:field.storage.media.field_hrsa_508_compliant'
-        - 'config:field.storage.media.field_hrsa_archived'
+        - 'config:field.storage.media.field_508_compliant'
+        - 'config:field.storage.media.field_archived'
         - 'config:field.storage.media.field_date_last_reviewed'
-        - 'config:field.storage.media.field_hrsa_owner'
-        - 'config:field.storage.media.field_hrsa_report_year'
+        - 'config:field.storage.media.field_owner'
+        - 'config:field.storage.media.field_report_year'
         - 'config:field.storage.media.field_uswds_extend_summary'
   data_export_3:
     id: data_export_3
@@ -4002,7 +4002,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -4078,7 +4078,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -4653,10 +4653,10 @@ display:
             bundle: bundle
             field_date_last_reviewed: field_date_last_reviewed
             field_uswds_extend_summary: field_uswds_extend_summary
-            field_hrsa_report_year: field_hrsa_report_year
-            field_hrsa_owner: field_hrsa_owner
-            field_hrsa_508_compliant: field_hrsa_508_compliant
-            field_hrsa_archived: field_hrsa_archived
+            field_report_year: field_report_year
+            field_owner: field_owner
+            field_508_compliant: field_508_compliant
+            field_archived: field_archived
           default: '-1'
           info:
             filename:
@@ -4736,28 +4736,28 @@ display:
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_report_year:
+            field_report_year:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_owner:
+            field_owner:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_508_compliant:
+            field_508_compliant:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_archived:
+            field_archived:
               sortable: true
               default_sort_order: asc
               align: ''
@@ -4805,11 +4805,11 @@ display:
         - url.query_args
         - user.roles
       tags:
-        - 'config:field.storage.media.field_hrsa_508_compliant'
-        - 'config:field.storage.media.field_hrsa_archived'
+        - 'config:field.storage.media.field_508_compliant'
+        - 'config:field.storage.media.field_archived'
         - 'config:field.storage.media.field_date_last_reviewed'
-        - 'config:field.storage.media.field_hrsa_owner'
-        - 'config:field.storage.media.field_hrsa_report_year'
+        - 'config:field.storage.media.field_owner'
+        - 'config:field.storage.media.field_report_year'
         - 'config:field.storage.media.field_uswds_extend_summary'
   page_2:
     id: page_2
@@ -4983,10 +4983,10 @@ display:
             bundle: bundle
             field_date_last_reviewed: field_date_last_reviewed
             field_uswds_extend_summary: field_uswds_extend_summary
-            field_hrsa_report_year: field_hrsa_report_year
-            field_hrsa_owner: field_hrsa_owner
-            field_hrsa_508_compliant: field_hrsa_508_compliant
-            field_hrsa_archived: field_hrsa_archived
+            field_report_year: field_report_year
+            field_owner: field_owner
+            field_508_compliant: field_508_compliant
+            field_archived: field_archived
           default: '-1'
           info:
             filename:
@@ -5066,28 +5066,28 @@ display:
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_report_year:
+            field_report_year:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_owner:
+            field_owner:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_508_compliant:
+            field_508_compliant:
               sortable: true
               default_sort_order: asc
               align: ''
               separator: ''
               empty_column: false
               responsive: ''
-            field_hrsa_archived:
+            field_archived:
               sortable: true
               default_sort_order: asc
               align: ''
@@ -5130,11 +5130,11 @@ display:
         - url.query_args
         - user.roles
       tags:
-        - 'config:field.storage.media.field_hrsa_508_compliant'
-        - 'config:field.storage.media.field_hrsa_archived'
+        - 'config:field.storage.media.field_508_compliant'
+        - 'config:field.storage.media.field_archived'
         - 'config:field.storage.media.field_date_last_reviewed'
-        - 'config:field.storage.media.field_hrsa_owner'
-        - 'config:field.storage.media.field_hrsa_report_year'
+        - 'config:field.storage.media.field_owner'
+        - 'config:field.storage.media.field_report_year'
         - 'config:field.storage.media.field_uswds_extend_summary'
   page_3:
     id: page_3
@@ -5512,7 +5512,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:
@@ -5588,7 +5588,7 @@ display:
           click_sort_column: value
           type: timestamp
           settings:
-            date_format: hrsa_date_time
+            date_format: date_time
             custom_date_format: ''
             timezone: ''
             tooltip:

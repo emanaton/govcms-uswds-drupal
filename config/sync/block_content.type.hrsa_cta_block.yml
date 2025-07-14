@@ -1,8 +1,0 @@
-uuid: ea95ae6f-36a6-4e99-8126-cf89a486b8b1
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_cta_block
-label: 'CTA Block'
-revision: false
-description: 'A block with a title, body, and customizable link.'

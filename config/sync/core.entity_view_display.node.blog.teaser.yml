@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.blog.field_date_last_reviewed
     - field.field.node.blog.field_uswds_extend_design_system
     - field.field.node.blog.field_design_system_desc
-    - field.field.node.blog.field_hrsa_meta_tags
+    - field.field.node.blog.field_meta_tags
     - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
     - node.type.blog
@@ -85,7 +85,7 @@ hidden:
   field_bureau: true
   field_date_last_reviewed: true
   field_design_system_desc: true
-  field_hrsa_meta_tags: true
+  field_meta_tags: true
   field_translated_nodes: true
   field_uswds_extend_design_system: true
   footnotes_group: true

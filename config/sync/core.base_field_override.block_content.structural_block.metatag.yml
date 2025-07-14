@@ -1,0 +1,20 @@
+uuid: f00074d1-1a43-4b9a-a055-87d99d7c8567
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.structural_block
+  module:
+    - metatag
+id: block_content.structural_block.metatag
+field_name: metatag
+entity_type: block_content
+bundle: structural_block
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

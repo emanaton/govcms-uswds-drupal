@@ -1,8 +1,0 @@
-uuid: f5d32532-6610-4fec-8f92-7c3d34e30f83
-langcode: en
-status: true
-dependencies: {  }
-id: hrsa_structural_block
-label: 'Structural Block'
-revision: false
-description: "Blocks that make up part of the theme and aren't expected to change very often. These blocks are created by Administrators but can potentially be edited by other roles."

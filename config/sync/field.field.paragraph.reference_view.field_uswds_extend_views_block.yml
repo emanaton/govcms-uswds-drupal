@@ -55,7 +55,7 @@ settings:
     hrsa_calendar: 0
     faqs: 0
     logos: 0
-    hrsa_opa_audits: 0
+    opa_audits: 0
     map_state_export: 0
     media: 0
     media_library: 0

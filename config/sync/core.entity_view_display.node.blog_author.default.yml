@@ -47,7 +47,7 @@ content:
     label: inline
     settings:
       timezone_override: America/New_York
-      format_type: hrsa_month_year
+      format_type: month_year
     third_party_settings:
       fences:
         fences_field_tag: div

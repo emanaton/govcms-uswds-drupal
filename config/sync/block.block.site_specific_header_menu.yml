@@ -1,0 +1,47 @@
+uuid: 20466df6-0537-4be2-a3e7-cc21a1a923e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.site-specific-header-menu
+  module:
+    - menu_block
+    - system
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: site_specific_header_menu
+theme: uswds_extend_custom
+region: secondary_menu
+weight: -19
+provider: null
+plugin: 'menu_block:site-specific-header-menu'
+settings:
+  id: 'menu_block:site-specific-header-menu'
+  label: 'Site Specific Header Menu - Main'
+  label_display: visible
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'site-specific-header-menu:'
+  suggestion: site_specific_header_menu
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: ''
+  optional_display:
+    id: optional_display
+    optional_display: false
+    optional_display_default_hide: false
+    optional_display_id: site_specific_header_menu
+    optional_display_show_theme: true
+    optional_display_override_title: ''
+    context_mapping:
+      node: '@node.node_route_context:node'
+    negate: false

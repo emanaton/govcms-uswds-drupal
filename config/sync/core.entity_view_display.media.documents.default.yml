@@ -4,12 +4,12 @@ status: true
 dependencies:
   config:
     - field.field.media.documents.field_file_size
-    - field.field.media.documents.field_hrsa_508_compliant
-    - field.field.media.documents.field_hrsa_archived
+    - field.field.media.documents.field_508_compliant
+    - field.field.media.documents.field_archived
     - field.field.media.documents.field_date_last_reviewed
-    - field.field.media.documents.field_hrsa_file_directory
-    - field.field.media.documents.field_hrsa_owner
-    - field.field.media.documents.field_hrsa_report_year
+    - field.field.media.documents.field_file_directory
+    - field.field.media.documents.field_owner
+    - field.field.media.documents.field_report_year
     - field.field.media.documents.field_uswds_extend_summary
     - field.field.media.documents.field_media_file
     - field.field.media.documents.field_mime_type
@@ -75,12 +75,12 @@ content:
     region: content
 hidden:
   created: true
+  field_508_compliant: true
+  field_archived: true
   field_date_last_reviewed: true
-  field_hrsa_508_compliant: true
-  field_hrsa_archived: true
-  field_hrsa_file_directory: true
-  field_hrsa_owner: true
-  field_hrsa_report_year: true
+  field_file_directory: true
+  field_owner: true
+  field_report_year: true
   field_uswds_extend_summary: true
   langcode: true
   name: true

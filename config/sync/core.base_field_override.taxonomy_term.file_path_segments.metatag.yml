@@ -1,0 +1,20 @@
+uuid: a476c6c1-125d-459a-87c6-44eff491047f
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.file_path_segments
+  module:
+    - metatag
+id: taxonomy_term.file_path_segments.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: file_path_segments
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

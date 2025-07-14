@@ -1,5 +1,5 @@
 {
-    "name" : "hrsa/hrsa_search_api_book",
+    "name" : "hrsa/uswds_extend_search_api_book",
     "description" : "Plugin that ads books to search api",
     "type" : "drupal-custom-module",
     "license" : "GPL-2.0+",

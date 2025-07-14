@@ -1,0 +1,20 @@
+uuid: 96612dba-9df5-49f2-aa56-8c8b4179bbae
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.remote_videos
+  module:
+    - path
+id: media.remote_videos.path
+field_name: path
+entity_type: media
+bundle: remote_videos
+label: 'URL alias'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

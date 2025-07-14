@@ -1,0 +1,23 @@
+uuid: 69171006-89f3-4596-b33f-7fe46851bc9b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_media_file_size
+    - media.type.remote_videos
+id: media.remote_videos.field_media_file_size
+field_name: field_media_file_size
+entity_type: media
+bundle: remote_videos
+label: 'File Size'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

@@ -20,7 +20,7 @@ selection_criteria:
       audio: audio
       documents: documents
       uswds_extend_images: uswds_extend_images
-      hrsa_remote_videos: hrsa_remote_videos
+      remote_videos: remote_videos
 selection_logic: and
 weight: -5
 relationships: {  }

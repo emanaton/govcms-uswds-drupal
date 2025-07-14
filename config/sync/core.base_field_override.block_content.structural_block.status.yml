@@ -1,0 +1,22 @@
+uuid: 1e659947-0b2b-4ccf-9e0f-52cb519bcc57
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.structural_block
+id: block_content.structural_block.status
+field_name: status
+entity_type: block_content
+bundle: structural_block
+label: Published
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,20 @@
+uuid: 9aa3ffe4-19fb-472a-98ce-41878f92695a
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.remote_videos
+  module:
+    - metatag
+id: media.remote_videos.metatag
+field_name: metatag
+entity_type: media
+bundle: remote_videos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

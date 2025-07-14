@@ -1,6 +1,6 @@
 <?php
 
-namespace Drupal\hrsa_search_api_book\Plugin\search_api\processor;
+namespace Drupal\uswds_extend_search_api_book\Plugin\search_api\processor;
 
 use Drupal\search_api\Datasource\DatasourceInterface;
 use Drupal\search_api\Item\ItemInterface;

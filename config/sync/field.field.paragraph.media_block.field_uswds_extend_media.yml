@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.storage.paragraph.field_uswds_extend_media
     - media.type.uswds_extend_images
-    - media.type.hrsa_remote_videos
+    - media.type.remote_videos
     - paragraphs.paragraphs_type.media_block
   module:
     - entityconnect
@@ -32,7 +32,7 @@ settings:
   handler_settings:
     target_bundles:
       uswds_extend_images: uswds_extend_images
-      hrsa_remote_videos: hrsa_remote_videos
+      remote_videos: remote_videos
     sort:
       field: _none
       direction: ASC

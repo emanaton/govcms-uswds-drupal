@@ -1,0 +1,21 @@
+uuid: dd66713b-c4a2-4f43-aae0-abb260370cee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tags
+    - node.type.press_release
+  module:
+    - metatag
+id: node.press_release.field_meta_tags
+field_name: field_meta_tags
+entity_type: node
+bundle: press_release
+label: 'Meta Tags'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

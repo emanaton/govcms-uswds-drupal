@@ -4,7 +4,7 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.card
-    - entityqueue.entity_queue.hrsa_logo
+    - entityqueue.entity_queue.logo
     - field.storage.node.body
   content:
     - 'block_content:list_header_text:302ebc0c-e138-4f8a-8a53-643064f8922e'
@@ -337,7 +337,7 @@ display:
           entity_type: node
           plugin_id: entity_queue
           required: true
-          limit_queue: hrsa_logo
+          limit_queue: logo
       header:
         result:
           id: result
@@ -374,7 +374,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:entityqueue.entity_queue.hrsa_logo'
+        - 'config:entityqueue.entity_queue.logo'
         - 'config:field.storage.node.body'
         - entity_field_info
         - views_data
@@ -427,7 +427,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
-        - 'config:entityqueue.entity_queue.hrsa_logo'
+        - 'config:entityqueue.entity_queue.logo'
         - 'config:field.storage.node.body'
         - entity_field_info
         - views_data

@@ -1,0 +1,8 @@
+uuid: 6240fedf-d4da-492e-8b4a-ca53af88e13b
+langcode: en
+status: true
+dependencies: {  }
+id: date_time
+label: Date/Time
+locked: false
+pattern: 'F j, Y g:i a'

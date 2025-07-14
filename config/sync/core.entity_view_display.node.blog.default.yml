@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.blog.field_date_last_reviewed
     - field.field.node.blog.field_uswds_extend_design_system
     - field.field.node.blog.field_design_system_desc
-    - field.field.node.blog.field_hrsa_meta_tags
+    - field.field.node.blog.field_meta_tags
     - field.field.node.blog.field_translated_nodes
     - field.field.node.blog.field_topics_4
     - node.type.blog
@@ -73,7 +73,7 @@ content:
     label: inline
     settings:
       timezone_override: America/New_York
-      format_type: hrsa_month_year
+      format_type: month_year
     third_party_settings:
       fences:
         fences_field_tag: div
@@ -86,7 +86,7 @@ content:
         fences_label_classes: ''
     weight: 6
     region: content
-  field_hrsa_meta_tags:
+  field_meta_tags:
     type: metatag_empty_formatter
     label: above
     settings: {  }
