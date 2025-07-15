@@ -1,4 +1,4 @@
-**Jira**: https://iqsolutions.atlassian.net/browse/
+**Jira**: https://govcms.atlassian.net/browse/
 
 ## Notes for other developers
 
