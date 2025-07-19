@@ -1,0 +1,34 @@
+# Global Drush configuration for local development. DO NOT USE IN PROD
+options:
+  # Default options for all environments
+  structure-tables-key: 'common'
+  ordered-dump: true
+  no-dump: true
+  skip-tables-key: 'common'
+  verbose: true
+  debug: true
+  show-passwords: true
+  uri: 'https://govcms.local'
+
+# Define structure tables (export structure only, not data)
+sql:
+  structure-tables:
+    common:
+      - 'cache'
+      - 'cache_*'
+      - 'history'
+      - 'sessions'
+      - 'watchdog'
+  skip-tables:
+    common:
+      - 'cache'
+      - 'cache_*'
+      - 'history'
+      - 'sessions'
+
+# Command-specific options
+command:
+  sql:
+    sync:
+      options:
+        structure-tables-key: 'common'
