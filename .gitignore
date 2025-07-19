@@ -13,6 +13,7 @@
 
 # Ignore local overrides and modules.
 /web/sites/*/local.settings.php
+/drush/local.drushrc.yml
 
 # Ignore sensitive assets
 .env
