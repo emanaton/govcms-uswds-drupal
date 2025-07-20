@@ -43,7 +43,7 @@
 
 @mixin custom-buttons($bg-color: null, $link-color: null, $link-hover: null, $link-active: 'primary-darker', $trans-button-color: null, $trans-button-color-hover: null, $button-hover: null, $button-active: null ) {
   //Buttons
-  .usa-button:not(.usa-modal__close):not(.nmmhh--button):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
+  .usa-button:not(.usa-modal__close):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
     @include custom-san-font;
     @include u-bg($bg-color);
     @include u-line-height("heading", 3);

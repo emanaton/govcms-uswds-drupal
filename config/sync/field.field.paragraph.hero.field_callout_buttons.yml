@@ -13,7 +13,7 @@ field_name: field_callout_buttons
 entity_type: paragraph
 bundle: hero
 label: 'callout buttons'
-description: 'See implementation on the NMMHH landing page on MCHB.'
+description: ''
 required: false
 translatable: false
 default_value: {  }

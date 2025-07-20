@@ -11,7 +11,7 @@ body[class*="consumer-page"] {
   }
   @include custom-secondary-menu($display: 'block', $division-color: $consumer-link-color);
   @include custom-search($bg-color: $consumer-light-blue, $bg-mobile-color: $consumer-darker-blue, $btn-hover: $consumer-link-hover, $input-color: $consumer-light-blue);
-  @include custom-header-section($link-bg-image: '../../../govcms/uswds_extend/images/mchb_hotline/expand_more_blue.svg', $link-color: $consumer-link-color, $header-border: $consumer-light-blue, $font-weight: normal, $main-menu-font-size: $custom-font-size-small, $nav-bg: $consumer-light-blue, $main-menu-hover-color: $consumer-link-hover);
+  @include custom-header-section($link-bg-image: '../../../govcms/uswds_extend/images/special/expand_more_blue.svg', $link-color: $consumer-link-color, $header-border: $consumer-light-blue, $font-weight: normal, $main-menu-font-size: $custom-font-size-small, $nav-bg: $consumer-light-blue, $main-menu-hover-color: $consumer-link-hover);
 }
 
 //Consumer Page -- Teal Theme

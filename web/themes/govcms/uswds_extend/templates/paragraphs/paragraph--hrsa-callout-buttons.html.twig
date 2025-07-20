@@ -1,6 +1,6 @@
 {% if content.field_uswds_extend_button|field_value is not empty %}
-  <div class="nmmhh--button-wrapper">
-    <a href="{{ content.field_uswds_extend_button.0['#url'] }}" class="usa-button nmmhh--button" {% if content.field_icon_background_image|field_value is not empty %} style="background-image: url({{ content.field_icon_background_image|field_value }});" {% endif %}>
+  <div class="">
+    <a href="{{ content.field_uswds_extend_button.0['#url'] }}" class="usa-button" {% if content.field_icon_background_image|field_value is not empty %} style="background-image: url({{ content.field_icon_background_image|field_value }});" {% endif %}>
       {{ content.field_uswds_extend_button.0['#title'] }}
     </a>
   </div>

@@ -105,15 +105,15 @@ $border: 2px;
         }
 
         &-text {
-          background-image: url(../../../govcms/uswds_extend/images/mchb_hotline/hotline-text.svg);
+          background-image: url(../../../govcms/uswds_extend/images/special/hotline-text.svg);
         }
 
         &-call {
-          background-image: url(../../../govcms/uswds_extend/images/mchb_hotline/hotline-phone.svg);
+          background-image: url(../../../govcms/uswds_extend/images/special/hotline-phone.svg);
         }
 
         &-chat {
-          background-image: url(../../../govcms/uswds_extend/images/mchb_hotline/nmmhh_chat_icon.svg);
+          background-image: url(../../../govcms/uswds_extend/images/special/chat_icon.svg);
         }
       }
     }
@@ -148,7 +148,7 @@ $border: 2px;
   pointer-events: none;
 }
 
-//The NMMHH buttons menu under hidden region
+//The buttons menu under hidden region
 .paragraph--type--block-reference {
   .uswds-extend-sticky-menu-block {
     &.sticky {

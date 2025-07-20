@@ -24,7 +24,7 @@
   //Buttons
   @include custom-buttons($bg-color: $consumer-green-secondary, $link-color: $consumer-green-link-color, $link-hover: $consumer-green-link-hover, $trans-button-color: $consumer-green-secondary, $trans-button-color-hover: $consumer-green-button-hover, $button-hover: $consumer-green-button-hover, $button-active: $consumer-green-button-active);
 
-  .usa-button:not(.usa-modal__close):not(.nmmhh--button):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
+  .usa-button:not(.usa-modal__close):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
     &.usa-button--unstyled {
 
       &:hover,

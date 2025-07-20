@@ -101,30 +101,6 @@
     }
   }
 
-  .usa-hero__buttons {
-    .nmmhh {
-      &--button-wrapper {
-        @include u-margin-bottom(2);
-
-        @include at-media('mobile-lg') {
-          @include u-display('inline-flex');
-          @include u-margin-bottom(2);
-        }
-      }
-
-      &--button {
-        @include at-media-max('mobile-lg') {
-          background-size: 0;
-        }
-
-        background-repeat: no-repeat;
-        background-position: left 0.5rem center;
-        background-size: 30px;
-        @include u-padding-left(5);
-      }
-    }
-  }
-
   .usa-hero-background-clip {
     @include u-bg('gray-1');
     @include u-position('absolute');

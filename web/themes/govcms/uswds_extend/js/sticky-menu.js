@@ -4,9 +4,9 @@
 
   Drupal.behaviors.uswdsExtendStickyMenu = {
     attach: function (context) {
-      // This function shows the sticky menu on the NMMHH pages
+      // This function shows the sticky menu on pages
       // when scrolling down past the hero section and adds a blur effect to
-      // content sections when the header is on top of those areas on the NMMHH
+      // content sections when the header is on top of those areas on the
       // landing page. For the internal pages, the blur effect is applied to the
       // sticky menu when scrolling down past the sticky menu itself.
       var stickyMenu = $('.uswds-extend-sticky-menu-block', context); // The sticky menu in the header section

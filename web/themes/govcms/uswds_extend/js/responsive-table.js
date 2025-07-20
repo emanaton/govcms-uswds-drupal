@@ -32,7 +32,7 @@
 
       //On resize targets for medium and small screens
       if ((screenWidth < 1200)) {
-        //Tables inside NMMHH modal
+        //Tables inside modal
         addScrollableTable(context, '.usa-modal__main .usa-prose table', '.usa-modal__main .usa-prose');
         $(window).resize(function () {
           //Tables inside body content

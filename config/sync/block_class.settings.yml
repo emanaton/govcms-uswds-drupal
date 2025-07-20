@@ -6,8 +6,6 @@ field_type: multiple_textfields
 default_case: standard
 block_classes_stored:
   - contextual
-  - block--mchb-crisis-line
-  - usa-nav__header_nmmhh
 enable_attributes: true
 enable_auto_complete: true
 qty_classes_per_block: 10

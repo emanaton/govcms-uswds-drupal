@@ -27,23 +27,6 @@
     }
   }
 
-  //Override MCHB hot line
-  .block--mchb-crisis-line {
-    @include at-media('tablet-lg') {
-      @include screen-max-width($max-width-1400);
-    }
-
-    @include at-media-max('tablet-lg') {
-      @include u-padding-x(2);
-      @include u-padding-y(1);
-    }
-  }
-
-  //NMMHH page
-  &.nmmhh-page .usa-hero.usa-hero .usa-hero__highlighted_wrapper {
-    @include u-margin-bottom(-5);
-  }
-
   //Cunsumer pages
   &[class*="consumer-page"] .usa-hero.usa-hero .usa-hero__highlighted_wrapper {
     @include u-margin-bottom(-5);

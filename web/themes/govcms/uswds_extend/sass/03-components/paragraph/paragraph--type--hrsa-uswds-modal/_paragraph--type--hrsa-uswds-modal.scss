@@ -48,7 +48,7 @@
   @include u-display("none");
 }
 
-//removes the header bottom margin to close the gap between the MCHB crisis block and the site logo.
+//removes the header bottom margin to close the gap between the blocks and the site logo.
 .margin-bottom-neg-128 {
   @include at-media("desktop") {
     margin-bottom: -0.8rem;
@@ -72,7 +72,7 @@
     }
     &__header {
       @include u-padding-left(6);
-      background-image: url(../../../govcms/uswds_extend/images/mchb_hotline/hotline-logo.png);
+      background-image: url(../../../govcms/uswds_extend/images/special/hotline-logo.png);
       background-position: left 0 top 0.5rem;
       background-repeat: no-repeat;
       background-size: 95px;

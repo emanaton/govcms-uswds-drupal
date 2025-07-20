@@ -84,9 +84,7 @@
     }
   }
 
-  //NMMHH and Consumer pages theme
-  &[class*="consumer-page"],
-  .nmmhh-page {
+  &[class*="consumer-page"] {
     .grid-columns__title {
       @include u-font('heading', '3xl');
       @include u-text('no-italic');

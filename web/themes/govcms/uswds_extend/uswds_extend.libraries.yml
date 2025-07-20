@@ -82,10 +82,3 @@ limit_lines:
   js:
     js/limit-lines.js: {}
 
-mchb_crisis_block:
-  js:
-    js/mchb-crisis-block.js: {}
-  dependencies:
-    - core/jquery
-    - core/drupal
-

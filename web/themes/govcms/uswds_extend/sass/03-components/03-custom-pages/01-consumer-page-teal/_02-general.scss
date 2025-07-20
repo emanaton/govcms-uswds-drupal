@@ -24,7 +24,7 @@
   //Buttons
   @include custom-buttons($bg-color: $consumer-darker-blue, $link-color: $consumer-link-color, $link-hover: $consumer-link-hover, $trans-button-color: $consumer-light-blue, $trans-button-color-hover: $consumer-link-hover, $button-hover: $consumer-button-hover, $button-active: $consumer-button-active);
 
-  .usa-button:not(.usa-modal__close):not(.nmmhh--button):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
+  .usa-button:not(.usa-modal__close):not([class*="sticky-menu--buttons-"]):not(#search-form--submit) {
 
     @include u-line-height("heading", 1);
     &.usa-button--unstyled {

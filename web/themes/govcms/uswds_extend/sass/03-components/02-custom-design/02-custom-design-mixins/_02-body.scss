@@ -23,20 +23,20 @@
   &.page-node-type-main-landing-page {
     &::before {
       left: 3%;
-      background-image: url("/themes/govcms/uswds_extend/images/mchb_hotline/hotline-bg1.png");
+      background-image: url("/themes/govcms/uswds_extend/images/special/hotline-bg1.png");
       background-size: 100%;
     }
 
     &::after {
       right: -15%;
-      background-image: url("/themes/govcms/uswds_extend/images/mchb_hotline/hotline-bg2.png");
+      background-image: url("/themes/govcms/uswds_extend/images/special/hotline-bg2.png");
       background-size: 100%;
     }
   }
 
   &.page-node-type-basic-page {
     &::before {
-      background-image: url("/themes/govcms/uswds_extend/images/mchb_hotline/hotline-bg3.png");
+      background-image: url("/themes/govcms/uswds_extend/images/special/hotline-bg3.png");
     }
   }
 }

@@ -74,29 +74,6 @@
 }
 
 @mixin custom-secondary-menu($text-color: $custom-darkest-gray, $sec-text-color:'white', $display: 'none', $division-color: 'base-lighter') {
-  //Menu block inside the USA banner region
-  .usa-nav__header_nmmhh {
-    @include u-color($text-color);
-
-    @include at-media-max("desktop") {
-      @include u-display("none");
-    }
-
-    .usa-nav__secondary-links {
-      a {
-        @include u-color($text-color);
-        @include u-font("body", 3); //uswds font family
-        @include u-text("normal");
-      }
-    }
-
-    @include at-media("desktop") {
-      .usa-nav__secondary-links .usa-nav__secondary-item+.usa-nav__secondary-item::before {
-        @include u-color($text-color);
-      }
-    }
-  }
-
   //Secondary menu
   .region-secondary-menu {
     .usa-nav__secondary-links {
@@ -272,7 +249,7 @@
   }
 }
 
-@mixin custom-hero($font-size: $custom-font-size-large, $hero-bg-color: 'white', $bg-image:'/themes/govcms/uswds_extend/images/mchb_hotline/hotline-logo-md.png', $text-color:$custom-darkest-gray, $callout-bg-color: $custom-off-white) {
+@mixin custom-hero($font-size: $custom-font-size-large, $hero-bg-color: 'white', $bg-image:'/themes/govcms/uswds_extend/images/special/hotline-logo-md.png', $text-color:$custom-darkest-gray, $callout-bg-color: $custom-off-white) {
   //Hero
   .usa-hero.usa-hero {
     @include custom-san-font;
@@ -522,10 +499,10 @@
         font-size: $custom-font-size-small;
         @include u-color($custom-primary-blue);
         @include u-bg('gray-5');
-        background-image: url(/themes/govcms/uswds_extend/images/mchb_hotline/hotline-minus-icon.png), linear-gradient(transparent, transparent);
+        background-image: url(/themes/govcms/uswds_extend/images/special/hotline-minus-icon.png), linear-gradient(transparent, transparent);
 
         &[aria-expanded="false"] {
-          background-image: url(/themes/govcms/uswds_extend/images/mchb_hotline/hotline-plus-icon.png), linear-gradient(transparent, transparent);
+          background-image: url(/themes/govcms/uswds_extend/images/special/hotline-plus-icon.png), linear-gradient(transparent, transparent);
         }
       }
     }
@@ -663,13 +640,13 @@
         }
 
         .usa-accordion__button {
-          background-image: url(/themes/govcms/uswds_extend/images/mchb_hotline/minus-sidemenu-icon.png), linear-gradient(transparent, transparent);
+          background-image: url(/themes/govcms/uswds_extend/images/special/minus-sidemenu-icon.png), linear-gradient(transparent, transparent);
           width: 15px;
           height: 15px;
           background-size: 100%;
 
           &[aria-expanded="false"] {
-            background-image: url(/themes/govcms/uswds_extend/images/mchb_hotline/plus-sidemenu-icon.png), linear-gradient(transparent, transparent);
+            background-image: url(/themes/govcms/uswds_extend/images/special/plus-sidemenu-icon.png), linear-gradient(transparent, transparent);
           }
         }
       }
