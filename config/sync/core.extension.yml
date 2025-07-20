@@ -141,7 +141,6 @@ module:
   single_content_sync: 0
   sitemap: 0
   sitewide_alert: 0
-  structure_sync: 0
   svg_image_field: 0
   syslog: 0
   system: 0
