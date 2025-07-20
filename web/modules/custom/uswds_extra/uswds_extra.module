@@ -813,7 +813,7 @@ function uswds_extra_preprocess_pager(&$variables) {
 }
 
 /**
- * Utility function to whether this block has its collapsable menu set on save
+ * Utility function to check whether this block has its collapsable menu set on save
  * of a menu block.
  *
  * @param $form
@@ -1198,7 +1198,7 @@ function uswds_extra_menu_link_content_form_entity_builder($entity_type, $menu_l
 }
 
 /**
- * Helper function to determine if attribute is a container attribute.
+ * Helper function to determine if an attribute is a container attribute.
  *
  * @param string $attribute_name
  *   The name of the attribute.
@@ -1789,6 +1789,158 @@ function uswds_extra_create_hierarchical_taxonomy_terms($vocabulary_id, array $h
   }
 
   return $created_terms;
+}
+
+/**
+ * Utility function to populate a menu with menu link items.
+ *
+ * @param string $menu_name
+ *   The machine name of the menu to populate.
+ * @param array $menu_items
+ *   Array of menu item data. Each element should be an associative array where:
+ *   - 'title' (required): The menu link title
+ *   - 'uri' (required): The menu link URI (e.g., 'https://example.com', 'internal:/node/1', 'route:<route_name>')
+ *   - 'description' (optional): Menu link description
+ *   - 'weight' (optional): Menu link weight for ordering
+ *   - 'expanded' (optional): Whether the menu item should be expanded
+ *   - 'enabled' (optional): Whether the menu item should be enabled
+ *   - 'parent' (optional): Parent menu link ID for hierarchical menus
+ * @param bool $overwrite
+ *   Optional. If TRUE, existing menu links with the same title will be updated.
+ *   If FALSE, existing menu links will be skipped. Defaults to FALSE.
+ *
+ * @return array
+ *   Array of created/updated menu link IDs keyed by menu link title.
+ */
+function uswds_extra_populate_menu($menu_name, array $menu_items, $overwrite = FALSE) {
+  $menu_link_manager = \Drupal::service('plugin.manager.menu.link');
+  $menu_storage = \Drupal::entityTypeManager()->getStorage('menu_link_content');
+  $created_links = [];
+
+  foreach ($menu_items as $item_data) {
+    if (empty($item_data['title']) || empty($item_data['uri'])) {
+      \Drupal::messenger()->addError(t('Skipping menu item with missing title or URI.'));
+      continue;
+    }
+
+    $title = $item_data['title'];
+    $existing_link = NULL;
+
+    // Check for existing menu links with the same title.
+    $existing_links = $menu_storage->loadByProperties([
+      'title' => $title,
+      'menu_name' => $menu_name,
+    ]);
+    $existing_link = !empty($existing_links) ? reset($existing_links) : NULL;
+
+    if ($existing_link && !$overwrite) {
+      $created_links[$title] = $existing_link->id();
+      continue;
+    }
+
+    // Prepare menu link data.
+    $link_data = [
+      'title' => $title,
+      'link' => ['uri' => $item_data['uri']],
+      'menu_name' => $menu_name,
+      'expanded' => isset($item_data['expanded']) ? (bool) $item_data['expanded'] : FALSE,
+      'enabled' => isset($item_data['enabled']) ? (bool) $item_data['enabled'] : TRUE,
+      'weight' => isset($item_data['weight']) ? (int) $item_data['weight'] : 0,
+    ];
+
+    // Add description if provided.
+    if (!empty($item_data['description'])) {
+      $link_data['description'] = $item_data['description'];
+    }
+
+    // Add parent if provided.
+    if (!empty($item_data['parent'])) {
+      $link_data['parent'] = $item_data['parent'];
+    }
+
+    // Create new menu link or update existing.
+    if ($existing_link && $overwrite) {
+      $menu_link = $existing_link;
+      foreach ($link_data as $field => $value) {
+        $menu_link->set($field, $value);
+      }
+    } else {
+      $menu_link = \Drupal\menu_link_content\Entity\MenuLinkContent::create($link_data);
+    }
+
+    // Save the menu link.
+    try {
+      $menu_link->save();
+      $created_links[$title] = $menu_link->id();
+
+      $action = ($existing_link && $overwrite) ? 'updated' : 'created';
+      \Drupal::messenger()->addMessage(t('Menu link "@title" @action successfully.', [
+        '@title' => $title,
+        '@action' => $action,
+      ]));
+    } catch (\Exception $e) {
+      \Drupal::messenger()->addError(t('Failed to save menu link "@title": @error', [
+        '@title' => $title,
+        '@error' => $e->getMessage(),
+      ]));
+    }
+  }
+
+  return $created_links;
+}
+
+/**
+ * Utility function to create hierarchical menu items.
+ *
+ * @param string $menu_name
+ *   The machine name of the menu.
+ * @param array $hierarchy_data
+ *   Nested array representing the menu hierarchy. Each element can be:
+ *   - An array with 'title', 'uri' and optional 'children' array
+ * @param bool $overwrite
+ *   Optional. If TRUE, existing menu links will be updated.
+ *   If FALSE, existing menu links will be skipped. Defaults to FALSE.
+ * @param string $parent_id
+ *   Internal use - the parent menu link ID for recursion.
+ *
+ * @return array
+ *   Array of created menu link IDs keyed by menu link title.
+ */
+function uswds_extra_create_hierarchical_menu($menu_name, array $hierarchy_data, $overwrite = FALSE, $parent_id = NULL) {
+  $created_links = [];
+
+  foreach ($hierarchy_data as $item_data) {
+    $children = [];
+    if (isset($item_data['children'])) {
+      $children = $item_data['children'];
+      unset($item_data['children']);
+    }
+
+    // Set parent if we have one.
+    if ($parent_id) {
+      $item_data['parent'] = $parent_id;
+    }
+
+    // Create the menu item.
+    $result = uswds_extra_populate_menu($menu_name, [$item_data], $overwrite);
+    $created_links = array_merge($created_links, $result);
+
+    // Create children if they exist.
+    if (!empty($children) && isset($item_data['title'])) {
+      $title = $item_data['title'];
+      if (isset($result[$title])) {
+        $child_links = uswds_extra_create_hierarchical_menu(
+          $menu_name,
+          $children,
+          $overwrite,
+          'menu_link_content:' . $result[$title]
+        );
+        $created_links = array_merge($created_links, $child_links);
+      }
+    }
+  }
+
+  return $created_links;
 }
 
 ///**

@@ -25,7 +25,6 @@ show_menus:
   admin: '0'
   devel: '0'
   footer: '0'
-  language-assistance: '0'
   site-specific-footer-menu: '0'
   site-specific-header-menu: '0'
   tools: '0'
@@ -51,6 +50,5 @@ order:
   menus_site-specific-footer-menu: -45
   menus_devel: -43
   menus_footer: -42
-  menus_language-assistance: -41
   menus_tools: -39
   vocabularies_tags: -38

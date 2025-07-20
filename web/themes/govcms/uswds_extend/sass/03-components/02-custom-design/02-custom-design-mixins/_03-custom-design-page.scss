@@ -362,10 +362,6 @@
       }
     }
    }
-
-   .block--language-assistance .block__title {
-     @include u-text('ink', !important);
-   }
  }
 }
 
@@ -422,10 +418,6 @@
 
     &__bottom-second {
       @include u-border-top($theme-color);
-    }
-
-    .block--language-assistance .block__title {
-      @include u-color($theme-color, !important);
     }
 
     .block--footer .block__content>ul>li {

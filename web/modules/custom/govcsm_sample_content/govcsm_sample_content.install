@@ -410,6 +410,52 @@ function _govcsm_sample_content_create_sample_data() {
     ]
   );
 
+  uswds_extra_populate_menu(
+    'footer',
+    [
+      [
+        'title' => 'Digital Accessibility',
+        'uri' => 'https://govcms.com/',
+        'weight' => 0,
+      ],
+      [
+        'title' => 'Terms of Virtual Service',
+        'uri' => 'https://govcms.com/',
+        'weight' => 1,
+      ],
+      [
+        'title' => 'Quantum Info Access Act',
+        'uri' => 'https://govcms.com/',
+        'weight' => 2,
+      ],
+      [
+        'title' => 'Future Technologies',
+        'uri' => 'https://govcms.com/',
+        'weight' => 3,
+      ],
+      [
+        'title' => 'Discrimination Policy',
+        'uri' => 'https://govcms.com/',
+        'weight' => 4,
+      ],
+      [
+        'title' => 'Holographic Privacy',
+        'uri' => 'https://govcms.com/',
+        'weight' => 5,
+      ],
+      [
+        'title' => 'FutureGov.net',
+        'uri' => 'https://govcms.com/',
+        'weight' => 6,
+      ],
+      [
+        'title' => 'QuantumHouse.gov',
+        'uri' => 'https://govcms.com/',
+        'weight' => 9,
+      ],
+    ]
+  );
+
 
 //  $storage = \Drupal::entityTypeManager()->getStorage('node');
 //
@@ -532,6 +578,6 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_10012() {
+function govcsm_sample_content_update_10014() {
 }
 

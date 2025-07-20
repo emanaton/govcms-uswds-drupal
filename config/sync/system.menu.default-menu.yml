@@ -1,8 +1,0 @@
-uuid: 7c94316c-baf4-41d2-9319-c03f9e0cc126
-langcode: zxx
-status: true
-dependencies: {  }
-id: default-menu
-label: 'Default Menu'
-description: "Default menu for links that are initially created but don't want displayed"
-locked: false

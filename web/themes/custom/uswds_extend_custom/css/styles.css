@@ -35215,9 +35215,6 @@ body[class*=consumer-page] .uswds-extend__top .uswds-extend__top-callout-link > 
 body[class*=consumer-page] .uswds-extend__top .uswds-extend__top-callout-link > .usa-button--accent-warm-light:hover {
   background-color: #ffe396  !important;
 }
-body[class*=consumer-page] .uswds-extend .block--language-assistance .block__title {
-  color: #1b1b1b  !important;
-}
 body[class*=consumer-page] .uswds-extend h2 {
   font-size: 1.12rem;
   font-family: Source Sans Pro Web, Helvetica Neue, Helvetica, Roboto, Arial, sans-serif;
@@ -35257,9 +35254,6 @@ body[class*=consumer-page] .uswds-extend__bottom a {
 body[class*=consumer-page] .uswds-extend__bottom-second {
   border-top-color: #2a646d;
   border-top-style: solid;
-}
-body[class*=consumer-page] .uswds-extend .block--language-assistance .block__title {
-  color: #2a646d  !important;
 }
 body[class*=consumer-page] .region-header #logo .usa-logo__text {
   margin-top: 2rem;
@@ -37055,30 +37049,6 @@ body.consumer-page-green .usa-prose {
 .block--id-local-tasks-block {
   margin-bottom: 1rem;
   margin-top: 1rem;
-}
-
-.block--language-assistance .block__title {
-  color: #1b1b1b;
-  font-family: Source Sans Pro Web, Helvetica Neue, Helvetica, Roboto, Arial, sans-serif;
-  font-size: 1.13rem;
-  font-weight: 700;
-}
-.block--language-assistance .block__content > ul {
-  margin-bottom: 0;
-  margin-top: 0;
-  list-style-type: none;
-  padding-left: 0;
-  font-family: Source Sans Pro Web, Helvetica Neue, Helvetica, Roboto, Arial, sans-serif;
-  font-size: 0.87rem;
-  display: flex;
-  flex-wrap: wrap;
-}
-.block--language-assistance .block__content > ul > li {
-  margin: 0;
-  padding-right: 0.5rem;
-  padding-bottom: 0.5rem;
-  display: inline-block;
-  width: 100%;
 }
 
 .block--site-specific-footer-menu .block__title, .block--site-specific-footer-rh-menu .block__title {
@@ -54153,9 +54123,6 @@ table.views-table details summary:focus {
     );
   }
   */
-  .block--language-assistance .block__content > ul > li {
-    width: 50%;
-  }
   .usa-label.uswds-extend-label + .usa-tooltip .usa-tooltip__body--wrap,
   .usa-label.uswds-extend-label + .usa-tooltip .usa-tooltip__body {
     min-width: 50vw;
@@ -65870,9 +65837,6 @@ table.views-table details summary:focus {
   .consumer-page-green .region.region-breadcrumb .usa-breadcrumb__list-item:not(:first-child):not(:last-child)::after,
   .consumer-page-green .usa-breadcrumb .usa-breadcrumb__list-item:not(:first-child):not(:last-child)::after {
     bottom: 0.3rem;
-  }
-  .block--language-assistance .block__content > ul > li {
-    width: 33.3333333333%;
   }
   .campaign-materials-card-featured__image-label {
     font-family: Source Sans Pro Web, Helvetica Neue, Helvetica, Roboto, Arial, sans-serif;
@@ -77966,9 +77930,6 @@ table.views-table details summary:focus {
     padding-right: 0;
     border-right: 0;
   }
-  .block--language-assistance .block__content > ul > li {
-    width: 25%;
-  }
   .uswds-extend-book-nav .menu {
     -moz-columns: 2;
          columns: 2;
@@ -89994,9 +89955,6 @@ table.views-table details summary:focus {
     );
   }
   */
-  .block--language-assistance .block__content > ul > li {
-    width: 16.6666666667%;
-  }
   .call-to-action__content {
     align-items: center;
     display: flex;
@@ -102176,9 +102134,6 @@ table.views-table details summary:focus {
   }
   .paragraph--type--block-reference .uswds-extend-sticky-menu-block .grid-container .sticky-menu--buttons .hotline-border, .paragraph--type--block-reference .uswds-extend-sticky-menu-block .paragraph--type--uswds_grid_columns.has-bg-color.uswds-extend-display-widescreen > .grid-columns__title .sticky-menu--buttons .hotline-border, .paragraph--type--block-reference .uswds-extend-sticky-menu-block .path-frontpage .paragraph--type--featured-content-boxes.has-bg-color .featured-content-box__grid-container .sticky-menu--buttons .hotline-border, .path-frontpage .paragraph--type--featured-content-boxes.has-bg-color .paragraph--type--block-reference .uswds-extend-sticky-menu-block .featured-content-box__grid-container .sticky-menu--buttons .hotline-border {
     margin-right: 0.5rem;
-  }
-  .block--language-assistance .block__content > ul > li {
-    width: 12.5%;
   }
   .block--site-specific-footer-menu .block__content > ul.is-two-columns, .block--site-specific-footer-rh-menu .block__content > ul.is-two-columns {
     -moz-columns: 2;
