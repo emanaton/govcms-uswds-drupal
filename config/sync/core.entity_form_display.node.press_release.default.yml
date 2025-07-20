@@ -4,21 +4,20 @@ status: true
 dependencies:
   config:
     - field.field.node.press_release.body
+    - field.field.node.press_release.display_header_fields
     - field.field.node.press_release.field_date_last_reviewed
     - field.field.node.press_release.field_meta_tags
     - field.field.node.press_release.field_row_content
-    - field.field.node.press_release.field_translated_nodes
-    - field.field.node.press_release.display_header_fields
     - field.field.node.press_release.pr_administration
     - field.field.node.press_release.pr_bureau_office
     - field.field.node.press_release.pr_contact
-    - field.field.node.press_release.uswds_extend_pr_date
     - field.field.node.press_release.pr_email
     - field.field.node.press_release.pr_keywords
     - field.field.node.press_release.pr_news_room
     - field.field.node.press_release.pr_phone
     - field.field.node.press_release.pr_resource_link
     - field.field.node.press_release.pr_rss_feed
+    - field.field.node.press_release.uswds_extend_pr_date
     - field.field.node.press_release.uswds_extend_supporting_content
     - node.type.press_release
     - workflows.workflow.editorial
@@ -135,26 +134,6 @@ content:
       title_plural: Paragraphs
       edit_mode: closed
       closed_mode: preview
-      autocollapse: none
-      closed_mode_threshold: 0
-      add_mode: dropdown
-      form_display_mode: default
-      default_paragraph_type: _none
-      features:
-        add_above: '0'
-        collapse_edit_all: collapse_edit_all
-        convert: '0'
-        duplicate: duplicate
-    third_party_settings: {  }
-  field_translated_nodes:
-    type: paragraphs
-    weight: 26
-    region: content
-    settings:
-      title: Paragraph
-      title_plural: Paragraphs
-      edit_mode: open
-      closed_mode: summary
       autocollapse: none
       closed_mode_threshold: 0
       add_mode: dropdown

@@ -1943,6 +1943,209 @@ function uswds_extra_create_hierarchical_menu($menu_name, array $hierarchy_data,
   return $created_links;
 }
 
+/**
+ * Utility function to create a node with nested paragraph structures.
+ *
+ * @param string $node_type
+ *   The node type machine name.
+ * @param array $node_data
+ *   Node data including paragraph fields. Structure:
+ *   [
+ *     'title' => 'Node title',
+ *     'field_paragraph_field' => [
+ *       [
+ *         'type' => 'paragraph_type',
+ *         'field_name' => 'field_value',
+ *         'field_child_paragraphs' => [...] // Nested paragraphs
+ *       ]
+ *     ]
+ *   ]
+ *
+ * @return int|null
+ *   The created node ID, or NULL on failure.
+ */
+function uswds_extra_create_node_with_paragraphs($node_type, array $node_data) {
+  if (empty($node_data['title'])) {
+    \Drupal::messenger()->addError(t('Node title is required.'));
+    return NULL;
+  }
+
+  // Prepare node data.
+  $processed_node_data = [
+    'type' => $node_type,
+    'title' => $node_data['title'],
+    'status' => isset($node_data['status']) ? $node_data['status'] : 1,
+  ];
+
+  // Process paragraph fields and other fields.
+  $field_manager = \Drupal::service('entity_field.manager');
+  $field_definitions = $field_manager->getFieldDefinitions('node', $node_type);
+
+  foreach ($node_data as $field_name => $field_value) {
+    if ($field_name === 'title' || $field_name === 'status') {
+      continue; // Already handled.
+    }
+
+    if (!isset($field_definitions[$field_name])) {
+      \Drupal::messenger()->addWarning(t('Field @field does not exist for node type @type.', [
+        '@field' => $field_name,
+        '@type' => $node_type,
+      ]));
+      continue;
+    }
+
+    $field_definition = $field_definitions[$field_name];
+    $field_type = $field_definition->getType();
+
+    if ($field_type === 'entity_reference_revisions') {
+      // Process paragraph field.
+      $paragraph_ids = _uswds_extra_create_paragraphs($field_value);
+      if (!empty($paragraph_ids)) {
+        $processed_node_data[$field_name] = array_map(function($id) {
+          return ['target_id' => $id, 'target_revision_id' => $id];
+        }, $paragraph_ids);
+      }
+    } else {
+      // Process regular field.
+      $processed_value = _uswds_extra_process_node_field_value($field_value, $field_type, $field_name);
+      if ($processed_value !== FALSE) {
+        $processed_node_data[$field_name] = $processed_value;
+      }
+    }
+  }
+
+  // Create node.
+  try {
+    $node = Node::create($processed_node_data);
+    $node->save();
+    \Drupal::messenger()->addMessage(t('Node "@title" created successfully.', [
+      '@title' => $node_data['title'],
+    ]));
+    return $node->id();
+  } catch (\Exception $e) {
+    \Drupal::messenger()->addError(t('Failed to save node "@title": @error', [
+      '@title' => $node_data['title'],
+      '@error' => $e->getMessage(),
+    ]));
+    return NULL;
+  }
+}
+
+/**
+ * Helper function to recursively create paragraph entities.
+ *
+ * @param array $paragraphs_data
+ *   Array of paragraph data.
+ *
+ * @return array
+ *   Array of created paragraph IDs.
+ */
+function _uswds_extra_create_paragraphs(array $paragraphs_data) {
+  $paragraph_storage = \Drupal::entityTypeManager()->getStorage('paragraph');
+  $field_manager = \Drupal::service('entity_field.manager');
+  $created_ids = [];
+
+  foreach ($paragraphs_data as $paragraph_data) {
+    if (empty($paragraph_data['type'])) {
+      \Drupal::messenger()->addError(t('Paragraph type is required.'));
+      continue;
+    }
+
+    $paragraph_type = $paragraph_data['type'];
+    $field_definitions = $field_manager->getFieldDefinitions('paragraph', $paragraph_type);
+
+    $processed_paragraph_data = [
+      'type' => $paragraph_type,
+    ];
+
+    // Process each field.
+    foreach ($paragraph_data as $field_name => $field_value) {
+      if ($field_name === 'type') {
+        continue; // Already handled.
+      }
+
+      if (!isset($field_definitions[$field_name])) {
+        \Drupal::messenger()->addWarning(t('Field @field does not exist for paragraph type @type.', [
+          '@field' => $field_name,
+          '@type' => $paragraph_type,
+        ]));
+        continue;
+      }
+
+      $field_definition = $field_definitions[$field_name];
+      $field_type = $field_definition->getType();
+
+      if ($field_type === 'entity_reference_revisions') {
+        // Recursively create child paragraphs first.
+        $child_paragraph_ids = _uswds_extra_create_paragraphs($field_value);
+        if (!empty($child_paragraph_ids)) {
+          $processed_paragraph_data[$field_name] = array_map(function($id) {
+            return ['target_id' => $id, 'target_revision_id' => $id];
+          }, $child_paragraph_ids);
+        }
+      } else {
+        // Process regular field.
+        $processed_value = _uswds_extra_process_paragraph_field_value($field_value, $field_type, $field_name);
+        if ($processed_value !== FALSE) {
+          $processed_paragraph_data[$field_name] = $processed_value;
+        }
+      }
+    }
+
+    // Create paragraph.
+    try {
+      $paragraph = $paragraph_storage->create($processed_paragraph_data);
+      $paragraph->save();
+      $created_ids[] = $paragraph->id();
+    } catch (\Exception $e) {
+      \Drupal::messenger()->addError(t('Failed to create paragraph of type @type: @error', [
+        '@type' => $paragraph_type,
+        '@error' => $e->getMessage(),
+      ]));
+    }
+  }
+
+  return $created_ids;
+}
+
+/**
+ * Helper function to process node field values.
+ */
+function _uswds_extra_process_node_field_value($field_value, $field_type, $field_name) {
+  return _uswds_extra_process_taxonomy_field_value($field_value, $field_type, $field_name);
+}
+
+/**
+ * Helper function to process paragraph field values.
+ */
+function _uswds_extra_process_paragraph_field_value($field_value, $field_type, $field_name) {
+  return _uswds_extra_process_taxonomy_field_value($field_value, $field_type, $field_name);
+}
+
+/**
+ * Utility function to create multiple nodes with nested paragraph structures.
+ *
+ * @param string $node_type
+ *   The node type machine name.
+ * @param array $nodes_data
+ *   Array of node data arrays.
+ *
+ * @return array
+ *   Array of created node IDs.
+ */
+function uswds_extra_create_nodes_with_paragraphs($node_type, array $nodes_data) {
+  $created_ids = [];
+
+  foreach ($nodes_data as $node_data) {
+    $node_id = uswds_extra_create_node_with_paragraphs($node_type, $node_data);
+    if ($node_id) {
+      $created_ids[] = $node_id;
+    }
+  }
+
+  return $created_ids;
+}
+
 ///**
 // * Frame out the 3 default Callout Icons taxonomy terms.
 // */

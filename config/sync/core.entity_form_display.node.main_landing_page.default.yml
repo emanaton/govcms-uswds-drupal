@@ -6,17 +6,16 @@ dependencies:
     - field.field.node.main_landing_page.body
     - field.field.node.main_landing_page.field_announcement
     - field.field.node.main_landing_page.field_date_last_reviewed
-    - field.field.node.main_landing_page.field_uswds_extend_design_system
     - field.field.node.main_landing_page.field_design_system_desc
     - field.field.node.main_landing_page.field_featured_top_of_lists
-    - field.field.node.main_landing_page.field_uswds_extra_format_attr
     - field.field.node.main_landing_page.field_highlight
     - field.field.node.main_landing_page.field_meta_tags
     - field.field.node.main_landing_page.field_promo_image
     - field.field.node.main_landing_page.field_promoted_section_page
-    - field.field.node.main_landing_page.field_row_content
-    - field.field.node.main_landing_page.field_translated_nodes
     - field.field.node.main_landing_page.field_promoted_to_oat_home
+    - field.field.node.main_landing_page.field_row_content
+    - field.field.node.main_landing_page.field_uswds_extend_design_system
+    - field.field.node.main_landing_page.field_uswds_extra_format_attr
     - field.field.node.main_landing_page.promoted_section_prb
     - node.type.main_landing_page
     - workflows.workflow.editorial
@@ -208,26 +207,6 @@ content:
       title_plural: Paragraphs
       edit_mode: closed
       closed_mode: preview
-      autocollapse: none
-      closed_mode_threshold: 0
-      add_mode: dropdown
-      form_display_mode: default
-      default_paragraph_type: _none
-      features:
-        add_above: '0'
-        collapse_edit_all: collapse_edit_all
-        convert: '0'
-        duplicate: duplicate
-    third_party_settings: {  }
-  field_translated_nodes:
-    type: paragraphs
-    weight: 26
-    region: content
-    settings:
-      title: Paragraph
-      title_plural: Paragraphs
-      edit_mode: open
-      closed_mode: summary
       autocollapse: none
       closed_mode_threshold: 0
       add_mode: dropdown
