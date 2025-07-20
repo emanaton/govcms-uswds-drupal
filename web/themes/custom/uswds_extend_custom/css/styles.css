@@ -34871,14 +34871,6 @@ main figcaption {
   display: table-caption;
   caption-side: bottom;
 }
-
-.uswds-extend-width-1400 .cobranded-header__layout {
-  margin-left: auto;
-  margin-right: auto;
-  max-width: 87.5rem;
-  padding-left: 1rem;
-  padding-right: 1rem;
-}
 .uswds-extend-width-1400[class*=consumer-page] .usa-hero.usa-hero .usa-hero__highlighted_wrapper {
   margin-bottom: -2.5rem;
 }
@@ -38692,11 +38684,6 @@ table.file-to-table td.table-group-header .to-top {
   text-decoration: underline;
 }
 
-.block--provider-cobranded-header-block {
-  z-index: 0;
-  position: relative;
-}
-
 .modal-alert-red {
   margin-top: -2rem;
   z-index: 1;
@@ -38718,10 +38705,6 @@ table.file-to-table td.table-group-header .to-top {
   box-shadow: 0 2px 3px 0 #c4c4c4;
   color: white;
   margin-right: 0;
-}
-
-.cobranded-header__menu-toggle a {
-  display: none;
 }
 
 .usa-modal-overlay {
@@ -40897,10 +40880,6 @@ h3 {
 .funding-opportunity--block-recent-open-grant .usa-collection__meta {
   display: flex;
   flex-wrap: wrap;
-}
-
-.cobranded-header {
-  background-color: #0b4778;
 }
 
 .page-node-type-blog .page-title {
@@ -102141,10 +102120,6 @@ table.views-table details summary:focus {
   }
   main figure {
     width: 100%;
-  }
-  .uswds-extend-width-1400 .cobranded-header__layout {
-    padding-left: 2.5rem;
-    padding-right: 2.5rem;
   }
   .uswds-extend-width-1400 .uswds-extend-book-nav .menu {
     -moz-column-gap: 2rem;

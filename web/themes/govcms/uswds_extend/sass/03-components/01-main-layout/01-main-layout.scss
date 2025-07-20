@@ -1,11 +1,6 @@
 //Custom styles for the screen max width 1400px
 .uswds-extend-width-1400 {
 
-  //Override cobranded header layout
-  .cobranded-header__layout {
-    @include grid-container;
-  }
-
   //Remove margins for mobile after adding card gap. See _uswds-theme-components.scss
   .usa-card-group,
   .usa-card__container {

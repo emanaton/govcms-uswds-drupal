@@ -23,7 +23,6 @@ show_menus:
   main: main
   account: '0'
   admin: '0'
-  cobranded-header-menu: '0'
   devel: '0'
   footer: '0'
   language-assistance: '0'
@@ -50,7 +49,6 @@ order:
   menus_admin: -47
   menus_site-specific-header-menu: -46
   menus_site-specific-footer-menu: -45
-  menus_cobranded-header-menu: -44
   menus_devel: -43
   menus_footer: -42
   menus_language-assistance: -41

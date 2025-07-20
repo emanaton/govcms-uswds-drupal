@@ -9,7 +9,7 @@ to the correct book specific page search.
 * After install, go to your search index fields (/admin/config/search/search-api/index/{index_name}/fields)
 * Click Add fields
 * Under General, you should see "Book" and "Book Depth", add both and save changes
-* For the changes to show up in the view you have to index the content, go here (http://bphc9.ddev.site/admin/config/search/search-api/index/{index_name})
+* For the changes to show up in the view you have to index the content, go here xxx
 * Click index now.
 * In the View UI for a view using the search_api source, you should now see book id and book depth.
 * Add a filter criteria for "Search Book".
@@ -41,7 +41,7 @@ This module has been updated to make it possible for content editors to create b
    1. Click the "Manage Display" tab
       1. Drage the "Menu Options" field into the Disabled area
       1. Click Save
-1. From the Ryan White site, copy the following from  config/sync/ and import them:
+1. From the xxxx site, copy the following from  config/sync/ and import them:
    1. views.view.book_search.yml
    1. block.block.booksmenu.yml
    1. search_api.index.books
