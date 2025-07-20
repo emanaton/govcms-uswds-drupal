@@ -31,10 +31,26 @@ function govcsm_sample_content_uninstall() {
  */
 function _govcsm_sample_content_create_sample_data() {
   uswds_extra_create_simple_taxonomy_terms(
-    'hrsa_design_systems',
+    'uswds_extend_design_systems',
     [
       'Component',
       'Foundation',
+    ]
+  );
+
+  uswds_extra_create_simple_taxonomy_terms(
+    'faqs_categories',
+    [
+      'UFO Landing Zone Applications',
+      'Time Travel Documentation',
+      'Flying Car Insurance Claims',
+      'Teleportation Safety Guidelines',
+      'Interdimensional Portal Permits',
+      'Wormhole Construction Permits',
+      'Space-Time Continuum Violations',
+      'Alien Adoption Procedures',
+      'Transporter Accident Claims',
+      'Quantum Leap Authorization Forms',
     ]
   );
 
@@ -186,3 +202,22 @@ function _govcsm_sample_content_remove_sample_data() {
 
   \Drupal::messenger()->addMessage(t('Sample content has been removed.'));
 }
+
+function govcsm_sample_content_update_10006() {
+  uswds_extra_create_simple_taxonomy_terms(
+    'bureau_divisions',
+    [
+      'Bureau of Interdimensional Health Services',
+      'Office of Telepathic Patient Care',
+      'Federal Office of Time Travel Regulation',
+      'Bureau of Extraterrestrial Immigration Services',
+      'Office of Quantum Physics Compliance',
+      'Bureau of Intergalactic Trade Relations',
+      'Federal Office of Superhero Licensing',
+      'Office of Parallel Universe Monitoring',
+      'Bureau of Artificial Intelligence Ethics',
+      'Federal Office of Weather Control Operations',
+    ]
+  );
+}
+

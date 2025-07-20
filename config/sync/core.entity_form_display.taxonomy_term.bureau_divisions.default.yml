@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.taxonomy_term.bureau_divisions.field_fo_code
     - taxonomy.vocabulary.bureau_divisions
   module:
     - path
@@ -21,13 +20,6 @@ content:
     region: content
     settings:
       rows: 5
-      placeholder: ''
-    third_party_settings: {  }
-  field_fo_code:
-    type: number
-    weight: 1
-    region: content
-    settings:
       placeholder: ''
     third_party_settings: {  }
   langcode:

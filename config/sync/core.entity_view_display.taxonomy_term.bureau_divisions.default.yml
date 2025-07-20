@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.taxonomy_term.bureau_divisions.field_fo_code
     - taxonomy.vocabulary.bureau_divisions
   module:
     - fences
@@ -30,24 +29,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 0
-    region: content
-  field_fo_code:
-    type: number_integer
-    label: above
-    settings:
-      thousand_separator: ''
-      prefix_suffix: true
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 1
     region: content
 hidden:
   langcode: true
