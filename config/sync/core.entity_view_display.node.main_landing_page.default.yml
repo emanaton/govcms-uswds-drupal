@@ -7,7 +7,6 @@ dependencies:
     - field.field.node.main_landing_page.field_announcement
     - field.field.node.main_landing_page.field_date_last_reviewed
     - field.field.node.main_landing_page.field_design_system_desc
-    - field.field.node.main_landing_page.field_featured_top_of_lists
     - field.field.node.main_landing_page.field_highlight
     - field.field.node.main_landing_page.field_meta_tags
     - field.field.node.main_landing_page.field_promo_image
@@ -144,7 +143,6 @@ content:
 hidden:
   addtoany: true
   field_design_system_desc: true
-  field_featured_top_of_lists: true
   field_promo_image: true
   field_promoted_section_page: true
   field_promoted_to_oat_home: true
