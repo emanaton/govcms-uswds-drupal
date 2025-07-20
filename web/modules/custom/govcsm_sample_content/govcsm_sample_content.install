@@ -394,6 +394,22 @@ function _govcsm_sample_content_create_sample_data() {
     ]
   );
 
+  uswds_extra_create_simple_taxonomy_terms(
+    'topics',
+    [
+      'Quantum medicine',
+      'Teleportation safety',
+      'Interdimensional health equity',
+      'AI-assisted diagnosis',
+      'Time travel wellness',
+      'Holographic therapy',
+      'Cybernetic rehabilitation',
+      'Neural interface technology',
+      'Genetic enhancement programs',
+      'Virtual reality mental health'
+    ]
+  );
+
 
 //  $storage = \Drupal::entityTypeManager()->getStorage('node');
 //
@@ -517,20 +533,5 @@ function _govcsm_sample_content_create_sample_data() {
 }
 
 function govcsm_sample_content_update_10012() {
-  uswds_extra_create_simple_taxonomy_terms(
-    'topics',
-    [
-      'Quantum medicine',
-      'Teleportation safety',
-      'Interdimensional health equity',
-      'AI-assisted diagnosis',
-      'Time travel wellness',
-      'Holographic therapy',
-      'Cybernetic rehabilitation',
-      'Neural interface technology',
-      'Genetic enhancement programs',
-      'Virtual reality mental health'
-    ]
-  );
 }
 

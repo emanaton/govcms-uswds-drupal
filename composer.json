@@ -116,7 +116,6 @@
         "drupal/single_content_sync": "^1.4",
         "drupal/sitemap": "^2.0@beta",
         "drupal/sitewide_alert": "^3.0",
-        "drupal/structure_sync": "^2.0",
         "drupal/svg_image_field": "^2.2",
         "drupal/tamper": "^1.0@alpha",
         "drupal/title_length": "^2.1",
