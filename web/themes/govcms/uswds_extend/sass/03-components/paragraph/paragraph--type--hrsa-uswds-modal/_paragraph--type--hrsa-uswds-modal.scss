@@ -39,10 +39,6 @@
   }
 }
 
-.cobranded-header__menu-toggle a {
-  @include u-display("none");
-}
-
 //removes the header bottom margin to close the gap between the blocks and the site logo.
 .margin-bottom-neg-128 {
   @include at-media("desktop") {
