@@ -19,14 +19,6 @@ function govcsm_sample_content_install() {
 }
 
 /**
- * Implements hook_uninstall().
- */
-function govcsm_sample_content_uninstall() {
-  // Clean up sample content when the module is uninstalled.
-  _govcsm_sample_content_remove_sample_data();
-}
-
-/**
  * Create sample content.
  */
 function _govcsm_sample_content_create_sample_data() {
@@ -51,6 +43,354 @@ function _govcsm_sample_content_create_sample_data() {
       'Alien Adoption Procedures',
       'Transporter Accident Claims',
       'Quantum Leap Authorization Forms',
+    ]
+  );
+
+
+  uswds_extra_create_hierarchical_taxonomy_terms(
+    'file_path_segments',
+    [
+      [
+        'name' => 'about',
+        'children' => [
+          [
+            'name' => 'budget',
+            'children' => [
+              ['name' => 'quantum-funding'],
+              ['name' => 'teleportation-costs'],
+              ['name' => 'alien-relations-budget'],
+            ],
+          ],
+          [
+            'name' => 'organization',
+            'children' => [
+              [
+                'name' => 'bureaus',
+                'children' => [
+                  ['name' => 'interdimensional-health'],
+                  ['name' => 'time-travel-regulation'],
+                  ['name' => 'superhero-licensing'],
+                  ['name' => 'weather-control'],
+                ],
+              ],
+              ['name' => 'leadership'],
+              ['name' => 'contact-info'],
+            ],
+          ],
+          ['name' => 'jobs'],
+          ['name' => 'news'],
+          ['name' => 'strategic-plan'],
+        ],
+      ],
+      [
+        'name' => 'services',
+        'children' => [
+          [
+            'name' => 'portal-permits',
+            'children' => [
+              ['name' => 'applications'],
+              ['name' => 'renewals'],
+              ['name' => 'violations'],
+            ],
+          ],
+          [
+            'name' => 'time-travel-docs',
+            'children' => [
+              ['name' => 'licensing'],
+              ['name' => 'safety-protocols'],
+              ['name' => 'incident-reports'],
+            ],
+          ],
+          ['name' => 'alien-integration'],
+          ['name' => 'quantum-compliance'],
+        ],
+      ],
+      [
+        'name' => 'research',
+        'children' => [
+          [
+            'name' => 'intergalactic-studies',
+            'children' => [
+              [
+                'name' => 'publications',
+                'children' => [
+                  ['name' => '2023'],
+                  ['name' => '2024'],
+                  ['name' => '2025'],
+                ],
+              ],
+              ['name' => 'ongoing-projects'],
+              ['name' => 'partnerships'],
+            ],
+          ],
+          [
+            'name' => 'teleportation-research',
+            'children' => [
+              ['name' => 'safety-reports'],
+              ['name' => 'technical-specs'],
+              ['name' => 'field-tests'],
+            ],
+          ],
+        ],
+      ],
+      [
+        'name' => 'advisory-committees',
+        'children' => [
+          [
+            'name' => 'dimensional-ethics',
+            'children' => [
+              [
+                'name' => 'meetings',
+                'children' => [
+                  ['name' => '2023'],
+                  ['name' => '2024'],
+                  ['name' => '2025'],
+                ],
+              ],
+              ['name' => 'reports'],
+              ['name' => 'recommendations'],
+            ],
+          ],
+          [
+            'name' => 'ai-oversight',
+            'children' => [
+              ['name' => 'guidelines'],
+              ['name' => 'monitoring-reports'],
+              ['name' => 'compliance-audits'],
+            ],
+          ],
+        ],
+      ],
+    ]
+  );
+
+  uswds_extra_populate_taxonomy_vocabulary(
+    'uswds_extra_format_attr',
+    [
+      [
+        'name' => 'Consumer Page',
+        'field_css_body_class' => 'consumer-page',
+      ],
+      [
+        'name' => 'Consumer Page Brown',
+        'field_css_body_class' => 'consumer-page-brown',
+      ],
+      [
+        'name' => 'Consumer Page Green',
+        'field_css_body_class' => 'consumer-page-green',
+      ],
+    ]
+  );
+
+  uswds_extra_create_hierarchical_taxonomy_terms(
+    'organization_charts',
+    [
+      [
+        'name' => 'OTTR Office of Time Travel Regulation',
+        'office_type' => 'bureau',
+        'children' => [
+          [
+            'name' => 'Office of Temporal Operations Management',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of Chronological Data Systems',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Timeline Integrity',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Paradox Prevention',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Temporal License Management',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of Quantum Acquisitions and Policy',
+            'office_type' => 'division',
+          ],
+        ],
+      ],
+      [
+        'name' => 'BEIS Bureau of Extraterrestrial Immigration Services',
+        'office_type' => 'bureau',
+        'children' => [
+          [
+            'name' => 'Executive Secretariat',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of Intergalactic Budget and Finance',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of Alien Documentation Management',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Species Classification',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Universal Translation Services',
+            'office_type' => 'division',
+          ],
+        ],
+      ],
+      [
+        'name' => 'OFFICE OF THE INTERDIMENSIONAL ADMINISTRATOR',
+        'office_type' => 'direct',
+        'children' => [
+          [
+            'name' => 'Offices',
+            'office_type' => 'division',
+            'children' => [
+              [
+                'name' => 'Office for the Advancement of Portal Technology',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Office of Multiverse Communications',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Office of Dimensional Assistance and Acquisition Management',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Office of Parallel Universe External Affairs',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Office of Cosmic Legislation',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Office of Reality Operations',
+                'office_type' => 'section',
+              ],
+            ],
+          ],
+          [
+            'name' => 'Bureaus',
+            'office_type' => 'division',
+            'children' => [
+              [
+                'name' => 'Bureau of Superhero Workforce',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Bureau of Quantum Health Care',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Federal Office of Teleportation Safety Policy',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Weather Control Systems Bureau',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Artificial Intelligence Ethics Bureau',
+                'office_type' => 'section',
+              ],
+            ],
+          ],
+          [
+            'name' => 'QCAB Office of the Associate Administrator',
+            'office_type' => 'division',
+            'children' => [
+              [
+                'name' => 'Executive Officer',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Division of Quantum Entanglement Programs',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Division of Holographic Compensation Programs',
+                'office_type' => 'section',
+              ],
+            ],
+          ],
+        ],
+      ],
+      [
+        'name' => 'FSLRA Federal Office of Space-Time Legal and Regional Affairs',
+        'office_type' => 'bureau',
+        'children' => [
+          [
+            'name' => 'Division of Cosmic Strategic External Engagement',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Interdimensional Administrative Operations',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Mars Colony (Alpha) Regional Office',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Jupiter Station (Beta) Regional Office',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Andromeda Sector (Gamma) Regional Office',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Parallel Earth (Delta) Regional Office',
+            'office_type' => 'division',
+          ],
+        ],
+      ],
+      [
+        'name' => 'AIHB Artificial Intelligence Health Bureau',
+        'office_type' => 'bureau',
+        'children' => [
+          [
+            'name' => 'Division of Cybernetic Wellness',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of Robotic Operations and Management',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of Digital Strategy and Innovation',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Android Special Health Needs',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Division of Neural Network Development',
+            'office_type' => 'division',
+          ],
+          [
+            'name' => 'Office of AI Epidemiology and Research',
+            'office_type' => 'division',
+            'children' => [
+              [
+                'name' => 'Division of Machine Learning Research',
+                'office_type' => 'section',
+              ],
+              [
+                'name' => 'Division of Quantum Computing Epidemiology',
+                'office_type' => 'section',
+              ],
+            ],
+          ],
+        ],
+      ],
     ]
   );
 
@@ -176,47 +516,20 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-/**
- * Remove sample content.
- */
-function _govcsm_sample_content_remove_sample_data() {
-  // Remove nodes.
-  $node_ids = \Drupal::state()->get('govcsm_sample_content.nodes', []);
-  if (!empty($node_ids)) {
-    $nodes = Node::loadMultiple($node_ids);
-    foreach ($nodes as $node) {
-      $node->delete();
-    }
-    \Drupal::state()->delete('govcsm_sample_content.nodes');
-  }
-
-  // Remove menu links.
-  $menu_link_ids = \Drupal::state()->get('govcsm_sample_content.menu_links', []);
-  if (!empty($menu_link_ids)) {
-    $menu_links = MenuLinkContent::loadMultiple($menu_link_ids);
-    foreach ($menu_links as $menu_link) {
-      $menu_link->delete();
-    }
-    \Drupal::state()->delete('govcsm_sample_content.menu_links');
-  }
-
-  \Drupal::messenger()->addMessage(t('Sample content has been removed.'));
-}
-
-function govcsm_sample_content_update_10006() {
+function govcsm_sample_content_update_10012() {
   uswds_extra_create_simple_taxonomy_terms(
-    'bureau_divisions',
+    'topics',
     [
-      'Bureau of Interdimensional Health Services',
-      'Office of Telepathic Patient Care',
-      'Federal Office of Time Travel Regulation',
-      'Bureau of Extraterrestrial Immigration Services',
-      'Office of Quantum Physics Compliance',
-      'Bureau of Intergalactic Trade Relations',
-      'Federal Office of Superhero Licensing',
-      'Office of Parallel Universe Monitoring',
-      'Bureau of Artificial Intelligence Ethics',
-      'Federal Office of Weather Control Operations',
+      'Quantum medicine',
+      'Teleportation safety',
+      'Interdimensional health equity',
+      'AI-assisted diagnosis',
+      'Time travel wellness',
+      'Holographic therapy',
+      'Cybernetic rehabilitation',
+      'Neural interface technology',
+      'Genetic enhancement programs',
+      'Virtual reality mental health'
     ]
   );
 }

@@ -1,9 +1,0 @@
-uuid: 38e2fcac-0582-4edd-8cb9-07f8b83027a4
-langcode: en
-status: true
-dependencies: {  }
-name: 'Site Type'
-vid: site_type
-description: 'Site type for Oral Health'
-weight: 0
-new_revision: false

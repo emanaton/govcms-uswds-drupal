@@ -24,7 +24,6 @@ dependencies:
     - taxonomy.vocabulary.faqs_categories
     - taxonomy.vocabulary.file_path_segments
     - taxonomy.vocabulary.organization_charts
-    - taxonomy.vocabulary.program
     - taxonomy.vocabulary.topics
     - workflows.workflow.editorial
   module:
@@ -132,7 +131,6 @@ permissions:
   - 'create terms in faqs_categories'
   - 'create terms in file_path_segments'
   - 'create terms in organization_charts'
-  - 'create terms in program'
   - 'create terms in topics'
   - 'create url aliases'
   - 'create uswds_extend_images media'
