@@ -456,6 +456,58 @@ function _govcsm_sample_content_create_sample_data() {
     ]
   );
 
+  uswds_extra_populate_menu(
+    'site-specific-footer-menu',
+    [
+      [
+        'title' => 'Divisions & Programs',
+        'uri' => 'https://govcms.com/',
+        'weight' => 0,
+      ],
+      [
+        'title' => 'Strategic Planning',
+        'uri' => 'https://govcms.com/',
+        'weight' => 1,
+      ],
+      [
+        'title' => 'Equal Opportunity/Inclusion',
+        'uri' => 'https://govcms.com/',
+        'weight' => 2,
+      ],
+      [
+        'title' => 'Career Opportunities',
+        'uri' => 'https://govcms.com/',
+        'weight' => 3,
+      ],
+      [
+        'title' => 'About GovCMS',
+        'uri' => 'https://govcms.com/',
+        'weight' => 4,
+      ],
+    ]
+  );
+
+  uswds_extra_populate_menu(
+    'site-specific-header-menu',
+    [
+      [
+        'title' => 'Organization',
+        'uri' => 'https://govcms.com/',
+        'weight' => 0,
+      ],
+      [
+        'title' => 'News Center',
+        'uri' => 'https://govcms.com/',
+        'weight' => 1,
+      ],
+      [
+        'title' => 'Contact Us',
+        'uri' => 'https://govcms.com/',
+        'weight' => 2,
+      ],
+    ]
+  );
+
 
 //  $storage = \Drupal::entityTypeManager()->getStorage('node');
 //
@@ -578,6 +630,6 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_10014() {
+function govcsm_sample_content_update_10016() {
 }
 
