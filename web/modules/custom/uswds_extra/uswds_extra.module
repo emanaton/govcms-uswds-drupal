@@ -1472,187 +1472,507 @@ function uswds_extra_delete_entity_queue($queue_id)
 }
 
 /**
- * Frame out the 3 default Callout Icons taxonomy terms.
- */
-function uswds_extra_populate_callout_icons_taxonomy() {
-  $terms = [
-    'Quote' => [
-      'name' => 'Quote',
-      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/quote-left-icon.svg',
-      'alt' => 'Quotation marks',
-    ],
-    'Treatment' => [
-      'name' => 'Treatment',
-      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/treatment-icon.svg',
-      'alt' => 'Medical clipboard outline',
-    ],
-    'Lightbulb' => [
-      'name' => 'Lightbulb',
-      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/icon-lightbulb.svg',
-      'alt' => 'Lightbulb outline',
-    ],
-  ];
-
-  // Populate the Callout Icons taxonomy with the terms defined above.
-  _uswds_extra_populate_callout_icons_taxonomy($terms);
-  // Update existing instances of the Callout Key Info paragraph type to use
-  _uswds_extra_update_existing_icons();
-}
-
-/**
- * Populate the Callout Icons taxonomy with the provided terms.
+ * Utility function to populate a taxonomy vocabulary with terms and field values.
  *
- * @param array $terms
- *  An associative array of terms to be added to the 'callout_icons' vocabulary.
+ * @param string $vocabulary_id
+ *   The vocabulary machine name to populate.
+ * @param array $terms_data
+ *   Array of term data. Each element should be an associative array where:
+ *   - 'name' (required): The term name
+ *   - Any other field machine names as keys with their values
+ *   Example:
+ *   [
+ *     [
+ *       'name' => 'Term Name',
+ *       'description' => [['value' => 'Description text', 'format' => 'basic_html']],
+ *       'field_custom_field' => 'Custom field value',
+ *       'field_image' => ['target_id' => 123],
+ *       'field_boolean' => 1,
+ *       'field_date' => '2023-12-25T00:00:00',
+ *     ]
+ *   ]
+ * @param bool $overwrite
+ *   Optional. If TRUE, existing terms will be updated with new field values.
+ *   If FALSE, existing terms will be skipped. Defaults to FALSE.
+ *
+ * @return array
+ *   Array of created/updated term IDs keyed by term name.
+ *
+ * @throws \Drupal\Component\Plugin\Exception\InvalidPluginDefinitionException
+ * @throws \Drupal\Component\Plugin\Exception\PluginNotFoundException
+ * @throws \Drupal\Core\Entity\EntityStorageException
  */
-function _uswds_extra_populate_callout_icons_taxonomy(&$terms) {
-  // Check if the taxonomy vocabulary exists
-  foreach ($terms as $name => &$properties) {
-    $term = \Drupal::entityTypeManager()
-      ->getStorage('taxonomy_term')
-      ->loadByProperties([
-        'name' => $name,
-        'vid' => 'callout_icons',
-      ]);
+function uswds_extra_populate_taxonomy_vocabulary($vocabulary_id, array $terms_data, $overwrite = FALSE) {
+  $storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+  $field_manager = \Drupal::service('entity_field.manager');
+  $created_terms = [];
 
-    // If the term already exists, skip it
-    if (!empty($term)) {
+  // Get field definitions for this vocabulary.
+  $field_definitions = $field_manager->getFieldDefinitions('taxonomy_term', $vocabulary_id);
+
+  foreach ($terms_data as $term_data) {
+    if (empty($term_data['name'])) {
+      \Drupal::messenger()->addError(t('Skipping term with missing name.'));
       continue;
     }
 
-    // If the term does not exist...
+    $term_name = $term_data['name'];
+    $existing_term = NULL;
 
-    // Create a new term with the provided name and correct vid
-    $term = Term::create([
-      'name' => $name,
-      'vid' => 'callout_icons',
+    // Check for existing terms.
+    $existing_terms = $storage->loadByProperties([
+      'name' => $term_name,
+      'vid' => $vocabulary_id,
     ]);
+    $existing_term = !empty($existing_terms) ? reset($existing_terms) : NULL;
 
-    $directoryPath = 'public://callout-icons/';
-
-    // If the directory doesn't exist, create and configure it
-    if (!is_dir($directoryPath)) {
-      mkdir($directoryPath, 0777, TRUE);
+    if ($existing_term && !$overwrite) {
+      $created_terms[$term_name] = $existing_term->id();
+      continue;
     }
 
-    // Get the path and filename for the new icon's image file
-    $image_target_path = $directoryPath . basename($properties['icon']);
-    // Read the image data from the file
-    $image_data = file_get_contents($properties['icon']);
-    // Write the image data to the target path
-    $image_object = \Drupal::service('file.repository')
-      ->writeData($image_data, $image_target_path);
+    // Create new term or use existing for overwrite.
+    if ($existing_term && $overwrite) {
+      $term = $existing_term;
+    } else {
+      $term = Term::create([
+        'name' => $term_name,
+        'vid' => $vocabulary_id,
+      ]);
+    }
 
-    // Set the image path and alt text on the term's field_icon field
-    $term->set('field_icon', [
-      'target_id' => $image_object->id(),
-      'alt' => $properties['alt'],
-    ]);
+    // Set field values.
+    foreach ($term_data as $field_name => $field_value) {
+      if ($field_name === 'name') {
+        continue; // Already handled above.
+      }
 
-    // Save the term
-    $term->save();
+      // Check if field exists for this vocabulary.
+      if (!isset($field_definitions[$field_name])) {
+        \Drupal::messenger()->addWarning(t('Field @field does not exist for vocabulary @vocab. Skipping.', [
+          '@field' => $field_name,
+          '@vocab' => $vocabulary_id,
+        ]));
+        continue;
+      }
 
-    // Add the term ID to the properties array (which was passed by reference) for later use
-    $properties['id'] = $term->id();
+      $field_definition = $field_definitions[$field_name];
+      $field_type = $field_definition->getType();
+
+      // Process field value based on field type.
+      $processed_value = _uswds_extra_process_taxonomy_field_value($field_value, $field_type, $field_name);
+
+      if ($processed_value !== FALSE) {
+        $term->set($field_name, $processed_value);
+      }
+    }
+
+    // Save the term.
+    try {
+      $term->save();
+      $created_terms[$term_name] = $term->id();
+
+      $action = ($existing_term && $overwrite) ? 'updated' : 'created';
+      \Drupal::messenger()->addMessage(t('Term "@name" @action successfully.', [
+        '@name' => $term_name,
+        '@action' => $action,
+      ]));
+    } catch (\Exception $e) {
+      \Drupal::messenger()->addError(t('Failed to save term "@name": @error', [
+        '@name' => $term_name,
+        '@error' => $e->getMessage(),
+      ]));
+    }
   }
+
+  return $created_terms;
 }
 
 /**
- * Update existing instances of the Callout Key Info paragraph type.
+ * Helper function to process field values based on field type.
+ *
+ * @param mixed $field_value
+ *   The raw field value to process.
+ * @param string $field_type
+ *   The field type (e.g., 'string', 'text_long', 'entity_reference', etc.).
+ * @param string $field_name
+ *   The field machine name (for error reporting).
+ *
+ * @return mixed
+ *   The processed field value, or FALSE if processing failed.
  */
-function _uswds_extra_update_existing_icons() {
-  $storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
-  // Load all terms in the 'callout_icons' vocabulary.
-  $terms = $storage->loadByProperties(
-    [
-      'vid' => 'callout_icons',
-    ]
-  );
-
-  $icons = [];
-
-  foreach ($terms as $term) {
-    $icons[$term->getName()] = $term->id();
+function _uswds_extra_process_taxonomy_field_value($field_value, $field_type, $field_name) {
+  // Handle null/empty values.
+  if (is_null($field_value) || (is_string($field_value) && trim($field_value) === '')) {
+    return NULL;
   }
 
-  // Get all paragraphs of type 'callout_key_info'.
-  $paragraph_ids = \Drupal::entityQuery('paragraph')
-    ->sort('id')
-    ->condition('type', 'callout_key_info')
-    ->accessCheck(FALSE)
-    ->execute();
+  switch ($field_type) {
+    case 'string':
+    case 'string_long':
+    case 'email':
+    case 'telephone':
+    case 'uri':
+      return is_string($field_value) ? $field_value : (string) $field_value;
 
-  // If there are no paragraphs of this type, return early.
-  if (empty($paragraph_ids)) {
-    return;
-  }
-
-  $paragraphs = Paragraph::loadMultiple($paragraph_ids);
-
-  // Loop through each paragraph and update the icon_field.
-  foreach ($paragraphs as $paragraph) {
-    // Set $icon_field to the paragraph's (legacy) 'icon_bg_image' field value.
-    $icon_field = $paragraph->get('icon_bg_image')->getValue();
-    if (!empty($icon_field)) {
-      // Reset the icon field to get the first value.
-      $icon_value = reset($icon_field)['value'];
-      // Switch on the 3 default icon values, and "custom_icon"
-      switch ($icon_value) {
-        case 'quote_icon':
-          $icon = $icons['Quote'];
-          break;
-
-        case 'treatment_icon':
-          $icon = $icons['Treatment'];
-          break;
-
-        case 'lightbulb_icon':
-          $icon = $icons['Lightbulb'];
-          break;
-
-        case 'custom_icon':
-          $custom_icon = $paragraph->get('custom_icon')->getValue();
-
-          // If the custom icon field is not empty, load the file and set the icon.
-          if (is_array($custom_icon) && isset($custom_icon[0])) {
-            $alt = empty($custom_icon[0]["alt"]) ? 'Custom icon' : $custom_icon[0]["alt"];
-            // Load the file using the target_id from the custom_icon field.
-            $target_id = $custom_icon[0]['target_id'];
-
-            $file = File::load($target_id);
-            $file_uri = $file->getFileUri();
-
-            // Build the new custom icon term.
-            $custom_icon_term = [
-              $alt => [
-                'name' => $alt,
-                'icon' => $file_uri,
-                'alt' => $alt,
-                'id' => 0,
-              ],
-            ];
-
-            // Add the new custom icon term to the taxonomy.
-            _uswds_extra_populate_callout_icons_taxonomy($custom_icon_term);
-            // Set $icon to the ID of the newly created custom icon term.
-            $icon = $custom_icon_term[$alt]['id'];
-          }
-          else {
-            $icon = FALSE;
-          }
-          break;
-
-        default:
-          $icon = FALSE;
-          break;
+    case 'text':
+    case 'text_long':
+    case 'text_with_summary':
+      if (is_string($field_value)) {
+        return [
+          'value' => $field_value,
+          'format' => 'basic_html',
+        ];
+      } elseif (is_array($field_value)) {
+        // Allow passing structured text field values.
+        return $field_value;
       }
+      break;
 
-      if ($icon !== FALSE) {
-        // Set the 'field_icon' field on the paragraph to the new icon term ID.
-        $paragraph->set('field_icon', $icon);
-        $paragraph->save();
+    case 'integer':
+    case 'list_integer':
+      return is_numeric($field_value) ? (int) $field_value : 0;
+
+    case 'float':
+    case 'decimal':
+      return is_numeric($field_value) ? (float) $field_value : 0.0;
+
+    case 'boolean':
+      return (bool) $field_value;
+
+    case 'datetime':
+    case 'daterange':
+    case 'timestamp':
+      if (is_string($field_value)) {
+        return $field_value;
+      } elseif (is_array($field_value)) {
+        return $field_value;
+      }
+      break;
+
+    case 'entity_reference':
+    case 'entity_reference_revisions':
+      if (is_numeric($field_value)) {
+        return ['target_id' => (int) $field_value];
+      } elseif (is_array($field_value)) {
+        return $field_value;
+      }
+      break;
+
+    case 'image':
+    case 'file':
+      if (is_numeric($field_value)) {
+        return ['target_id' => (int) $field_value];
+      } elseif (is_array($field_value)) {
+        return $field_value;
+      }
+      break;
+
+    case 'link':
+      if (is_string($field_value)) {
+        return ['uri' => $field_value];
+      } elseif (is_array($field_value)) {
+        return $field_value;
+      }
+      break;
+
+    case 'list_string':
+      return is_string($field_value) ? $field_value : (string) $field_value;
+
+    case 'color_field_type':
+      return is_string($field_value) ? $field_value : (string) $field_value;
+
+    case 'geofield':
+      if (is_array($field_value)) {
+        return $field_value;
+      }
+      break;
+
+    default:
+      // For unknown field types, try to pass the value as-is.
+      if (is_array($field_value) || is_string($field_value) || is_numeric($field_value)) {
+        return $field_value;
+      }
+      break;
+  }
+
+  \Drupal::messenger()->addWarning(t('Could not process field @field of type @type with value: @value', [
+    '@field' => $field_name,
+    '@type' => $field_type,
+    '@value' => print_r($field_value, TRUE),
+  ]));
+
+  return FALSE;
+}
+
+/**
+ * Utility function to bulk create taxonomy terms from a simple array.
+ *
+ * @param string $vocabulary_id
+ *   The vocabulary machine name.
+ * @param array $term_names
+ *   Simple array of term names to create.
+ * @param bool $overwrite
+ *   Optional. If TRUE, existing terms will be updated.
+ *   If FALSE, existing terms will be skipped. Defaults to FALSE.
+ *
+ * @return array
+ *   Array of created term IDs keyed by term name.
+ */
+function uswds_extra_create_simple_taxonomy_terms($vocabulary_id, array $term_names, $overwrite = FALSE) {
+  $terms_data = [];
+  foreach ($term_names as $term_name) {
+    $terms_data[] = ['name' => $term_name];
+  }
+
+  return uswds_extra_populate_taxonomy_vocabulary($vocabulary_id, $terms_data, $overwrite);
+}
+
+/**
+ * Utility function to create hierarchical taxonomy terms.
+ *
+ * @param string $vocabulary_id
+ *   The vocabulary machine name.
+ * @param array $hierarchy_data
+ *   Nested array representing the hierarchy. Each element can be:
+ *   - A string (term name)
+ *   - An array with 'name' key and optional 'children' array
+ *   - An array with field data including optional 'children'
+ * @param bool $overwrite
+ *   Optional. If TRUE, existing terms will be updated.
+ *   If FALSE, existing terms will be skipped. Defaults to FALSE.
+ * @param int $parent_tid
+ *   Internal use - the parent term ID for recursion.
+ *
+ * @return array
+ *   Array of created term IDs keyed by term name.
+ */
+function uswds_extra_create_hierarchical_taxonomy_terms($vocabulary_id, array $hierarchy_data, $overwrite = FALSE, $parent_tid = 0) {
+  $created_terms = [];
+
+  foreach ($hierarchy_data as $term_item) {
+    $term_data = [];
+    $children = [];
+
+    if (is_string($term_item)) {
+      $term_data['name'] = $term_item;
+    } elseif (is_array($term_item)) {
+      $term_data = $term_item;
+      if (isset($term_item['children'])) {
+        $children = $term_item['children'];
+        unset($term_data['children']);
+      }
+    }
+
+    // Set parent if we have one.
+    if ($parent_tid > 0) {
+      $term_data['parent'] = ['target_id' => $parent_tid];
+    }
+
+    // Create the term.
+    $result = uswds_extra_populate_taxonomy_vocabulary($vocabulary_id, [$term_data], $overwrite);
+    $created_terms = array_merge($created_terms, $result);
+
+    // Create children if they exist.
+    if (!empty($children) && isset($term_data['name'])) {
+      $term_name = $term_data['name'];
+      if (isset($result[$term_name])) {
+        $child_terms = uswds_extra_create_hierarchical_taxonomy_terms(
+          $vocabulary_id,
+          $children,
+          $overwrite,
+          $result[$term_name]
+        );
+        $created_terms = array_merge($created_terms, $child_terms);
       }
     }
   }
 
+  return $created_terms;
 }
+
+///**
+// * Frame out the 3 default Callout Icons taxonomy terms.
+// */
+//function uswds_extra_populate_callout_icons_taxonomy() {
+//  $terms = [
+//    'Quote' => [
+//      'name' => 'Quote',
+//      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/quote-left-icon.svg',
+//      'alt' => 'Quotation marks',
+//    ],
+//    'Treatment' => [
+//      'name' => 'Treatment',
+//      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/treatment-icon.svg',
+//      'alt' => 'Medical clipboard outline',
+//    ],
+//    'Lightbulb' => [
+//      'name' => 'Lightbulb',
+//      'icon' => 'themes/govcms/uswds_extend/images/callout-icons/icon-lightbulb.svg',
+//      'alt' => 'Lightbulb outline',
+//    ],
+//  ];
+//
+//  // Populate the Callout Icons taxonomy with the terms defined above.
+//  _uswds_extra_populate_callout_icons_taxonomy($terms);
+//  // Update existing instances of the Callout Key Info paragraph type to use
+//  _uswds_extra_update_existing_icons();
+//}
+//
+///**
+// * Populate the Callout Icons taxonomy with the provided terms.
+// *
+// * @param array $terms
+// *  An associative array of terms to be added to the 'callout_icons' vocabulary.
+// */
+//function _uswds_extra_populate_callout_icons_taxonomy(&$terms) {
+//  // Check if the taxonomy vocabulary exists
+//  foreach ($terms as $name => &$properties) {
+//    $term = \Drupal::entityTypeManager()
+//      ->getStorage('taxonomy_term')
+//      ->loadByProperties([
+//        'name' => $name,
+//        'vid' => 'callout_icons',
+//      ]);
+//
+//    // If the term already exists, skip it
+//    if (!empty($term)) {
+//      continue;
+//    }
+//
+//    // If the term does not exist...
+//
+//    // Create a new term with the provided name and correct vid
+//    $term = Term::create([
+//      'name' => $name,
+//      'vid' => 'callout_icons',
+//    ]);
+//
+//    $directoryPath = 'public://callout-icons/';
+//
+//    // If the directory doesn't exist, create and configure it
+//    if (!is_dir($directoryPath)) {
+//      mkdir($directoryPath, 0777, TRUE);
+//    }
+//
+//    // Get the path and filename for the new icon's image file
+//    $image_target_path = $directoryPath . basename($properties['icon']);
+//    // Read the image data from the file
+//    $image_data = file_get_contents($properties['icon']);
+//    // Write the image data to the target path
+//    $image_object = \Drupal::service('file.repository')
+//      ->writeData($image_data, $image_target_path);
+//
+//    // Set the image path and alt text on the term's field_icon field
+//    $term->set('field_icon', [
+//      'target_id' => $image_object->id(),
+//      'alt' => $properties['alt'],
+//    ]);
+//
+//    // Save the term
+//    $term->save();
+//
+//    // Add the term ID to the properties array (which was passed by reference) for later use
+//    $properties['id'] = $term->id();
+//  }
+//}
+//
+///**
+// * Update existing instances of the Callout Key Info paragraph type.
+// */
+//function _uswds_extra_update_existing_icons() {
+//  $storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+//  // Load all terms in the 'callout_icons' vocabulary.
+//  $terms = $storage->loadByProperties(
+//    [
+//      'vid' => 'callout_icons',
+//    ]
+//  );
+//
+//  $icons = [];
+//
+//  foreach ($terms as $term) {
+//    $icons[$term->getName()] = $term->id();
+//  }
+//
+//  // Get all paragraphs of type 'callout_key_info'.
+//  $paragraph_ids = \Drupal::entityQuery('paragraph')
+//    ->sort('id')
+//    ->condition('type', 'callout_key_info')
+//    ->accessCheck(FALSE)
+//    ->execute();
+//
+//  // If there are no paragraphs of this type, return early.
+//  if (empty($paragraph_ids)) {
+//    return;
+//  }
+//
+//  $paragraphs = Paragraph::loadMultiple($paragraph_ids);
+//
+//  // Loop through each paragraph and update the icon_field.
+//  foreach ($paragraphs as $paragraph) {
+//    // Set $icon_field to the paragraph's (legacy) 'icon_bg_image' field value.
+//    $icon_field = $paragraph->get('icon_bg_image')->getValue();
+//    if (!empty($icon_field)) {
+//      // Reset the icon field to get the first value.
+//      $icon_value = reset($icon_field)['value'];
+//      // Switch on the 3 default icon values, and "custom_icon"
+//      switch ($icon_value) {
+//        case 'quote_icon':
+//          $icon = $icons['Quote'];
+//          break;
+//
+//        case 'treatment_icon':
+//          $icon = $icons['Treatment'];
+//          break;
+//
+//        case 'lightbulb_icon':
+//          $icon = $icons['Lightbulb'];
+//          break;
+//
+//        case 'custom_icon':
+//          $custom_icon = $paragraph->get('custom_icon')->getValue();
+//
+//          // If the custom icon field is not empty, load the file and set the icon.
+//          if (is_array($custom_icon) && isset($custom_icon[0])) {
+//            $alt = empty($custom_icon[0]["alt"]) ? 'Custom icon' : $custom_icon[0]["alt"];
+//            // Load the file using the target_id from the custom_icon field.
+//            $target_id = $custom_icon[0]['target_id'];
+//
+//            $file = File::load($target_id);
+//            $file_uri = $file->getFileUri();
+//
+//            // Build the new custom icon term.
+//            $custom_icon_term = [
+//              $alt => [
+//                'name' => $alt,
+//                'icon' => $file_uri,
+//                'alt' => $alt,
+//                'id' => 0,
+//              ],
+//            ];
+//
+//            // Add the new custom icon term to the taxonomy.
+//            _uswds_extra_populate_callout_icons_taxonomy($custom_icon_term);
+//            // Set $icon to the ID of the newly created custom icon term.
+//            $icon = $custom_icon_term[$alt]['id'];
+//          }
+//          else {
+//            $icon = FALSE;
+//          }
+//          break;
+//
+//        default:
+//          $icon = FALSE;
+//          break;
+//      }
+//
+//      if ($icon !== FALSE) {
+//        // Set the 'field_icon' field on the paragraph to the new icon term ID.
+//        $paragraph->set('field_icon', $icon);
+//        $paragraph->save();
+//      }
+//    }
+//  }
+//
+//}

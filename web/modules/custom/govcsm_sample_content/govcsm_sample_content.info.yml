@@ -1,0 +1,11 @@
+name: 'GovCSM Sample Content'
+type: module
+description: 'Provides sample content for demonstrating theming elements.'
+package: Gov CMS
+core_version_requirement: ^9 || ^10
+dependencies:
+  - drupal:node
+  - drupal:taxonomy
+  - drupal:menu_ui
+  - drupal:path
+  - govcms:uswds_extra

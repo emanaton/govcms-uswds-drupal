@@ -1,0 +1,188 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the GovCSM Sample Content module.
+ */
+
+use Drupal\node\Entity\Node;
+use Drupal\taxonomy\Entity\Term;
+use Drupal\menu_link_content\Entity\MenuLinkContent;
+use Drupal\Core\File\FileSystemInterface;
+
+/**
+ * Implements hook_install().
+ */
+function govcsm_sample_content_install() {
+  // Create sample content when the module is installed.
+  _govcsm_sample_content_create_sample_data();
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function govcsm_sample_content_uninstall() {
+  // Clean up sample content when the module is uninstalled.
+  _govcsm_sample_content_remove_sample_data();
+}
+
+/**
+ * Create sample content.
+ */
+function _govcsm_sample_content_create_sample_data() {
+  uswds_extra_create_simple_taxonomy_terms(
+    'hrsa_design_systems',
+    [
+      'Component',
+      'Foundation',
+    ]
+  );
+
+
+//  $storage = \Drupal::entityTypeManager()->getStorage('node');
+//
+//  // Sample page content.
+//  $sample_pages = [
+//    [
+//      'title' => 'About Us',
+//      'type' => 'page',
+//      'body' => '<p>This is a sample about page demonstrating the theme styling. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><h2>Our Mission</h2><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>',
+//      'status' => 1,
+//      'promote' => 0,
+//    ],
+//    [
+//      'title' => 'Services',
+//      'type' => 'page',
+//      'body' => '<p>Here are the services we provide to demonstrate various content types and styling elements.</p><ul><li>Service One</li><li>Service Two</li><li>Service Three</li></ul><blockquote><p>This is a sample blockquote to show quote styling.</p></blockquote>',
+//      'status' => 1,
+//      'promote' => 0,
+//    ],
+//    [
+//      'title' => 'Contact Information',
+//      'type' => 'page',
+//      'body' => '<p>Contact us using the information below:</p><address><strong>Sample Organization</strong><br>123 Main Street<br>City, State 12345<br>Phone: (555) 123-4567<br>Email: info@example.com</address>',
+//      'status' => 1,
+//      'promote' => 0,
+//    ],
+//  ];
+//
+//  // Sample article content.
+//  $sample_articles = [
+//    [
+//      'title' => 'Welcome to Our Sample Site',
+//      'type' => 'article',
+//      'body' => '<p>This is a featured article showcasing the article content type styling. This content demonstrates how articles appear on the front page and in listings.</p><p>This sample content helps developers and themers see how different elements are styled across the site.</p>',
+//      'status' => 1,
+//      'promote' => 1,
+//      'sticky' => 1,
+//      'created' => time() - 86400, // Yesterday
+//    ],
+//    [
+//      'title' => 'Sample News Article',
+//      'type' => 'article',
+//      'body' => '<p>This is another sample article to demonstrate article listings and teaser displays. It includes various HTML elements to showcase typography and styling.</p><h3>Subheading Example</h3><p>Here is some more content with <strong>bold text</strong> and <em>italic text</em> for styling demonstration.</p>',
+//      'status' => 1,
+//      'promote' => 1,
+//      'sticky' => 0,
+//      'created' => time() - 172800, // 2 days ago
+//    ],
+//    [
+//      'title' => 'Theme Demonstration Post',
+//      'type' => 'article',
+//      'body' => '<p>This post demonstrates various content elements:</p><ol><li>Numbered lists</li><li>Text formatting options</li><li>Link styles</li></ol><p>Visit our <a href="/node/1">About page</a> for more information.</p><hr><p>This content helps ensure all theme elements are properly styled.</p>',
+//      'status' => 1,
+//      'promote' => 1,
+//      'sticky' => 0,
+//      'created' => time() - 259200, // 3 days ago
+//    ],
+//  ];
+//
+//  // Create nodes.
+//  $created_nodes = [];
+//  foreach (array_merge($sample_pages, $sample_articles) as $node_data) {
+//    $node = Node::create([
+//      'type' => $node_data['type'],
+//      'title' => $node_data['title'],
+//      'body' => [
+//        'value' => $node_data['body'],
+//        'format' => 'basic_html',
+//      ],
+//      'status' => $node_data['status'],
+//      'promote' => isset($node_data['promote']) ? $node_data['promote'] : 0,
+//      'sticky' => isset($node_data['sticky']) ? $node_data['sticky'] : 0,
+//      'created' => isset($node_data['created']) ? $node_data['created'] : time(),
+//      'uid' => 1,
+//    ]);
+//    $node->save();
+//    $created_nodes[] = $node->id();
+//  }
+//
+//  // Store created node IDs for cleanup.
+//  \Drupal::state()->set('govcsm_sample_content.nodes', $created_nodes);
+//
+//  // Create sample menu links if main menu exists.
+//  $menu_storage = \Drupal::entityTypeManager()->getStorage('menu_link_content');
+//  $created_menu_links = [];
+//
+//  // Get the About Us node for menu linking.
+//  $about_node = $storage->loadByProperties(['title' => 'About Us', 'type' => 'page']);
+//  $about_node = reset($about_node);
+//
+//  if ($about_node) {
+//    $menu_link = MenuLinkContent::create([
+//      'title' => 'About',
+//      'link' => ['uri' => 'entity:node/' . $about_node->id()],
+//      'menu_name' => 'main',
+//      'weight' => 0,
+//    ]);
+//    $menu_link->save();
+//    $created_menu_links[] = $menu_link->id();
+//  }
+//
+//  // Get the Services node for menu linking.
+//  $services_node = $storage->loadByProperties(['title' => 'Services', 'type' => 'page']);
+//  $services_node = reset($services_node);
+//
+//  if ($services_node) {
+//    $menu_link = MenuLinkContent::create([
+//      'title' => 'Services',
+//      'link' => ['uri' => 'entity:node/' . $services_node->id()],
+//      'menu_name' => 'main',
+//      'weight' => 1,
+//    ]);
+//    $menu_link->save();
+//    $created_menu_links[] = $menu_link->id();
+//  }
+//
+//  // Store created menu link IDs for cleanup.
+//  \Drupal::state()->set('govcsm_sample_content.menu_links', $created_menu_links);
+
+  \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
+}
+
+/**
+ * Remove sample content.
+ */
+function _govcsm_sample_content_remove_sample_data() {
+  // Remove nodes.
+  $node_ids = \Drupal::state()->get('govcsm_sample_content.nodes', []);
+  if (!empty($node_ids)) {
+    $nodes = Node::loadMultiple($node_ids);
+    foreach ($nodes as $node) {
+      $node->delete();
+    }
+    \Drupal::state()->delete('govcsm_sample_content.nodes');
+  }
+
+  // Remove menu links.
+  $menu_link_ids = \Drupal::state()->get('govcsm_sample_content.menu_links', []);
+  if (!empty($menu_link_ids)) {
+    $menu_links = MenuLinkContent::loadMultiple($menu_link_ids);
+    foreach ($menu_links as $menu_link) {
+      $menu_link->delete();
+    }
+    \Drupal::state()->delete('govcsm_sample_content.menu_links');
+  }
+
+  \Drupal::messenger()->addMessage(t('Sample content has been removed.'));
+}

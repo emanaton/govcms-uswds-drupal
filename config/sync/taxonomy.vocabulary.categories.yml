@@ -1,9 +1,0 @@
-uuid: 41adfc3d-1902-4a1e-9774-a83fb7bab31f
-langcode: en
-status: true
-dependencies: {  }
-name: Categories
-vid: categories
-description: null
-weight: 0
-new_revision: false
