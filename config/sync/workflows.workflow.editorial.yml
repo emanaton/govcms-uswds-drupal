@@ -8,7 +8,6 @@ dependencies:
     - node.type.book
     - node.type.faq
     - node.type.home_page
-    - node.type.main_landing_page
     - node.type.press_release
   module:
     - content_moderation
@@ -73,6 +72,5 @@ type_settings:
       - basic_page
       - faq
       - home_page
-      - main_landing_page
       - press_release
   default_moderation_state: draft

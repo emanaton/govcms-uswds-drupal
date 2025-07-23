@@ -10,8 +10,7 @@
 }
 
 .press-release--uswds-collection,
-.basic-page--uswds-collection,
-.main-landing-page--uswds-collection {
+.basic-page--uswds-collection {
   .usa-collection {
     .usa-collection__item {
       &:last-child {
@@ -21,8 +20,7 @@
   }
 }
 
-.basic-page--uswds-collection,
-.main-landing-page--uswds-collection {
+.basic-page--uswds-collection {
   .usa-collection {
     @include u-margin-top(0);
   }

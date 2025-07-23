@@ -1,30 +1,34 @@
-uuid: 0c1f4738-e5ab-4199-b4a2-bc3103d9596d
+uuid: f3840588-0c86-4e5a-b630-0f7be9b9c58f
 langcode: en
 status: true
 dependencies:
   config:
     - field.storage.node.field_row_content
-    - node.type.main_landing_page
+    - node.type.home_page
     - paragraphs.paragraphs_type.accordion
-    - paragraphs.paragraphs_type.accordion_item
-    - paragraphs.paragraphs_type.wysiwyg_body
-    - paragraphs.paragraphs_type.featured_content_box
+    - paragraphs.paragraphs_type.block_reference
+    - paragraphs.paragraphs_type.callout_key_info
     - paragraphs.paragraphs_type.featured_content_boxes
+    - paragraphs.paragraphs_type.file_to_table
     - paragraphs.paragraphs_type.hero
-    - paragraphs.paragraphs_type.uswds_alert
+    - paragraphs.paragraphs_type.horizontal_rule
+    - paragraphs.paragraphs_type.image_map
+    - paragraphs.paragraphs_type.media_grid
+    - paragraphs.paragraphs_type.organization_chart
     - paragraphs.paragraphs_type.reference_view
-    - paragraphs.paragraphs_type.uswds_grid_column
+    - paragraphs.paragraphs_type.uswds_alert
     - paragraphs.paragraphs_type.uswds_grid_columns
+    - paragraphs.paragraphs_type.wysiwyg_body
   module:
     - entity_reference_revisions
-id: node.main_landing_page.field_row_content
+id: node.home_page.field_row_content
 field_name: field_row_content
 entity_type: node
-bundle: main_landing_page
+bundle: home_page
 label: 'Row Content'
 description: ''
 required: false
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:
@@ -32,96 +36,88 @@ settings:
   handler_settings:
     target_bundles:
       accordion: accordion
-      accordion_item: accordion_item
       wysiwyg_body: wysiwyg_body
-      featured_content_box: featured_content_box
       featured_content_boxes: featured_content_boxes
       hero: hero
-      uswds_alert: uswds_alert
+      file_to_table: file_to_table
+      media_grid: media_grid
+      organization_chart: organization_chart
+      image_map: image_map
       reference_view: reference_view
-      uswds_grid_column: uswds_grid_column
+      uswds_alert: uswds_alert
+      callout_key_info: callout_key_info
+      block_reference: block_reference
+      horizontal_rule: horizontal_rule
       uswds_grid_columns: uswds_grid_columns
     negate: 0
     target_bundles_drag_drop:
       accordion:
-        weight: 17
+        weight: 14
         enabled: true
       accordion_item:
-        weight: 18
-        enabled: true
+        weight: 15
+        enabled: false
       block_reference:
         weight: 28
-        enabled: false
+        enabled: true
       button_link:
-        weight: 43
+        weight: 41
         enabled: false
       call_to_action:
-        weight: 20
+        weight: 17
         enabled: false
       callout_buttons:
-        weight: 34
+        weight: 31
         enabled: false
       callout_key_info:
-        weight: 35
-        enabled: false
-      email_signup_form:
-        weight: 36
-        enabled: false
-      featured_content_box:
-        weight: 21
+        weight: 27
         enabled: true
+      featured_content_box:
+        weight: 18
+        enabled: false
       featured_content_boxes:
-        weight: 22
+        weight: 19
         enabled: true
       file_to_table:
-        weight: 29
-        enabled: false
+        weight: 21
+        enabled: true
       hero:
-        weight: 23
+        weight: 20
         enabled: true
       horizontal_rule:
-        weight: 40
-        enabled: false
+        weight: 38
+        enabled: true
       image_map:
         weight: 24
-        enabled: false
+        enabled: true
       image_map_element:
         weight: 25
         enabled: false
       media_block:
-        weight: 26
+        weight: 21
         enabled: false
       media_grid:
-        weight: 27
-        enabled: false
-      organization_chart:
-        weight: 28
-        enabled: false
-      reference_view:
-        weight: 30
+        weight: 22
         enabled: true
-      translated_node:
-        weight: 47
-        enabled: false
+      organization_chart:
+        weight: 23
+        enabled: true
+      reference_view:
+        weight: 24
+        enabled: true
       uswds_alert:
-        weight: 29
+        weight: 25
         enabled: true
       uswds_card:
-        weight: 52
+        weight: 36
         enabled: false
       uswds_grid_column:
-        weight: 53
-        enabled: true
+        weight: 37
+        enabled: false
       uswds_grid_columns:
-        weight: 54
+        weight: 38
         enabled: true
-      widget_block:
-        weight: 31
-        enabled: false
-      widget_pair:
-        weight: 32
-        enabled: false
       wysiwyg_body:
-        weight: 19
+        weight: 16
         enabled: true
 field_type: entity_reference_revisions
