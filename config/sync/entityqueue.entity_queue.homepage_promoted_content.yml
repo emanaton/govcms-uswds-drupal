@@ -14,7 +14,6 @@ entity_settings:
   handler_settings:
     target_bundles:
       basic_page: basic_page
-      main_landing_page: main_landing_page
     sort:
       field: title
       direction: ASC

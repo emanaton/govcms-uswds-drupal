@@ -17,7 +17,6 @@ entity_settings:
       blog: blog
       book: book
       home_page: home_page
-      main_landing_page: main_landing_page
     sort:
       field: _none
       direction: ASC

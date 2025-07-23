@@ -15,7 +15,6 @@ entity_settings:
     target_bundles:
       basic_page: basic_page
       home_page: home_page
-      main_landing_page: main_landing_page
     sort:
       field: _none
       direction: ASC
