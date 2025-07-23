@@ -40185,7 +40185,7 @@ main:not(.main-content--no-sidebars) > .grid-container .grid-row > .tablet\:grid
   font-weight: 300;
 }
 
-.usa-header + main.main-content--no-sidebars .node--type-home-page > .node__content > .field--name-field-promoted-blocks > .field__items > .field__item > .uswds-extend-display-widescreen {
+.usa-header + main.main-content--no-sidebars .node--type-home-page > .node__content > .field__items > .field__item > .uswds-extend-display-widescreen {
   margin-top: 0;
 }
 .usa-header .usa-logo {
@@ -42595,13 +42595,11 @@ table.views-table details summary:focus {
 }
 
 .press-release--uswds-collection .usa-collection .usa-collection__item:last-child,
-.basic-page--uswds-collection .usa-collection .usa-collection__item:last-child,
-.main-landing-page--uswds-collection .usa-collection .usa-collection__item:last-child {
+.basic-page--uswds-collection .usa-collection .usa-collection__item:last-child {
   margin-bottom: 0;
 }
 
-.basic-page--uswds-collection .usa-collection,
-.main-landing-page--uswds-collection .usa-collection {
+.basic-page--uswds-collection .usa-collection {
   margin-top: 0;
 }
 
@@ -90828,7 +90826,7 @@ table.views-table details summary:focus {
   .usa-nav__secondary {
     flex-direction: column;
     align-items: flex-end;
-    bottom: 4rem;
+    bottom: 2rem;
     display: flex;
     font-size: 1.06rem;
     margin-top: 0.5rem;
