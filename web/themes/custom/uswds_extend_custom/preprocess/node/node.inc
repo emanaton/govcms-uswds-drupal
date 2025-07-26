@@ -92,9 +92,6 @@ function uswds_extend_custom_preprocess_node__blog(&$variables) {
  */
 function uswds_extend_custom_preprocess_node__press_release(&$variables) {
   $node = $variables['node'];
-  if ($admin_field_value = $node->get('pr_administration')->getValue()) {
-    $variables['administration'] = $admin_field_value[0]['value'];
-  }
   if ($external_url = $node->get('pr_resource_link')->getValue()) {
     $variables['external_url'] = $external_url[0]['uri'];
   }

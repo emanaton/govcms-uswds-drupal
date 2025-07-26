@@ -8,7 +8,6 @@ dependencies:
     - field.field.node.press_release.field_date_last_reviewed
     - field.field.node.press_release.field_meta_tags
     - field.field.node.press_release.field_row_content
-    - field.field.node.press_release.pr_administration
     - field.field.node.press_release.pr_bureau_office
     - field.field.node.press_release.pr_contact
     - field.field.node.press_release.pr_email
@@ -150,29 +149,7 @@ content:
     region: content
     settings: {  }
     third_party_settings:
-      conditional_fields:
-        029479f0-889d-406f-9c6e-ff6fadf4a64d:
-          entity_type: node
-          bundle: press_release
-          dependee: pr_administration
-          settings:
-            state: visible
-            reset: false
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                value: govcms
-            effect: show
-            effect_options: {  }
-            selector: ''
-            inheritance:
-              propagate: '0'
-              apply_to_parent: '0'
-              recurse: '0'
+      conditional_fields: {  }
   group_optional_header_items:
     weight: 29
     region: content
@@ -219,12 +196,6 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  pr_administration:
-    type: options_select
-    weight: 9
-    region: content
-    settings: {  }
-    third_party_settings: {  }
   pr_bureau_office:
     type: string_textarea
     weight: 21
@@ -257,24 +228,7 @@ content:
       rows: 5
       placeholder: ''
     third_party_settings:
-      conditional_fields:
-        a54589c9-0c2c-47ac-b0fc-eb6433099adb:
-          entity_type: node
-          bundle: press_release
-          dependee: pr_administration
-          settings:
-            state: '!visible'
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                value: govcms
-            effect: show
-            effect_options: {  }
-            selector: ''
+      conditional_fields: {  }
   pr_news_room:
     type: link_default
     weight: 23
@@ -298,24 +252,7 @@ content:
       placeholder_url: ''
       placeholder_title: ''
     third_party_settings:
-      conditional_fields:
-        4986bf68-64e1-4b1a-afaf-fe8b54ded6df:
-          entity_type: node
-          bundle: press_release
-          dependee: pr_administration
-          settings:
-            state: '!visible'
-            condition: value
-            grouping: AND
-            values_set: 1
-            value: ''
-            values: {  }
-            value_form:
-              -
-                value: govcms
-            effect: show
-            effect_options: {  }
-            selector: ''
+      conditional_fields: {  }
   pr_rss_feed:
     type: boolean_checkbox
     weight: 15
