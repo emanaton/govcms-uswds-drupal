@@ -243,11 +243,11 @@ function _govcsm_sample_content_create_sample_data() {
       ],
       [
         'name' => 'OFFICE OF THE INTERDIMENSIONAL ADMINISTRATOR',
-        'office_type' => 'direct',
+        'office_type' => 'bureau',
         'children' => [
           [
             'name' => 'Offices',
-            'office_type' => 'division',
+            'office_type' => 'bureau',
             'children' => [
               [
                 'name' => 'Office for the Advancement of Portal Technology',
@@ -277,7 +277,7 @@ function _govcsm_sample_content_create_sample_data() {
           ],
           [
             'name' => 'Bureaus',
-            'office_type' => 'division',
+            'office_type' => 'bureau',
             'children' => [
               [
                 'name' => 'Bureau of Superhero Workforce',
@@ -513,7 +513,7 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_10019() {
+function govcsm_sample_content_update_10020() {
 //  uswds_extra_create_node_with_paragraphs(
 //    'home_page',
 //    [

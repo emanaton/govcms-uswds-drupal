@@ -10,7 +10,7 @@ field_name: pr_bureau_office
 entity_type: node
 bundle: press_release
 label: 'Bureau / Office'
-description: ''
+description: 'The PR office responsible for this news article.'
 required: false
 translatable: true
 default_value: {  }

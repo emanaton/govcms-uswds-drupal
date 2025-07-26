@@ -12,7 +12,7 @@ field_name: pr_resource_link
 entity_type: node
 bundle: press_release
 label: 'Resource Link'
-description: 'Links to HHS Press Releases should point to the existing URL on the HHS site.'
+description: 'Links to Press Releases should point to an existing URL on a site.'
 required: false
 translatable: true
 default_value: {  }
