@@ -1,0 +1,22 @@
+uuid: beb4287a-6c5a-463a-9edb-755500b3dd26
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: press_release
+label: 'Press Release'
+type: 'canonical_entities:node'
+pattern: '/press-release/[node:title]'
+selection_criteria:
+  8d1b81d9-2d7f-47ba-bd09-e7f6f085eb62:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 8d1b81d9-2d7f-47ba-bd09-e7f6f085eb62
+    context_mapping:
+      node: node
+    bundles:
+      press_release: press_release
+selection_logic: and
+weight: -5
+relationships: {  }

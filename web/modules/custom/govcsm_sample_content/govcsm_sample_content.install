@@ -513,19 +513,14 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_10021() {
+function govcsm_sample_content_update_100278() {
   // Create 6 press release nodes
   $press_releases_data = [
     [
-      'title' => 'Department of Transportation Announces New Infrastructure Investment Program',
-      'body' => [
-        [
-          'value' => '<p>The U.S. Department of Transportation today announced a comprehensive $2.3 billion infrastructure investment program aimed at modernizing critical transportation networks across the nation. This initiative will focus on upgrading highways, bridges, and public transit systems in underserved communities.</p><p>"This historic investment represents our commitment to building a more resilient and equitable transportation system," said Transportation Secretary. The program is expected to create approximately 15,000 jobs and improve connectivity for millions of Americans.</p>',
-          'format' => 'full_html',
-        ],
-      ],
-      'pr_bureau_office' => 'Office of Public Affairs, Department of Transportation',
-      'pr_contact' => 'Transportation Media Relations',
+      'title' => 'Department of Interdimensional Transportation Announces Quantum Tunnel Network Initiative',
+      'status' => 1,
+      'pr_bureau_office' => 'Office of Public Affairs, Department of Interdimensional Transportation',
+      'pr_contact' => 'Quantum Transit Media Relations',
       'pr_phone' => '(877) 622-2284',
       'pr_email' => 'govcms@emanaton.com',
       'field_date_last_reviewed' => [
@@ -538,7 +533,7 @@ function govcsm_sample_content_update_10021() {
           'type' => 'wysiwyg_body',
           'field_text' => [
             [
-              'value' => '<p>The U.S. Department of Transportation today announced a comprehensive $2.3 billion infrastructure investment program aimed at modernizing critical transportation networks across the nation. This initiative will focus on upgrading highways, bridges, and public transit systems in underserved communities.</p><p>"This historic investment represents our commitment to building a more resilient and equitable transportation system," said Transportation Secretary. The program is expected to create approximately 15,000 jobs and improve connectivity for millions of Americans.</p>',
+              'value' => '<h2>Revolutionary Transit System to Connect Multiple Dimensions</h2><p>The U.S. Department of Interdimensional Transportation today announced a groundbreaking $47.3 billion Quantum Tunnel Network Initiative aimed at establishing stable wormhole corridors between parallel dimensions. This unprecedented infrastructure project will revolutionize how Americans travel between reality layers and dimensional planes.</p><h3>Advanced Quantum Engineering Technology</h3><p>The initiative leverages cutting-edge quantum entanglement protocols developed in partnership with the Secret Space Force and the Department of Temporal Affairs. "This historic investment represents our commitment to building a more dimensionally connected society," said Transportation Secretary Dr. Elena Vortex. The program is expected to create approximately 150,000 jobs across multiple dimensions and improve interdimensional connectivity for millions of Americans and their parallel selves.</p><h3>Implementation Timeline and Safety Protocols</h3><p>The first phase will focus on establishing primary quantum anchors in major metropolitan areas, including:</p><ul><li>New York City (Dimension Alpha-7)</li><li>Los Angeles (Reality Branch 23-B)</li><li>Chicago (Temporal Zone 445)</li><li>Houston (Quantum Sector 9)</li><li>Phoenix (Mirror World 12)</li></ul><p>Advanced safety measures include dimensional drift monitoring, reality anchor stabilization systems, and emergency dimensional recall protocols. Citizens will receive mandatory quantum navigation training before accessing the tunnel network.</p><h4>Economic Impact and Dimensional Commerce</h4><p>The Quantum Tunnel Network is projected to boost interdimensional trade by 340% within the first operational year. Businesses will be able to access markets in parallel economies, while families can visit relatives living in alternate timelines. The Department estimates this will add $2.8 trillion to the gross dimensional product.</p><p>"We\'re not just building tunnels," explained Chief Quantum Engineer Dr. Marcus Riftweld, "we\'re creating bridges between infinite possibilities. This network will ensure America remains the leader in multidimensional infrastructure development."</p><h3>Environmental and Temporal Considerations</h3><p>Extensive environmental impact studies have been conducted across 47 different dimensional variants to ensure minimal disruption to local space-time fabric. The project includes advanced reality stabilization technology to prevent dimensional collapse or temporal paradoxes.</p>',
               'format' => 'full_html',
             ],
           ],
@@ -546,15 +541,10 @@ function govcsm_sample_content_update_10021() {
       ],
     ],
     [
-      'title' => 'EPA Launches National Clean Water Initiative',
-      'body' => [
-        [
-          'value' => '<p>The Environmental Protection Agency unveiled its ambitious National Clean Water Initiative today, allocating $1.8 billion toward protecting and restoring water quality in communities nationwide. The program will target pollution reduction and infrastructure improvements in over 200 municipalities.</p><p>EPA Administrator emphasized the critical importance of safe drinking water access for all Americans. "Clean water is a fundamental right, and this initiative ensures we leave no community behind," the Administrator stated during the announcement ceremony.</p>',
-          'format' => 'full_html',
-        ],
-      ],
-      'pr_bureau_office' => 'EPA Office of Water and Communications',
-      'pr_contact' => 'EPA Press Office',
+      'title' => 'EPA Launches Atmospheric Terraforming Regulation Framework',
+      'status' => 1,
+      'pr_bureau_office' => 'EPA Office of Planetary Engineering and Communications',
+      'pr_contact' => 'Terraforming Press Office',
       'pr_phone' => '(877) 622-2284',
       'pr_email' => 'govcms@emanaton.com',
       'field_date_last_reviewed' => [
@@ -567,7 +557,7 @@ function govcsm_sample_content_update_10021() {
           'type' => 'wysiwyg_body',
           'field_text' => [
             [
-              'value' => '<p>The Environmental Protection Agency unveiled its ambitious National Clean Water Initiative today, allocating $1.8 billion toward protecting and restoring water quality in communities nationwide. The program will target pollution reduction and infrastructure improvements in over 200 municipalities.</p><p>EPA Administrator emphasized the critical importance of safe drinking water access for all Americans. "Clean water is a fundamental right, and this initiative ensures we leave no community behind," the Administrator stated during the announcement ceremony.</p>',
+              'value' => '<h2>Comprehensive Planetary Atmosphere Management Program</h2><p>The Environmental Protection Agency unveiled its ambitious Atmospheric Terraforming Regulation Framework today, allocating $18.7 billion toward regulating and optimizing planetary atmosphere composition across Earth and its seven terraformed moon colonies. The program will target atmospheric engineering projects and environmental modifications in over 2,000 municipalities and 45 orbital habitats.</p><h3>Advanced Atmospheric Control Technologies</h3><p>EPA Administrator Dr. Zara Nebula emphasized the critical importance of breathable atmosphere access for all Americans, regardless of their planetary residence. "Clean air is a fundamental right, whether you live on Earth, Mars Colony Beta, or Europa Station Seven," the Administrator stated during the announcement ceremony at the Kennedy Space Center\'s Lunar Affairs Division.</p><h4>Regulatory Compliance Standards</h4><p>The new framework establishes mandatory atmospheric composition standards for all inhabited celestial bodies under U.S. jurisdiction:</p><ul><li>Oxygen levels: 19.5% - 23.5% by volume</li><li>Carbon dioxide: Maximum 0.04% concentration</li><li>Nitrogen: 75% - 78% baseline requirement</li><li>Trace gases: Strictly regulated based on planetary conditions</li><li>Airborne particulates: Less than 15 micrograms per cubic meter</li></ul><h3>Implementation Across Multiple Worlds</h3><p>The initiative includes comprehensive atmospheric processors capable of converting hostile alien atmospheres into breathable environments within 18-24 months. Each installation features redundant life support systems, emergency atmosphere recycling capabilities, and advanced weather control networks.</p><p>Dr. Atmospheric Engineer Kepler Stormwind noted, "We\'re essentially giving every American colony the same quality of air they\'d breathe in Colorado Springs, but with added protection against solar radiation and meteor showers."</p><h4>Economic and Scientific Benefits</h4><p>The program is expected to create 85,000 jobs in atmospheric engineering, planetary science, and interplanetary environmental compliance. Additionally, improved atmospheric conditions will boost agricultural yields on Mars by an estimated 240% and enable outdoor recreation activities on previously uninhabitable moons.</p><h3>Interplanetary Environmental Justice</h3><p>Special attention has been given to ensuring environmental equity across all human settlements. The framework includes provisions for upgrading atmospheres in underserved asteroid mining communities and establishing breathable air quality standards for deep space research stations.</p><p>"No American should have to choose between economic opportunity and breathable air, whether they\'re working in the Titan methane refineries or the Ganymede ice farms," stated Deputy Administrator Dr. Nova Celestine.</p>',
               'format' => 'full_html',
             ],
           ],
@@ -575,15 +565,10 @@ function govcsm_sample_content_update_10021() {
       ],
     ],
     [
-      'title' => 'Department of Education Awards $500M in Rural School Improvement Grants',
-      'body' => [
-        [
-          'value' => '<p>The U.S. Department of Education announced today the award of $500 million in grants to improve educational opportunities in rural schools across America. These grants will support technology upgrades, teacher training, and facility improvements in over 1,500 rural school districts.</p><p>Education Secretary highlighted the unique challenges facing rural education. "Rural students deserve the same quality education as their urban counterparts. These grants will help bridge the opportunity gap and ensure every child has access to 21st-century learning tools."</p>',
-          'format' => 'full_html',
-        ],
-      ],
-      'pr_bureau_office' => 'Department of Education Press Office',
-      'pr_contact' => 'Education Communications Team',
+      'title' => 'Department of Education Awards $5B for Neural Interface Learning Systems',
+      'status' => 1,
+      'pr_bureau_office' => 'Department of Cybernetic Education Press Office',
+      'pr_contact' => 'Neural Learning Communications Team',
       'pr_phone' => '(877) 622-2284',
       'pr_email' => 'govcms@emanaton.com',
       'field_date_last_reviewed' => [
@@ -596,7 +581,7 @@ function govcsm_sample_content_update_10021() {
           'type' => 'wysiwyg_body',
           'field_text' => [
             [
-              'value' => '<p>The U.S. Department of Education announced today the award of $500 million in grants to improve educational opportunities in rural schools across America. These grants will support technology upgrades, teacher training, and facility improvements in over 1,500 rural school districts.</p><p>Education Secretary highlighted the unique challenges facing rural education. "Rural students deserve the same quality education as their urban counterparts. These grants will help bridge the opportunity gap and ensure every child has access to 21st-century learning tools."</p>',
+              'value' => '<h2>Revolutionary Brain-Computer Interface Education Initiative</h2><p>The U.S. Department of Education announced today the award of $5 billion in grants to implement neural interface learning systems in schools across America and its off-world colonies. These grants will support direct-brain knowledge transfer technology, cybernetic learning enhancement, and facility upgrades in over 15,000 educational institutions spanning three planets and fourteen orbital platforms.</p><h3>Direct Neural Knowledge Transfer Technology</h3><p>Education Secretary Dr. Synapse Wellington highlighted the revolutionary potential of brain-computer educational interfaces. "Students will no longer be limited by traditional learning speeds. With neural interface technology, a complete understanding of calculus, molecular biology, or interstellar navigation can be uploaded directly to a student\'s consciousness in under four hours."</p><h4>Implementation Phases and Safety Protocols</h4><p>The rollout will occur in three carefully monitored phases:</p><ol><li><strong>Phase Alpha:</strong> Elementary neural enhancement for basic subjects (reading, mathematics, planetary geography)</li><li><strong>Phase Beta:</strong> Advanced cognitive augmentation for secondary education (quantum physics, xenobiology, temporal mechanics)</li><li><strong>Phase Gamma:</strong> Full neural integration for university-level subjects (interdimensional law, consciousness engineering, alien anthropology)</li></ol><h3>Cybernetic Learning Enhancement Features</h3><p>Each neural interface learning pod includes advanced features designed to optimize educational outcomes while maintaining student safety:</p><ul><li>Real-time brainwave monitoring and adjustment</li><li>Personalized learning algorithm adaptation</li><li>Memory consolidation acceleration protocols</li><li>Cognitive overload prevention systems</li><li>Emergency consciousness extraction procedures</li></ul><h4>Addressing Digital Divide Concerns</h4><p>The program specifically targets educational inequality by ensuring students in remote asteroid mining communities and deep space research stations have access to the same neural enhancement opportunities as their Earth-based peers. Mobile neural interface units will service nomadic space trader families and frontier colony settlements.</p><p>Dr. Matrix Cyberdyne, Chief Neural Education Officer, explained, "We\'re not just bridging the knowledge gap – we\'re eliminating it entirely. A student on Proxima Centauri b will have the same instant access to human knowledge as someone attending school in Manhattan."</p><h3>Long-term Educational Transformation</h3><p>Within five years, the Department projects that traditional classroom instruction will be supplemented by direct neural knowledge transfer for 85% of all subjects. Teachers will transition from information deliverers to consciousness guides, helping students integrate and apply their instantaneously acquired knowledge.</p><p>The initiative also includes provisions for neural interface literacy programs for adults, ensuring parents can understand and support their enhanced children\'s accelerated learning capabilities.</p>',
               'format' => 'full_html',
             ],
           ],
@@ -604,15 +589,10 @@ function govcsm_sample_content_update_10021() {
       ],
     ],
     [
-      'title' => 'HHS Announces Expanded Mental Health Services for Veterans',
-      'body' => [
-        [
-          'value' => '<p>The Department of Health and Human Services, in partnership with the Department of Veterans Affairs, announced today the expansion of mental health services for veterans nationwide. The $750 million initiative will establish 50 new community-based mental health centers and expand telehealth services.</p><p>"Our veterans deserve comprehensive mental health support when they return home," said the HHS Secretary. The program aims to reduce wait times and increase access to specialized care for PTSD, depression, and substance abuse disorders affecting the veteran community.</p>',
-          'format' => 'full_html',
-        ],
-      ],
-      'pr_bureau_office' => 'HHS Office of the Assistant Secretary for Public Affairs',
-      'pr_contact' => 'HHS Media Relations',
+      'title' => 'HHS Announces Genetic Modification Health Services for Clone Citizens',
+      'status' => 1,
+      'pr_bureau_office' => 'HHS Office of Genetic Affairs and Public Relations',
+      'pr_contact' => 'Clone Health Media Relations',
       'pr_phone' => '(877) 622-2284',
       'pr_email' => 'govcms@emanaton.com',
       'field_date_last_reviewed' => [
@@ -625,7 +605,7 @@ function govcsm_sample_content_update_10021() {
           'type' => 'wysiwyg_body',
           'field_text' => [
             [
-              'value' => '<p>The Department of Health and Human Services, in partnership with the Department of Veterans Affairs, announced today the expansion of mental health services for veterans nationwide. The $750 million initiative will establish 50 new community-based mental health centers and expand telehealth services.</p><p>"Our veterans deserve comprehensive mental health support when they return home," said the HHS Secretary. The program aims to reduce wait times and increase access to specialized care for PTSD, depression, and substance abuse disorders affecting the veteran community.</p>',
+              'value' => '<h2>Comprehensive Healthcare for America\'s Clone Population</h2><p>The Department of Health and Human Services, in partnership with the Department of Genetic Affairs, announced today the expansion of genetic modification health services for clone citizens nationwide. The $7.5 billion initiative will establish 500 new specialized genetic therapy centers and expand telepathic health services for the growing clone population across all inhabited solar systems.</p><h3>Addressing Unique Clone Health Challenges</h3><p>"Our clone citizens deserve comprehensive genetic health support as they integrate into society," said HHS Secretary Dr. Helix Chromosome. The program aims to address unique health challenges faced by the clone community, including genetic drift syndrome, accelerated aging protocols, and memory implant integration disorders.</p><h4>Specialized Treatment Centers</h4><p>Each genetic therapy center will offer cutting-edge treatments specifically designed for clone physiology:</p><ul><li>DNA stability maintenance and repair</li><li>Telomere regeneration therapy</li><li>Memory coherence reconstruction</li><li>Personality integration counseling</li><li>Genetic template optimization</li><li>Clone-specific pharmaceutical development</li></ul><h3>Advanced Therapeutic Interventions</h3><p>The initiative introduces revolutionary treatments previously unavailable to the clone population. Dr. Replica Genestra, Director of Clone Health Services, noted, "We\'ve developed gene therapy protocols that can extend clone lifespan to match naturally-born humans, while maintaining their enhanced physical and cognitive capabilities."</p><h4>Mental Health and Identity Support</h4><p>Recognizing the unique psychological challenges faced by clone citizens, the program includes comprehensive mental health services:</p><ol><li>Identity formation therapy for newly awakened clones</li><li>Original-self relationship counseling</li><li>Clone family dynamics support groups</li><li>Existential purpose workshops</li><li>Memory authenticity verification services</li></ol><p>The Department has also established the first-ever Clone Rights Advocacy Center, ensuring equal treatment and protection under federal health legislation.</p><h3>Integration with Existing Healthcare Systems</h3><p>All genetic modification services will be seamlessly integrated with standard healthcare networks, ensuring clone citizens can access both specialized and general medical care through unified patient portals. Insurance coverage has been expanded to include clone-specific treatments and genetic maintenance procedures.</p><p>HHS Deputy Secretary Dr. Synthetic Morrison emphasized, "Whether you were born naturally or created in a laboratory, you deserve the same quality healthcare. This initiative ensures that genetic origin never determines health outcomes."</p><h4>Research and Development Components</h4><p>The program allocates $2.3 billion specifically for ongoing research into clone health optimization, including studies on genetic enhancement compatibility, cross-clone organ transplantation, and the development of personalized medicine based on individual genetic templates.</p><p>Field trials are already underway in collaboration with the Mars Medical Research Facility and the Europa Genetic Innovation Laboratory, with promising results in treating clone-specific autoimmune disorders and cognitive enhancement syndrome.</p>',
               'format' => 'full_html',
             ],
           ],
@@ -633,15 +613,10 @@ function govcsm_sample_content_update_10021() {
       ],
     ],
     [
-      'title' => 'Department of Commerce Launches Small Business Digital Transformation Initiative',
-      'body' => [
-        [
-          'value' => '<p>The U.S. Department of Commerce today launched a comprehensive Small Business Digital Transformation Initiative, providing $300 million in funding and technical assistance to help small businesses adopt digital technologies. The program will serve over 25,000 small businesses nationwide over the next three years.</p><p>Commerce Secretary stated, "Small businesses are the backbone of our economy, and this initiative ensures they have the tools needed to compete in the digital marketplace." The program includes cybersecurity training, e-commerce platform development, and digital marketing support.</p>',
-          'format' => 'full_html',
-        ],
-      ],
-      'pr_bureau_office' => 'Department of Commerce Public Affairs',
-      'pr_contact' => 'Commerce Press Relations',
+      'title' => 'Department of Commerce Launches Alien Technology Integration Framework',
+      'status' => 1,
+      'pr_bureau_office' => 'Department of Xenotechnological Commerce Public Affairs',
+      'pr_contact' => 'Alien Tech Commerce Relations',
       'pr_phone' => '(877) 622-2284',
       'pr_email' => 'govcms@emanaton.com',
       'field_date_last_reviewed' => [
@@ -654,7 +629,7 @@ function govcsm_sample_content_update_10021() {
           'type' => 'wysiwyg_body',
           'field_text' => [
             [
-              'value' => '<p>The U.S. Department of Commerce today launched a comprehensive Small Business Digital Transformation Initiative, providing $300 million in funding and technical assistance to help small businesses adopt digital technologies. The program will serve over 25,000 small businesses nationwide over the next three years.</p><p>Commerce Secretary stated, "Small businesses are the backbone of our economy, and this initiative ensures they have the tools needed to compete in the digital marketplace." The program includes cybersecurity training, e-commerce platform development, and digital marketing support.</p>',
+              'value' => '<h2>Historic Initiative to Commercialize Extraterrestrial Technologies</h2><p>The U.S. Department of Commerce today launched the comprehensive Alien Technology Integration Framework, providing $30 billion in funding and technical assistance to help American businesses adopt and commercialize extraterrestrial technologies obtained through diplomatic agreements with 47 different alien civilizations. The program will serve over 250,000 businesses nationwide and across seventeen colonial worlds over the next decade.</p><h3>Xenotechnological Business Opportunities</h3><p>Commerce Secretary Dr. Cosmos Tradewing stated, "Small and large businesses alike are the backbone of our interplanetary economy, and this initiative ensures they have access to the most advanced technologies in the known galaxy." The program includes anti-gravity manufacturing training, telepathic customer service systems, and quantum-dimensional supply chain management.</p><h4>Technology Categories and Applications</h4><p>The framework encompasses six major categories of alien technology available for commercial licensing:</p><ul><li><strong>Zephyrian Energy Systems:</strong> Zero-point energy generators and perpetual motion devices</li><li><strong>Crystalline Data Storage:</strong> Information storage systems capable of containing entire civilizations\' worth of data</li><li><strong>Bioorganic Manufacturing:</strong> Living factory systems that grow products instead of building them</li><li><strong>Temporal Commerce Tools:</strong> Time-dilation devices for accelerated production cycles</li><li><strong>Psychic Interface Technologies:</strong> Thought-controlled machinery and telepathic communication networks</li><li><strong>Molecular Assembly Systems:</strong> Matter replicators and atomic-level construction tools</li></ul><h3>Regulatory Compliance and Safety Standards</h3><p>All alien technologies must undergo rigorous testing by the newly established Xenotechnology Safety Administration. Dr. Quantum Safeguard, Director of Alien Tech Safety, explained, "We\'ve learned from early incidents involving unstable wormhole generators and sentient manufacturing equipment. Every technology now passes through comprehensive reality-stability testing."</p><h4>Training and Workforce Development</h4><p>The initiative includes extensive workforce retraining programs to help American workers adapt to alien technology integration:</p><ol><li>Telepathic communication certification courses</li><li>Anti-gravity equipment operation training</li><li>Interdimensional customer service protocols</li><li>Alien cultural sensitivity workshops</li><li>Emergency containment procedures for unstable technologies</li></ol><h3>Economic Impact Projections</h3><p>Economic analysts project that alien technology integration will revolutionize American commerce, potentially creating 12 million new jobs while eliminating traditional manufacturing limitations. The Department estimates a 4,500% increase in productivity across all sectors within the first implementation decade.</p><p>Businesses will gain access to manufacturing capabilities that seemed impossible just years ago, including instant matter transportation, consciousness-based quality control, and production facilities that exist partially outside normal space-time.</p><h4>International Competition and Security</h4><p>The framework positions America as the global leader in alien technology commercialization, maintaining strategic advantages over competing nations who have yet to establish formal diplomatic relations with advanced extraterrestrial civilizations.</p><p>Deputy Commerce Secretary Dr. Stella Negotiations noted, "Our exclusive partnerships with the Andromedan Trade Consortium and the Galactic Merchant Guild give American businesses unprecedented access to technologies that will define the next century of human economic development."</p>',
               'format' => 'full_html',
             ],
           ],
@@ -662,15 +637,10 @@ function govcsm_sample_content_update_10021() {
       ],
     ],
     [
-      'title' => 'USDA Announces Record Investment in Renewable Energy for Rural Communities',
-      'body' => [
-        [
-          'value' => '<p>The United States Department of Agriculture announced today a record $2.1 billion investment in renewable energy projects for rural communities. This funding will support solar, wind, and biofuel initiatives across 45 states, helping rural America lead the transition to clean energy.</p><p>"Rural communities have always been innovators, and now they\'re pioneering America\'s clean energy future," said Agriculture Secretary. The investment is expected to create 8,000 jobs and reduce energy costs for rural families and businesses by an average of 20%.</p>',
-          'format' => 'full_html',
-        ],
-      ],
-      'pr_bureau_office' => 'USDA Office of Communications',
-      'pr_contact' => 'USDA Rural Development Communications',
+      'title' => 'USDA Announces Interplanetary Agricultural Expansion Program',
+      'status' => 1,
+      'pr_bureau_office' => 'USDA Office of Galactic Agricultural Communications',
+      'pr_contact' => 'Interplanetary Farming Development Communications',
       'pr_phone' => '(877) 622-2284',
       'pr_email' => 'govcms@emanaton.com',
       'field_date_last_reviewed' => [
@@ -683,7 +653,7 @@ function govcsm_sample_content_update_10021() {
           'type' => 'wysiwyg_body',
           'field_text' => [
             [
-              'value' => '<p>The United States Department of Agriculture announced today a record $2.1 billion investment in renewable energy projects for rural communities. This funding will support solar, wind, and biofuel initiatives across 45 states, helping rural America lead the transition to clean energy.</p><p>"Rural communities have always been innovators, and now they\'re pioneering America\'s clean energy future," said Agriculture Secretary. The investment is expected to create 8,000 jobs and reduce energy costs for rural families and businesses by an average of 20%.</p>',
+              'value' => '<h2>Revolutionary Space Farming Initiative Across Multiple Star Systems</h2><p>The United States Department of Agriculture announced today a record $21.7 billion investment in interplanetary agricultural projects spanning 127 worlds across fifteen star systems. This funding will support hydroponic space farms, atmospheric crop adaptation programs, and artificial soil development initiatives, helping establish food security for America\'s rapidly expanding galactic territories.</p><h3>Advanced Agricultural Technologies</h3><p>"Our colonial communities have always been agricultural innovators, and now they\'re pioneering humanity\'s cosmic farming future," said Agriculture Secretary Dr. Terra Harvest. The investment leverages breakthrough developments in zero-gravity crop cultivation, synthetic soil engineering, and climate-controlled biodome construction.</p><h4>Multi-World Food Production Systems</h4><p>The program addresses unique agricultural challenges across diverse planetary environments:</p><ul><li><strong>Mars Agricultural Zones:</strong> Underground hydroponic facilities with artificial sunlight systems</li><li><strong>Europa Ice Farms:</strong> Thermal-heated growing chambers beneath the frozen surface</li><li><strong>Titan Methane Agriculture:</strong> Specialized crops adapted to methane-rich atmospheres</li><li><strong>Asteroid Mining Settlements:</strong> Compact vertical farming systems for limited space environments</li><li><strong>Generation Ship Gardens:</strong> Self-sustaining food production for century-long voyages</li></ul><h3>Genetic Crop Enhancement Program</h3><p>Working in partnership with the Department of Genetic Engineering, the USDA has developed revolutionary crop varieties capable of thriving in previously impossible conditions. These include radiation-resistant wheat that glows with bioluminescent markers, methane-breathing corn that processes toxic atmospheres, and zero-gravity soybeans that grow in perfect spherical formations.</p><h4>Economic and Nutritional Impact</h4><p>The Interplanetary Agricultural Expansion Program is expected to create 800,000 jobs across multiple worlds and reduce food transportation costs between planets by 85%. Families living on frontier worlds will gain access to fresh produce year-round, regardless of their planet\'s seasonal patterns or atmospheric conditions.</p><p>Dr. Cosmic Grower, Director of Extraterrestrial Agriculture, noted, "We\'re not just growing food – we\'re growing entire ecosystems that can sustain human civilization as it spreads throughout the galaxy. Each farm becomes a self-contained biosphere capable of supporting thousands of colonists."</p><h3>Sustainable Interplanetary Farming Practices</h3><p>Environmental sustainability remains a core focus, with all agricultural installations designed to work in harmony with existing planetary ecosystems. The program includes comprehensive terraforming protocols that gradually improve soil quality and atmospheric composition on colonized worlds.</p><h4>Technology Transfer and Education</h4><p>The initiative establishes the Galaxy\'s first interplanetary agricultural universities on five major colonial worlds:</p><ol><li>Alpha Centauri Agricultural Institute</li><li>Kepler-442b Farming College</li><li>Proxima Agricultural Research Center</li><li>Wolf 1061c Sustainable Growing Academy</li><li>TRAPPIST-1e Xenobotany University</li></ol><p>These institutions will train the next generation of cosmic farmers while conducting research into advanced agricultural techniques suitable for extreme environments.</p><h3>Future Expansion Plans</h3><p>Phase two of the program, scheduled for implementation in 2027, will expand agricultural operations to gas giant moons and establish the first floating farms in the upper atmospheres of Venus and Jupiter. Long-term goals include developing self-replicating agricultural systems that can establish food production on newly discovered habitable worlds automatically.</p>',
               'format' => 'full_html',
             ],
           ],
@@ -697,6 +667,7 @@ function govcsm_sample_content_update_10021() {
 
   // Output the results
   if (!empty($created_node_ids)) {
+    uswds_extra_append_entity_queue('press_releases', $created_node_ids);
     \Drupal::messenger()->addMessage(t('@count press release nodes created successfully. Node IDs: @ids', [
       '@count' => count($created_node_ids),
       '@ids' => implode(', ', $created_node_ids),
