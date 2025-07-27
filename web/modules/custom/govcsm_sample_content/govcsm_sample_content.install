@@ -22,6 +22,23 @@ function govcsm_sample_content_install() {
  * Create sample content.
  */
 function _govcsm_sample_content_create_sample_data() {
+
+  govcsm_sample_content_add_taxonomies();
+  govcsm_sample_content_add_menus();
+  govcsm_sample_content_add_press_releases();
+  govcsm_sample_content_add_faqs();
+
+  \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
+
+}
+
+/**
+ * @return void
+ * @throws \Drupal\Component\Plugin\Exception\InvalidPluginDefinitionException
+ * @throws \Drupal\Component\Plugin\Exception\PluginNotFoundException
+ * @throws \Drupal\Core\Entity\EntityStorageException
+ */
+function govcsm_sample_content_add_taxonomies(): void {
   uswds_extra_create_simple_taxonomy_terms(
     'uswds_extend_design_systems',
     [
@@ -45,7 +62,6 @@ function _govcsm_sample_content_create_sample_data() {
       'Quantum Leap Authorization Forms',
     ]
   );
-
 
   uswds_extra_create_hierarchical_taxonomy_terms(
     'file_path_segments',
@@ -270,7 +286,7 @@ function _govcsm_sample_content_create_sample_data() {
                 'office_type' => 'section',
               ],
               [
-                'name' => 'Office of Reality Operations',
+                'name' => 'Office of Reality Ops',
                 'office_type' => 'section',
               ],
             ],
@@ -297,24 +313,6 @@ function _govcsm_sample_content_create_sample_data() {
               ],
               [
                 'name' => 'Artificial Intelligence Ethics Bureau',
-                'office_type' => 'section',
-              ],
-            ],
-          ],
-          [
-            'name' => 'QCAB Office of the Associate Administrator',
-            'office_type' => 'division',
-            'children' => [
-              [
-                'name' => 'Executive Officer',
-                'office_type' => 'section',
-              ],
-              [
-                'name' => 'Division of Quantum Entanglement Programs',
-                'office_type' => 'section',
-              ],
-              [
-                'name' => 'Division of Holographic Compensation Programs',
                 'office_type' => 'section',
               ],
             ],
@@ -409,7 +407,12 @@ function _govcsm_sample_content_create_sample_data() {
       'Virtual reality mental health'
     ]
   );
+}
 
+/**
+ * @return void
+ */
+function govcsm_sample_content_add_menus(): void {
   uswds_extra_populate_menu(
     'footer',
     [
@@ -507,13 +510,13 @@ function _govcsm_sample_content_create_sample_data() {
       ],
     ]
   );
-
-
-
-  \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_100279() {
+/**
+ * @return void
+ * @throws \Drupal\Core\Entity\EntityStorageException
+ */
+function govcsm_sample_content_add_press_releases(): void {
   // Create 6 press release nodes
   $press_releases_data = [
     [
@@ -657,18 +660,885 @@ function govcsm_sample_content_update_100279() {
   ];
 
   // Create the press release nodes
-  $created_node_ids = uswds_extra_create_nodes_with_paragraphs('press_release', $press_releases_data);
+  $created_node_ids = uswds_extra_create_nodes_with_paragraphs(
+    'press_release',
+    $press_releases_data
+  );
 
   // Output the results
   if (!empty($created_node_ids)) {
-    uswds_extra_append_entity_queue('press_releases', $created_node_ids);
-    \Drupal::messenger()->addMessage(t('@count press release nodes created successfully. Node IDs: @ids', [
-      '@count' => count($created_node_ids),
-      '@ids' => implode(', ', $created_node_ids),
-    ]));
-  } else {
+    uswds_extra_append_entity_queue(
+      'press_releases',
+      $created_node_ids
+    );
+    \Drupal::messenger()->addMessage(
+      t(
+        '@count press release nodes created successfully. Node IDs: @ids',
+        [
+          '@count' => count($created_node_ids),
+          '@ids' => implode(
+            ', ',
+            $created_node_ids
+          ),
+        ]
+      )
+    );
+  }
+  else {
     \Drupal::messenger()->addError(t('Failed to create press release nodes.'));
   }
+}
 
+/**
+ * Implements hook_0().
+ */
+function govcsm_sample_content_add_faqs() {
+
+  // Create lookup array for FAQ categories vocabulary
+  $faq_categories_lookup = [];
+  $vocabulary = 'faqs_categories';
+
+  // Load all terms from the faq_categories vocabulary
+  $terms = \Drupal::entityTypeManager()
+    ->getStorage('taxonomy_term')
+    ->loadTree($vocabulary);
+
+  foreach ($terms as $term) {
+    $faq_categories_lookup[$term->name] = $term->tid;
+  }
+
+  $faq_data = [
+    // UFO Landing Zone Applications (5 entries)
+    [
+      'title' => 'How do I apply for a UFO landing zone permit?',
+      'field_faq_question' => 'How do I apply for a UFO landing zone permit?',
+      'field_date_last_reviewed' => [['value' => '2024-08-15']],
+      'body' => [
+        [
+          'value' => '<p>To apply for a UFO landing zone permit, you must first complete Form XTR-4471 available through the Department of Extraterrestrial Affairs. The application process requires documentation of your property\'s electromagnetic field stability, proximity to civilian populations, and atmospheric composition compatibility with standard alien vessels.</p><p>You\'ll need to provide a detailed site survey conducted by a certified xenogeologist, proof of insurance coverage for interdimensional property damage, and three character references from current UFO landing zone operators. The permit fee is $2,500 for residential zones and $7,500 for commercial operations.</p><p>Processing time is typically 6-8 weeks, though applications involving Class-A alien species may require additional security clearance reviews. Once approved, your landing zone will be registered in the Galactic Navigation Network and marked with standard universal landing beacons. Remember that all landing zones must maintain 24/7 emergency medical facilities capable of treating both human and alien physiology.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['UFO Landing Zone Applications']]],
+      //      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What are the minimum size requirements for a residential UFO landing pad?',
+      'field_faq_question' => 'What are the minimum size requirements for a residential UFO landing pad?',
+      'field_date_last_reviewed' => [['value' => '2024-07-22']],
+      'body' => [
+        [
+          'value' => '<p>Residential UFO landing pads must meet strict dimensional requirements established by the Intergalactic Aviation Authority. The minimum landing surface area is 200 square meters (approximately 2,150 square feet) for Class-C recreational spacecraft, while larger vessels require proportionally bigger landing areas.</p><p>The landing pad surface must be constructed of reinforced quantum concrete capable of withstanding anti-gravity field fluctuations and plasma exhaust systems. Standard concrete is insufficient and may crack under the stress of exotic propulsion systems. Additionally, the pad must be perfectly level with no more than 2 degrees of variance across the entire surface.</p><p>Height clearance requirements mandate a minimum of 50 feet of unobstructed airspace above the landing pad, with no power lines, trees, or structures within this zone. Many homeowners associations have amended their regulations to accommodate these requirements, though some older neighborhoods may require variance applications.</p><p>Emergency safety features include automatic fire suppression systems designed for exotic fuel fires, emergency communication beacons linked to the Galactic Emergency Response Network, and first aid stations stocked with universal medical supplies suitable for multiple species.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['UFO Landing Zone Applications']]],
+      //      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I operate a commercial UFO landing zone from my home?',
+      'field_faq_question' => 'Can I operate a commercial UFO landing zone from my home?',
+      'field_date_last_reviewed' => [['value' => date('Y-m-d')]],
+      'body' => [
+        [
+          'value' => '<p>Operating a commercial UFO landing zone from residential property requires special zoning variances and compliance with both local municipal codes and federal extraterrestrial commerce regulations. Your property must be rezoned to Mixed-Use Extraterrestrial (MUE) classification, which typically involves public hearings and neighbor notification procedures.</p><p>Commercial operations require additional infrastructure including customs processing facilities for interdimensional cargo, quarantine areas for potentially hazardous alien materials, and certified translation services for non-human languages. You must also maintain adequate parking for both terrestrial and aerial vehicles used by visiting aliens.</p><p>Business licensing requirements include registration with the Department of Alien Commerce, obtaining a Federal Extraterrestrial Employer Identification Number, and completing mandatory training in interspecies customer service protocols. Many operators find it beneficial to hire staff with telepathic communication abilities.</p><p>Revenue potential can be substantial, with landing fees ranging from $500-$2,000 per visit depending on spacecraft size and duration of stay. However, startup costs typically exceed $150,000 when including required infrastructure upgrades, insurance, and regulatory compliance expenses.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['UFO Landing Zone Applications']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What insurance do I need for UFO landing zone operations?',
+      'field_faq_question' => 'What insurance do I need for UFO landing zone operations?',
+      'field_date_last_reviewed' => [['value' => '2024-06-11']],
+      'body' => [
+        [
+          'value' => '<p>UFO landing zone insurance requires specialized coverage through carriers certified in extraterrestrial liability policies. Standard homeowners insurance explicitly excludes damage caused by alien spacecraft, exotic propulsion systems, or interdimensional accidents.</p><p>Minimum required coverage includes $5 million in general liability for property damage caused by landing or takeoff activities, $2 million in alien injury liability for accidents involving non-human visitors, and $10 million in dimensional breach coverage for cases where spacecraft create tears in local space-time.</p><p>Additional recommended policies include exotic fuel spill cleanup coverage (average cleanup costs exceed $50,000), telepathic privacy violation insurance for cases where alien visitors accidentally read neighbors\' minds, and business interruption coverage for periods when your landing zone is quarantined due to contamination by unknown alien substances.</p><p>Premium costs vary widely based on location, with urban areas commanding higher rates due to increased risk of civilian exposure to alien technology. Rural landing zones typically pay $3,000-$8,000 annually, while urban commercial operations may face premiums exceeding $25,000 per year.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['UFO Landing Zone Applications']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How often must UFO landing zones be inspected?',
+      'field_faq_question' => 'How often must UFO landing zones be inspected?',
+      'field_date_last_reviewed' => [['value' => '2024-11-08']],
+      'body' => [
+        [
+          'value' => '<p>UFO landing zones require annual inspections by certified extraterrestrial safety engineers from the Department of Alien Aviation Safety. These comprehensive evaluations assess structural integrity, electromagnetic field stability, and compliance with current galactic landing standards.</p><p>Inspection procedures include surface composition analysis to ensure the landing pad can withstand exotic propulsion systems, atmospheric compatibility testing for various alien respiratory requirements, and verification that all safety equipment remains functional and properly calibrated.</p><p>High-traffic commercial landing zones that accommodate more than 50 spacecraft per month must undergo semi-annual inspections, while zones serving Class-A military or diplomatic vessels require quarterly safety evaluations due to their advanced propulsion systems and security requirements.</p><p>Failed inspections result in immediate suspension of landing zone operations until deficiencies are corrected. Common violation points include deteriorated quantum concrete surfaces, malfunctioning universal translators in emergency communication systems, and outdated medical supplies in alien first aid stations. Reinspection fees range from $1,500 to $5,000 depending on the scope of required corrections.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['UFO Landing Zone Applications']]],
+      'created' => 1704103200,
+    ],
+
+    // Time Travel Documentation (6 entries)
+    [
+      'title' => 'What documents do I need for time travel verification?',
+      'field_faq_question' => 'What documents do I need for time travel verification?',
+      'field_date_last_reviewed' => [['value' => '2024-11-20']],
+      'body' => [
+        [
+          'value' => '<p>Time travel documentation requires multiple forms of identification across different temporal periods. You must present your original birth certificate from your native timeline, a temporal displacement certificate issued within 30 days of your journey, and Form TTD-9923 (Chronological Identity Verification).</p><p>Additionally, all time travelers must provide biometric scans that include DNA sequencing, retinal patterns, and quantum signature analysis. If you\'ve traveled more than 50 years from your original timeline, you\'ll also need a Temporal Adaptation Medical Clearance from a certified chrono-physician.</p><p>For travelers from alternate timelines or parallel dimensions, additional documentation includes a Dimensional Origin Certificate and proof of non-paradox insurance coverage. Medieval period travelers should note that their documentation must be translated by certified temporal linguists and validated by the Department of Historical Authenticity.</p><p>Emergency time travelers who arrived without proper documentation can obtain temporary papers through the Emergency Temporal Services office, though this process may take 2-3 weeks and requires sponsorship from a verified timeline resident.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Time Travel Documentation']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I prove my identity if I\'m from an alternate timeline?',
+      'field_faq_question' => 'How do I prove my identity if I\'m from an alternate timeline?',
+      'field_date_last_reviewed' => [['value' => '2024-10-14']],
+      'body' => [
+        [
+          'value' => '<p>Proving identity from alternate timelines requires specialized documentation procedures through the Department of Multiversal Affairs. Your primary identification must include a Dimensional Variance Certificate that details the specific historical differences between your timeline and the current reality.</p><p>DNA analysis becomes more complex for alternate timeline residents, as genetic markers may differ slightly due to different evolutionary pressures or historical events. The Quantum Genetics Laboratory can perform comparative analysis to establish biological authenticity while accounting for timeline-specific variations.</p><p>Historical verification involves providing detailed knowledge of events unique to your timeline that can be cross-referenced with the Department\'s Alternate Timeline Database. This includes major historical events, technological developments, and cultural phenomena that differ from the current timeline\'s history.</p><p>Character references from current timeline residents who can vouch for your identity are extremely valuable, particularly if they\'ve had previous contact with your alternate self. The Department maintains a registry of verified alternate timeline residents who can serve as identity sponsors for newcomers.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Time Travel Documentation']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I use a temporal passport for domestic time travel?',
+      'field_faq_question' => 'Can I use a temporal passport for domestic time travel?',
+      'field_date_last_reviewed' => [['value' => '2024-08-27']],
+      'body' => [
+        [
+          'value' => '<p>Temporal passports are primarily designed for international time travel between different countries\' historical periods, but they can be used for domestic time travel under certain circumstances. The Temporal Security Administration recognizes temporal passports as valid identification for travel within the United States\' timeline, though additional documentation may be required.</p><p>Domestic time travel of less than 100 years typically requires only standard temporal identification, while longer journeys may benefit from the enhanced verification features built into temporal passports. These include holographic temporal signatures, quantum encryption codes, and embedded timeline authentication chips.</p><p>Temporal passports offer significant advantages for frequent time travelers, including expedited processing at temporal customs checkpoints and access to the Temporal Trusted Traveler program. This program allows pre-approved time travelers to bypass lengthy historical period orientation procedures.</p><p>However, temporal passport fees are substantially higher than standard temporal identification documents, costing $275 for a 10-year passport compared to $85 for basic temporal ID cards. For occasional domestic time travelers, the cost may not justify the convenience benefits.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Time Travel Documentation']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What medical records do I need for extended time travel?',
+      'field_faq_question' => 'What medical records do I need for extended time travel?',
+      'field_date_last_reviewed' => [['value' => '2024-05-16']],
+      'body' => [
+        [
+          'value' => '<p>Extended time travel exceeding 5 years requires comprehensive medical documentation to ensure your health and safety across different historical periods. You must provide complete medical records dating back at least 10 years, including vaccination histories, chronic condition management plans, and genetic screening results.</p><p>Temporal health clearance examinations must be conducted by certified chrono-physicians who specialize in the medical challenges of time displacement. These examinations assess your psychological readiness for cultural shock, physical resilience to different environmental conditions, and potential genetic complications from temporal exposure.</p><p>Vaccination requirements vary dramatically depending on your destination time period. Travel to pre-20th century eras requires immunization against historical diseases that have been eradicated in modern times, while future travel may require experimental vaccines for diseases that haven\'t yet been discovered.</p><p>Prescription medication planning is crucial for extended time travel, as many modern pharmaceuticals are unavailable in historical periods. Chrono-physicians can provide period-appropriate medication alternatives and detailed instructions for managing chronic conditions using historical medical techniques.</p><p>Emergency medical protocols must be established before departure, including identification of the nearest temporal medical facilities and procedures for emergency extraction if serious medical complications arise during your journey.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Time Travel Documentation']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I register a time travel business license?',
+      'field_faq_question' => 'How do I register a time travel business license?',
+      'field_date_last_reviewed' => [['value' => '2024-12-05']],
+      'body' => [
+        [
+          'value' => '<p>Time travel business licenses require registration with both contemporary business authorities and the Department of Temporal Commerce. The application process begins with standard business registration procedures, followed by specialized temporal commerce certification examinations.</p><p>Business categories include temporal tourism services, historical consulting, alternate timeline market research, and chronological courier services. Each category has specific insurance requirements, safety protocols, and professional certification standards that must be maintained throughout the business operation period.</p><p>Professional qualifications for time travel business operators include completion of Advanced Temporal Navigation Training, certification in historical period safety protocols, and demonstrated expertise in timeline preservation techniques. Many successful operators also complete additional training in first aid across multiple historical periods.</p><p>Financial requirements include proof of adequate capitalization to cover potential temporal accident liabilities, bonds for timeline damage insurance, and establishment of trust accounts for customer protection in case of business failure or temporal displacement of business operators.</p><p>Ongoing compliance obligations include quarterly reports to the Temporal Commerce Authority, annual safety inspections of time travel equipment, and maintenance of detailed logs documenting all temporal business activities for potential timeline auditing procedures.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Time Travel Documentation']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What happens if I lose my temporal identification while time traveling?',
+      'field_faq_question' => 'What happens if I lose my temporal identification while time traveling?',
+      'field_date_last_reviewed' => [['value' => '2024-04-18']],
+      'body' => [
+        [
+          'value' => '<p>Losing temporal identification while time traveling creates serious complications that must be addressed immediately through proper emergency procedures. Contact the nearest Temporal Embassy or Emergency Temporal Services office within 24 hours of discovering the loss to prevent potential timeline violations or identity fraud.</p><p>Emergency temporal identification can be issued through biometric verification procedures that include DNA analysis, quantum signature scanning, and detailed questioning about your native timeline\'s historical events. This process typically takes 3-5 days and requires payment of emergency processing fees ranging from $500 to $1,500.</p><p>Temporary documentation restricts your time travel activities until permanent replacement identification is issued. You may be prohibited from traveling more than 10 years from your current temporal location and must check in daily with local Temporal Security offices.</p><p>Identity theft concerns in temporal contexts are particularly serious, as criminals could use your lost identification to impersonate you across multiple time periods. The Department of Temporal Security maintains specialized investigation units that track identity fraud across timelines and pursue perpetrators through multiple historical periods if necessary.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Time Travel Documentation']]],
+      'created' => 1704103200,
+    ],
+
+    // Flying Car Insurance Claims (4 entries)
+    [
+      'title' => 'How do I file a claim for flying car collision damage?',
+      'field_faq_question' => 'How do I file a claim for flying car collision damage?',
+      'field_date_last_reviewed' => [['value' => '2024-09-12']],
+      'body' => [
+        [
+          'value' => '<p>Filing a flying car insurance claim requires immediate documentation of the incident through the Aerial Traffic Control Network. Contact your insurance provider within 24 hours and file Report Form ATC-7788 with the Department of Atmospheric Transportation Safety.</p><p>Essential documentation includes three-dimensional accident reconstruction data from your vehicle\'s flight recorder, witness statements from any nearby aircraft, and atmospheric condition reports from the time of the incident. Photographic evidence should include damage to both vehicles and any affected buildings, sky lanes, or cloud formations.</p><p>For collisions involving commercial air traffic, additional paperwork includes coordination with the Federal Aviation Administration\'s Supernatural Aircraft Division. Multi-dimensional accidents that cause damage across parallel realities require specialized interdimensional insurance riders and may involve extended investigation periods.</p><p>Common claim delays occur when drivers fail to maintain proper altitude insurance or when their vehicles lack current anti-gravity system certifications. Ensure your flying car\'s levitation license is current and that you\'ve completed mandatory sky traffic safety courses within the past two years.</p><p>Settlement processing typically takes 4-6 weeks for standard atmospheric collisions, though claims involving time-displaced vehicles or interdimensional damage may require additional review by the Department of Impossible Insurance Claims.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Flying Car Insurance Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What should I do if my flying car crashes into a building?',
+      'field_faq_question' => 'What should I do if my flying car crashes into a building?',
+      'field_date_last_reviewed' => [['value' => '2024-07-29']],
+      'body' => [
+        [
+          'value' => '<p>Building crashes involving flying cars require immediate emergency response coordination between multiple agencies. First, ensure all occupants receive medical attention and evacuate the building if structural damage is suspected. Contact emergency services using the Aerial Accident Emergency Line (1-800-SKY-CRASH) for fastest response.</p><p>Document the crash scene extensively before any vehicles or debris are moved. Take photographs from multiple altitudes if possible, and obtain copies of the building\'s structural integrity scans from emergency responders. Building owners must be notified immediately, and their insurance company should be contacted within 6 hours of the incident.</p><p>Liability determination for building crashes is complex, as it involves both aviation regulations and property damage statutes. Factors considered include weather conditions, mechanical failure, pilot error, and compliance with designated sky lane protocols. Many crashes result in shared liability between the pilot and building owners who fail to maintain proper aerial obstruction lighting.</p><p>Insurance settlements for building crashes typically range from $50,000 to $500,000 depending on the extent of structural damage and any injuries to building occupants. High-rise buildings with expensive equipment or residential buildings with displacement costs for tenants can result in significantly higher settlement amounts.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Flying Car Insurance Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Does my flying car insurance cover weather-related accidents?',
+      'field_faq_question' => 'Does my flying car insurance cover weather-related accidents?',
+      'field_date_last_reviewed' => [['value' => '2024-11-15']],
+      'body' => [
+        [
+          'value' => '<p>Weather-related flying car accidents are covered under comprehensive atmospheric coverage policies, though specific exclusions apply for extreme weather conditions. Standard policies cover accidents caused by rain, snow, moderate winds, and visibility issues, but exclude damage from hurricanes, tornadoes, and supernatural weather phenomena.</p><p>Hail damage to flying car surfaces is typically covered, though anti-gravity systems damaged by electromagnetic storms may require additional electromagnetic interference coverage. Many policies exclude damage caused by acid rain, temporal weather anomalies, or weather patterns created by alien technology.</p><p>Proof requirements for weather-related claims include official meteorological reports from the National Weather Service\'s Atmospheric Flight Division, demonstrating that weather conditions were beyond normal flying parameters at the time of the accident. Pilots who fly in conditions exceeding recommended safety thresholds may face claim denials for negligent operation.</p><p>Comprehensive weather coverage typically adds $200-$800 annually to flying car insurance premiums, depending on your region\'s climate patterns and frequency of supernatural weather events. Coastal areas prone to interdimensional storms and regions with frequent temporal weather anomalies face significantly higher premiums.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Flying Car Insurance Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How does insurance handle flying car theft claims?',
+      'field_faq_question' => 'How does insurance handle flying car theft claims?',
+      'field_date_last_reviewed' => [['value' => '2024-06-07']],
+      'body' => [
+        [
+          'value' => '<p>Flying car theft claims involve specialized investigation procedures due to the unique challenges of tracking stolen aerial vehicles. Unlike ground vehicle theft, stolen flying cars can quickly cross state and national boundaries, escape to alternate dimensions, or be hidden in cloud-based storage facilities.</p><p>Report theft immediately to local police and the Sky Traffic Control Authority, which maintains radar tracking systems capable of following stolen vehicles across multiple altitudes and jurisdictions. Insurance companies typically require a 72-hour waiting period before processing theft claims to allow time for vehicle recovery operations.</p><p>Anti-theft device requirements for insurance coverage include GPS tracking systems, altitude locks that prevent unauthorized altitude changes, and remote engine shutdown capabilities. Vehicles without these security features may face higher deductibles or claim denials for theft-related losses.</p><p>Recovery rates for stolen flying cars are approximately 65%, significantly higher than ground vehicles due to advanced tracking technology and limited parking options for aerial vehicles. However, vehicles stolen by interdimensional crime rings or temporal thieves are rarely recovered and may require specialized insurance riders for full coverage protection.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Flying Car Insurance Claims']]],
+      'created' => 1704103200,
+    ],
+
+    // Teleportation Safety Guidelines (8 entries)
+    [
+      'title' => 'What safety protocols must I follow when using public teleportation?',
+      'field_faq_question' => 'What safety protocols must I follow when using public teleportation?',
+      'field_date_last_reviewed' => [['value' => '2024-07-08']],
+      'body' => [
+        [
+          'value' => '<p>Public teleportation safety begins with proper pre-transport preparation. Always ensure you\'ve fasted for at least 4 hours before teleporting to prevent molecular gastric displacement syndrome. Remove all metal objects, electronic devices, and items containing more than 12% organic compounds, as these can interfere with quantum reassembly processes.</p><p>Before entering any teleportation chamber, verify your destination coordinates three times and confirm that your target location is currently dimensionally stable. The Teleportation Safety Administration requires all passengers to complete a brief medical scan to detect any quantum instabilities in their molecular structure that could cause transport failure.</p><p>During transport, remain completely still and avoid any sudden movements or emotional outbursts, as these can disrupt the energy pattern matrices. If you experience any tingling, unusual colors, or temporary loss of corporeal form, this is normal and should resolve within 2-3 seconds of arrival.</p><p>Post-transport safety includes a mandatory 15-minute observation period to ensure complete molecular reconstruction. Report any missing body parts, extra limbs, or personality changes to station medical staff immediately. Common side effects include temporary amnesia, slight timeline displacement (usually less than 6 hours), and occasional duplication errors.</p><p>Children under 16 must be accompanied by a certified teleportation guardian, and pregnant women should consult with quantum obstetrics specialists before using any transport services. Remember that frequent teleportation (more than 3 times per day) can lead to chronic molecular instability and may require medical intervention.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I teleport with pets or emotional support animals?',
+      'field_faq_question' => 'Can I teleport with pets or emotional support animals?',
+      'field_date_last_reviewed' => [['value' => '2024-10-21']],
+      'body' => [
+        [
+          'value' => '<p>Pet teleportation requires special accommodations and additional safety precautions due to animals\' different molecular structures and stress responses to quantum transportation. All pets must undergo pre-transport veterinary examinations by certified quantum veterinarians to ensure they can safely withstand molecular disassembly and reassembly processes.</p><p>Small animals under 25 pounds can typically teleport with their owners using shared transport chambers, while larger pets require separate transportation pods with specialized animal life support systems. Cats demonstrate the highest success rates for teleportation, possibly due to their natural quantum properties, while dogs may experience temporary disorientation lasting up to 24 hours.</p><p>Emotional support animals receive priority booking in teleportation facilities and may be exempt from certain preparation requirements that could cause distress. However, owners must provide documentation from licensed mental health professionals specializing in quantum transportation anxiety disorders.</p><p>Exotic pets including reptiles, amphibians, and interdimensional species require advanced approval from the Department of Xenobiological Transportation. These animals may need specialized atmospheric conditions during transport and extended observation periods to ensure successful molecular reconstruction.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What medical conditions prevent safe teleportation?',
+      'field_faq_question' => 'What medical conditions prevent safe teleportation?',
+      'field_date_last_reviewed' => [['value' => '2024-08-13']],
+      'body' => [
+        [
+          'value' => '<p>Several medical conditions create serious risks during teleportation due to the molecular disassembly and reconstruction process. Individuals with pacemakers, cochlear implants, or any electronic medical devices are prohibited from using teleportation services, as quantum energy fields can cause these devices to malfunction or fail completely.</p><p>Genetic disorders affecting molecular stability, including rare chromosomal abnormalities and certain inherited metabolic disorders, may prevent safe teleportation. Medical screening by qualified quantum physicians can determine whether these conditions pose unacceptable risks during transport.</p><p>Mental health considerations include severe claustrophobia, dissociative disorders, and quantum transport anxiety syndrome. These conditions can cause psychological distress during the brief period of non-existence that occurs during teleportation, potentially leading to incomplete molecular reconstruction.</p><p>Pregnant women in their first and third trimesters are advised against teleportation due to risks to fetal development during quantum transport. However, second-trimester teleportation is generally considered safe with proper medical supervision and enhanced monitoring protocols.</p><p>Recent surgery patients must wait at least 6 weeks before teleporting to ensure complete tissue healing, as the molecular reconstruction process can disrupt healing wounds and potentially cause surgical complications.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I prepare for emergency teleportation evacuation?',
+      'field_faq_question' => 'How do I prepare for emergency teleportation evacuation?',
+      'field_date_last_reviewed' => [['value' => '2024-05-25']],
+      'body' => [
+        [
+          'value' => '<p>Emergency teleportation evacuation preparation requires maintaining a constant state of teleportation readiness in your home and workplace. Keep a designated emergency bag containing essential medications, identification documents, and emergency contact information stored in a quantum-shielded container that will transport safely with you.</p><p>Register with your local Emergency Teleportation Network and ensure your quantum signature is current in the system database. This allows emergency responders to quickly locate and evacuate you during natural disasters, alien invasions, or temporal anomalies that threaten public safety.</p><p>Practice emergency teleportation procedures with your family monthly, including rapid preparation techniques for removing metal objects and electronic devices. Children should be trained to recognize emergency teleportation signals and understand the importance of remaining calm during emergency transport procedures.</p><p>Medical alert bracelets for emergency teleportation should include information about any conditions that might complicate emergency transport, allowing medical personnel to make informed decisions about evacuation procedures under time pressure.</p><p>Community emergency teleportation drills are conducted quarterly in most municipalities, providing valuable practice for coordinated evacuations and helping residents become familiar with emergency transport procedures before they\'re needed in actual crisis situations.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What should I do if I arrive at the wrong teleportation destination?',
+      'field_faq_question' => 'What should I do if I arrive at the wrong teleportation destination?',
+      'field_date_last_reviewed' => [['value' => '2024-12-02']],
+      'body' => [
+        [
+          'value' => '<p>Arriving at incorrect teleportation destinations, known as transport displacement errors, requires immediate reporting to the nearest Teleportation Safety Authority office. These incidents can indicate serious problems with transport equipment or operator error that may affect other passengers.</p><p>Do not attempt to use another teleportation service immediately after a displacement error, as your molecular structure may be temporarily unstable from the incorrect transport. Wait at least 2 hours and undergo molecular stability screening before attempting corrective transport to your intended destination.</p><p>Document your displacement experience thoroughly, including the intended destination, actual arrival location, time of transport, and any unusual sensations or effects you experienced during or after transport. This information helps investigators identify the cause of the error and prevent similar incidents.</p><p>Compensation for transport displacement errors typically includes free corrective transport to your intended destination, reimbursement for any expenses incurred due to the error, and medical evaluation if you experienced any adverse effects from the displacement.</p><p>If you arrive in a dangerous or restricted area due to transport error, contact emergency services immediately and identify yourself as a teleportation displacement victim. Special protocols exist for evacuating displaced passengers from secure facilities or hazardous locations.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Are there age restrictions for teleportation services?',
+      'field_faq_question' => 'Are there age restrictions for teleportation services?',
+      'field_date_last_reviewed' => [['value' => '2024-09-17']],
+      'body' => [
+        [
+          'value' => '<p>Teleportation age restrictions exist primarily for safety reasons, as different age groups have varying physiological responses to quantum transport processes. Children under 12 must be accompanied by a parent or certified teleportation guardian and require special pediatric transport protocols that account for their still-developing molecular structures.</p><p>Teenagers aged 13-17 can use teleportation services independently but must complete mandatory safety training courses and carry parental consent forms for transport distances exceeding 500 miles. Many facilities offer teen-specific safety orientations that address the unique risks and considerations for adolescent teleportation.</p><p>Senior citizens over 75 may require additional medical clearance due to age-related changes in cellular structure that can complicate molecular reconstruction. However, many elderly individuals use teleportation services safely with appropriate medical monitoring and may qualify for assisted transport services.</p><p>Unaccompanied minor teleportation services are available for children traveling alone, with specialized staff trained in pediatric transport safety and child care. These services include enhanced monitoring, simplified safety procedures, and immediate medical attention if any transport complications occur.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How often should I have quantum signature updates for safe teleportation?',
+      'field_faq_question' => 'How often should I have quantum signature updates for safe teleportation?',
+      'field_date_last_reviewed' => [['value' => '2024-11-11']],
+      'body' => [
+        [
+          'value' => '<p>Quantum signature updates are essential for safe teleportation, as your unique molecular pattern changes gradually over time due to natural cellular renewal, dietary changes, and environmental exposure. The Teleportation Safety Administration recommends quantum signature updates every 18 months for regular users and annually for frequent travelers.</p><p>Signs that your quantum signature may need updating include longer than normal transport times, unusual sensations during teleportation, or molecular reconstruction errors such as temporary memory gaps or physical discomfort after transport. These symptoms indicate that your current signature no longer accurately represents your molecular structure.</p><p>The quantum signature update process involves comprehensive molecular scanning using advanced quantum detection equipment, typically taking 45-60 minutes to complete. The procedure is painless but requires you to remain completely still while specialized sensors map your current molecular configuration.</p><p>Individuals who have undergone major medical procedures, significant weight changes, or treatment with quantum-altering medications may need more frequent signature updates to ensure transport safety. Your quantum physician can recommend appropriate update schedules based on your individual circumstances and health history.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What insurance do I need for teleportation accidents?',
+      'field_faq_question' => 'What insurance do I need for teleportation accidents?',
+      'field_date_last_reviewed' => [['value' => '2024-04-14']],
+      'body' => [
+        [
+          'value' => '<p>Teleportation accident insurance provides crucial financial protection against the unique risks associated with quantum transport systems. Basic coverage should include molecular reconstruction failure insurance, which covers medical treatment for incomplete or incorrect reassembly, and displacement liability insurance for damages caused by arriving at unintended locations.</p><p>Comprehensive teleportation insurance policies include coverage for quantum signature corruption, temporary or permanent molecular instability, and psychological trauma resulting from transport malfunctions. Premium costs typically range from $300-$1,200 annually depending on frequency of use and coverage limits.</p><p>Specialized coverage options include interdimensional accident protection for transport errors that displace you to alternate realities, timeline displacement insurance for temporal transport malfunctions, and duplicate existence coverage for rare cases where transport errors create multiple copies of the same person.</p><p>Group teleportation insurance through employers or professional organizations often provides better coverage at lower costs than individual policies. Many companies now offer teleportation insurance as part of standard employee benefits packages, recognizing the increasing use of quantum transport for business travel.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Teleportation Safety Guidelines']]],
+      'created' => 1704103200,
+    ],
+
+    // Interdimensional Portal Permits (7 entries)
+    [
+      'title' => 'How long does it take to get an interdimensional portal permit approved?',
+      'field_faq_question' => 'How long does it take to get an interdimensional portal permit approved?',
+      'field_date_last_reviewed' => [['value' => '2024-10-03']],
+      'body' => [
+        [
+          'value' => '<p>Interdimensional portal permit processing times vary significantly depending on the complexity of your proposed dimensional connection and the stability rating of your target universe. Standard residential portals connecting to well-established dimensions typically require 12-16 weeks for approval, while commercial or experimental portals may take 6-9 months.</p><p>The application review process involves multiple stages of evaluation by the Department of Dimensional Safety, including structural integrity assessments of both origin and destination points, environmental impact studies across dimensional barriers, and security clearance reviews for all proposed portal operators.</p><p>Factors that can extend processing time include connections to previously unexplored dimensions, portals intended for mass transit use, or applications involving dimensions with hostile environmental conditions. Portals connecting to parallel Earths where different historical outcomes occurred require additional approval from the Department of Temporal Affairs.</p><p>Expedited processing is available for emergency situations, such as dimensional refugees or critical research applications, though expedited permits carry additional fees ranging from $15,000 to $75,000 depending on the urgency classification.</p><p>Once approved, portal permits are valid for 5 years and require annual safety inspections by certified dimensional engineers. Permit holders must maintain appropriate insurance coverage for interdimensional incidents and complete mandatory training in emergency portal closure procedures.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What are the environmental impact requirements for portal construction?',
+      'field_faq_question' => 'What are the environmental impact requirements for portal construction?',
+      'field_date_last_reviewed' => [['value' => '2024-08-19']],
+      'body' => [
+        [
+          'value' => '<p>Environmental impact assessments for interdimensional portals must evaluate effects on both the origin and destination dimensions, requiring coordination between multiple environmental agencies. The assessments must document potential disruptions to local ecosystems, atmospheric composition changes, and electromagnetic field alterations that could affect wildlife or plant life.</p><p>Dimensional energy discharge studies examine the quantum radiation emissions generated by portal operations and their potential effects on surrounding environments. Portals generating more than 500 kilowatts of dimensional energy require specialized containment systems and ongoing environmental monitoring.</p><p>Cross-dimensional contamination risks must be evaluated to prevent the introduction of invasive species, diseases, or environmental hazards from alternate dimensions. This includes biological screening of air, water, and soil samples from the destination dimension and implementation of appropriate filtration systems.</p><p>Mitigation measures often include installation of dimensional shields to contain energy emissions, environmental monitoring systems to detect ecological changes, and emergency closure protocols if significant environmental damage occurs. These systems typically add 15-25% to total portal construction costs.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I operate a commercial business through my interdimensional portal?',
+      'field_faq_question' => 'Can I operate a commercial business through my interdimensional portal?',
+      'field_date_last_reviewed' => [['value' => '2024-11-26']],
+      'body' => [
+        [
+          'value' => '<p>Commercial interdimensional portal operations require additional licensing through the Department of Multiversal Commerce and compliance with trade regulations spanning multiple dimensions. Business applications must demonstrate economic benefits that justify the risks and costs of interdimensional commerce operations.</p><p>Import/export licensing covers the movement of goods, services, and personnel between dimensions, with specific regulations for different types of merchandise. Luxury goods and advanced technologies face heavy tariffs, while basic necessities and humanitarian supplies may qualify for reduced fees.</p><p>Tax implications for interdimensional commerce are complex, as businesses may be subject to taxation in multiple dimensions simultaneously. The Multiversal Tax Authority provides guidance on proper reporting procedures and may offer tax treaties with certain well-established alternate realities.</p><p>Currency exchange services for interdimensional commerce are limited, as most alternate dimensions use different monetary systems or economic structures. Many businesses operate through barter systems or use standardized interdimensional trade credits managed by the Galactic Commerce Bank.</p><p>Security requirements for commercial portals include anti-smuggling detection systems, customs processing facilities, and coordination with interdimensional law enforcement agencies to prevent criminal activities or unauthorized immigration between dimensions.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What safety equipment is required for portal installations?',
+      'field_faq_question' => 'What safety equipment is required for portal installations?',
+      'field_date_last_reviewed' => [['value' => '2024-07-12']],
+      'body' => [
+        [
+          'value' => '<p>Portal safety equipment requirements are extensive due to the numerous hazards associated with interdimensional travel and dimensional energy exposure. All installations must include emergency portal closure systems capable of shutting down the dimensional gateway within 5 seconds if dangerous conditions are detected.</p><p>Dimensional radiation monitoring equipment must continuously measure quantum energy levels and automatically activate containment protocols if radiation exceeds safe exposure limits. Personnel working near portals require specialized protective equipment including quantum-shielded suits and dimensional radiation detectors.</p><p>Environmental hazard detection systems monitor for dangerous atmospheric conditions, toxic substances, or hostile entities that might emerge from the connected dimension. These systems must be calibrated for the specific environmental conditions of the destination dimension.</p><p>Emergency medical equipment suitable for treating injuries from dimensional energy exposure, interdimensional pathogens, or attacks by hostile entities from alternate realities must be maintained on-site. This includes quantum decontamination systems and specialized medical supplies for treating exotic injuries.</p><p>Communication systems must maintain contact with both local emergency services and interdimensional emergency response teams, allowing for coordinated rescue operations if portal users become stranded or injured in alternate dimensions.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I verify that a destination dimension is safe for portal connection?',
+      'field_faq_question' => 'How do I verify that a destination dimension is safe for portal connection?',
+      'field_date_last_reviewed' => [['value' => '2024-06-08']],
+      'body' => [
+        [
+          'value' => '<p>Dimensional safety verification requires comprehensive surveys conducted by certified interdimensional explorers using specialized reconnaissance equipment. Initial surveys involve remote dimensional scanning to assess basic environmental conditions, atmospheric composition, and presence of intelligent life forms.</p><p>The Department of Dimensional Safety maintains a database of known dimensions with safety ratings ranging from Class-A (completely safe) to Class-X (extremely hazardous). Connections to unrated dimensions require extensive preliminary studies and may be prohibited if significant dangers are identified.</p><p>Environmental hazard assessment includes evaluation of atmospheric toxicity, radiation levels, gravitational anomalies, and presence of hostile weather patterns or natural disasters. Dimensions with extreme environmental conditions may require specialized protective equipment for safe travel.</p><p>Biological hazard surveys examine potential threats from disease, parasites, predatory species, or toxic plant life. Quarantine protocols must be established to prevent contamination of the origin dimension by dangerous biological agents.</p><p>Political and social stability assessments evaluate the safety risks posed by intelligent species in the destination dimension, including potential for hostile contact, technological threats, or cultural conflicts that could endanger portal users.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What insurance coverage is required for interdimensional portal operations?',
+      'field_faq_question' => 'What insurance coverage is required for interdimensional portal operations?',
+      'field_date_last_reviewed' => [['value' => '2024-12-10']],
+      'body' => [
+        [
+          'value' => '<p>Interdimensional portal insurance requirements are among the most comprehensive in the alternative transportation industry due to the unique and potentially catastrophic risks involved. Minimum coverage includes $50 million in dimensional breach liability for damages caused by portal malfunctions that affect reality stability.</p><p>Invasion liability insurance provides protection against damages caused by hostile entities entering our dimension through your portal, including property damage, personal injury, and costs associated with military or law enforcement response to interdimensional threats.</p><p>Contamination coverage protects against costs associated with biological, chemical, or quantum contamination spreading from alternate dimensions, including environmental cleanup, medical treatment for exposed individuals, and temporary evacuation of affected areas.</p><p>User injury insurance covers medical treatment for portal-related injuries, including dimensional sickness, quantum radiation exposure, and psychological trauma from exposure to alternate realities. Coverage limits typically range from $1 million to $10 million per incident.</p><p>Business interruption insurance compensates for lost income during periods when portal operations are suspended due to safety concerns, regulatory violations, or damage to portal equipment. Premium costs for comprehensive coverage typically range from $25,000 to $100,000 annually depending on portal size and usage frequency.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I connect my portal to a dimension where I already exist?',
+      'field_faq_question' => 'Can I connect my portal to a dimension where I already exist?',
+      'field_date_last_reviewed' => [['value' => '2024-09-05']],
+      'body' => [
+        [
+          'value' => '<p>Connecting portals to dimensions containing alternate versions of yourself creates significant paradox risks and is heavily regulated by the Department of Temporal Paradox Prevention. Such connections require special Alternate Self Interaction Permits and comprehensive psychological evaluation to assess your ability to handle contact with alternate versions of yourself.</p><p>Paradox prevention protocols include mandatory counseling sessions to prepare for the psychological impact of meeting alternate selves, legal documentation establishing which version has primary claim to identity and property, and emergency procedures for managing paradox situations if they arise.</p><p>Interaction restrictions typically limit contact with alternate selves to brief, supervised meetings with trained paradox prevention specialists present. Extended contact or attempts to share personal information between alternate selves can create dangerous reality instabilities that threaten both dimensions.</p><p>Medical considerations include the risk of temporal displacement syndrome, reality dissociation disorder, and existential crisis conditions that commonly affect individuals who interact with their alternate selves. Specialized mental health support services are required for all approved alternate self portal operations.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Interdimensional Portal Permits']]],
+      'created' => 1704103200,
+    ],
+
+    // Wormhole Construction Permits (6 entries)
+    [
+      'title' => 'What are the zoning requirements for residential wormhole construction?',
+      'field_faq_question' => 'What are the zoning requirements for residential wormhole construction?',
+      'field_date_last_reviewed' => [['value' => '2024-06-25']],
+      'body' => [
+        [
+          'value' => '<p>Residential wormhole construction is strictly regulated under the Cosmic Zoning Act of 2019 and requires compliance with multiple dimensional safety standards. Your property must be zoned R-4 (Residential-Interdimensional) or higher, with minimum lot sizes of 2.5 acres to accommodate proper gravitational buffering zones.</p><p>Setback requirements mandate that wormhole apertures be positioned at least 100 feet from property lines, 200 feet from neighboring structures, and 500 feet from schools, hospitals, or other public facilities. The wormhole exit point must be surveyed and approved by certified quantum surveyors to ensure it doesn\'t interfere with existing space-time infrastructure.</p><p>Environmental considerations include noise assessments for the constant low-frequency humming generated by stable wormholes, electromagnetic field impact studies, and evaluations of potential effects on local wildlife and plant life. Properties with endangered species or sensitive ecosystems may face additional restrictions or require specialized shielding installations.</p><p>Construction permits require detailed engineering plans prepared by licensed wormhole architects, proof of contractor certification in exotic matter handling, and evidence of appropriate insurance coverage for potential space-time accidents. The total permitting process typically costs between $25,000 and $50,000, not including construction expenses.</p><p>Homeowners associations in many neighborhoods have adopted covenants restricting wormhole construction due to concerns about property values and interdimensional traffic. Always verify your neighborhood\'s specific regulations before beginning the application process, as some communities have implemented complete bans on residential wormhole installations.</p><p>Annual inspections by the Department of Dimensional Infrastructure are mandatory, and wormhole operators must complete biennial safety training courses. Violations of zoning requirements can result in forced wormhole closure and fines up to $100,000.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Wormhole Construction Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What materials are approved for wormhole construction?',
+      'field_faq_question' => 'What materials are approved for wormhole construction?',
+      'field_date_last_reviewed' => [['value' => '2024-11-14']],
+      'body' => [
+        [
+          'value' => '<p>Wormhole construction requires exotic materials capable of withstanding extreme gravitational forces and dimensional energy fluctuations. The Department of Cosmic Engineering maintains a strict approved materials list, with neutronium-reinforced steel serving as the primary structural material for most residential installations.</p><p>Exotic matter containment systems must use Grade-A quantum crystalline matrices certified for continuous exposure to negative energy densities. These crystals are manufactured under controlled conditions and require special handling permits due to their unstable properties when exposed to normal matter.</p><p>Dimensional anchor systems require materials with specific quantum properties, including stabilized dark matter composites and temporally-locked metallic alloys that maintain consistent molecular structure across different space-time configurations. These materials are extremely expensive, often representing 40-60% of total construction costs.</p><p>Safety shielding must incorporate quantum dampening materials that prevent harmful radiation leakage and protect nearby structures from gravitational anomalies. Standard materials include lead-quantum composite panels and exotic particle barriers rated for Class-5 dimensional energy exposure.</p><p>All construction materials must be certified by the Exotic Materials Safety Administration and installed by contractors licensed in exotic matter handling. Using non-approved materials can result in catastrophic wormhole collapse and is grounds for immediate permit revocation.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Wormhole Construction Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I choose a qualified wormhole construction contractor?',
+      'field_faq_question' => 'How do I choose a qualified wormhole construction contractor?',
+      'field_date_last_reviewed' => [['value' => '2024-08-30']],
+      'body' => [
+        [
+          'value' => '<p>Selecting qualified wormhole construction contractors requires verification of specialized licensing and experience with exotic matter construction projects. All contractors must hold current certification from the National Association of Dimensional Engineers and maintain bonding for exotic matter accidents exceeding $10 million.</p><p>Experience requirements include successful completion of at least 5 similar wormhole projects within the past 3 years, with verifiable references from previous clients. Contractors should provide detailed portfolios of their work, including before and after photos, client testimonials, and documentation of any safety incidents or permit violations.</p><p>Insurance verification is crucial, as wormhole construction involves unique risks not covered by standard construction policies. Contractors must carry specialized exotic matter liability insurance, dimensional accident coverage, and bonding for potential space-time damage to surrounding properties.</p><p>Professional credentials should include advanced degrees in dimensional engineering or quantum construction, certified training in exotic matter handling, and current safety certifications from the Occupational Space-Time Hazards Administration. Many reputable contractors also maintain memberships in professional organizations and complete continuing education in emerging wormhole technologies.</p><p>Obtain detailed written estimates from multiple contractors, ensuring all bids include the same scope of work and materials specifications. Be wary of significantly low bids, as they may indicate use of substandard materials or inexperienced workers who could create dangerous construction defects.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Wormhole Construction Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What are the ongoing maintenance requirements for residential wormholes?',
+      'field_faq_question' => 'What are the ongoing maintenance requirements for residential wormholes?',
+      'field_date_last_reviewed' => [['value' => '2024-07-17']],
+      'body' => [
+        [
+          'value' => '<p>Residential wormhole maintenance is critical for safe operation and requires regular attention from qualified exotic matter technicians. Monthly inspections should examine exotic matter containment systems, dimensional anchor stability, and quantum field generators for signs of deterioration or malfunction.</p><p>Exotic matter refueling typically occurs every 6-8 months, depending on usage frequency and wormhole size. This process requires certified exotic matter suppliers and specialized handling equipment, with costs ranging from $5,000 to $15,000 per refueling session.</p><p>Gravitational field calibration must be performed quarterly by licensed dimensional engineers to ensure the wormhole maintains proper space-time curvature and doesn\'t create dangerous gravitational anomalies. Improperly calibrated wormholes can cause structural damage to nearby buildings or create hazardous gravitational fields.</p><p>Safety system testing includes verification of emergency closure mechanisms, radiation shielding effectiveness, and communication systems linking to dimensional emergency services. These systems must be tested monthly and any failures corrected immediately to maintain operating permits.</p><p>Professional maintenance contracts typically cost $2,000-$5,000 annually and include routine inspections, emergency repair services, and compliance with evolving safety regulations. Many homeowners find these contracts essential due to the specialized knowledge required for safe wormhole maintenance.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Wormhole Construction Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I connect my wormhole to multiple destinations?',
+      'field_faq_question' => 'Can I connect my wormhole to multiple destinations?',
+      'field_date_last_reviewed' => [['value' => '2024-12-18']],
+      'body' => [
+        [
+          'value' => '<p>Multi-destination wormhole systems require advanced engineering and additional permits from the Department of Quantum Transportation Networks. These systems use sophisticated switching mechanisms to redirect the wormhole exit point between multiple approved destinations, though only one connection can be active at any given time.</p><p>Technical requirements include installation of quantum routing systems capable of safely reconfiguring dimensional pathways without destabilizing the wormhole structure. These systems typically cost $200,000-$500,000 beyond standard single-destination construction expenses.</p><p>Each destination requires separate environmental impact assessments, safety evaluations, and permit approvals, significantly increasing the application timeline and regulatory complexity. Processing time for multi-destination permits typically extends 8-12 months beyond single-destination applications.</p><p>Safety considerations for multi-destination systems include increased complexity of emergency closure procedures, higher exotic matter consumption rates, and enhanced monitoring systems to track which destination is currently active. Operators must complete additional training in multi-destination system management and emergency procedures.</p><p>Usage restrictions may limit how frequently destinations can be switched, typically requiring 24-48 hour cooling periods between configuration changes to allow dimensional pathways to stabilize properly.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Wormhole Construction Permits']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What happens if my wormhole construction project fails inspection?',
+      'field_faq_question' => 'What happens if my wormhole construction project fails inspection?',
+      'field_date_last_reviewed' => [['value' => '2024-05-22']],
+      'body' => [
+        [
+          'value' => '<p>Failed wormhole construction inspections result in immediate suspension of construction activities until all identified deficiencies are corrected. The Department of Dimensional Safety takes construction violations seriously due to the catastrophic consequences of improperly built wormholes.</p><p>Common failure points include inadequate exotic matter containment systems, improperly installed dimensional anchors, insufficient radiation shielding, and non-compliance with approved construction plans. Contractors have 30 days to address violations before facing additional penalties.</p><p>Reinspection procedures require comprehensive documentation showing that all violations have been corrected, often including independent verification by certified dimensional engineers. Reinspection fees range from $2,500 to $10,000 depending on the severity and number of violations identified.</p><p>Serious violations such as use of non-approved materials or construction by unlicensed contractors may result in complete project shutdown and requirements to demolish completed work. Property owners may face personal liability for cleanup costs and potential space-time damage to surrounding areas.</p><p>Multiple inspection failures can result in permit revocation, contractor license suspension, and prohibition from future wormhole construction projects. Property owners should work closely with qualified contractors and maintain detailed documentation throughout the construction process to avoid these serious consequences.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Wormhole Construction Permits']]],
+      'created' => 1704103200,
+    ],
+
+    // Space-Time Continuum Violations (10 entries)
+    [
+      'title' => 'What constitutes a Class-C space-time continuum violation?',
+      'field_faq_question' => 'What constitutes a Class-C space-time continuum violation?',
+      'field_date_last_reviewed' => [['value' => '2024-12-01']],
+      'body' => [
+        [
+          'value' => '<p>Class-C space-time continuum violations represent moderate disruptions to temporal flow that affect localized areas but don\'t threaten universal stability. These violations typically result from unauthorized time travel activities, improper temporal device operation, or accidental causality loops created by amateur chrononauts.</p><p>Common Class-C violations include changing minor historical events (affecting fewer than 1,000 people), creating temporal paradoxes lasting less than 72 hours, or establishing unauthorized communication with past or future versions of oneself. Creating duplicate timeline branches that affect only immediate family members also falls under this category.</p><p>Examples of specific Class-C violations include preventing your parents from meeting (but only in alternate timelines), accidentally causing the invention of a technology 5-10 years earlier than its original timeline, or bringing modern objects into historical periods where they create minor societal changes.</p><p>Penalties for Class-C violations include mandatory temporal rehabilitation courses, community service in affected timeline periods, and fines ranging from $5,000 to $25,000. Repeat offenders may face temporary confiscation of time travel devices and restrictions on accessing certain historical periods.</p><p>If you believe you\'ve committed a Class-C violation, report immediately to the Department of Temporal Affairs\' Emergency Response Division. Early reporting can reduce penalties and may qualify you for the Voluntary Temporal Correction Program, which allows violators to attempt limited timeline repairs under professional supervision.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I report a suspected temporal paradox?',
+      'field_faq_question' => 'How do I report a suspected temporal paradox?',
+      'field_date_last_reviewed' => [['value' => '2024-09-28']],
+      'body' => [
+        [
+          'value' => '<p>Suspected temporal paradoxes must be reported immediately to the Temporal Paradox Hotline at 1-800-TIME-911, as these incidents can rapidly escalate and threaten timeline stability. Provide detailed information about the suspected paradox, including when you first noticed the anomaly, what changes you\'ve observed, and any time travel activities you\'re aware of in the area.</p><p>Documentation should include photographs or video evidence of anachronistic objects, people, or events that don\'t belong in the current timeline. Pay special attention to technology that appears too advanced for the current time period, historical figures appearing in inappropriate contexts, or duplicate individuals existing simultaneously.</p><p>Witness statements from multiple observers strengthen paradox reports and help temporal investigators establish the scope and severity of the incident. Encourage witnesses to document their observations independently before comparing accounts, as paradox effects can influence memory and perception.</p><p>Temporal investigation teams typically respond within 2-4 hours of confirmed paradox reports, bringing specialized equipment to measure timeline distortions and assess the threat level. Citizens may be asked to evacuate affected areas during investigation and correction procedures.</p><p>Reporters of confirmed temporal paradoxes may be eligible for rewards ranging from $1,000 to $50,000 depending on the severity of the threat and the timeliness of the report. Early detection significantly reduces the cost and complexity of paradox correction procedures.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What are the penalties for unauthorized timeline alterations?',
+      'field_faq_question' => 'What are the penalties for unauthorized timeline alterations?',
+      'field_date_last_reviewed' => [['value' => '2024-11-07']],
+      'body' => [
+        [
+          'value' => '<p>Unauthorized timeline alterations carry severe penalties under the Temporal Protection Act, with sentences ranging from community service to temporal imprisonment depending on the scope and impact of the changes. Minor alterations affecting fewer than 100 people typically result in fines of $10,000-$50,000 and mandatory temporal ethics training.</p><p>Moderate violations affecting 100-1,000 people may result in 1-5 years of temporal community service, where offenders must work to repair timeline damage under supervision of certified temporal restoration specialists. This often involves traveling to affected time periods to carefully undo the unauthorized changes.</p><p>Major violations affecting more than 1,000 people or threatening historical stability can result in 10-25 years of temporal imprisonment, where offenders are confined to isolated timeline fragments to prevent further damage. The most serious cases may face complete temporal erasure from all timelines.</p><p>Aggravating factors that increase penalties include deliberate malicious intent, use of prohibited temporal technology, repeat violations, and alterations that create cascading effects across multiple time periods. Financial restitution may be required to compensate for economic damages caused by timeline changes.</p><p>Mitigating factors that may reduce penalties include cooperation with temporal authorities, voluntary disclosure of violations, attempts to repair damage independently, and demonstration of genuine remorse for temporal crimes.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I be held liable for accidental time travel damage?',
+      'field_faq_question' => 'Can I be held liable for accidental time travel damage?',
+      'field_date_last_reviewed' => [['value' => '2024-08-11']],
+      'body' => [
+        [
+          'value' => '<p>Accidental time travel damage liability depends on several factors including the circumstances of the accident, whether proper safety precautions were followed, and the severity of resulting timeline alterations. The Temporal Liability Act recognizes that genuine accidents can occur despite reasonable precautions.</p><p>Negligence standards for time travel accidents include failure to complete required safety training, operation of temporal devices under the influence of substances, or ignoring known equipment malfunctions. Travelers who follow all safety protocols and maintain proper insurance coverage typically face reduced liability.</p><p>Strict liability applies to certain high-risk temporal activities, including experimental time travel, unsupervised operation of Class-A temporal devices, and travel to historically sensitive periods. These activities carry automatic liability regardless of precautions taken.</p><p>Insurance coverage significantly affects personal liability exposure, as comprehensive temporal insurance policies include legal defense and damage compensation for covered accidents. Uninsured time travelers may face personal bankruptcy from major timeline damage claims.</p><p>Comparative fault principles may reduce liability when multiple parties contribute to temporal accidents, such as cases involving defective equipment, inadequate safety warnings, or interference from other time travelers in the same period.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I obtain a temporal violation permit for research purposes?',
+      'field_faq_question' => 'How do I obtain a temporal violation permit for research purposes?',
+      'field_date_last_reviewed' => [['value' => '2024-06-14']],
+      'body' => [
+        [
+          'value' => '<p>Temporal violation permits for research purposes are issued exclusively to qualified academic institutions and government research facilities with demonstrated expertise in temporal mechanics and safety protocols. The application process begins with submission of detailed research proposals to the Department of Temporal Research Oversight.</p><p>Eligibility requirements include advanced degrees in temporal physics or related fields, minimum 10 years of experience in temporal research, and institutional backing from accredited universities or government laboratories. Individual researchers cannot obtain these permits without institutional sponsorship.</p><p>Research proposals must demonstrate significant potential benefits to scientific understanding, detailed safety protocols to minimize timeline disruption, and comprehensive plans for monitoring and containing any experimental effects. Proposed research affecting major historical events or famous historical figures faces additional scrutiny.</p><p>Approval committees include temporal physicists, historians, ethicists, and government security specialists who evaluate both the scientific merit and potential risks of proposed research. The review process typically takes 8-12 months and may require multiple revisions to research protocols.</p><p>Permitted violations are strictly limited in scope and duration, with continuous monitoring by temporal oversight specialists and immediate termination authority if unexpected effects occur. Researchers must provide detailed reports on all experimental results and any timeline alterations detected.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What should I do if I accidentally meet my future self?',
+      'field_faq_question' => 'What should I do if I accidentally meet my future self?',
+      'field_date_last_reviewed' => [['value' => '2024-10-23']],
+      'body' => [
+        [
+          'value' => '<p>Accidental meetings with future versions of yourself create serious paradox risks and must be handled with extreme caution to prevent timeline disruption. Immediately contact the Temporal Emergency Response Team at 1-800-PARADOX and avoid sharing any information about current events, plans, or personal details.</p><p>Interaction protocols require maintaining minimal contact duration and avoiding discussion of any topics that could influence your future decisions. Do not ask questions about future events, accept advice or warnings, or provide information about your current circumstances that your future self might not remember.</p><p>Emergency separation procedures involve one version immediately leaving the area while temporal specialists establish containment protocols to prevent further interaction. Both versions may require temporary memory modification to remove potentially paradox-creating information from the encounter.</p><p>Medical monitoring is essential after future self encounters, as these meetings can cause temporal displacement syndrome, reality dissociation disorder, and other psychological conditions that require specialized treatment by qualified temporal psychologists.</p><p>Legal implications may include automatic investigation for potential temporal violations, particularly if the encounter appears to have been arranged deliberately rather than occurring by accident. Cooperation with temporal authorities during investigation procedures can help establish the accidental nature of the meeting.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Are there statute of limitations on temporal crimes?',
+      'field_faq_question' => 'Are there statute of limitations on temporal crimes?',
+      'field_date_last_reviewed' => [['value' => '2024-07-06']],
+      'body' => [
+        [
+          'value' => '<p>Temporal crimes operate under unique statute of limitations provisions due to the complex nature of time travel and cross-timeline jurisdictional issues. Standard temporal violations have a 10-year statute of limitations calculated from the discovery date, not the occurrence date, to account for delayed detection of timeline changes.</p><p>Major temporal violations affecting historical stability have no statute of limitations and can be prosecuted indefinitely, as the ongoing effects of these crimes continue to impact multiple timelines. This includes alterations to major historical events, assassination of significant historical figures, or introduction of anachronistic technologies.</p><p>Cross-timeline prosecution agreements allow authorities to pursue temporal criminals across multiple alternate realities, though extradition procedures between timelines can be complex and time-consuming. Some alternate timelines do not recognize temporal crime statutes and may refuse extradition requests.</p><p>Continuing violation doctrine applies to temporal crimes with ongoing effects, restarting the statute of limitations each time new damage is discovered or when the criminal takes additional actions to conceal or extend the violation\'s effects across different time periods.</p><p>Double jeopardy protections are limited for temporal crimes, as the same action may constitute separate violations in different timelines or time periods, allowing for multiple prosecutions under certain circumstances.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I appeal a temporal violation citation?',
+      'field_faq_question' => 'How do I appeal a temporal violation citation?',
+      'field_date_last_reviewed' => [['value' => '2024-12-15']],
+      'body' => [
+        [
+          'value' => '<p>Temporal violation citation appeals must be filed within 30 days of receiving the citation through the Temporal Justice System\'s electronic filing portal. Appeals require detailed documentation supporting your claims of innocence, procedural errors, or mitigating circumstances that should reduce penalties.</p><p>Common grounds for appeal include lack of intent to violate temporal regulations, equipment malfunction beyond your control, emergency circumstances that necessitated temporal travel, or errors in temporal investigation procedures. Technical defenses may challenge the accuracy of timeline impact assessments or temporal measurement equipment.</p><p>Legal representation specializing in temporal law is strongly recommended, as temporal violation cases involve complex scientific evidence and specialized legal procedures unfamiliar to general practice attorneys. The Temporal Bar Association maintains directories of qualified temporal law specialists.</p><p>Evidence gathering for appeals may require expert testimony from temporal physicists, historical analysts, or equipment specialists who can support your defense claims. Timeline impact studies and alternative causation theories are commonly used to challenge prosecution evidence.</p><p>Appeal hearings are conducted by specialized temporal magistrates with advanced training in both legal procedures and temporal physics. These hearings may involve testimony from multiple timelines and expert witnesses from various historical periods affected by the alleged violation.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What constitutes a temporal emergency that justifies violating time travel regulations?',
+      'field_faq_question' => 'What constitutes a temporal emergency that justifies violating time travel regulations?',
+      'field_date_last_reviewed' => [['value' => '2024-05-19']],
+      'body' => [
+        [
+          'value' => '<p>Temporal emergencies that may justify regulatory violations include imminent threats to timeline stability, prevention of catastrophic historical events, or rescue operations for stranded time travelers in immediate danger. The emergency must pose greater risk than the potential regulatory violation.</p><p>Medical emergencies involving time travelers who require immediate extraction for life-saving treatment may justify emergency temporal travel without proper permits, though notification of temporal authorities must occur within 6 hours of the emergency action.</p><p>Natural disaster response may qualify as temporal emergency when time travel is necessary to coordinate rescue efforts across multiple time periods or to evacuate populations threatened by temporal anomalies such as chronoton storms or timeline collapse events.</p><p>National security emergencies involving threats from hostile time travelers, alien invasion attempts using temporal technology, or discovery of major historical conspiracies may justify emergency temporal intervention under national defense provisions.</p><p>Documentation requirements for claimed emergencies include immediate reporting to the Temporal Emergency Coordination Center, detailed logs of all emergency actions taken, and post-incident reports justifying the necessity of regulatory violations. False emergency claims carry severe penalties including permanent loss of temporal travel privileges.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can temporal violations affect my credit score or employment?',
+      'field_faq_question' => 'Can temporal violations affect my credit score or employment?',
+      'field_date_last_reviewed' => [['value' => '2024-04-25']],
+      'body' => [
+        [
+          'value' => '<p>Temporal violations can significantly impact both credit scores and employment opportunities, as these infractions are considered serious indicators of judgment and reliability issues. Major temporal violations appear on standard background checks and may disqualify applicants from positions requiring security clearances or public trust.</p><p>Credit reporting agencies include temporal violation records in their risk assessment algorithms, as individuals with poor temporal judgment may be more likely to make other irresponsible financial decisions. Serious violations can reduce credit scores by 50-150 points and may prevent approval for major loans or mortgages.</p><p>Employment restrictions vary by industry, with positions involving access to temporal technology, historical research, or government service facing automatic disqualification for serious temporal violations. Some employers may consider minor violations acceptable if disclosed during application processes.</p><p>Professional licensing boards for temporal-related occupations including time travel guides, temporal engineers, and chronohistorians may revoke licenses for any temporal violations, effectively ending careers in these specialized fields.</p><p>Expungement procedures exist for minor temporal violations after completion of rehabilitation programs and demonstration of 5 years of responsible temporal behavior, though major violations typically remain on records permanently.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Space-Time Continuum Violations']]],
+      'created' => 1704103200,
+    ],
+
+    // Alien Adoption Procedures (3 entries)
+    [
+      'title' => 'Can I adopt an alien child if I am not a U.S. citizen?',
+      'field_faq_question' => 'Can I adopt an alien child if I am not a U.S. citizen?',
+      'field_date_last_reviewed' => [['value' => '2024-05-18']],
+      'body' => [
+        [
+          'value' => '<p>Non-U.S. citizens can adopt alien children through the International Extraterrestrial Adoption Program, though additional requirements apply beyond standard interspecies adoption procedures. You must hold valid legal residency status in any Earth-based nation that has signed the Galactic Child Welfare Treaty, which currently includes 47 countries.</p><p>The adoption process requires completion of specialized xenobiology training to understand your prospective child\'s unique physiological and psychological needs. This includes courses in alien nutrition, atmospheric requirements, and cultural integration practices specific to the child\'s species of origin.</p><p>Documentation requirements include comprehensive background checks conducted by both Earth-based authorities and the child\'s species\' governing body, medical clearances certifying your ability to provide appropriate care for non-human biology, and proof of financial resources adequate to support potentially extended lifespans and specialized medical needs.</p><p>Home studies for alien child adoption are more extensive than traditional adoptions, requiring evaluation by certified xenosocial workers who assess your home\'s suitability for accommodating different atmospheric, gravitational, or dietary requirements. Some species may require specialized environmental controls or communication equipment.</p><p>Legal guardianship involves complex multi-jurisdictional considerations, as adopted alien children retain certain rights and protections under their species\' home world legal systems while gaining Earth-based citizenship rights. Adoption agencies specializing in interspecies placements can help navigate these complex legal frameworks.</p><p>Processing times for non-citizen adoptions typically extend 6-12 months beyond standard timelines due to additional diplomatic coordination requirements. Families should budget $15,000-$35,000 for specialized legal fees, environmental modifications, and mandatory cultural sensitivity training programs.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Alien Adoption Procedures']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What special medical care do adopted alien children require?',
+      'field_faq_question' => 'What special medical care do adopted alien children require?',
+      'field_date_last_reviewed' => [['value' => '2024-09-09']],
+      'body' => [
+        [
+          'value' => '<p>Adopted alien children require specialized medical care from pediatricians trained in xenobiology and interspecies medicine. Medical needs vary dramatically by species, but common requirements include atmospheric composition monitoring, specialized nutrition programs, and regular health screenings for species-specific diseases unknown to human medicine.</p><p>Respiratory support systems may be necessary for children from planets with different atmospheric compositions, requiring home installation of air filtration systems, oxygen supplementation equipment, or methane breathing apparatus depending on the child\'s species of origin.</p><p>Dietary considerations often involve exotic nutritional supplements unavailable through standard food sources, specialized food preparation equipment, and coordination with xenobiological nutritionists to ensure proper growth and development. Some alien species require specific mineral supplements or synthetic compounds for healthy development.</p><p>Growth and development patterns differ significantly from human children, with some species reaching maturity in 5-7 years while others may not reach adulthood for several decades. Parents must understand and prepare for non-human developmental milestones and educational needs throughout extended childhood periods.</p><p>Medical insurance for alien children typically requires specialized interspecies health policies that cover exotic treatments, specialized medical equipment, and consultations with xenobiological specialists. These policies are significantly more expensive than standard pediatric coverage, often costing $3,000-$8,000 annually.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Alien Adoption Procedures']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I help my adopted alien child integrate into human schools?',
+      'field_faq_question' => 'How do I help my adopted alien child integrate into human schools?',
+      'field_date_last_reviewed' => [['value' => '2024-11-03']],
+      'body' => [
+        [
+          'value' => '<p>School integration for adopted alien children requires collaboration between parents, school administrators, and specialists in interspecies education. Begin by working with your school district\'s Alien Student Services coordinator to develop an individualized accommodation plan addressing your child\'s unique physical, social, and educational needs.</p><p>Physical accommodations may include modifications to classroom environments such as specialized seating for different body structures, lighting adjustments for species with different visual systems, or temperature control for children from planets with extreme climates. Some alien children may require assistive technology for communication or mobility.</p><p>Social integration challenges include helping human children understand and accept differences in appearance, behavior, and cultural practices. Many schools implement cultural awareness programs that educate students about diversity in the galaxy and promote acceptance of interspecies friendships.</p><p>Educational considerations involve adapting curriculum materials for different learning styles and cognitive abilities, as alien species may excel in areas unfamiliar to human education or struggle with concepts that humans find elementary. Specialized tutoring in human cultural norms and social expectations is often beneficial.</p><p>Communication support services may include telepathic interpreters for species that communicate non-verbally, translation services for children still learning human languages, or technological aids for species that communicate through means other than spoken language. Many alien children benefit from participation in support groups with other adopted alien students facing similar integration challenges.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Alien Adoption Procedures']]],
+      'created' => 1704103200,
+    ],
+
+    // Transporter Accident Claims (7 entries)
+    [
+      'title' => 'How do I report a transporter malfunction that caused personal injury?',
+      'field_faq_question' => 'How do I report a transporter malfunction that caused personal injury?',
+      'field_date_last_reviewed' => [['value' => '2024-04-30']],
+      'body' => [
+        [
+          'value' => '<p>Transporter accident injuries must be reported immediately to both the Transportation Safety Administration\'s Quantum Accident Division and your local Emergency Molecular Reconstruction Services. Call the emergency hotline at 1-800-BEAM-HELP within 15 minutes of any transporter malfunction to ensure proper medical response and evidence preservation.</p><p>Document all visible injuries with high-resolution photography, paying special attention to any molecular displacement anomalies, extra or missing body parts, or unusual coloration that may indicate quantum radiation exposure. Request immediate medical evaluation by certified quantum physicians, as some transporter-related injuries may not manifest symptoms for several hours or days.</p><p>Preserve the malfunctioning transporter unit in its exact post-accident state until investigators arrive. Do not attempt repairs or allow anyone to use the device, as this could destroy critical evidence needed to determine the cause of the malfunction and prevent similar incidents.</p><p>Critical information for your incident report includes the exact time and location of transport, intended destination coordinates, names of all witnesses present, and detailed descriptions of any unusual sensations, sounds, or visual effects experienced during the failed transport attempt.</p><p>Legal representation specializing in quantum injury law is highly recommended, as transporter accident claims involve complex liability issues spanning multiple dimensions and jurisdictions. The statute of limitations for transporter injury claims is extended to 5 years due to the potential for delayed-onset molecular disorders.</p><p>Compensation may include medical treatment for quantum injuries, molecular reconstruction therapy, psychological counseling for teleportation trauma, and financial damages for any permanent alterations to your genetic structure or dimensional signature. Severe cases involving complete molecular scrambling may qualify for total life reconstruction benefits.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What should I do if I am transported to the wrong location?',
+      'field_faq_question' => 'What should I do if I am transported to the wrong location?',
+      'field_date_last_reviewed' => [['value' => '2024-08-07']],
+      'body' => [
+        [
+          'value' => '<p>Wrong-location transport incidents require immediate assessment of your safety and surroundings before taking corrective action. First, determine if you are in immediate physical danger from environmental hazards, hostile entities, or dangerous locations such as active volcanic areas, deep ocean, or restricted military facilities.</p><p>Contact the Transport Emergency Coordination Center immediately at 1-800-LOST-PORT to report your location and request emergency extraction if necessary. Provide your exact coordinates if possible, description of your surroundings, and any immediate safety concerns that require urgent response.</p><p>Do not attempt to use another transporter immediately, as your molecular pattern may still be unstable from the incorrect transport. Wait at least 30 minutes before attempting corrective transport, and only use transporters operated by certified emergency transport technicians.</p><p>Document the incident thoroughly with photographs of your actual location, timestamp data from your transport device, and detailed descriptions of what you experienced during the transport malfunction. This information is crucial for determining liability and preventing similar incidents.</p><p>If transported to a restricted or dangerous area, identify yourself immediately to any authorities present and explain that you are a transport accident victim. Special protocols exist for handling civilians who accidentally arrive in secure facilities or hazardous locations due to transport malfunctions.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I claim compensation for molecular reconstruction errors?',
+      'field_faq_question' => 'Can I claim compensation for molecular reconstruction errors?',
+      'field_date_last_reviewed' => [['value' => '2024-10-16']],
+      'body' => [
+        [
+          'value' => '<p>Molecular reconstruction errors are among the most serious transporter accidents and typically qualify for substantial compensation under quantum injury statutes. These errors can result in permanent changes to your physical appearance, genetic structure, or biological functions that significantly impact quality of life.</p><p>Common reconstruction errors include cellular displacement resulting in physical deformities, genetic scrambling causing health problems or altered physical characteristics, memory integration failures affecting personality or cognitive function, and organ displacement or duplication creating serious medical complications.</p><p>Compensation calculations consider both immediate medical costs and long-term care needs, loss of income due to physical or mental changes, pain and suffering from permanent alterations, and costs of ongoing molecular therapy to address reconstruction damage.</p><p>Expert medical testimony from quantum physicians and molecular biologists is essential for establishing the extent of reconstruction damage and projecting future medical needs. These specialists can also determine whether reconstruction errors might be reversible through advanced molecular therapy techniques.</p><p>Settlement amounts for serious reconstruction errors typically range from $500,000 to $5 million depending on the severity of changes and their impact on your ability to function normally. Cases involving complete personality changes or life-threatening organ displacement may qualify for even higher compensation amounts.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What insurance covers transporter accident injuries?',
+      'field_faq_question' => 'What insurance covers transporter accident injuries?',
+      'field_date_last_reviewed' => [['value' => '2024-07-23']],
+      'body' => [
+        [
+          'value' => '<p>Transporter accident injuries require specialized quantum injury insurance, as standard health insurance policies typically exclude coverage for molecular reconstruction damage, dimensional displacement injuries, and quantum radiation exposure. Most transporter service providers carry liability insurance, but additional personal coverage is recommended.</p><p>Comprehensive quantum injury policies cover medical treatment for molecular reconstruction errors, therapy for quantum radiation exposure, psychological counseling for transportation trauma, and income replacement during recovery from transport-related injuries.</p><p>Policy features should include coverage for experimental treatments that may be necessary for exotic injuries, access to specialized quantum medical facilities, and benefits for permanent disability caused by irreversible molecular changes.</p><p>Premium costs for quantum injury insurance range from $800-$3,000 annually depending on frequency of transporter use and coverage limits. Frequent travelers and individuals working in quantum technology fields typically require higher coverage limits and pay correspondingly higher premiums.</p><p>Group coverage through employers or professional organizations may provide better benefits at lower costs than individual policies. Many companies now include quantum injury insurance in standard employee benefit packages due to increasing use of transporter technology for business travel.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How long do I have to file a transporter accident claim?',
+      'field_faq_question' => 'How long do I have to file a transporter accident claim?',
+      'field_date_last_reviewed' => [['value' => '2024-12-12']],
+      'body' => [
+        [
+          'value' => '<p>Transporter accident claims must be filed within 5 years of the incident due to the extended statute of limitations for quantum injury cases. This extended timeframe recognizes that some molecular reconstruction injuries may not manifest symptoms for months or years after the initial transport accident.</p><p>Immediate notification requirements include reporting the accident to transport operators within 48 hours and filing preliminary injury reports with the Quantum Accident Registry within 30 days. Failure to meet these deadlines may not bar your claim but could complicate the investigation process.</p><p>Discovery rule provisions allow the statute of limitations to begin when you first discover injuries related to the transport accident, rather than the accident date itself. This protects claimants who experience delayed-onset quantum injuries that weren\'t apparent immediately after the incident.</p><p>Continuing injury doctrine may extend filing deadlines for cases involving ongoing molecular instability or progressive quantum damage that worsens over time. These cases require regular medical documentation to establish the continuing nature of the injuries.</p><p>Early filing is strongly recommended despite the extended deadlines, as evidence preservation becomes more difficult over time and witness memories may fade. Transport equipment logs and molecular reconstruction data are typically preserved for only 2-3 years after incidents.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What should I do if a transporter accident creates a duplicate of me?',
+      'field_faq_question' => 'What should I do if a transporter accident creates a duplicate of me?',
+      'field_date_last_reviewed' => [['value' => '2024-06-18']],
+      'body' => [
+        [
+          'value' => '<p>Duplicate creation incidents are among the most complex transporter accidents, requiring immediate intervention from the Department of Quantum Identity Management to prevent legal and social complications. Both versions must report to the nearest Quantum Identity Resolution Center within 24 hours of the incident.</p><p>Identity determination procedures involve comprehensive testing to establish which version has the most complete and accurate molecular structure, psychological continuity, and memory integrity. In many cases, both versions are considered legally valid until resolution procedures are completed.</p><p>Temporary identity management includes assignment of provisional identity numbers, separate living arrangements to prevent social complications, and coordination with employers, family members, and financial institutions to manage the unique situation until resolution.</p><p>Resolution options may include molecular reintegration procedures that combine both versions into a single individual, selective memory integration to create one complete person, or in rare cases, legal recognition of both versions as separate individuals with shared identity rights.</p><p>Legal and financial implications require immediate consultation with attorneys specializing in quantum identity law, as property ownership, employment contracts, personal relationships, and legal obligations become extremely complex when two identical individuals exist simultaneously.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Are there medical treatments for quantum radiation exposure from transporter accidents?',
+      'field_faq_question' => 'Are there medical treatments for quantum radiation exposure from transporter accidents?',
+      'field_date_last_reviewed' => [['value' => '2024-09-21']],
+      'body' => [
+        [
+          'value' => '<p>Quantum radiation exposure treatments have advanced significantly in recent years, though early intervention remains crucial for optimal outcomes. Treatment protocols depend on the severity and type of quantum radiation exposure, with mild cases requiring only monitoring while severe exposure may need intensive molecular rehabilitation therapy.</p><p>Immediate treatment includes quantum decontamination procedures to remove residual radiation from the body, administration of quantum chelation compounds to bind and eliminate radioactive particles, and monitoring for cellular damage or genetic mutations caused by radiation exposure.</p><p>Advanced treatment options include molecular reconstruction therapy to repair cellular damage, genetic stabilization treatments to prevent ongoing mutations, and quantum field therapy to restore normal cellular functions disrupted by radiation exposure.</p><p>Long-term monitoring is essential as quantum radiation effects can manifest years after initial exposure, including increased cancer risk, accelerated aging, genetic instability, and development of exotic medical conditions unknown in conventional medicine.</p><p>Specialized quantum medical facilities offer comprehensive treatment programs including physical therapy for radiation-induced disabilities, psychological counseling for trauma and identity issues, and ongoing medical management for chronic conditions resulting from quantum radiation exposure.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Transporter Accident Claims']]],
+      'created' => 1704103200,
+    ],
+
+    // Quantum Leap Authorization Forms (5 entries)
+    [
+      'title' => 'Do I need special authorization to quantum leap more than 20 years?',
+      'field_faq_question' => 'Do I need special authorization to quantum leap more than 20 years?',
+      'field_date_last_reviewed' => [['value' => '2024-03-14']],
+      'body' => [
+        [
+          'value' => '<p>Yes, quantum leaps exceeding 20 years in any direction require special authorization through Form QL-2847 submitted to the Department of Temporal Operations. This restriction exists because longer temporal jumps carry significantly higher risks of creating paradoxes, disrupting historical events, or causing permanent displacement from your original timeline.</p><p>The authorization process includes comprehensive temporal impact assessments conducted by certified chronoanalysts who evaluate the potential consequences of your proposed jump on both personal and universal timelines. You must demonstrate compelling reasons for the extended leap and provide detailed plans for minimizing historical interference.</p><p>Required documentation includes medical clearance for extended temporal exposure, psychological evaluation to assess your mental preparedness for significant cultural displacement, and proof of comprehensive temporal insurance coverage. Long-distance quantum leap insurance typically costs $500-$2,000 per year of temporal displacement.</p><p>Special training requirements include completion of the Advanced Temporal Navigation Course, certification in historical period appropriate behavior and language, and emergency timeline extraction procedures. You must also designate temporal emergency contacts who can authorize rescue operations if you become stranded in an unintended time period.</p><p>Professional quantum leap guides are mandatory for first-time jumps exceeding 50 years, and all extended temporal travelers must carry emergency temporal communicators programmed with Department of Temporal Operations emergency frequencies. These devices allow contact with your original timeline in case of temporal emergency.</p><p>Authorization processing typically takes 8-12 weeks and includes thorough background investigations to ensure you have no criminal history that might be exploited through temporal manipulation. Approved long-distance quantum leapers are subject to random timeline monitoring and must submit detailed reports upon return to their original temporal period.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Quantum Leap Authorization Forms']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What medical clearance is required for quantum leap authorization?',
+      'field_faq_question' => 'What medical clearance is required for quantum leap authorization?',
+      'field_date_last_reviewed' => [['value' => '2024-11-29']],
+      'body' => [
+        [
+          'value' => '<p>Medical clearance for quantum leap authorization requires comprehensive evaluation by certified temporal physicians who specialize in the physiological and psychological effects of extended time travel. The examination process takes 2-3 days and includes both standard medical tests and specialized temporal health assessments.</p><p>Physical health evaluation includes cardiovascular stress testing to ensure your heart can withstand temporal displacement shock, neurological screening for conditions that might be worsened by chronoton exposure, and genetic stability analysis to identify potential complications from temporal radiation.</p><p>Mental health assessment evaluates your psychological readiness for cultural shock, temporal disorientation, and potential isolation from familiar time periods. Conditions such as severe anxiety, claustrophobia, or reality dissociation disorders may disqualify applicants from extended quantum leap authorization.</p><p>Age-related considerations include enhanced screening for individuals over 65 or under 18, as these age groups may experience more severe temporal displacement effects. Elderly applicants may require additional cardiac monitoring, while young applicants need evaluation of their emotional maturity for handling temporal travel stress.</p><p>Medical clearance is valid for 12 months and must be renewed for subsequent quantum leap applications. Individuals with chronic health conditions may receive conditional clearance with restrictions on maximum temporal displacement distance or required medical monitoring during extended leaps.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Quantum Leap Authorization Forms']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'Can I use quantum leap technology for commercial purposes?',
+      'field_faq_question' => 'Can I use quantum leap technology for commercial purposes?',
+      'field_date_last_reviewed' => [['value' => '2024-08-04']],
+      'body' => [
+        [
+          'value' => '<p>Commercial quantum leap operations require specialized business licensing through the Department of Temporal Commerce and compliance with strict regulations governing temporal business activities. Business applications must demonstrate legitimate commercial purposes that don\'t risk timeline integrity or historical stability.</p><p>Approved commercial uses include temporal consulting services, historical research and documentation, temporal courier services for non-critical materials, and supervised temporal tourism to pre-approved historical periods with minimal risk of timeline disruption.</p><p>Prohibited commercial activities include any business that involves changing historical events for profit, transporting modern technology to historical periods for commercial advantage, or establishing ongoing business operations in historical periods that could alter economic development.</p><p>Licensing requirements include completion of Commercial Temporal Operations Training, proof of adequate insurance coverage for timeline damage liability, and establishment of comprehensive safety protocols for protecting both operators and historical periods from commercial temporal activities.</p><p>Financial requirements include minimum capitalization of $500,000 to cover potential timeline damage liability, bonding for temporal equipment operation, and maintenance of separate insurance funds for customer protection in case of temporal business accidents or operator displacement.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Quantum Leap Authorization Forms']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'What are the restrictions on quantum leaping to the future?',
+      'field_faq_question' => 'What are the restrictions on quantum leaping to the future?',
+      'field_date_last_reviewed' => [['value' => '2024-10-11']],
+      'body' => [
+        [
+          'value' => '<p>Future quantum leap restrictions are generally less stringent than historical travel due to reduced paradox risks, but significant limitations still apply to protect temporal stability and prevent exploitation of future knowledge. Maximum forward leap distance is typically limited to 100 years without special authorization.</p><p>Information restrictions prohibit bringing back detailed knowledge of future events that could be used for personal or financial gain, including stock market information, sports betting results, lottery numbers, or technological innovations. Violations of these restrictions carry serious penalties including permanent temporal travel bans.</p><p>Future period selection is limited to approved temporal windows that have been surveyed and determined safe for visitation. Certain future periods may be restricted due to temporal anomalies, social instability, or presence of hostile future civilizations that pose risks to temporal travelers.</p><p>Return trip guarantees require proof of reliable return transportation, as getting stranded in the future poses unique challenges including potential exposure to unknown diseases, advanced technologies, or social systems that may not recognize temporal travelers\' legal rights.</p><p>Future shock prevention protocols include mandatory preparation training to help travelers cope with advanced technology, social changes, and potentially dramatic alterations to human civilization that may be psychologically traumatic for contemporary individuals.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Quantum Leap Authorization Forms']]],
+      'created' => 1704103200,
+    ],
+    [
+      'title' => 'How do I report quantum leap equipment malfunctions?',
+      'field_faq_question' => 'How do I report quantum leap equipment malfunctions?',
+      'field_date_last_reviewed' => [['value' => '2024-05-07']],
+      'body' => [
+        [
+          'value' => '<p>Quantum leap equipment malfunctions must be reported immediately to the Temporal Equipment Safety Administration hotline at 1-800-LEAP-FAIL, as these incidents can create serious timeline risks and endanger other temporal travelers. Immediate reporting helps prevent cascading equipment failures and timeline disruptions.</p><p>Critical information for malfunction reports includes equipment model and serial numbers, exact time and location when malfunction occurred, intended destination versus actual result, and detailed description of any unusual effects or symptoms experienced during the malfunction.</p><p>Safety protocols for equipment malfunctions include immediately discontinuing use of the malfunctioning device, securing the area to prevent others from using damaged equipment, and avoiding any attempts to return to your original timeline until the malfunction is investigated.</p><p>Evidence preservation requires photographing or recording the malfunctioning equipment in its post-incident state, preserving any error messages or diagnostic information displayed by the device, and collecting witness statements from anyone who observed the malfunction.</p><p>Follow-up procedures include cooperation with temporal safety investigators, providing detailed medical reports if you experienced any adverse effects from the malfunction, and potentially serving as a witness in equipment manufacturer liability investigations or regulatory enforcement actions.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'field_categories' => [['target_id' => $faq_categories_lookup['Quantum Leap Authorization Forms']]],
+      'created' => 1704103200,
+    ],
+  ];
+
+  // Create the FAQ nodes
+  $created_faq_ids = uswds_extra_create_nodes_with_paragraphs('faq', $faq_data);
+
+  // Output the results
+  if (!empty($created_faq_ids)) {
+
+    uswds_extra_append_entity_queue('faqs_template', $created_faq_ids);
+
+    \Drupal::messenger()->addMessage(t('@count FAQ nodes created successfully. Node IDs: @ids', [
+      '@count' => count($created_faq_ids),
+      '@ids' => implode(', ', $created_faq_ids),
+    ]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create FAQ nodes.'));
+  }
+}
+
+function govcsm_sample_content_update_100287() {
 }
 

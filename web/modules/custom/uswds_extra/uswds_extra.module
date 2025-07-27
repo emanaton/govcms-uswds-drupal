@@ -2174,6 +2174,44 @@ function uswds_extra_create_nodes_with_paragraphs($node_type, array $nodes_data,
   return $created_ids;
 }
 
+/**
+ * Fetch a taxonomy term ID by name, optionally filtered by vocabulary.
+ *
+ * @param string $term_name
+ *   The name of the taxonomy term to find.
+ * @param string|null $vocabulary_id
+ *   Optional. The vocabulary ID to restrict the search to. If NULL, searches
+ *   across all vocabularies.
+ *
+ * @return int|null
+ *   The taxonomy term ID if found, NULL if not found.
+ *
+ * @throws \Drupal\Component\Plugin\Exception\InvalidPluginDefinitionException
+ * @throws \Drupal\Component\Plugin\Exception\PluginNotFoundException
+ */
+function uswds_extra_get_taxonomy_term_id_by_name($term_name, $vocabulary_id = NULL) {
+  $storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+
+  // Build the query properties.
+  $properties = ['name' => $term_name];
+
+  // Add vocabulary filter if specified.
+  if (!empty($vocabulary_id)) {
+    $properties['vid'] = $vocabulary_id;
+  }
+
+  // Load terms matching the criteria.
+  $terms = $storage->loadByProperties($properties);
+
+  if (!empty($terms)) {
+    // Return the ID of the first matching term.
+    $term = reset($terms);
+    return $term->id();
+  }
+
+  return NULL;
+}
+
 ///**
 // * Frame out the 3 default Callout Icons taxonomy terms.
 // */

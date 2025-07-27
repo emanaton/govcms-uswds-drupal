@@ -28,7 +28,7 @@ function uswds_extend_custom_form_alter(&$form, FormStateInterface $form_state, 
       '#type' => 'markup',
       '#markup' => '<h2>' . t('Search FAQs:') . '</h2>'
     ];
-    $form['categories']['#options']['All'] = $form['#info']['filter-field_categories_target_id']['label'] ?: t('Category');
+//    $form['categories']['#options']['All'] = $form['#info']['filter-field_categories_target_id']['label'] ?: t('Category');
     $form['keyword']['#attributes']['placeholder'] = $form['#info']['filter-combine']['label'] ?: t('Keywords');
   }
 
