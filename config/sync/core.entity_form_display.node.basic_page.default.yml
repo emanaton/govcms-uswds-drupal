@@ -8,13 +8,10 @@ dependencies:
     - field.field.node.basic_page.field_design_system_desc
     - field.field.node.basic_page.field_meta_tags
     - field.field.node.basic_page.field_promo_image
-    - field.field.node.basic_page.field_promoted_section_page
-    - field.field.node.basic_page.field_promoted_to_oat_home
     - field.field.node.basic_page.field_row_content
     - field.field.node.basic_page.field_uswds_extend_design_system
     - field.field.node.basic_page.field_uswds_extend_teaser_image
     - field.field.node.basic_page.field_uswds_extra_format_attr
-    - field.field.node.basic_page.promoted_section_prb
     - image.style.thumbnail
     - node.type.basic_page
     - workflows.workflow.editorial
@@ -48,9 +45,7 @@ third_party_settings:
     group_promotion_options:
       children:
         - promote
-        - promoted_section_prb
         - field_promoted_section_page
-        - field_promoted_to_oat_home
         - sticky
       label: 'PROMOTION OPTIONS'
       region: content
@@ -149,20 +144,6 @@ content:
     settings:
       media_types: {  }
     third_party_settings: {  }
-  field_promoted_section_page:
-    type: boolean_checkbox
-    weight: 13
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  field_promoted_to_oat_home:
-    type: boolean_checkbox
-    weight: 14
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
   field_row_content:
     type: paragraphs
     weight: 12
@@ -227,13 +208,6 @@ content:
   promote:
     type: boolean_checkbox
     weight: 11
-    region: content
-    settings:
-      display_label: true
-    third_party_settings: {  }
-  promoted_section_prb:
-    type: boolean_checkbox
-    weight: 12
     region: content
     settings:
       display_label: true
