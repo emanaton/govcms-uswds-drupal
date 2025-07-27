@@ -20,14 +20,6 @@ body.consumer-page-green {
 
     .usa-hero__highlighted_wrapper {
       background: linear-gradient(90deg, #E7F2F5 0.96%, #F6F3D7 10.91%, #FAF3D1 21.18%, #EFF3E3 33.97%, #E1F3F8 48.67%);
-      .usa-hero__highlighted_text {
-        @include custom-body-font($font-color: $consumer-darkest-gray);
-
-        h2 {
-          @include custom-h2($font-style: 'no-italic', $font-color: $consumer-green-primary);
-          @include u-margin-bottom(0);
-        }
-      }
     }
   }
 

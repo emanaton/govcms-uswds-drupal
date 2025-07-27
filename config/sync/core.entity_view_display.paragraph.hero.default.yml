@@ -4,8 +4,6 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.hero.field_background_clip
-    - field.field.paragraph.hero.field_highlighted_text
-    - field.field.paragraph.hero.field_callout_button
     - field.field.paragraph.hero.field_callout_buttons
     - field.field.paragraph.hero.field_callout_content
     - field.field.paragraph.hero.field_callout_text
@@ -21,7 +19,6 @@ dependencies:
     - entity_reference_revisions
     - fences
     - image
-    - link
     - text
 id: paragraph.hero.default
 targetEntityType: paragraph
@@ -46,27 +43,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 1
-    region: content
-  field_callout_button:
-    type: link
-    label: hidden
-    settings:
-      trim_length: 80
-      url_only: false
-      url_plain: false
-      rel: '0'
-      target: '0'
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 4
     region: content
   field_callout_buttons:
     type: entity_reference_revisions_entity_view
@@ -135,22 +111,6 @@ content:
         fences_label_tag: div
         fences_label_classes: ''
     weight: 0
-    region: content
-  field_highlighted_text:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 6
     region: content
   field_wide_hero:
     type: boolean
