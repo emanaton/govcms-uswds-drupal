@@ -513,12 +513,11 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_100278() {
+function govcsm_sample_content_update_100279() {
   // Create 6 press release nodes
   $press_releases_data = [
     [
       'title' => 'Department of Interdimensional Transportation Announces Quantum Tunnel Network Initiative',
-      'status' => 1,
       'pr_bureau_office' => 'Office of Public Affairs, Department of Interdimensional Transportation',
       'pr_contact' => 'Quantum Transit Media Relations',
       'pr_phone' => '(877) 622-2284',
@@ -542,7 +541,6 @@ function govcsm_sample_content_update_100278() {
     ],
     [
       'title' => 'EPA Launches Atmospheric Terraforming Regulation Framework',
-      'status' => 1,
       'pr_bureau_office' => 'EPA Office of Planetary Engineering and Communications',
       'pr_contact' => 'Terraforming Press Office',
       'pr_phone' => '(877) 622-2284',
@@ -566,7 +564,6 @@ function govcsm_sample_content_update_100278() {
     ],
     [
       'title' => 'Department of Education Awards $5B for Neural Interface Learning Systems',
-      'status' => 1,
       'pr_bureau_office' => 'Department of Cybernetic Education Press Office',
       'pr_contact' => 'Neural Learning Communications Team',
       'pr_phone' => '(877) 622-2284',
@@ -590,7 +587,6 @@ function govcsm_sample_content_update_100278() {
     ],
     [
       'title' => 'HHS Announces Genetic Modification Health Services for Clone Citizens',
-      'status' => 1,
       'pr_bureau_office' => 'HHS Office of Genetic Affairs and Public Relations',
       'pr_contact' => 'Clone Health Media Relations',
       'pr_phone' => '(877) 622-2284',
@@ -614,7 +610,6 @@ function govcsm_sample_content_update_100278() {
     ],
     [
       'title' => 'Department of Commerce Launches Alien Technology Integration Framework',
-      'status' => 1,
       'pr_bureau_office' => 'Department of Xenotechnological Commerce Public Affairs',
       'pr_contact' => 'Alien Tech Commerce Relations',
       'pr_phone' => '(877) 622-2284',
@@ -638,7 +633,6 @@ function govcsm_sample_content_update_100278() {
     ],
     [
       'title' => 'USDA Announces Interplanetary Agricultural Expansion Program',
-      'status' => 1,
       'pr_bureau_office' => 'USDA Office of Galactic Agricultural Communications',
       'pr_contact' => 'Interplanetary Farming Development Communications',
       'pr_phone' => '(877) 622-2284',

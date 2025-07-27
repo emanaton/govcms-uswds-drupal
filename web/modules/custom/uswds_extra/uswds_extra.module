@@ -1971,11 +1971,13 @@ function uswds_extra_create_hierarchical_menu($menu_name, array $hierarchy_data,
  *       ]
  *     ]
  *   ]
+ * @param bool $published
+ *    Default to FALSE; indicates of node(s) should be published on creation.
  *
  * @return int|null
  *   The created node ID, or NULL on failure.
  */
-function uswds_extra_create_node_with_paragraphs($node_type, array $node_data) {
+function uswds_extra_create_node_with_paragraphs($node_type, array $node_data, bool $published = TRUE) {
   if (empty($node_data['title'])) {
     \Drupal::messenger()->addError(t('Node title is required.'));
     return NULL;
@@ -2030,6 +2032,15 @@ function uswds_extra_create_node_with_paragraphs($node_type, array $node_data) {
     \Drupal::messenger()->addMessage(t('Node "@title" created successfully.', [
       '@title' => $node_data['title'],
     ]));
+    if ($published) {
+      $node->setPublished();
+      // If Content Moderation is enabled, set the moderation state to 'published'.
+      // Ensure your workflow has a 'published' state.
+      if ($node->hasField('moderation_state')) {
+        $node->set('moderation_state', 'published');
+      }
+      $node->save();
+    }
     return $node->id();
   } catch (\Exception $e) {
     \Drupal::messenger()->addError(t('Failed to save node "@title": @error', [
@@ -2144,15 +2155,17 @@ function _uswds_extra_process_paragraph_field_value($field_value, $field_type, $
  *   The node type machine name.
  * @param array $nodes_data
  *   Array of node data arrays.
+ * @param bool $published
+ *   Default to FALSE; indicates of node(s) should be published on creation.
  *
  * @return array
  *   Array of created node IDs.
  */
-function uswds_extra_create_nodes_with_paragraphs($node_type, array $nodes_data) {
+function uswds_extra_create_nodes_with_paragraphs($node_type, array $nodes_data, bool $published = TRUE) {
   $created_ids = [];
 
   foreach ($nodes_data as $node_data) {
-    $node_id = uswds_extra_create_node_with_paragraphs($node_type, $node_data);
+    $node_id = uswds_extra_create_node_with_paragraphs($node_type, $node_data, $published);
     if ($node_id) {
       $created_ids[] = $node_id;
     }
