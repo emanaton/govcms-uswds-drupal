@@ -58,7 +58,6 @@ settings:
     media: 0
     media_library: 0
     moderated_content: 0
-    oral_health_api: 0
     redirect: 0
     redirect_404: 0
     taxonomy_term: 0

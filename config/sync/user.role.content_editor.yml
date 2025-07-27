@@ -31,7 +31,6 @@ dependencies:
     - block_content_permissions
     - block_permissions
     - book
-    - config_pages
     - content_moderation
     - content_translation
     - contextual
@@ -188,7 +187,6 @@ permissions:
   - 'edit any press_release content'
   - 'edit any remote_videos media'
   - 'edit any uswds_extend_images media'
-  - 'edit config_pages entity'
   - 'edit own archive media'
   - 'edit own audio media'
   - 'edit own basic_page content'
@@ -208,7 +206,6 @@ permissions:
   - 'edit terms in file_path_segments'
   - 'edit terms in organization_charts'
   - 'edit terms in topics'
-  - 'edit uswds_extra_view_content config page entity'
   - 'enter all revision log entry'
   - 'export single content'
   - 'import single content'
@@ -269,7 +266,6 @@ permissions:
   - 'view blog revisions'
   - 'view blog_author revisions'
   - 'view book revisions'
-  - 'view config_pages entity'
   - 'view faq revisions'
   - 'view home_page revisions'
   - 'view latest version'
@@ -281,4 +277,3 @@ permissions:
   - 'view published sitewide alert entities'
   - 'view the administration theme'
   - 'view unpublished sitewide alert entities'
-  - 'view uswds_extra_view_content config page entity'

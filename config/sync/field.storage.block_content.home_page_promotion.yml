@@ -19,16 +19,7 @@ settings:
       label: 'Rural Health'
     -
       value: '2'
-      label: 'Provider Relief'
-    -
-      value: '3'
-      label: 'Oral Health'
-    -
-      value: '5'
       label: 'Design System'
-    -
-      value: '4'
-      label: Telehealth
   allowed_values_function: ''
 module: options
 locked: false

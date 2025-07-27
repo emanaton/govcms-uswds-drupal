@@ -9,13 +9,7 @@ third_party_settings:
   menu_ui:
     available_menus:
       - default-menu
-      - ac-main-navigation
       - main
-      - main-navigation--optn
-      - main-navigation---oat
-      - prb-main-navigation
-      - rural-health-main-navigation
-      - side-menu---cicp-home
       - side-menu---web-style-guide
     parent: 'default-menu:'
     link_enabled: false

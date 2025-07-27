@@ -22,7 +22,7 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: "<front>\r\n/blog/author*\r\n/blog/author/*\r\n/rural-health\r\n/design\r\n/optn-modernization/thankyou\r\n/services\r\n/nuestros-servicios\r\n"
+    pages: '<front>'
   formatting_attribute:
     id: formatting_attribute
     formatting_attributes:

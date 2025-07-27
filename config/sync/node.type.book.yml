@@ -12,7 +12,6 @@ third_party_settings:
   menu_ui:
     available_menus:
       - books-menu
-      - side-menu---oral-health-spanish
     parent: 'books-menu:'
     link_enabled: false
   node_revision_delete:

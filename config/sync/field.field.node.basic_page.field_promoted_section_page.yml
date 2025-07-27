@@ -9,8 +9,8 @@ id: node.basic_page.field_promoted_section_page
 field_name: field_promoted_section_page
 entity_type: node
 bundle: basic_page
-label: 'Promoted to Rural Health home page'
-description: 'This is similar to Promote to Front Page except that this promotes to Rural Health''s "front" page.'
+label: 'Promoted to home page'
+description: 'This is similar to Promote to Front Page except that this promotes to "front" page.'
 required: false
 translatable: true
 default_value:

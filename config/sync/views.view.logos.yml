@@ -206,7 +206,7 @@ display:
               combine:
                 plugin_id: default
                 advanced:
-                  placeholder_text: 'Search logos by keywords, e.g., rural.'
+                  placeholder_text: 'Search logos by keywords.'
                   collapsible: false
                   is_secondary: false
                 options_show_only_used: false

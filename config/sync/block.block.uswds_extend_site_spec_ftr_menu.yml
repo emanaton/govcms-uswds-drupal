@@ -34,7 +34,7 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: '/rural-health*'
+    pages: ''
   optional_display:
     id: optional_display
     optional_display: false

@@ -7,4 +7,4 @@ _core:
 id: widget
 label: Widget
 revision: false
-description: 'Use for adding widgets like Find a Health Center, Find a Migrant and Seasonal Head Start or Find a Ryan White HIV/AIDS Program Medical Provider.'
+description: 'Use for adding widgets.'

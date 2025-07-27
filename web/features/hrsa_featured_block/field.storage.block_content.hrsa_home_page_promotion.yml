@@ -13,21 +13,6 @@ settings:
     -
       value: '0'
       label: 'Main Site'
-    -
-      value: '1'
-      label: 'Rural Health'
-    -
-      value: '2'
-      label: 'Provider Relief'
-    -
-      value: '3'
-      label: 'Oral Health'
-    -
-      value: '5'
-      label: 'Oral Health Spanish'
-    -
-      value: '4'
-      label: Telehealth
   allowed_values_function: ''
 module: options
 locked: false

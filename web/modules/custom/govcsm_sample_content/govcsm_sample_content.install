@@ -513,25 +513,197 @@ function _govcsm_sample_content_create_sample_data() {
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
 }
 
-function govcsm_sample_content_update_10020() {
-//  uswds_extra_create_node_with_paragraphs(
-//    'home_page',
-//    [
-//      'title' => 'Home',
-//      'status' => 1, // Published
-//      'field_design_system_desc' => 'Home Page',
-//      'field_hero' => [], // Empty array for empty field
-//      'field_promoted_blocks' => [
-//        [
-//          'type' => 'wysiwyg_body',
-//          'field_text' => [
-//            'value' => '<p>This is a test of adding content to the home page</p>',
-//            'format' => 'basic_html',
-//          ],
-//        ],
-//      ],
-//    ]
-//  );
+function govcsm_sample_content_update_10021() {
+  // Create 6 press release nodes
+  $press_releases_data = [
+    [
+      'title' => 'Department of Transportation Announces New Infrastructure Investment Program',
+      'body' => [
+        [
+          'value' => '<p>The U.S. Department of Transportation today announced a comprehensive $2.3 billion infrastructure investment program aimed at modernizing critical transportation networks across the nation. This initiative will focus on upgrading highways, bridges, and public transit systems in underserved communities.</p><p>"This historic investment represents our commitment to building a more resilient and equitable transportation system," said Transportation Secretary. The program is expected to create approximately 15,000 jobs and improve connectivity for millions of Americans.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'pr_bureau_office' => 'Office of Public Affairs, Department of Transportation',
+      'pr_contact' => 'Transportation Media Relations',
+      'pr_phone' => '(877) 622-2284',
+      'pr_email' => 'govcms@emanaton.com',
+      'field_date_last_reviewed' => [
+        [
+          'value' => '2025-01-15',
+        ],
+      ],
+      'field_row_content' => [
+        [
+          'type' => 'wysiwyg_body',
+          'field_text' => [
+            [
+              'value' => '<p>The U.S. Department of Transportation today announced a comprehensive $2.3 billion infrastructure investment program aimed at modernizing critical transportation networks across the nation. This initiative will focus on upgrading highways, bridges, and public transit systems in underserved communities.</p><p>"This historic investment represents our commitment to building a more resilient and equitable transportation system," said Transportation Secretary. The program is expected to create approximately 15,000 jobs and improve connectivity for millions of Americans.</p>',
+              'format' => 'full_html',
+            ],
+          ],
+        ],
+      ],
+    ],
+    [
+      'title' => 'EPA Launches National Clean Water Initiative',
+      'body' => [
+        [
+          'value' => '<p>The Environmental Protection Agency unveiled its ambitious National Clean Water Initiative today, allocating $1.8 billion toward protecting and restoring water quality in communities nationwide. The program will target pollution reduction and infrastructure improvements in over 200 municipalities.</p><p>EPA Administrator emphasized the critical importance of safe drinking water access for all Americans. "Clean water is a fundamental right, and this initiative ensures we leave no community behind," the Administrator stated during the announcement ceremony.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'pr_bureau_office' => 'EPA Office of Water and Communications',
+      'pr_contact' => 'EPA Press Office',
+      'pr_phone' => '(877) 622-2284',
+      'pr_email' => 'govcms@emanaton.com',
+      'field_date_last_reviewed' => [
+        [
+          'value' => '2025-01-10',
+        ],
+      ],
+      'field_row_content' => [
+        [
+          'type' => 'wysiwyg_body',
+          'field_text' => [
+            [
+              'value' => '<p>The Environmental Protection Agency unveiled its ambitious National Clean Water Initiative today, allocating $1.8 billion toward protecting and restoring water quality in communities nationwide. The program will target pollution reduction and infrastructure improvements in over 200 municipalities.</p><p>EPA Administrator emphasized the critical importance of safe drinking water access for all Americans. "Clean water is a fundamental right, and this initiative ensures we leave no community behind," the Administrator stated during the announcement ceremony.</p>',
+              'format' => 'full_html',
+            ],
+          ],
+        ],
+      ],
+    ],
+    [
+      'title' => 'Department of Education Awards $500M in Rural School Improvement Grants',
+      'body' => [
+        [
+          'value' => '<p>The U.S. Department of Education announced today the award of $500 million in grants to improve educational opportunities in rural schools across America. These grants will support technology upgrades, teacher training, and facility improvements in over 1,500 rural school districts.</p><p>Education Secretary highlighted the unique challenges facing rural education. "Rural students deserve the same quality education as their urban counterparts. These grants will help bridge the opportunity gap and ensure every child has access to 21st-century learning tools."</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'pr_bureau_office' => 'Department of Education Press Office',
+      'pr_contact' => 'Education Communications Team',
+      'pr_phone' => '(877) 622-2284',
+      'pr_email' => 'govcms@emanaton.com',
+      'field_date_last_reviewed' => [
+        [
+          'value' => '2025-01-05',
+        ],
+      ],
+      'field_row_content' => [
+        [
+          'type' => 'wysiwyg_body',
+          'field_text' => [
+            [
+              'value' => '<p>The U.S. Department of Education announced today the award of $500 million in grants to improve educational opportunities in rural schools across America. These grants will support technology upgrades, teacher training, and facility improvements in over 1,500 rural school districts.</p><p>Education Secretary highlighted the unique challenges facing rural education. "Rural students deserve the same quality education as their urban counterparts. These grants will help bridge the opportunity gap and ensure every child has access to 21st-century learning tools."</p>',
+              'format' => 'full_html',
+            ],
+          ],
+        ],
+      ],
+    ],
+    [
+      'title' => 'HHS Announces Expanded Mental Health Services for Veterans',
+      'body' => [
+        [
+          'value' => '<p>The Department of Health and Human Services, in partnership with the Department of Veterans Affairs, announced today the expansion of mental health services for veterans nationwide. The $750 million initiative will establish 50 new community-based mental health centers and expand telehealth services.</p><p>"Our veterans deserve comprehensive mental health support when they return home," said the HHS Secretary. The program aims to reduce wait times and increase access to specialized care for PTSD, depression, and substance abuse disorders affecting the veteran community.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'pr_bureau_office' => 'HHS Office of the Assistant Secretary for Public Affairs',
+      'pr_contact' => 'HHS Media Relations',
+      'pr_phone' => '(877) 622-2284',
+      'pr_email' => 'govcms@emanaton.com',
+      'field_date_last_reviewed' => [
+        [
+          'value' => '2024-12-28',
+        ],
+      ],
+      'field_row_content' => [
+        [
+          'type' => 'wysiwyg_body',
+          'field_text' => [
+            [
+              'value' => '<p>The Department of Health and Human Services, in partnership with the Department of Veterans Affairs, announced today the expansion of mental health services for veterans nationwide. The $750 million initiative will establish 50 new community-based mental health centers and expand telehealth services.</p><p>"Our veterans deserve comprehensive mental health support when they return home," said the HHS Secretary. The program aims to reduce wait times and increase access to specialized care for PTSD, depression, and substance abuse disorders affecting the veteran community.</p>',
+              'format' => 'full_html',
+            ],
+          ],
+        ],
+      ],
+    ],
+    [
+      'title' => 'Department of Commerce Launches Small Business Digital Transformation Initiative',
+      'body' => [
+        [
+          'value' => '<p>The U.S. Department of Commerce today launched a comprehensive Small Business Digital Transformation Initiative, providing $300 million in funding and technical assistance to help small businesses adopt digital technologies. The program will serve over 25,000 small businesses nationwide over the next three years.</p><p>Commerce Secretary stated, "Small businesses are the backbone of our economy, and this initiative ensures they have the tools needed to compete in the digital marketplace." The program includes cybersecurity training, e-commerce platform development, and digital marketing support.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'pr_bureau_office' => 'Department of Commerce Public Affairs',
+      'pr_contact' => 'Commerce Press Relations',
+      'pr_phone' => '(877) 622-2284',
+      'pr_email' => 'govcms@emanaton.com',
+      'field_date_last_reviewed' => [
+        [
+          'value' => '2024-12-20',
+        ],
+      ],
+      'field_row_content' => [
+        [
+          'type' => 'wysiwyg_body',
+          'field_text' => [
+            [
+              'value' => '<p>The U.S. Department of Commerce today launched a comprehensive Small Business Digital Transformation Initiative, providing $300 million in funding and technical assistance to help small businesses adopt digital technologies. The program will serve over 25,000 small businesses nationwide over the next three years.</p><p>Commerce Secretary stated, "Small businesses are the backbone of our economy, and this initiative ensures they have the tools needed to compete in the digital marketplace." The program includes cybersecurity training, e-commerce platform development, and digital marketing support.</p>',
+              'format' => 'full_html',
+            ],
+          ],
+        ],
+      ],
+    ],
+    [
+      'title' => 'USDA Announces Record Investment in Renewable Energy for Rural Communities',
+      'body' => [
+        [
+          'value' => '<p>The United States Department of Agriculture announced today a record $2.1 billion investment in renewable energy projects for rural communities. This funding will support solar, wind, and biofuel initiatives across 45 states, helping rural America lead the transition to clean energy.</p><p>"Rural communities have always been innovators, and now they\'re pioneering America\'s clean energy future," said Agriculture Secretary. The investment is expected to create 8,000 jobs and reduce energy costs for rural families and businesses by an average of 20%.</p>',
+          'format' => 'full_html',
+        ],
+      ],
+      'pr_bureau_office' => 'USDA Office of Communications',
+      'pr_contact' => 'USDA Rural Development Communications',
+      'pr_phone' => '(877) 622-2284',
+      'pr_email' => 'govcms@emanaton.com',
+      'field_date_last_reviewed' => [
+        [
+          'value' => '2024-12-15',
+        ],
+      ],
+      'field_row_content' => [
+        [
+          'type' => 'wysiwyg_body',
+          'field_text' => [
+            [
+              'value' => '<p>The United States Department of Agriculture announced today a record $2.1 billion investment in renewable energy projects for rural communities. This funding will support solar, wind, and biofuel initiatives across 45 states, helping rural America lead the transition to clean energy.</p><p>"Rural communities have always been innovators, and now they\'re pioneering America\'s clean energy future," said Agriculture Secretary. The investment is expected to create 8,000 jobs and reduce energy costs for rural families and businesses by an average of 20%.</p>',
+              'format' => 'full_html',
+            ],
+          ],
+        ],
+      ],
+    ],
+  ];
+
+  // Create the press release nodes
+  $created_node_ids = uswds_extra_create_nodes_with_paragraphs('press_release', $press_releases_data);
+
+  // Output the results
+  if (!empty($created_node_ids)) {
+    \Drupal::messenger()->addMessage(t('@count press release nodes created successfully. Node IDs: @ids', [
+      '@count' => count($created_node_ids),
+      '@ids' => implode(', ', $created_node_ids),
+    ]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create press release nodes.'));
+  }
 
 }
 
