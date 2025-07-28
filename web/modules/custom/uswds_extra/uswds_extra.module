@@ -3,6 +3,7 @@
 use Drupal\Core\Entity\EntityTypeInterface;
 use Drupal\Core\Field\BaseFieldDefinition;
 use Drupal\Core\Field\FieldStorageDefinitionInterface;
+use Drupal\Core\File\FileSystemInterface;
 use Drupal\Core\Routing\RouteMatchInterface;
 use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\Core\Url;
@@ -1960,19 +1961,9 @@ function uswds_extra_create_hierarchical_menu($menu_name, array $hierarchy_data,
  * @param string $node_type
  *   The node type machine name.
  * @param array $node_data
- *   Node data including paragraph fields. Structure:
- *   [
- *     'title' => 'Node title',
- *     'field_paragraph_field' => [
- *       [
- *         'type' => 'paragraph_type',
- *         'field_name' => 'field_value',
- *         'field_child_paragraphs' => [...] // Nested paragraphs
- *       ]
- *     ]
- *   ]
+ *   Node data including paragraph fields.
  * @param bool $published
- *    Default to FALSE; indicates of node(s) should be published on creation.
+ *   Default to TRUE; indicates if node should be published on creation.
  *
  * @return int|null
  *   The created node ID, or NULL on failure.
@@ -1990,7 +1981,7 @@ function uswds_extra_create_node_with_paragraphs($node_type, array $node_data, b
     'status' => isset($node_data['status']) ? $node_data['status'] : 1,
   ];
 
-  // Process paragraph fields and other fields.
+  // Process fields using centralized field processor.
   $field_manager = \Drupal::service('entity_field.manager');
   $field_definitions = $field_manager->getFieldDefinitions('node', $node_type);
 
@@ -1999,29 +1990,9 @@ function uswds_extra_create_node_with_paragraphs($node_type, array $node_data, b
       continue; // Already handled.
     }
 
-    if (!isset($field_definitions[$field_name])) {
-      \Drupal::messenger()->addWarning(t('Field @field does not exist for node type @type.', [
-        '@field' => $field_name,
-        '@type' => $node_type,
-      ]));
-      continue;
-    }
-
-    $field_definition = $field_definitions[$field_name];
-    $field_type = $field_definition->getType();
-
-    if ($field_type === 'entity_reference_revisions') {
-      // Process paragraph field.
-      $paragraph_ids = _uswds_extra_create_paragraphs($field_value);
-      if (!empty($paragraph_ids)) {
-        $processed_node_data[$field_name] = $paragraph_ids;
-      }
-    } else {
-      // Process regular field.
-      $processed_value = _uswds_extra_process_node_field_value($field_value, $field_type, $field_name);
-      if ($processed_value !== FALSE) {
-        $processed_node_data[$field_name] = $processed_value;
-      }
+    $processed_value = _uswds_extra_process_field($field_name, $field_value, $field_definitions, 'node', $node_type);
+    if ($processed_value !== FALSE) {
+      $processed_node_data[$field_name] = $processed_value;
     }
   }
 
@@ -2035,7 +2006,6 @@ function uswds_extra_create_node_with_paragraphs($node_type, array $node_data, b
     if ($published) {
       $node->setPublished();
       // If Content Moderation is enabled, set the moderation state to 'published'.
-      // Ensure your workflow has a 'published' state.
       if ($node->hasField('moderation_state')) {
         $node->set('moderation_state', 'published');
       }
@@ -2079,35 +2049,15 @@ function _uswds_extra_create_paragraphs(array $paragraphs_data) {
       'type' => $paragraph_type,
     ];
 
-    // Process each field.
+    // Process each field using centralized field processor.
     foreach ($paragraph_data as $field_name => $field_value) {
       if ($field_name === 'type') {
         continue; // Already handled.
       }
 
-      if (!isset($field_definitions[$field_name])) {
-        \Drupal::messenger()->addWarning(t('Field @field does not exist for paragraph type @type.', [
-          '@field' => $field_name,
-          '@type' => $paragraph_type,
-        ]));
-        continue;
-      }
-
-      $field_definition = $field_definitions[$field_name];
-      $field_type = $field_definition->getType();
-
-      if ($field_type === 'entity_reference_revisions') {
-        // Recursively create child paragraphs first.
-        $child_paragraph_ids = _uswds_extra_create_paragraphs($field_value);
-        if (!empty($child_paragraph_ids)) {
-          $processed_paragraph_data[$field_name] = $child_paragraph_ids;
-        }
-      } else {
-        // Process regular field.
-        $processed_value = _uswds_extra_process_paragraph_field_value($field_value, $field_type, $field_name);
-        if ($processed_value !== FALSE) {
-          $processed_paragraph_data[$field_name] = $processed_value;
-        }
+      $processed_value = _uswds_extra_process_field($field_name, $field_value, $field_definitions, 'paragraph', $paragraph_type);
+      if ($processed_value !== FALSE) {
+        $processed_paragraph_data[$field_name] = $processed_value;
       }
     }
 
@@ -2132,6 +2082,171 @@ function _uswds_extra_create_paragraphs(array $paragraphs_data) {
   }
 
   return $created_ids;
+}
+
+/**
+ * Centralized field processing function for both nodes and paragraphs.
+ *
+ * @param string $field_name
+ *   The field name being processed.
+ * @param mixed $field_value
+ *   The field value to process.
+ * @param array $field_definitions
+ *   Array of field definitions for the entity type/bundle.
+ * @param string $entity_type
+ *   The entity type (node, paragraph, etc.).
+ * @param string $bundle
+ *   The bundle name.
+ *
+ * @return mixed|false
+ *   Processed field value or FALSE on failure.
+ */
+
+function _uswds_extra_process_field($field_name, $field_value, array $field_definitions, $entity_type, $bundle) {
+  // Check if field exists.
+  if (!isset($field_definitions[$field_name])) {
+    \Drupal::messenger()->addWarning(t('Field @field does not exist for @entity_type @bundle.', [
+      '@field' => $field_name,
+      '@entity_type' => $entity_type,
+      '@bundle' => $bundle,
+    ]));
+    return FALSE;
+  }
+
+  $field_definition = $field_definitions[$field_name];
+  $field_type = $field_definition->getType();
+
+  // Handle different field types.
+  switch ($field_type) {
+    case 'entity_reference_revisions':
+      // Process paragraph field.
+      $paragraph_ids = _uswds_extra_create_paragraphs($field_value);
+      return !empty($paragraph_ids) ? $paragraph_ids : FALSE;
+
+    case 'image':
+      // Process image field.
+      return _uswds_extra_process_image_field($field_value);
+
+    case 'list_string':
+      // Process list string field.
+      if (is_string($field_value)) {
+        // Split on commas with optional spaces around them
+        $values = preg_split('/\s*,\s*/', $field_value, -1, PREG_SPLIT_NO_EMPTY);
+        $result = [];
+        foreach ($values as $value) {
+          $result[] = ['value' => $value];
+        }
+        return $result;
+      } elseif (is_array($field_value)) {
+        return $field_value;
+      }
+      return FALSE;
+
+    case 'file':
+      // Process file field.
+      if (is_string($field_value)) {
+        // Create file entity from file path
+        $file_system = \Drupal::service('file_system');
+
+        if (file_exists($field_value)) {
+          $destination = 'public://data/' . $field_value;
+          $directory = dirname($destination);
+          $file_system->prepareDirectory($directory, FileSystemInterface::CREATE_DIRECTORY);
+
+          $file_repository = \Drupal::service('file.repository');
+          $file = $file_repository->writeData(file_get_contents($field_value), $destination, FileSystemInterface::EXISTS_REPLACE);
+          if ($file) {
+            return [['target_id' => $file->id()]];
+          }
+        }
+      }
+      return FALSE;
+
+    default:
+      // Process regular field using appropriate handler.
+      if ($entity_type === 'node') {
+        return _uswds_extra_process_node_field_value($field_value, $field_type, $field_name);
+      } elseif ($entity_type === 'paragraph') {
+        return _uswds_extra_process_paragraph_field_value($field_value, $field_type, $field_name);
+      }
+      return FALSE;
+  }
+}
+
+/**
+ * Helper function to process image fields.
+ *
+ * @param mixed $field_value
+ *   The image field value - can be a string path or array with image data.
+ *
+ * @return array|false
+ *   Array with file entity data or FALSE on failure.
+ */
+function _uswds_extra_process_image_field($field_value) {
+  // Handle string path to image file
+  if (is_string($field_value)) {
+    $image_path = $field_value;
+    $image_data = [];
+  } elseif (is_array($field_value) && isset($field_value['path'])) {
+    $image_path = $field_value['path'];
+    $image_data = $field_value;
+    unset($image_data['path']);
+  } else {
+    return FALSE;
+  }
+
+  // Get the absolute path to the image
+  $file_system = \Drupal::service('file_system');
+  $absolute_path = DRUPAL_ROOT . '/' . ltrim($image_path, '/');
+
+  // Check if file exists
+  if (!file_exists($absolute_path)) {
+    \Drupal::messenger()->addWarning(t('Image file not found: @path', ['@path' => $image_path]));
+    return FALSE;
+  }
+
+  try {
+    // Read the file and create a managed file
+    $file_contents = file_get_contents($absolute_path);
+    $filename = basename($image_path);
+
+    // Create managed file
+    $file = \Drupal::service('file.repository')->writeData(
+      $file_contents,
+      'public://' . $filename,
+      FileSystemInterface::EXISTS_REPLACE
+    );
+
+    if ($file) {
+      // Prepare the return data with file ID
+      $return_data = [
+        'target_id' => $file->id(),
+      ];
+
+      // Add any additional image field data (alt text, title, etc.)
+      if (isset($image_data['alt'])) {
+        $return_data['alt'] = $image_data['alt'];
+      }
+      if (isset($image_data['title'])) {
+        $return_data['title'] = $image_data['title'];
+      }
+      if (isset($image_data['width'])) {
+        $return_data['width'] = $image_data['width'];
+      }
+      if (isset($image_data['height'])) {
+        $return_data['height'] = $image_data['height'];
+      }
+
+      return $return_data;
+    }
+  } catch (\Exception $e) {
+    \Drupal::messenger()->addError(t('Failed to create managed file for image @path: @error', [
+      '@path' => $image_path,
+      '@error' => $e->getMessage(),
+    ]));
+  }
+
+  return FALSE;
 }
 
 /**

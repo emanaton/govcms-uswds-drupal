@@ -9,6 +9,7 @@ dependencies:
     - paragraphs.paragraphs_type.callout_key_info
     - paragraphs.paragraphs_type.featured_content_boxes
     - paragraphs.paragraphs_type.file_to_table
+    - paragraphs.paragraphs_type.horizontal_rule
     - paragraphs.paragraphs_type.image_map
     - paragraphs.paragraphs_type.media_grid
     - paragraphs.paragraphs_type.organization_chart
@@ -42,6 +43,7 @@ settings:
       reference_view: reference_view
       uswds_alert: uswds_alert
       callout_key_info: callout_key_info
+      horizontal_rule: horizontal_rule
       uswds_grid_columns: uswds_grid_columns
     negate: 0
     target_bundles_drag_drop:
@@ -66,9 +68,6 @@ settings:
       callout_key_info:
         weight: 27
         enabled: true
-      email_signup_form:
-        weight: 34
-        enabled: true
       featured_content_box:
         weight: 18
         enabled: false
@@ -83,7 +82,7 @@ settings:
         enabled: false
       horizontal_rule:
         weight: 38
-        enabled: false
+        enabled: true
       image_map:
         weight: 24
         enabled: true
@@ -102,9 +101,6 @@ settings:
       reference_view:
         weight: 24
         enabled: true
-      translated_node:
-        weight: 37
-        enabled: false
       uswds_alert:
         weight: 25
         enabled: true
@@ -117,12 +113,6 @@ settings:
       uswds_grid_columns:
         weight: 38
         enabled: true
-      widget_block:
-        weight: 25
-        enabled: false
-      widget_pair:
-        weight: 26
-        enabled: false
       wysiwyg_body:
         weight: 16
         enabled: true

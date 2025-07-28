@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.uswds_collection
-    - field.field.node.basic_page.body
     - field.field.node.basic_page.field_date_last_reviewed
     - field.field.node.basic_page.field_design_system_desc
     - field.field.node.basic_page.field_meta_tags
@@ -87,7 +86,6 @@ content:
     region: content
 hidden:
   addtoany: true
-  body: true
   field_meta_tags: true
   field_promo_image: true
   field_row_content: true

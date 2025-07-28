@@ -4,7 +4,6 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.uswds_card
-    - field.field.node.basic_page.body
     - field.field.node.basic_page.field_date_last_reviewed
     - field.field.node.basic_page.field_design_system_desc
     - field.field.node.basic_page.field_meta_tags
@@ -16,30 +15,12 @@ dependencies:
     - node.type.basic_page
   module:
     - fences
-    - text
     - user
 id: node.basic_page.uswds_card
 targetEntityType: node
 bundle: basic_page
 mode: uswds_card
 content:
-  body:
-    type: text_summary_or_trimmed
-    label: hidden
-    settings:
-      trim_length: 600
-    third_party_settings:
-      fences:
-        fences_field_tag: div
-        fences_field_classes: ''
-        fences_field_items_wrapper_tag: none
-        fences_field_items_wrapper_classes: ''
-        fences_field_item_tag: div
-        fences_field_item_classes: ''
-        fences_label_tag: div
-        fences_label_classes: ''
-    weight: 2
-    region: content
   content_moderation_control:
     settings: {  }
     third_party_settings: {  }

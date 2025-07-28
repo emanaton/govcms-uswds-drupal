@@ -6,6 +6,7 @@
  */
 
 use Drupal\node\Entity\Node;
+use Drupal\pathauto\PathautoState;
 use Drupal\taxonomy\Entity\Term;
 use Drupal\menu_link_content\Entity\MenuLinkContent;
 use Drupal\Core\File\FileSystemInterface;
@@ -22,14 +23,85 @@ function govcsm_sample_content_install() {
  * Create sample content.
  */
 function _govcsm_sample_content_create_sample_data() {
-
+  govcsm_sample_content_add_home_page();
   govcsm_sample_content_add_taxonomies();
   govcsm_sample_content_add_menus();
   govcsm_sample_content_add_press_releases();
   govcsm_sample_content_add_faqs();
+  govcsm_sample_content_add_press_releases();
+  govcsm_sample_content_add_organization_page();
+  govcsm_sample_content_add_contact_page();
+  govcsm_sample_content_add_careers_page();
+  govcsm_sample_content_add_data_page();
 
   \Drupal::messenger()->addMessage(t('Sample content has been created successfully.'));
+}
 
+/**
+ * Create home page content.
+ */
+function govcsm_sample_content_add_home_page() {
+  // Create home page node with paragraphs
+  $home_page_data = [
+    'title' => 'Home',
+    'field_row_content' => [
+      [
+        'type' => 'hero',
+        'field_hero_background_image' => '../assets/images/hero-image-2000pxw.jpg',
+        'field_callout_content' => [
+          [
+            'value' => '<p>Open Source. Scalable. Secure. Compliant with continuous audits for Accessibility, Security, and ATO. FedRAMP, USWDS, HIPAA, Section 508 Compliance, and DOJ WCAG 2.1 AA with Automated Accessibility Testing (e.g., site improve). Designed with public sector workflows in mind, enabling your team to deliver citizen services efficiently and effectively.</p>',
+            'format' => 'full_html',
+          ],
+        ],
+        'field_callout_buttons' => [
+          [
+            'type' => 'callout_buttons',
+            'field_uswds_extend_button' => [
+              'uri' => 'https://govcms.com/',
+              'title' => 'GovCMS',
+            ],
+          ],
+        ],
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [[
+            'value' => '
+              <h2>Welcome to the Federal Bureau of Interdimensional Affairs</h2>
+              <p>The Federal Bureau of Interdimensional Affairs (FBIA) serves as the primary governmental interface between our reality and the countless parallel dimensions that intersect with our universe. Established in 2019 following the Great Portal Incident, our agency ensures the safe, secure, and compliant management of all transdimensional activities within United States jurisdiction.</p>
+
+              <p>Our mission encompasses everything from processing alien immigration documentation to regulating time travel permits, maintaining the delicate balance between technological advancement and temporal stability. We work closely with allied agencies across multiple realities to ensure consistent policy implementation and dimensional security protocols.</p>
+
+              <h2>Core Services and Operations</h2>
+              <p>The FBIA operates under strict federal guidelines while adapting to the unique challenges posed by multidimensional governance. Our specialized divisions handle quantum compliance auditing, interdimensional trade regulations, and emergency response for reality-distortion events. We maintain 24/7 monitoring of all registered portal activities and provide comprehensive support services for entities transitioning between dimensional planes.</p>
+
+              <p>Through our advanced AI-assisted case management systems and blockchain-secured dimensional databases, we ensure that all cross-reality transactions meet the highest standards of security and accountability. Our commitment to accessibility extends across all known dimensions, with translation services available in over 847 alien languages and 23 forms of telepathic communication.</p>
+
+              <h2>Innovation and Public Service</h2>
+              <p>As we continue to expand our understanding of the multiverse, the FBIA remains dedicated to serving both human and non-human citizens with the utmost professionalism and efficiency. Our digital-first approach leverages cutting-edge technology while maintaining the human touch essential to effective public service delivery.</p>
+            ',
+            'format' => 'full_html',
+          ]],
+      ],
+      [
+        'type' => 'reference_view',
+        'field_uswds_extend_title' => 'News',
+        'field_uswds_extend_views_block' => [
+          'target_id' => 'press_releases',
+          'display_id' => 'news_announcements_block_uswds_collection',
+        ],
+      ],
+    ],
+  ];
+
+  $home_page_id = uswds_extra_create_node_with_paragraphs('home_page', $home_page_data, TRUE);
+
+  if ($home_page_id) {
+    \Drupal::messenger()->addMessage(t('Home page created successfully with ID: @id', ['@id' => $home_page_id]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create home page.'));
+  }
 }
 
 /**
@@ -414,6 +486,27 @@ function govcsm_sample_content_add_taxonomies(): void {
  */
 function govcsm_sample_content_add_menus(): void {
   uswds_extra_populate_menu(
+    'main',
+    [
+      [
+        'title' => 'Home',
+        'uri' => 'internal:/',
+        'weight' => 0,
+      ],
+      [
+        'title' => 'Data',
+        'uri' => 'internal:/data',
+        'weight' => 1,
+      ],
+      [
+        'title' => 'FAQs',
+        'uri' => 'internal:/faq',
+        'weight' => 2,
+      ],
+    ]
+  );
+
+  uswds_extra_populate_menu(
     'footer',
     [
       [
@@ -495,18 +588,23 @@ function govcsm_sample_content_add_menus(): void {
     [
       [
         'title' => 'Organization',
-        'uri' => 'https://govcms.com/',
+        'uri' => 'internal:/organization',
         'weight' => 0,
       ],
       [
         'title' => 'News Center',
-        'uri' => 'https://govcms.com/',
+        'uri' => 'internal:/about/news/press-releases',
         'weight' => 1,
       ],
       [
-        'title' => 'Contact Us',
-        'uri' => 'https://govcms.com/',
+        'title' => 'Careers',
+        'uri' => 'internal:/careers',
         'weight' => 2,
+      ],
+      [
+        'title' => 'Contact Us',
+        'uri' => 'internal:/contact',
+        'weight' => 3,
       ],
     ]
   );
@@ -1539,7 +1637,462 @@ function govcsm_sample_content_add_faqs() {
   }
 }
 
-function govcsm_sample_content_update_8001() {
+/**
+ * Create Organization Page content.
+ */
+function govcsm_sample_content_add_organization_page() {
+  // Create organization page node with paragraphs
+  $organization_page_data = [
+    'title' => 'Organization',
+    'path' => [
+      'alias' => '/organization',
+      'pathauto' => PathautoState::SKIP,
+    ],
+    'field_row_content' => [
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Office of the Interdimensional Administrator</h2>
+              <p>The Office of the Interdimensional Administrator serves as the central coordinating body for all multidimensional governmental operations within the Federal Bureau of Interdimensional Affairs. This office oversees strategic planning across parallel realities, ensures dimensional policy consistency, and maintains diplomatic relations with alternate versions of world governments.</p>
 
+              <p>Under the leadership of Administrator Dr. Quantum Nexus, this office coordinates the complex matrix of interdimensional bureaucracy, managing everything from reality-crossing budget allocations to temporal jurisdiction disputes. The office maintains specialized divisions focused on portal technology advancement, multiverse communications, and parallel universe external affairs.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'organization_chart',
+        'organization_chart_parent' => uswds_extra_fetch_term('OFFICE OF THE INTERDIMENSIONAL ADMINISTRATOR', 'organization_charts'),
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Artificial Intelligence Health Bureau</h2>
+              <p>The Artificial Intelligence Health Bureau (AIHB) represents a groundbreaking fusion of healthcare delivery and advanced artificial intelligence systems. Established to address the unique medical needs of both human and synthetic citizens, this bureau oversees cybernetic wellness programs, robotic operations management, and digital health innovation initiatives across all dimensional territories.</p>
+
+              <p>The AIHB operates specialized divisions focused on cybernetic rehabilitation, neural network development, and android special health needs. Our advanced AI epidemiology research division conducts cutting-edge studies on machine learning applications in healthcare, while our digital strategy office ensures seamless integration of artificial intelligence technologies in medical service delivery. The bureau maintains comprehensive health records for over 2.3 million artificial beings and provides specialized care coordination for human-AI hybrid families.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'organization_chart',
+        'organization_chart_parent' => uswds_extra_fetch_term('AIHB Artificial Intelligence Health Bureau', 'organization_charts'),
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Bureau of Extraterrestrial Immigration Services</h2>
+              <p>The Bureau of Extraterrestrial Immigration Services (BEIS) manages the complex process of integrating non-human species into American society while maintaining strict security protocols and cultural sensitivity standards. This bureau processes documentation for alien residents, manages species classification systems, and provides universal translation services for over 847 known alien languages and 23 forms of telepathic communication.</p>
+
+              <p>BEIS operates through specialized divisions including the Executive Secretariat for high-level alien diplomatic affairs, the Office of Intergalactic Budget and Finance for managing immigration-related funding across multiple star systems, and the Division of Species Classification for maintaining comprehensive databases of alien biological and social characteristics. The bureau has successfully processed over 1.2 million immigration applications from 156 different alien species since its establishment following the Great Contact Event of 2019.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'organization_chart',
+        'organization_chart_parent' => uswds_extra_fetch_term('BEIS Bureau of Extraterrestrial Immigration Services', 'organization_charts'),
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Federal Office of Space-Time Legal and Regional Affairs</h2>
+              <p>The Federal Office of Space-Time Legal and Regional Affairs (FSLRA) coordinates legal jurisdiction across multiple dimensions, star systems, and temporal zones. This office manages regional operations spanning from Mars Colony Alpha to the Andromeda Sector Gamma, ensuring consistent application of federal law across space-time boundaries while respecting local dimensional variations and cultural practices.</p>
+
+              <p>FSLRA maintains specialized divisions for cosmic strategic external engagement, interdimensional administrative operations, and regional office coordination across multiple planetary systems. The office oversees legal compliance for time travel activities, manages interdimensional treaty negotiations, and provides legal support for citizens working in alternate realities. With regional offices spanning four different solar systems and multiple parallel Earth dimensions, FSLRA ensures that American legal principles remain consistent regardless of location in space or time.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'organization_chart',
+        'organization_chart_parent' => uswds_extra_fetch_term('FSLRA Federal Office of Space-Time Legal and Regional Affairs', 'organization_charts'),
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Office of Time Travel Regulation</h2>
+              <p>The Office of Time Travel Regulation (OTTR) serves as the primary regulatory body overseeing all temporal transportation activities within United States jurisdiction. This office issues time travel permits, monitors temporal paradox prevention protocols, and maintains the integrity of the space-time continuum through advanced chronological data systems and timeline monitoring technology.</p>
+
+              <p>OTTR operates specialized divisions including the Office of Temporal Operations Management for coordinating time travel schedules across multiple eras, the Division of Timeline Integrity for preventing dangerous alterations to historical events, and the Division of Paradox Prevention for managing the complex scientific and ethical challenges of temporal manipulation. The office processes over 45,000 time travel applications annually and maintains emergency response protocols for temporal anomalies and reality distortion events. Through partnerships with quantum acquisition and policy offices, OTTR ensures that time travel remains both safe and accessible for legitimate scientific, historical, and personal purposes.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'organization_chart',
+        'organization_chart_parent' => uswds_extra_fetch_term('OTTR Office of Time Travel Regulation', 'organization_charts'),
+      ],
+    ],
+  ];
+
+  $organization_page_id = uswds_extra_create_node_with_paragraphs('basic_page', $organization_page_data, TRUE);
+
+  if ($organization_page_id) {
+    \Drupal::messenger()->addMessage(t('Organization page created successfully with ID: @id', ['@id' => $organization_page_id]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create organization page.'));
+  }
 }
+
+
+/**
+ * Create Contact Us page content.
+ */
+function govcsm_sample_content_add_contact_page() {
+  // Create contact us page node
+  $contact_page_data = [
+    'title' => 'Contact Us',
+    'path' => [
+      'alias' => '/contact',
+      'pathauto' => PathautoState::SKIP,
+    ],
+    'field_row_content' => [
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Get in Touch with the Federal Bureau of Interdimensional Affairs</h2>
+              <p>We welcome your questions, comments, and feedback about our interdimensional services and programs. Our dedicated team is here to assist you with inquiries related to time travel permits, alien immigration documentation, portal licensing, and all other multidimensional governmental services.</p>
+
+              <h3>Contact Information</h3>
+              <p><strong>Mailing Address:</strong><br>
+              Federal Bureau of Interdimensional Affairs<br>
+              1500 Quantum Street NW<br>
+              Washington, DC 20220</p>
+
+              <p><strong>Phone:</strong> <a href="tel:8776222284">(877) 622-2284</a><br>
+              <strong>Email:</strong> <a href="mailto:govcms@emanaton.com">govcms@emanaton.com</a></p>
+
+              <h3>Office Hours</h3>
+              <p>Our offices are open Monday through Friday, 8:00 AM to 5:00 PM EST, across all dimensional time zones. For emergency interdimensional incidents or temporal paradox situations, our 24/7 hotline is available at the number above.</p>
+
+              <h3>What We Can Help You With</h3>
+              <ul>
+                <li>Time travel permit applications and renewals</li>
+                <li>Interdimensional portal licensing inquiries</li>
+                <li>Alien immigration documentation assistance</li>
+                <li>Quantum health services information</li>
+                <li>Cybernetic wellness program enrollment</li>
+                <li>Teleportation safety protocol questions</li>
+                <li>Dimensional compliance and regulatory guidance</li>
+                <li>General information about FBIA services and programs</li>
+              </ul>
+
+              <p>Please allow 2-3 business days for email responses, or 4-7 dimensional rotations for complex multiversal inquiries. For immediate assistance with urgent matters, please call our main number during business hours.</p>
+
+              <p>We appreciate your interest in the Federal Bureau of Interdimensional Affairs and look forward to serving you across all realities and dimensions.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+    ],
+  ];
+
+  $contact_page_id = uswds_extra_create_node_with_paragraphs('basic_page', $contact_page_data, TRUE);
+
+  if ($contact_page_id) {
+    \Drupal::messenger()->addMessage(t('Contact Us page created successfully with ID: @id', ['@id' => $contact_page_id]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create Contact Us page.'));
+  }
+}
+
+/**
+ * Create Careers page content.
+ */
+function govcsm_sample_content_add_careers_page() {
+  // Create careers page node
+  $careers_page_data = [
+    'title' => 'Careers',
+    'path' => [
+      'alias' => '/careers',
+      'pathauto' => PathautoState::SKIP,
+    ],
+    'field_row_content' => [
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Join the Federal Bureau of Interdimensional Affairs</h2>
+              <p>The Federal Bureau of Interdimensional Affairs offers exciting career opportunities for qualified individuals interested in serving their country across multiple dimensions and realities. We are committed to building a diverse workforce that reflects the multiverse we serve, welcoming applications from humans, artificial intelligences, extraterrestrial beings, and interdimensional entities.</p>
+
+              <p>Our agency provides comprehensive benefits including quantum health insurance, temporal vacation time, reality-crossing relocation assistance, and professional development opportunities spanning multiple universes. We maintain a culture of innovation, collaboration, and excellence while working on the most advanced governmental challenges of our time.</p>
+
+              <p>If you are interested in any of the positions listed below, please send your resume, cover letter, and any relevant dimensional certifications to <a href="mailto:govcms@emanaton.com">govcms@emanaton.com</a>. For positions requiring security clearance, please include your multiverse background check documentation.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'horizontal_rule',
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h3>Senior Portal Operations Specialist</h3>
+              <p><strong>Department:</strong> Office of the Interdimensional Administrator<br>
+              <strong>Location:</strong> Washington, DC (Primary Reality)<br>
+              <strong>Security Clearance:</strong> Top Secret/Quantum Access Required</p>
+
+              <p>We are seeking an experienced Portal Operations Specialist to manage and maintain interdimensional gateway systems across multiple realities. The successful candidate will oversee daily portal calibrations, coordinate cross-dimensional travel schedules, and ensure compliance with all multiverse safety protocols.</p>
+
+              <p><strong>Responsibilities:</strong></p>
+              <ul>
+                <li>Monitor portal stability matrices and quantum flux readings</li>
+                <li>Conduct routine maintenance on dimensional gateway equipment</li>
+                <li>Process travel authorizations for interdimensional personnel</li>
+                <li>Respond to portal emergencies and dimensional anomalies</li>
+                <li>Maintain detailed logs of all cross-reality activities</li>
+              </ul>
+
+              <p><strong>Requirements:</strong> Bachelor\'s degree in Quantum Physics, Dimensional Engineering, or related field. Minimum 5 years experience with portal technology. Ability to work in multiple dimensional environments simultaneously.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'horizontal_rule',
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h3>Alien Immigration Case Officer</h3>
+              <p><strong>Department:</strong> Bureau of Extraterrestrial Immigration Services<br>
+              <strong>Location:</strong> Multiple Earth Locations and Orbital Stations<br>
+              <strong>Security Clearance:</strong> Secret/Xenological Access</p>
+
+              <p>Join our dynamic team processing immigration applications from over 150 known alien species. This position requires excellent communication skills across multiple forms of telepathic, verbal, and digital communication methods.</p>
+
+              <p><strong>Responsibilities:</strong></p>
+              <ul>
+                <li>Review and process alien immigration documentation</li>
+                <li>Conduct interviews with extraterrestrial applicants</li>
+                <li>Verify authenticity of off-world credentials and documentation</li>
+                <li>Coordinate with intergalactic law enforcement agencies</li>
+                <li>Assist with cultural integration programs</li>
+                <li>Maintain proficiency in at least 12 alien languages</li>
+              </ul>
+
+              <p><strong>Requirements:</strong> Master\'s degree in Xenolinguistics, Interspecies Relations, or equivalent experience. Fluency in Standard Galactic and minimum 3 additional alien languages. Previous experience working with non-human entities preferred.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'horizontal_rule',
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h3>Cybernetic Health Systems Analyst</h3>
+              <p><strong>Department:</strong> Artificial Intelligence Health Bureau<br>
+              <strong>Location:</strong> Digital Health Complex, Quantum District<br>
+              <strong>Security Clearance:</strong> Confidential/AI Integration</p>
+
+              <p>We are looking for a skilled systems analyst to support our growing artificial intelligence healthcare programs. This role involves designing and implementing health management systems for our synthetic citizen population.</p>
+
+              <p><strong>Responsibilities:</strong></p>
+              <ul>
+                <li>Develop health monitoring protocols for artificial beings</li>
+                <li>Analyze cybernetic wellness data and trends</li>
+                <li>Design integration systems for human-AI hybrid healthcare</li>
+                <li>Collaborate with robot medical technicians and AI specialists</li>
+                <li>Ensure compliance with digital rights and privacy regulations</li>
+                <li>Provide technical support for cybernetic rehabilitation programs</li>
+              </ul>
+
+              <p><strong>Requirements:</strong> Bachelor\'s degree in Computer Science, Biomedical Engineering, or AI Studies. Experience with neural network analysis and machine learning applications in healthcare. Knowledge of artificial consciousness protocols strongly preferred.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'horizontal_rule',
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h3>Temporal Compliance Investigator</h3>
+              <p><strong>Department:</strong> Office of Time Travel Regulation<br>
+              <strong>Location:</strong> Time Enforcement Division, Multiple Eras<br>
+              <strong>Security Clearance:</strong> Temporal Secret/Paradox Prevention</p>
+
+              <p>Investigate potential timeline violations and ensure compliance with federal time travel regulations. This position requires the ability to work across multiple time periods and dimensional timelines simultaneously.</p>
+
+              <p><strong>Responsibilities:</strong></p>
+              <ul>
+                <li>Investigate reports of unauthorized time travel activities</li>
+                <li>Monitor timeline integrity and detect temporal anomalies</li>
+                <li>Conduct field investigations across multiple historical periods</li>
+                <li>Prepare detailed reports on chronological violations</li>
+                <li>Coordinate with Paradox Prevention Division on critical cases</li>
+                <li>Testify in temporal court proceedings as expert witness</li>
+              </ul>
+
+              <p><strong>Requirements:</strong> Degree in Temporal Law, Chronological Studies, or related field. Minimum 3 years investigative experience. Temporal stability certification required. Must pass rigorous psychological evaluations for time travel exposure.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'horizontal_rule',
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h3>Multidimensional Legal Advisor</h3>
+              <p><strong>Department:</strong> Federal Office of Space-Time Legal and Regional Affairs<br>
+              <strong>Location:</strong> Legal Complex, Washington DC and Mars Colony Alpha<br>
+              <strong>Security Clearance:</strong> Top Secret/Cosmic Jurisdiction</p>
+
+              <p>Provide legal counsel on complex interdimensional law matters affecting multiple realities and star systems. This senior position requires expertise in cosmic law and multiverse legal precedents.</p>
+
+              <p><strong>Responsibilities:</strong></p>
+              <ul>
+                <li>Advise on legal matters spanning multiple dimensions and jurisdictions</li>
+                <li>Draft interdimensional treaties and agreements</li>
+                <li>Represent the agency in cosmic court proceedings</li>
+                <li>Research legal precedents across parallel universe legal systems</li>
+                <li>Coordinate with regional offices across four solar systems</li>
+                <li>Provide training on space-time law compliance</li>
+              </ul>
+
+              <p><strong>Requirements:</strong> Juris Doctor from accredited law school with specialization in Interdimensional Law. Bar admission in at least two dimensions. Minimum 7 years experience in government legal practice. Fluency in Cosmic Legal Standard required.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'horizontal_rule',
+      ],
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h3>Quantum Communications Specialist</h3>
+              <p><strong>Department:</strong> Office of the Interdimensional Administrator<br>
+              <strong>Location:</strong> Communications Hub, Subspace Level 7<br>
+              <strong>Security Clearance:</strong> Secret/Quantum Entanglement</p>
+
+              <p>Manage and maintain quantum communication networks connecting our offices across multiple dimensions, star systems, and parallel realities. Ensure secure, instantaneous communication for critical agency operations.</p>
+
+              <p><strong>Responsibilities:</strong></p>
+              <ul>
+                <li>Monitor quantum entanglement communication arrays</li>
+                <li>Troubleshoot subspace communication disruptions</li>
+                <li>Coordinate emergency communications during dimensional crises</li>
+                <li>Maintain encryption protocols for classified interdimensional traffic</li>
+                <li>Train staff on quantum communication equipment usage</li>
+                <li>Collaborate with parallel universe communication departments</li>
+              </ul>
+
+              <p><strong>Requirements:</strong> Bachelor\'s degree in Quantum Communications, Subspace Engineering, or related field. Experience with entanglement-based communication systems. Ability to troubleshoot complex quantum mechanics issues. Previous government communications experience preferred.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+    ],
+  ];
+
+  $careers_page_id = uswds_extra_create_node_with_paragraphs('basic_page', $careers_page_data, TRUE);
+
+  if ($careers_page_id) {
+    \Drupal::messenger()->addMessage(t('Careers page created successfully with ID: @id', ['@id' => $careers_page_id]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create Careers page.'));
+  }
+}
+
+/**
+ * Create Data page content.
+ */
+function govcsm_sample_content_add_data_page() {
+
+  $module_path = \Drupal::service('extension.list.module')->getPath('govcsm_sample_content');
+  $source_path = $module_path . '/data/';
+
+  // Create data page node
+  $data_page_data = [
+    'title' => 'Data',
+    'path' => [
+      'alias' => '/data',
+      'pathauto' => PathautoState::SKIP,
+    ],
+    'field_row_content' => [
+      [
+        'type' => 'wysiwyg_body',
+        'field_text' => [
+          [
+            'value' => '
+              <h2>Federal Bureau of Interdimensional Affairs Personnel Registry</h2>
+              <p>The Federal Bureau of Interdimensional Affairs maintains transparency in government operations by providing public access to key personnel data across all dimensions and departments. This registry contains information about our diverse workforce serving citizens across multiple realities and star systems.</p>
+
+              <p>The data below represents current active personnel assigned to our primary dimensional offices as of the last quantum synchronization cycle. Information includes personnel identification numbers, species classification, departmental assignments, security clearance levels, dimensional origins, years of service, and current job assignments.</p>
+
+              <p>Our commitment to interdimensional diversity is reflected in our workforce, which includes humans, artificial intelligences, extraterrestrial beings, cybernetic hybrids, quantum entities, and advanced androids working together to serve the multiverse.</p>
+
+              <p>Use the search and filter options below to explore our personnel data by department, species, security clearance level, or other criteria. This information is updated regularly to reflect personnel changes and dimensional transfers.</p>
+            ',
+            'format' => 'full_html',
+          ],
+        ],
+      ],
+      [
+        'type' => 'file_to_table',
+        'field_data_file' => $source_path . 'interdimensional_personnel_registry.json',
+//        'field_table_options' => [['value' => 'alpha_group_headers'], ['value' => 'alpha_jumplinks']],
+        'field_table_options' => 'alpha_group_headers, alpha_jumplinks',
+      ],
+    ],
+  ];
+
+  $data_page_id = uswds_extra_create_node_with_paragraphs('basic_page', $data_page_data, TRUE);
+
+  if ($data_page_id) {
+    \Drupal::messenger()->addMessage(t('Data page created successfully with ID: @id', ['@id' => $data_page_id]));
+  } else {
+    \Drupal::messenger()->addError(t('Failed to create Data page.'));
+  }
+}
+
+//function govcsm_sample_content_update_8000() {
+//}
 

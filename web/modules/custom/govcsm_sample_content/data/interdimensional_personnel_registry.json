@@ -1,0 +1,863 @@
+
+[
+  {
+    "Personnel ID": "AI-1245-ALPHA",
+    "Name": "Cortex-Prime 3.14",
+    "Species": "Artificial Intelligence",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Digital Reality Matrix-12",
+    "Years of Service": 7,
+    "Current Assignment": "Medical Data Analyst"
+  },
+  {
+    "Personnel ID": "AI-2847-BETA",
+    "Name": "Neural Network 7-Alpha",
+    "Species": "Artificial Intelligence",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Synthetic Processing Core-4",
+    "Years of Service": 14,
+    "Current Assignment": "Data Encryption Specialist"
+  },
+  {
+    "Personnel ID": "AI-3392-GAMMA",
+    "Name": "Logic Engine X-99",
+    "Species": "Artificial Intelligence",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Virtual Command Center-Alpha",
+    "Years of Service": 19,
+    "Current Assignment": "Strategic Analysis Coordinator"
+  },
+  {
+    "Personnel ID": "AI-4521-DELTA",
+    "Name": "Quantum Mind 2.7.5",
+    "Species": "Artificial Intelligence",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Temporal Processing Hub-9",
+    "Years of Service": 11,
+    "Current Assignment": "Timeline Calculation Engine"
+  },
+  {
+    "Personnel ID": "AI-5678-EPSILON",
+    "Name": "Synthesis Unit Beta-12",
+    "Species": "Artificial Intelligence",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Legal Database Realm-3",
+    "Years of Service": 16,
+    "Current Assignment": "Case Law Research System"
+  },
+  {
+    "Personnel ID": "AI-6834-ZETA",
+    "Name": "Analyzer Prime 4.0",
+    "Species": "Artificial Intelligence",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Immigration Processing Core-7",
+    "Years of Service": 9,
+    "Current Assignment": "Document Verification AI"
+  },
+  {
+    "Personnel ID": "AI-7834-THETA",
+    "Name": "Zara Quantum-7",
+    "Species": "Artificial Intelligence",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Digital Reality Matrix-9",
+    "Years of Service": 12,
+    "Current Assignment": "Neural Network Health Analyst"
+  },
+  {
+    "Personnel ID": "AI-8925-KAPPA",
+    "Name": "Data Weaver 8.3.1",
+    "Species": "Artificial Intelligence",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Information Grid-Beta",
+    "Years of Service": 6,
+    "Current Assignment": "Network Optimization AI"
+  },
+  {
+    "Personnel ID": "AI-9147-LAMBDA",
+    "Name": "Memory Bank Sigma-4",
+    "Species": "Artificial Intelligence",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Archive Dimension-Prime",
+    "Years of Service": 23,
+    "Current Assignment": "Records Management System"
+  },
+  {
+    "Personnel ID": "AL-1089-MU",
+    "Name": "Vex Karath",
+    "Species": "Altairian",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Altair Secondary-B",
+    "Years of Service": 5,
+    "Current Assignment": "Cultural Integration Specialist"
+  },
+  {
+    "Personnel ID": "AL-2456-NU",
+    "Name": "Zyl Northak",
+    "Species": "Altairian",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Altair Prime-A",
+    "Years of Service": 18,
+    "Current Assignment": "Interspecies Law Advisor"
+  },
+  {
+    "Personnel ID": "AL-3723-XI",
+    "Name": "Mira Vel'tar",
+    "Species": "Altairian",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Altair Tertiary-C",
+    "Years of Service": 13,
+    "Current Assignment": "Temporal Navigation Officer"
+  },
+  {
+    "Personnel ID": "AL-4891-OMICRON",
+    "Name": "Krix Vorthak",
+    "Species": "Altairian",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Altair Prime-A",
+    "Years of Service": 8,
+    "Current Assignment": "Senior Immigration Case Officer"
+  },
+  {
+    "Personnel ID": "AL-5667-PI",
+    "Name": "Tor Zhek'mal",
+    "Species": "Altairian",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Altair Communications Hub-D",
+    "Years of Service": 11,
+    "Current Assignment": "Subspace Communications Officer"
+  },
+  {
+    "Personnel ID": "AN-1234-RHO",
+    "Name": "Unit AG-7742",
+    "Species": "Advanced Android",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Android Assembly Complex-5",
+    "Years of Service": 4,
+    "Current Assignment": "Patient Care Coordinator"
+  },
+  {
+    "Personnel ID": "AN-2567-SIGMA",
+    "Name": "Model X-Prime-14",
+    "Species": "Advanced Android",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Synthetic Colony Gamma-2",
+    "Years of Service": 17,
+    "Current Assignment": "Administrative Protocol Officer"
+  },
+  {
+    "Personnel ID": "AN-3890-TAU",
+    "Name": "Unit R-4X5",
+    "Species": "Advanced Android",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Synthetic Colony Beta-7",
+    "Years of Service": 9,
+    "Current Assignment": "Robotic Medical Technician"
+  },
+  {
+    "Personnel ID": "AN-4445-UPSILON",
+    "Name": "Protocol Droid V-88",
+    "Species": "Advanced Android",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Legal Processing Center-Alpha",
+    "Years of Service": 21,
+    "Current Assignment": "Court Recording Specialist"
+  },
+  {
+    "Personnel ID": "AN-5721-PHI",
+    "Name": "Unit TX-9000",
+    "Species": "Advanced Android",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Temporal Mechanics Lab-6",
+    "Years of Service": 15,
+    "Current Assignment": "Chronometer Calibration Tech"
+  },
+  {
+    "Personnel ID": "AN-6958-CHI",
+    "Name": "Service Model H-123",
+    "Species": "Advanced Android",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Service Hub Delta-9",
+    "Years of Service": 7,
+    "Current Assignment": "Translation Protocol Android"
+  },
+  {
+    "Personnel ID": "AN-7284-PSI",
+    "Name": "Unit Z-Alpha-Prime",
+    "Species": "Advanced Android",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Communications Array Station-12",
+    "Years of Service": 13,
+    "Current Assignment": "Signal Processing Android"
+  },
+  {
+    "Personnel ID": "CY-1567-OMEGA",
+    "Name": "Dr. Sarah Kim-7",
+    "Species": "Human-Cybernetic Hybrid",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 19,
+    "Current Assignment": "Hybrid Medical Researcher"
+  },
+  {
+    "Personnel ID": "CY-2834-ALEPH",
+    "Name": "Marcus Chen-X2",
+    "Species": "Human-Cybernetic Hybrid",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 15,
+    "Current Assignment": "Subspace Array Technician"
+  },
+  {
+    "Personnel ID": "CY-3491-BETH",
+    "Name": "Commander Lisa Rodriguez-9",
+    "Species": "Human-Cybernetic Hybrid",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 22,
+    "Current Assignment": "Cyber-Enhanced Operations Director"
+  },
+  {
+    "Personnel ID": "CY-4758-GIMEL",
+    "Name": "Agent David Park-Delta",
+    "Species": "Human-Cybernetic Hybrid",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 11,
+    "Current Assignment": "Enhanced Temporal Agent"
+  },
+  {
+    "Personnel ID": "CY-5923-DALETH",
+    "Name": "Dr. Michael Torres-3.5",
+    "Species": "Human-Cybernetic Hybrid",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 17,
+    "Current Assignment": "Augmented Legal Analyst"
+  },
+  {
+    "Personnel ID": "CY-6147-HE",
+    "Name": "Specialist Anna Chen-Beta",
+    "Species": "Human-Cybernetic Hybrid",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 8,
+    "Current Assignment": "Enhanced Xenolinguist"
+  },
+  {
+    "Personnel ID": "DR-1889-VAV",
+    "Name": "Thx'nala of the Crystal Depths",
+    "Species": "Draconian",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Draconic Realm-Prime",
+    "Years of Service": 34,
+    "Current Assignment": "Ancient Law Specialist"
+  },
+  {
+    "Personnel ID": "DR-2156-ZAYIN",
+    "Name": "Dr. Elena Vasquez",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 22,
+    "Current Assignment": "Chief Temporal Compliance Officer"
+  },
+  {
+    "Personnel ID": "DR-3425-CHET",
+    "Name": "Vex'thara the Wise",
+    "Species": "Draconian",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Elder Dragon Sanctum-7",
+    "Years of Service": 67,
+    "Current Assignment": "Senior Strategic Advisor"
+  },
+  {
+    "Personnel ID": "DR-4692-TET",
+    "Name": "Kor'menth Flameheart",
+    "Species": "Draconian",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Temporal Dragon Caves-3",
+    "Years of Service": 45,
+    "Current Assignment": "Chronological Archivist"
+  },
+  {
+    "Personnel ID": "ET-1734-YOD",
+    "Name": "Whisp'ara of the Fourth Wind",
+    "Species": "Etherean",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Ethereal Plane-7",
+    "Years of Service": 28,
+    "Current Assignment": "Energy Pattern Analyst"
+  },
+  {
+    "Personnel ID": "ET-2847-KAPH",
+    "Name": "Lum'inara Starweaver",
+    "Species": "Etherean",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Healing Dimension-Prime",
+    "Years of Service": 24,
+    "Current Assignment": "Energy Healing Coordinator"
+  },
+  {
+    "Personnel ID": "ET-3951-LAMED",
+    "Name": "Vel'thar the Illuminated",
+    "Species": "Etherean",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Ethereal Command Sphere-1",
+    "Years of Service": 41,
+    "Current Assignment": "Dimensional Gateway Advisor"
+  },
+  {
+    "Personnel ID": "ET-4826-MEM",
+    "Name": "Quin'thara Lightbringer",
+    "Species": "Etherean",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Welcome Dimension-5",
+    "Years of Service": 19,
+    "Current Assignment": "Spiritual Integration Counselor"
+  },
+  {
+    "Personnel ID": "ET-5694-NUN",
+    "Name": "Mor'deth Voidwalker",
+    "Species": "Etherean",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Void Between Times-8",
+    "Years of Service": 52,
+    "Current Assignment": "Temporal Anomaly Specialist"
+  },
+  {
+    "Personnel ID": "ET-6723-SAMEKH",
+    "Name": "Aur'ella Dreamweaver",
+    "Species": "Etherean",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Justice Realm-Alpha",
+    "Years of Service": 36,
+    "Current Assignment": "Ethereal Testimony Expert"
+  },
+  {
+    "Personnel ID": "ET-7958-AYIN",
+    "Name": "Zeph'yros Mistral",
+    "Species": "Etherean",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Communication Winds-12",
+    "Years of Service": 15,
+    "Current Assignment": "Psychic Link Coordinator"
+  },
+  {
+    "Personnel ID": "ET-8847-PE",
+    "Name": "Threl'nix of the Third Moon",
+    "Species": "Etherean",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Ethereal Plane-3",
+    "Years of Service": 31,
+    "Current Assignment": "Interdimensional Legal Counsel"
+  },
+  {
+    "Personnel ID": "HU-1123-TSADE",
+    "Name": "Dr. Jennifer Walsh",
+    "Species": "Human",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 14,
+    "Current Assignment": "AI-Human Interface Specialist"
+  },
+  {
+    "Personnel ID": "HU-2458-QOPH",
+    "Name": "Agent Robert Thompson",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 9,
+    "Current Assignment": "Field Investigation Agent"
+  },
+  {
+    "Personnel ID": "HU-3309-RESH",
+    "Name": "Commander Sarah Mitchell",
+    "Species": "Human",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 18,
+    "Current Assignment": "Portal Operations Director"
+  },
+  {
+    "Personnel ID": "HU-4576-SHIN",
+    "Name": "Dr. Alexander Kim",
+    "Species": "Human",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 21,
+    "Current Assignment": "Chief Legal Counsel"
+  },
+  {
+    "Personnel ID": "HU-5834-TAV",
+    "Name": "Captain Maria Santos",
+    "Species": "Human",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 16,
+    "Current Assignment": "Immigration Enforcement Director"
+  },
+  {
+    "Personnel ID": "HU-6291-ALEPH2",
+    "Name": "Dr. James Richardson",
+    "Species": "Human",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 12,
+    "Current Assignment": "Quantum Encryption Engineer"
+  },
+  {
+    "Personnel ID": "HU-7458-BETH2",
+    "Name": "Administrator Lisa Johnson",
+    "Species": "Human",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 26,
+    "Current Assignment": "Deputy Administrator"
+  },
+  {
+    "Personnel ID": "HU-8625-GIMEL2",
+    "Name": "Agent Carlos Mendez",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 7,
+    "Current Assignment": "Temporal Compliance Investigator"
+  },
+  {
+    "Personnel ID": "HU-9792-DALETH2",
+    "Name": "Attorney Patricia Davis",
+    "Species": "Human",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 19,
+    "Current Assignment": "Senior Legal Advisor"
+  },
+  {
+    "Personnel ID": "IN-1345-HE2",
+    "Name": "Zyx'thara Nine-Arms",
+    "Species": "Insectoid",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Hive Cluster-Prime",
+    "Years of Service": 13,
+    "Current Assignment": "Hive Mind Liaison Officer"
+  },
+  {
+    "Personnel ID": "IN-2678-VAV2",
+    "Name": "Klik'tar Worker-Prime",
+    "Species": "Insectoid",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Communication Hive-7",
+    "Years of Service": 8,
+    "Current Assignment": "Pheromone Communication Expert"
+  },
+  {
+    "Personnel ID": "IN-3901-ZAYIN2",
+    "Name": "Buzz'ara the Efficient",
+    "Species": "Insectoid",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Administrative Hive-Alpha",
+    "Years of Service": 11,
+    "Current Assignment": "Efficiency Analysis Coordinator"
+  },
+  {
+    "Personnel ID": "PL-1678-CHET2",
+    "Name": "Chlorophyll Entity 42-B",
+    "Species": "Plant Being",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Garden World-Prime",
+    "Years of Service": 16,
+    "Current Assignment": "Organic Systems Specialist"
+  },
+  {
+    "Personnel ID": "PL-2945-TET2",
+    "Name": "Root Network Omega-7",
+    "Species": "Plant Being",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Neural Forest-3",
+    "Years of Service": 22,
+    "Current Assignment": "Bio-Network Coordinator"
+  },
+  {
+    "Personnel ID": "PL-3582-YOD2",
+    "Name": "Sage Willow-Mind",
+    "Species": "Plant Being",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Ancient Grove-Eternal",
+    "Years of Service": 89,
+    "Current Assignment": "Natural Law Consultant"
+  },
+  {
+    "Personnel ID": "QU-1234-KAPH2",
+    "Name": "Probability Wave 7.3.9",
+    "Species": "Quantum Being",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Probability Space-Delta",
+    "Years of Service": 4,
+    "Current Assignment": "Timeline Probability Analyst"
+  },
+  {
+    "Personnel ID": "QU-2567-LAMED2",
+    "Name": "Uncertainty Principle X-1",
+    "Species": "Quantum Being",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Quantum State Realm-Prime",
+    "Years of Service": 8,
+    "Current Assignment": "Quantum Encryption Entity"
+  },
+  {
+    "Personnel ID": "QU-3890-MEM2",
+    "Name": "Wave Function Collapse-9",
+    "Species": "Quantum Being",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Legal Probability Matrix-5",
+    "Years of Service": 12,
+    "Current Assignment": "Quantum Evidence Processor"
+  },
+  {
+    "Personnel ID": "QU-4523-NUN2",
+    "Name": "Superposition State Alpha",
+    "Species": "Quantum Being",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Healing Quantum Field-7",
+    "Years of Service": 3,
+    "Current Assignment": "Quantum Medical Diagnostician"
+  },
+  {
+    "Personnel ID": "QU-5567-SAMEKH2",
+    "Name": "Flux Entity 4.7.9",
+    "Species": "Quantum Being",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Quantum Flux Realm",
+    "Years of Service": 6,
+    "Current Assignment": "Portal Stability Specialist"
+  },
+  {
+    "Personnel ID": "QU-6789-AYIN2",
+    "Name": "Entanglement Pattern Beta-12",
+    "Species": "Quantum Being",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Quantum Immigration Hub-2",
+    "Years of Service": 9,
+    "Current Assignment": "Quantum Identity Verifier"
+  },
+  {
+    "Personnel ID": "RO-1456-PE2",
+    "Name": "Guardian Unit GX-7",
+    "Species": "Robotic Entity",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Security Protocol Center-Alpha",
+    "Years of Service": 14,
+    "Current Assignment": "Dimensional Security Officer"
+  },
+  {
+    "Personnel ID": "RO-2789-TSADE2",
+    "Name": "Maintenance Bot M-4000",
+    "Species": "Robotic Entity",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Repair Bay Station-9",
+    "Years of Service": 6,
+    "Current Assignment": "Equipment Maintenance Robot"
+  },
+  {
+    "Personnel ID": "RO-3925-QOPH2",
+    "Name": "Archive Unit A-Prime",
+    "Species": "Robotic Entity",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Data Storage Complex-5",
+    "Years of Service": 18,
+    "Current Assignment": "Legal Records Custodian"
+  },
+  {
+    "Personnel ID": "RO-4567-RESH2",
+    "Name": "Medical Droid MD-88",
+    "Species": "Robotic Entity",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Medical Factory-Prime",
+    "Years of Service": 11,
+    "Current Assignment": "Automated Surgery Assistant"
+  },
+  {
+    "Personnel ID": "RO-5823-SHIN2",
+    "Name": "Investigation Bot I-999",
+    "Species": "Robotic Entity",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Investigation Hub-Temporal",
+    "Years of Service": 13,
+    "Current Assignment": "Temporal Evidence Collector"
+  },
+  {
+    "Personnel ID": "RO-6149-TAV2",
+    "Name": "Protocol Enforcer PE-42",
+    "Species": "Robotic Entity",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Immigration Control Center-Beta",
+    "Years of Service": 8,
+    "Current Assignment": "Border Security Robot"
+  },
+  {
+    "Personnel ID": "RO-7123-FINAL",
+    "Name": "Unit R-4X5",
+    "Species": "Advanced Android",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Synthetic Colony Beta-7",
+    "Years of Service": 9,
+    "Current Assignment": "Robotic Medical Technician"
+  },
+  {
+    "Personnel ID": "SY-1789-ALPHA3",
+    "Name": "Plasma Form 9.2.7",
+    "Species": "Synthetic Life Form",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Energy Synthesis Lab-4",
+    "Years of Service": 5,
+    "Current Assignment": "Energy Signal Processor"
+  },
+  {
+    "Personnel ID": "SY-2946-BETA3",
+    "Name": "Crystal Matrix Entity CM-15",
+    "Species": "Synthetic Life Form",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Crystal Law Library-Prime",
+    "Years of Service": 27,
+    "Current Assignment": "Legal Database Manager"
+  },
+  {
+    "Personnel ID": "SY-3583-GAMMA3",
+    "Name": "Nano-Swarm Collective NS-Alpha",
+    "Species": "Synthetic Life Form",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Microscopic Realm-7",
+    "Years of Service": 2,
+    "Current Assignment": "Cellular Repair Specialist"
+  },
+  {
+    "Personnel ID": "TE-1245-DELTA3",
+    "Name": "Professor Marcus Timewell",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 31,
+    "Current Assignment": "Senior Temporal Theorist"
+  },
+  {
+    "Personnel ID": "TE-2578-EPSILON3",
+    "Name": "Dr. Chronos Vex",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 28,
+    "Current Assignment": "Paradox Prevention Specialist"
+  },
+  {
+    "Personnel ID": "TE-3689-ZETA3",
+    "Name": "Agent Victoria Sterling",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 15,
+    "Current Assignment": "Temporal Enforcement Agent"
+  },
+  {
+    "Personnel ID": "TE-4792-ETA3",
+    "Name": "Dr. Benjamin Futures",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 20,
+    "Current Assignment": "Future Timeline Analyst"
+  },
+  {
+    "Personnel ID": "TE-5825-THETA3",
+    "Name": "Commander Alice Paradox",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 17,
+    "Current Assignment": "Temporal Operations Commander"
+  },
+  {
+    "Personnel ID": "TE-6688-IOTA3",
+    "Name": "Professor Artemis Blackwood",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 25,
+    "Current Assignment": "Timeline Integrity Monitor"
+  },
+  {
+    "Personnel ID": "TE-7954-KAPPA3",
+    "Name": "Dr. Sebastian Loop",
+    "Species": "Human",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Earth-Prime",
+    "Years of Service": 12,
+    "Current Assignment": "Causal Loop Specialist"
+  },
+  {
+    "Personnel ID": "XE-1234-LAMBDA3",
+    "Name": "Gel'thanor the Ancient",
+    "Species": "Xelarian",
+    "Department": "Federal Office of Space-Time Legal Affairs",
+    "Security Clearance": "Top Secret/Cosmic Jurisdiction",
+    "Home Dimension": "Xelar System-Ancient",
+    "Years of Service": 156,
+    "Current Assignment": "Elder Law Researcher"
+  },
+  {
+    "Personnel ID": "XE-1445-MU3",
+    "Name": "Ambassador Zyth'ara",
+    "Species": "Xelarian",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Xelar System-Prime",
+    "Years of Service": 14,
+    "Current Assignment": "Interspecies Relations Coordinator"
+  },
+  {
+    "Personnel ID": "XE-2678-NU3",
+    "Name": "Vel'korath Starseeker",
+    "Species": "Xelarian",
+    "Department": "Quantum Communications Division",
+    "Security Clearance": "Secret/Quantum Entanglement",
+    "Home Dimension": "Xelar Communications Array-Beta",
+    "Years of Service": 23,
+    "Current Assignment": "Interstellar Communications Chief"
+  },
+  {
+    "Personnel ID": "XE-3891-XI3",
+    "Name": "Mor'thak the Wise",
+    "Species": "Xelarian",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Xelar High Council Chamber-1",
+    "Years of Service": 78,
+    "Current Assignment": "Interdimensional Relations Advisor"
+  },
+  {
+    "Personnel ID": "XE-4526-OMICRON3",
+    "Name": "Zyx'elena the Diplomat",
+    "Species": "Xelarian",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Xelar Diplomatic Sector-5",
+    "Years of Service": 29,
+    "Current Assignment": "Senior Diplomatic Officer"
+  },
+  {
+    "Personnel ID": "XE-5739-PI3",
+    "Name": "Koth'aran of the Deep Void",
+    "Species": "Xelarian",
+    "Department": "Office of Time Travel Regulation",
+    "Security Clearance": "Temporal Secret/Paradox Prevention",
+    "Home Dimension": "Xelar Temporal Observatory-7",
+    "Years of Service": 41,
+    "Current Assignment": "Temporal Phenomena Researcher"
+  },
+  {
+    "Personnel ID": "ZE-1567-RHO3",
+    "Name": "Flux-Mind Omega-9",
+    "Species": "Zetronian",
+    "Department": "Cybernetic Health Systems",
+    "Security Clearance": "Confidential/AI Integration",
+    "Home Dimension": "Zetron Mental Plane-4",
+    "Years of Service": 18,
+    "Current Assignment": "Psychic Health Counselor"
+  },
+  {
+    "Personnel ID": "ZE-2834-SIGMA3",
+    "Name": "Mind-Walker Zeta-Prime",
+    "Species": "Zetronian",
+    "Department": "Office of the Interdimensional Administrator",
+    "Security Clearance": "Top Secret/Quantum Access",
+    "Home Dimension": "Zetron Command Nexus-Alpha",
+    "Years of Service": 35,
+    "Current Assignment": "Telepathic Security Advisor"
+  },
+  {
+    "Personnel ID": "ZE-3491-TAU3",
+    "Name": "Thought-Weaver Beta-7",
+    "Species": "Zetronian",
+    "Department": "Bureau of Extraterrestrial Immigration Services",
+    "Security Clearance": "Secret/Xenological Access",
+    "Home Dimension": "Zetron Immigration Processing-2",
+    "Years of Service": 21,
+    "Current Assignment": "Telepathic Interview Specialist"
+  }
+]

@@ -3,7 +3,6 @@ langcode: en
 status: true
 dependencies:
   config:
-    - field.field.node.basic_page.body
     - field.field.node.basic_page.field_date_last_reviewed
     - field.field.node.basic_page.field_design_system_desc
     - field.field.node.basic_page.field_meta_tags
@@ -28,29 +27,14 @@ dependencies:
     - text
 third_party_settings:
   field_group:
-    group_card_row_graphic_text:
-      children:
-        - field_row_content
-      label: 'Featured Card Row Graphic/Text'
-      region: content
-      parent_name: ''
-      weight: 11
-      format_type: fieldset
-      format_settings:
-        classes: ''
-        show_empty_fields: false
-        id: ''
-        description: 'Add a Media block with a graphic only, and then add a new Media block with text only or vice versa to get a row.'
-        required_fields: true
     group_promotion_options:
       children:
         - promote
-        - field_promoted_section_page
         - sticky
       label: 'PROMOTION OPTIONS'
       region: content
       parent_name: ''
-      weight: 12
+      weight: 13
       format_type: details_sidebar
       format_settings:
         classes: ''
@@ -83,7 +67,7 @@ third_party_settings:
       label: 'Design System'
       region: content
       parent_name: ''
-      weight: 15
+      weight: 17
       format_type: fieldset
       format_settings:
         classes: ''
@@ -99,25 +83,15 @@ targetEntityType: node
 bundle: basic_page
 mode: default
 content:
-  body:
-    type: text_textarea_with_summary
-    weight: 7
-    region: content
-    settings:
-      rows: 9
-      summary_rows: 3
-      placeholder: ''
-      show_summary: false
-    third_party_settings: {  }
   created:
     type: datetime_timestamp
-    weight: 3
+    weight: 4
     region: content
     settings: {  }
     third_party_settings: {  }
   field_date_last_reviewed:
     type: datetime_default
-    weight: 13
+    weight: 14
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -131,7 +105,7 @@ content:
     third_party_settings: {  }
   field_meta_tags:
     type: metatag_firehose
-    weight: 14
+    weight: 15
     region: content
     settings:
       sidebar: true
@@ -146,7 +120,7 @@ content:
     third_party_settings: {  }
   field_row_content:
     type: paragraphs
-    weight: 12
+    weight: 1
     region: content
     settings:
       title: Paragraph
@@ -188,7 +162,7 @@ content:
     third_party_settings: {  }
   langcode:
     type: language_select
-    weight: 2
+    weight: 3
     region: content
     settings:
       include_locked: true
@@ -201,7 +175,7 @@ content:
     third_party_settings: {  }
   path:
     type: path
-    weight: 4
+    weight: 5
     region: content
     settings: {  }
     third_party_settings: {  }
@@ -213,13 +187,13 @@ content:
       display_label: true
     third_party_settings: {  }
   simple_sitemap:
-    weight: 11
+    weight: 10
     region: content
     settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 6
+    weight: 7
     region: content
     settings:
       display_label: true
@@ -240,13 +214,13 @@ content:
       placeholder: ''
     third_party_settings: {  }
   translation:
-    weight: 14
+    weight: 16
     region: content
     settings: {  }
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 1
+    weight: 2
     region: content
     settings:
       match_operator: CONTAINS
@@ -255,7 +229,7 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 5
+    weight: 6
     region: content
     settings: {  }
     third_party_settings: {  }
