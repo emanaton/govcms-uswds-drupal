@@ -2,10 +2,7 @@ uuid: fa7c844f-d56d-4d10-afa1-b20fa6e546b7
 langcode: en
 status: true
 dependencies:
-  content:
-    - 'block_content:call_to_action_block:36c8677e-b236-4340-a161-8a46f50a9150'
   module:
-    - block_content
     - system
     - uswds_extra
   theme:

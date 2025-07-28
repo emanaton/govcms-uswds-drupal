@@ -1,0 +1,48 @@
+uuid: 96a6417c-1372-406d-a24a-6ead8a9dfbbd
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.site-specific-footer-menu
+  module:
+    - menu_block
+    - uswds_extra
+  theme:
+    - uswds_extend_custom
+id: uswds_extend_custom_sitespecificfootermenu
+theme: uswds_extend_custom
+region: footer
+weight: 0
+provider: null
+plugin: 'menu_block:site-specific-footer-menu'
+settings:
+  id: 'menu_block:site-specific-footer-menu'
+  label: 'Site Specific Footer Menu'
+  label_display: '0'
+  provider: menu_block
+  follow: false
+  follow_parent: child
+  label_link: false
+  label_type: block
+  level: 1
+  depth: 0
+  expand_all_items: false
+  parent: 'site-specific-footer-menu:'
+  suggestion: site_specific_footer_menu
+visibility:
+  formatting_attribute:
+    id: formatting_attribute
+    formatting_attributes:
+      'Consumer Page': 0
+      'Consumer Page Brown': 0
+      'Consumer Page Green': 0
+    negate: 0
+  optional_display:
+    id: optional_display
+    optional_display: 0
+    optional_display_default_hide: 0
+    optional_display_id: uswds_extend_custom_sitespecificfootermenu
+    optional_display_show_theme: 0
+    optional_display_override_title: ''
+    negate: false
+    context_mapping: {  }

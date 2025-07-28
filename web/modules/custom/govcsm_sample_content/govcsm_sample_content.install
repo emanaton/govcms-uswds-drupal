@@ -499,9 +499,19 @@ function govcsm_sample_content_add_menus(): void {
         'weight' => 1,
       ],
       [
+        'title' => 'Careers',
+        'uri' => 'internal:/careers',
+        'weight' => 2,
+      ],
+      [
         'title' => 'FAQs',
         'uri' => 'internal:/faq',
-        'weight' => 2,
+        'weight' => 3,
+      ],
+      [
+        'title' => 'Contact Us',
+        'uri' => 'internal:/contact',
+        'weight' => 4,
       ],
     ]
   );
@@ -595,16 +605,6 @@ function govcsm_sample_content_add_menus(): void {
         'title' => 'News Center',
         'uri' => 'internal:/about/news/press-releases',
         'weight' => 1,
-      ],
-      [
-        'title' => 'Careers',
-        'uri' => 'internal:/careers',
-        'weight' => 2,
-      ],
-      [
-        'title' => 'Contact Us',
-        'uri' => 'internal:/contact',
-        'weight' => 3,
       ],
     ]
   );
