@@ -54,6 +54,7 @@ function govcsm_sample_content_add_home_page() {
             'format' => 'full_html',
           ],
         ],
+        'field_callout_title' => 'Welcome to the GovCMS Template',
         'field_callout_buttons' => [
           [
             'type' => 'callout_buttons',
