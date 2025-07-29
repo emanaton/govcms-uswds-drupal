@@ -10,7 +10,7 @@ features:
   favicon: true
   node_user_picture: false
 logo:
-  path: themes/govcms/uswds_extend/images/GovCMS.png
+  path: themes/govcms/uswds_extend/images/GovCMSLogo.png
   use_default: false
 schemas: {  }
 cdn_provider: ''

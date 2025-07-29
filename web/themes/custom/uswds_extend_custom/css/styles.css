@@ -40192,7 +40192,7 @@ main:not(.main-content--no-sidebars) > .grid-container .grid-row > .tablet\:grid
   height: 39px;
   overflow: hidden;
   width: 121px;
-  background-image: url("../../../govcms/uswds_extend/images/GovCMS-logo.svg");
+  background-image: url("../../../govcms/uswds_extend/images/GovCMSLogo.svg");
   background-size: 121px 39px;
   display: block;
 }
@@ -102164,7 +102164,7 @@ table.views-table details summary:focus {
     width: 25%;
   }
   .usa-header .usa-logo .logo-img img {
-    max-height: 78px;
+    max-height: 120px;
   }
   .usa-header .usa-logo .usa-logo__text a {
     background-size: 242px 78px;
