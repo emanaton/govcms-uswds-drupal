@@ -4,9 +4,9 @@ dependencies:
   module:
     - system
   theme:
-    - uswds_extend
+    - uswds_extend_custom
 id: uswds_extend_content
-theme: uswds_extend
+theme: uswds_extend_custom
 region: content
 weight: 30
 provider: null

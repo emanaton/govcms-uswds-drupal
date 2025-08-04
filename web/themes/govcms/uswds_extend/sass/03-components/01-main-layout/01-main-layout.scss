@@ -1,6 +1,5 @@
 //Custom styles for the screen max width 1400px
 .uswds-extend-width-1400 {
-
   //Remove margins for mobile after adding card gap. See _uswds-theme-components.scss
   .usa-card-group,
   .usa-card__container {
@@ -9,83 +8,221 @@
     }
   }
 
-  //Override USWDS header
-  .usa-navbar {
-    @include at-media-max($theme-header-min-width) {
-      @include u-padding-x(2, !important);
+  //grid columns paragraph
+  .paragraph--type--uswds_grid_columns {
+    .usa-card {
+      & > .grid-columns__title,
+      & > .paragraph--type--wysiwyg-body {
+        @include at-media("tablet") {
+          @include u-padding-left(2);
+        }
+      }
     }
-  }
-
-  .usa-header .usa-logo {
-    @include at-media-max($theme-header-min-width) {
-      @include u-padding-left(0);
+    &.has-bg-color:not(.uswds-extend-display-widescreen) {
+      .usa-card {
+        &>.grid-columns__title,
+        &>.paragraph--type--wysiwyg-body {
+          @include u-padding-left(0);
+          @include at-media("tablet") {
+            @include u-padding-left(0);
+          }
+        }
+      }
     }
-  }
-
-  //Cunsumer pages
-  &[class*="consumer-page"] .usa-hero.usa-hero .usa-hero__highlighted_wrapper {
-    @include u-margin-bottom(-5);
+    &.has-bg-color.uswds-extend-display-widescreen {
+      .usa-card {
+        &>.grid-columns__title,
+        &>.paragraph--type--wysiwyg-body {
+          @include u-padding-left(0);
+          @include at-media("tablet") {
+            @include u-padding-left(2);
+          }
+        }
+      }
+    }
   }
 
   //No sidebar layout
-  .main-content--no-sidebars .grid-container {
+  .main-content--no-sidebars > .grid-container {
+    .paragraph--type--uswds_grid_columns {
+      //Remove the widescreen size from the paragraphs inside grid columns paragraph
+      .paragraph--type--reference-view {
+        &.paragraph--type--reference-view--press-releases,
+        &.reference-view--promoted-blocks--blocks_uswds_card,
+        &.paragraph--type--reference-view--explore.reference-view--explore_blocks--uswds-card-three-cols,
+        &.paragraph--type--reference-view--design-system-latest-updates {
+          @include u-position("relative");
+          width: initial;
+          left: initial;
+          right: initial;
+          padding-left: initial;
+          padding-right: initial;
+          @include u-margin(0);
 
-    //Override hero
-    .usa-hero.usa-hero-wide {
-      @include uswds-extend-main-content-wide-bleed($max-width-1400);
+          & > .grid-container {
+            @include u-padding-x(2);
+            @include at-media-max("tablet") {
+              @include u-padding-x(0);
 
-      .usa-hero__callout {
-        &.hero-formatted-text {
-          @include at-media('widescreen') {
-            @include u-margin-left(0);
+              .grid-row.grid-gap > * {
+                @include u-margin-x(0);
+              }
+            }
           }
         }
       }
 
-      .usa-hero__highlighted_wrapper {
-        &.usa-hero-wide {
-          @include uswds-extend-main-content-wide-bleed($max-width-1400);
-        }
-      }
-    }
-
-    // //Override reference view paragraph
-    // .paragraph--type--reference-view {
-    //   @include uswds-extend-main-content-wide-bleed($max-width-1400);
-    // }
-
-    //Override call to action
-    .call-to-action {
-      @include uswds-extend-main-content-wide-bleed($max-width-1400);
-    }
-
-    //Override media grid paragraph
-    .paragraph--type--media-grid {
-      @include uswds-extend-main-content-wide-bleed($max-width-1400);
-    }
-  }
-
-  //Override frontpage
-  &.path-frontpage {
-    .main-content--no-sidebars .grid-container {
-
-      //Override featured content boxes paragraph
+      //Adjust margins of the row content that has a BG color and inside grid columns paragraph
       .paragraph--type--featured-content-boxes {
         &.has-bg-color {
-          @include uswds-extend-main-content-wide-bleed($max-width-1400);
+          @include u-margin-x(2);
+
+          @include at-media-max("tablet") {
+            @include u-margin-x(0);
+          }
+        }
+      }
+
+      //Nested columns
+      .paragraph--type--uswds_grid_columns {
+        @include u-padding-x(2);
+        @include at-media-max("tablet") {
+          @include u-padding-x(0);
+        }
+
+        &>.usa-card-group {
+          @include grid-row;
+          @include grid-gap;
+        }
+
+        .usa-card {
+          &>.grid-columns__title,
+          &>.paragraph--type--wysiwyg-body {
+            @include at-media("tablet") {
+              @include u-padding-left(0);
+            }
+          }
+        }
+
+        //Remove padding left and right inside the nested grid columns paragraphs
+        .paragraph--type--reference-view {
+          &.paragraph--type--reference-view--press-releases,
+          &.reference-view--promoted-blocks--blocks_uswds_card,
+          &.paragraph--type--reference-view--explore.reference-view--explore_blocks--uswds-card-three-cols,
+          &.paragraph--type--reference-view--design-system-latest-updates {
+            &>.grid-container {
+              @include u-padding-x(0);
+            }
+          }
+        }
+      }
+    }
+
+    //Remove the widescreen size from the views reference paragraph that contains USWDS cards
+    .paragraph--type--reference-view.paragraph--type--reference-view--promoted-blocks {
+      &:has(.view--display-uswds_card_three_cols) {
+        @include u-position("relative");
+        width: initial;
+        left: initial;
+        right: initial;
+        padding-left: initial;
+        padding-right: initial;
+        @include u-margin(0);
+
+        & > .grid-container {
+          @include u-padding-x(0);
+
+          @include at-media("desktop") {
+            @include u-padding-x(0);
+          }
+        }
+      }
+    }
+
+    [class*="field__item"] {
+      //Adjust the spacing of the row content inside grid columns paragraph immediately preceded by field__item class.
+      & > .paragraph--type--uswds_grid_columns {
+        .paragraph--type--featured-content-boxes {
+          @include u-margin-x(0);
+          @include at-media("tablet") {
+            @include u-margin-x(2);
+          }
+        }
+
+        //Nested columns
+        .paragraph--type--uswds_grid_columns {
+          .paragraph--type--featured-content-boxes {
+            @include at-media("tablet") {
+              @include u-margin-x(0);
+            }
+          }
+        }
+
+        &.has-bg-color:not(.uswds-extend-display-widescreen) {
+          & > .grid-columns__title,
+          & > .usa-card-group {
+            @include u-padding-x(4);
+            @include u-margin-x(0);
+          }
+          .usa-card {
+            &.tablet\:grid-col-12 {
+              .paragraph--type--featured-content-boxes {
+                &:not(.has-bg-color) {
+                  @include u-margin-x(0);
+                  @include at-media("desktop") {
+                    @include u-margin-x(2);
+                  }
+                }
+              }
+              &:first-child {
+                .paragraph--type--featured-content-boxes {
+                  @include at-media("desktop") {
+                    @include u-margin-left(0);
+                  }
+                }
+              }
+
+              &:last-child {
+                .paragraph--type--featured-content-boxes {
+                  @include at-media("desktop") {
+                    @include u-margin-right(0);
+                  }
+                }
+              }
+            }
+
+            &:not(.tablet\:grid-col-12) {
+              .paragraph--type--featured-content-boxes {
+                @include u-margin-x(0);
+                @include at-media("tablet") {
+                  @include u-margin-x(2);
+                }
+              }
+              &:first-child {
+                .paragraph--type--featured-content-boxes {
+                  @include at-media("tablet") {
+                    @include u-margin-left(0);
+                  }
+                }
+              }
+              &:last-child {
+                .paragraph--type--featured-content-boxes {
+                  @include at-media("tablet") {
+                    @include u-margin-right(0);
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
   }
 
-  //Book menu
-  .uswds-extend-book-nav .menu {
-    @include at-media('desktop') {
-      column-gap: units(4);
-    }
-
-    @include at-media('tablet') {
-      column-gap: units(2);
+  // Add a margin top to the featured content boxes paragraph if it is immediately preceded by body.
+  .paragraph--type--wysiwyg-body {
+    + .paragraph--type--featured-content-boxes.has-bg-color {
+      @include u-margin-top(4);
     }
   }
 }

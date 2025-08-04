@@ -1,67 +1,51 @@
-/*
-* * * * * ==============================
-* * * * * ==============================
-* * * * * ==============================
-* * * * * ==============================
-========================================
-========================================
-========================================
-----------------------------------------
-USWDS 2.13.2
-----------------------------------------
-COLOR SETTINGS
-----------------------------------------
-Read more about settings and
-USWDS color tokens in the documentation:
-https://designsystem.digital.gov/design-tokens/color
-----------------------------------------
-*/
+// Add additional USWDS color variable overrides specific to this site here.
+// See themes/govcms/uswds_extend/sass/00-uswds-overrides/_uswds-theme-color.scss
+// for examples.
 
-/*
-----------------------------------------
-Theme palette colors
-----------------------------------------
-*/
+// Custom color tokens: after applying these updates to all sites,
+// we'll integrate the updated tokens into the shared theme to prevent any style
+// disruptions caused by custom color changes. (The comments next to the color tokens
+// should be removed, keep them for now as a reference.)
 
 // Base colors
 $theme-color-base-family: "gray";
 $theme-color-base-lightest: "gray-10";
-$theme-color-base-lighter: "gray-10";
-$theme-color-base-light: "gray-30";
-$theme-color-base: "gray-50";
-$theme-color-base-dark: "gray-70";
-$theme-color-base-darker: "gray-90";
-$theme-color-base-darkest: "gray-90";
+$theme-color-base-lighter: "gray-10";// Keep the same token, lighter gray
+$theme-color-base-light: "gray-20";// Updated to new token, light gray
+$theme-color-base: "gray-50";// Keep the same token
+$theme-color-base-dark: "gray-70";// Keep the same token
+$theme-color-base-darker: "gray-80"; // Updated to new token
+$theme-color-base-darkest: "gray-90";// Keep the same token
 $theme-color-base-ink: "gray-90";
 
 // Primary colors
-$theme-color-primary-family: "blue";
+$theme-color-primary-family: "blue-warm-vivid"; // Updated to new token
 $theme-color-primary-lightest: false;
-$theme-color-primary-lighter: "blue-5";
-$theme-color-primary-light: "blue-20";
-$theme-color-primary: "blue-70v";
+$theme-color-primary-lighter: "blue-5"; // keep the same token
+$theme-color-primary-light: "blue-10"; //light blue
+$theme-color-primary: "blue-70v"; // keep the same token until USWDS upgraded the version to V3 (Custom color: #006699)
 $theme-color-primary-vivid: "blue-warm-60v";
-$theme-color-primary-dark: "blue-80v";
-$theme-color-primary-darker: "blue-90";
+$theme-color-primary-dark: "blue-warm-80v"; // Updated to new token, Dark blue
+$theme-color-primary-darker: "blue-90"; // keep the same token
 $theme-color-primary-darkest: false;
 
 // Secondary colors
 $theme-color-secondary-family: "blue-cool";
 $theme-color-secondary-lightest: false;
-$theme-color-secondary-lighter: "blue-cool-5v";
+$theme-color-secondary-lighter: "blue-cool-5v"; // keep the same token
 $theme-color-secondary-light: "blue-cool-20v";
-$theme-color-secondary: "blue-cool-60v";
+$theme-color-secondary: "blue-cool-60v";// keep the same token
 $theme-color-secondary-vivid: false;
-$theme-color-secondary-dark: "blue-cool-70v";
+$theme-color-secondary-dark: "blue-cool-70v";// keep the same token
 $theme-color-secondary-darker: "blue-cool-80v";
 $theme-color-secondary-darkest: false;
 
 // Accent warm colors
-$theme-color-accent-warm-family: "gold";
+$theme-color-accent-warm-family: "gold-vivid"; // Updated to new token
 $theme-color-accent-warm-lightest: false;
-$theme-color-accent-warm-lighter: "gold-5v";
-$theme-color-accent-warm-light: "gold-10v";
-$theme-color-accent-warm: "gold-30v";
+$theme-color-accent-warm-lighter: "gold-5v";// keep the same token
+$theme-color-accent-warm-light: "gold-10v"; // keep the same token
+$theme-color-accent-warm: "gold-30v";// keep the same token, yellow
 $theme-color-accent-warm-dark: "gold-40v";
 $theme-color-accent-warm-darker: "gold-50v";
 $theme-color-accent-warm-darkest: false;
@@ -71,77 +55,10 @@ $theme-color-accent-cool-family: "red";
 $theme-color-accent-cool-lightest: false;
 $theme-color-accent-cool-lighter: "red-10v";
 $theme-color-accent-cool-light: "red-20v";
-$theme-color-accent-cool: "red-60v";
-$theme-color-accent-cool-dark: "red-70v";
-$theme-color-accent-cool-darker: "red-80v";
+$theme-color-accent-cool: "red-60v"; // keep the same token
+$theme-color-accent-cool-dark: "red-70v";// keep the same token to closer to #990000
+$theme-color-accent-cool-darker: "red-80v";// keep the same token
 $theme-color-accent-cool-darkest: false;
 
-/*
-----------------------------------------
-State palette colors
-----------------------------------------
-*/
-
-// Error colors
-$theme-color-error-family: "red-warm";
-$theme-color-error-lighter: "red-warm-10";
-$theme-color-error-light: "red-warm-30v";
-$theme-color-error: "red-warm-50v";
-$theme-color-error-dark: "red-60v";
-$theme-color-error-darker: "red-70";
-
-// Warning colors
-$theme-color-warning-family: "gold";
-$theme-color-warning-lighter: "yellow-5";
-$theme-color-warning-light: "yellow-10v";
-$theme-color-warning: "gold-20v";
-$theme-color-warning-dark: "gold-30v";
-$theme-color-warning-darker: "gold-50v";
-
-// Success colors
-$theme-color-success-family: "green-cool";
-$theme-color-success-lighter: "green-cool-5";
-$theme-color-success-light: "green-cool-20v";
-$theme-color-success: "green-cool-40v";
-$theme-color-success-dark: "green-cool-50v";
-$theme-color-success-darker: "green-cool-60v";
-
-// Info colors
-$theme-color-info-family: "cyan";
-$theme-color-info-lighter: "cyan-5";
-$theme-color-info-light: "cyan-20";
-$theme-color-info: "cyan-30v";
-$theme-color-info-dark: "cyan-40v";
-$theme-color-info-darker: "blue-cool-60";
-
-// Disabled colors
-$theme-color-disabled-family: "gray";
-$theme-color-disabled-light: "gray-10";
-$theme-color-disabled: "gray-20";
-$theme-color-disabled-dark: "gray-30";
-
-// Emergency colors
-$theme-color-emergency: "red-warm-60v";
-$theme-color-emergency-dark: "red-warm-80";
-
-/*
-----------------------------------------
-General colors
-----------------------------------------
-*/
-
-// Body
-$theme-body-background-color: "white";
-
 // Text
-$theme-text-color: "ink";
-$theme-text-reverse-color: "white";
-
-// Links
-$theme-link-color: "primary";
-$theme-link-visited-color: "violet-70v";
-$theme-link-hover-color: "secondary-dark";
-$theme-link-active-color: "secondary-dark";
-$theme-link-reverse-color: "base-lighter";
-$theme-link-reverse-hover-color: "base-lightest";
-$theme-link-reverse-active-color: "white";
+$theme-text-color: "base-darkest"; // Updated to new token

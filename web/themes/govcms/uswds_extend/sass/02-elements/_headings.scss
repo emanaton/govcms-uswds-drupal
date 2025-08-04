@@ -1,17 +1,37 @@
+// Custom headers: after applying these updates to all sites,
+// we'll integrate the updated headers into the shared theme to prevent any style
+// disruptions caused by custom changes and delete this file.
+* + {
+  h2,
+  h3 {
+    @include u-margin-top(3);
+  }
+  h4,
+  h5,
+  h6 {
+    @include u-margin-top(2);
+  }
+}
+
 h1 {
-  @include u-text('primary');
+  @include typeset("heading", $theme-h1-font-size, $theme-heading-line-height);
+  @include u-text('primary-dark');
+}
+
+h1,
+.uswds-page-title,
+.page-title {
+  @include u-margin-top(1);
+  @include u-margin-bottom(4);
 }
 
 h2 {
   @include u-text('accent-cool-dark');
+  &:not(.paragraph__title) {
+    @include u-margin-bottom(4);
+  }
 }
 
 h3 {
-  @include u-text('secondary');
+  @include u-text('primary');
 }
-
-h4 {}
-
-h5 {}
-
-h6 {}

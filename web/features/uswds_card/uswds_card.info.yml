@@ -1,8 +1,0 @@
-name: uswds_card
-type: module
-core_version_requirement: '^9.4 || ^10'
-dependencies:
-  - 'backup_migrate:backup_migrate'
-  - 'drupal:block_content'
-  - 'drupal:file'
-  - 'jsonapi_extras:jsonapi_extras'

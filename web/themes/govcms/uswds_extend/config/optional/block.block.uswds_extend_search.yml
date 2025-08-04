@@ -4,9 +4,9 @@ dependencies:
   module:
     - search
   theme:
-    - uswds_extend
+    - uswds_extend_custom
 id: uswds_extend_search
-theme: uswds_extend
+theme: uswds_extend_custom
 region: secondary_menu
 weight: 10
 provider: null

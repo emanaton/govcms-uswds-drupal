@@ -17,7 +17,6 @@
 
 <header class="{{ header_classes }}" role="banner">
 
-
   {% if header_basic %}
     <div class="usa-nav-container">
   {% endif %}
@@ -69,7 +68,7 @@
         {{ page.breadcrumb }}
         {{ page.highlighted }}
 
-        {% if page.help|render|striptags|trim is not empty%}
+        {% if page.help|render|striptags|trim %}
           <div class="usa-alert usa-alert--info">
             <div class="usa-alert__body">
               <p class="usa-alert__text">
@@ -108,7 +107,7 @@
 <footer class="uswds-extend" role="contentinfo">
 
   <div class="grid-container uswds-extend__return-to-top">
-    <a href="#">{{ 'Return to top'|t }}</a>
+    <a href="#">Return to top</a>
   </div>
 
   {% if uswds_extend_footer_sign_up %}
@@ -130,16 +129,15 @@
             <div class="uswds-extend__top-callout">
               <div class="uswds-extend__top-callout-text">{{ uswds_extend_footer_widget_text }}</div>
               <div class="uswds-extend__top-callout-link">
-                <a href="{{ uswds_extend_footer_widget_button_url }}"
-                   class="usa-button usa-button--accent-warm-light {{ uswds_extend_footer_widget_button_big_padding ? 'usa-button--fluffy-padding' : ''}}">
-                    {{ uswds_extend_footer_widget_button_text }}
-                </a>
+                <a href="{{ uswds_extend_footer_widget_button_url }}" class="usa-button usa-button--accent-warm-light">{{ uswds_extend_footer_widget_button_text }}</a>
               </div>
             </div>
           </div>
         {% endif %}
           <div class="uswds-extend__top-second {% if not uswds_extend_footer_widget %}has-no-left-sibling{% endif %}">
-          {{ drupal_entity('block','uswds_extend_site_spec_ftr_menu') }}
+          {% block site_specific_footer %}
+            {{ drupal_entity('block','uswds_extend_custom_sitespecificfootermenu') }}
+          {% endblock %}
         </div>
         <div class="uswds-extend__top-third">
           <div class="uswds-extend__logo">
