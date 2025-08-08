@@ -94,7 +94,6 @@ module:
   migrate: 0
   migrate_drupal: 0
   migrate_plus: 0
-  migrate_source_csv: 0
   migrate_tools: 0
   moderated_content_bulk_publish: 0
   moderation_sidebar: 0
